@@ -64,13 +64,17 @@
             <span class="schedule-arrow">02</span>
           </article>
         </div>
-        <section class="hololive-live" aria-label="hololive official streaming schedule">
+        <section class="hololive-live" aria-label="hololive schedule">
           <div class="hololive-live-heading">
             <span><span class="live-indicator"></span> hololive 配信予定</span>
-            <a href="https://schedule.hololive.tv/" target="_blank" rel="noopener noreferrer">公式サイト ↗</a>
+            <div class="hololive-tools"><span id="hololive-updated">DATA WAITING</span><a href="https://schedule.hololive.tv/" target="_blank" rel="noopener noreferrer">公式サイト ↗</a></div>
           </div>
-          <iframe class="hololive-frame" src="https://schedule.hololive.tv/simple" title="ホロジュール 公式配信スケジュール" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-          <p class="hololive-caption">公式ホロジュールを表示しています。配信予定は公式側で15分ごとに更新されます。</p>
+          <div class="hololive-stream-viewport" id="hololive-viewport">
+            <div class="hololive-stream-list" id="hololive-stream-list">
+              <div class="hololive-empty">配信スケジュールのデータ接続を準備中…</div>
+            </div>
+          </div>
+          <p class="hololive-caption">開始時刻順に表示・自動スクロール。終了時刻が公開されていない枠は開始時刻のみ表示します。</p>
         </section>
       </section>
     </section>
