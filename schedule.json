@@ -1,16 +1,7 @@
 {
-  "updatedAt": "2026-12-19T23:01:25.246571+09:00",
+  "updatedAt": "2026-12-20T03:16:32.075651+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
-    {
-      "start": "02:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T02:00:00+09:00",
-      "title": "【GTA VI】bringing out the big guns in VICE CITY #kfp #キアライブ #kfp #キアライブ",
-      "talent": "Kiara",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=QlK-diXsyeo"
-    },
     {
       "start": "05:00",
       "date": "2026-12-20",
@@ -28,6 +19,15 @@
       "talent": "Cecilia",
       "live": false,
       "url": "https://www.youtube.com/watch?v=QUzTUAHezsI"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T10:00:00+09:00",
+      "title": "【朝活雑談】日曜10時はさんでーまっする！だんちょはおおいたカボスだ～ッ！【白銀ノエル/ホロライブ】",
+      "talent": "白銀ノエル",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=t3Z_s1v5R5w"
     },
     {
       "start": "11:00",
@@ -51,10 +51,10 @@
       "start": "12:00",
       "date": "2026-12-20",
       "startsAt": "2026-12-20T12:00:00+09:00",
-      "title": "【 #常闇祭3 】👾 STREET FIGHTER6 3on3 トーナメント👑常闇祭3【常闇トワ/ホロライブ】",
-      "talent": "常闇トワ",
+      "title": "【EN】MY FIRST TIME PLAYING WARFRAME!!  | Warframe【Hyakuto Kyoko/Hololive】",
+      "talent": "百灯キョーコ",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=nOIH8ja_WKw"
+      "url": "https://www.youtube.com/watch?v=5tbPIfJcBzI"
     },
     {
       "start": "12:00",
@@ -66,13 +66,13 @@
       "url": "https://www.youtube.com/watch?v=UXM-tpZXN48"
     },
     {
-      "start": "13:00",
+      "start": "12:00",
       "date": "2026-12-20",
-      "startsAt": "2026-12-20T13:00:00+09:00",
-      "title": "【FIND THE NEEDLE】ENDURANCE STREAM",
-      "talent": "Jurard",
+      "startsAt": "2026-12-20T12:00:00+09:00",
+      "title": "【 #常闇祭3 】👾 STREET FIGHTER6 3on3 トーナメント👑常闇祭3【常闇トワ/ホロライブ】",
+      "talent": "常闇トワ",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=gRXXSroO4b0"
+      "url": "https://www.youtube.com/watch?v=nOIH8ja_WKw"
     },
     {
       "start": "13:00",
@@ -82,6 +82,60 @@
       "talent": "大空スバル",
       "live": false,
       "url": "https://www.youtube.com/watch?v=N3ugRIcaiug"
+    },
+    {
+      "start": "13:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T13:00:00+09:00",
+      "title": "【FIND THE NEEDLE】ENDURANCE STREAM",
+      "talent": "Jurard",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=gRXXSroO4b0"
+    },
+    {
+      "start": "14:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T14:00:00+09:00",
+      "title": "【NARUTO ナルティメットストーム３】忍連合軍の強さ気になるう🔥【響咲リオナ/ホロライブ】",
+      "talent": "響咲リオナ",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=_ZYnguBoVb0"
+    },
+    {
+      "start": "14:30",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T14:30:00+09:00",
+      "title": "【 朝日杯FS 】来年注目の牡馬達がしのぎを削る！！【鷹嶺ルイ/ホロライブ】",
+      "talent": "鷹嶺ルイ",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=bKtUJNWBR9Y"
+    },
+    {
+      "start": "15:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T15:00:00+09:00",
+      "title": "【雑談配信】色々あったね〜の話マリカもみる！【水宮枢／ホロライブ】",
+      "talent": "水宮枢",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=wG_u4K66Ra4"
+    },
+    {
+      "start": "17:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T17:00:00+09:00",
+      "title": "音楽家だもん、かっこいいとこ見せられるはず！！楽しそうな音ゲーに挑戦　A Dance of Fire and Ice【 #UNIT_B / #清澄ライラ】",
+      "talent": "UNIT B",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=7LDizP4stRA"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T18:00:00+09:00",
+      "title": "【大興奮！】『雨穴の変な世界展。』にみこちと潜入！！【ルイ姉、今日なにする？】#11",
+      "talent": "鷹嶺ルイ",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=3XBbZ3j5mNQ"
     },
     {
       "start": "20:00",
@@ -100,6 +154,15 @@
       "talent": "博衣こより",
       "live": false,
       "url": "https://www.youtube.com/watch?v=DvYwfKaF7Xo"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T20:00:00+09:00",
+      "title": "みなさんへのありがとうと、新曲のお話【 #UNIT_B / #清澄ライラ】",
+      "talent": "UNIT B",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=FIYS1WIUGBg"
     },
     {
       "start": "21:00",
@@ -127,6 +190,33 @@
       "talent": "ときのそら",
       "live": false,
       "url": "https://www.youtube.com/watch?v=YqhbfkllnTA"
+    },
+    {
+      "start": "04:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T04:00:00+09:00",
+      "title": "【MEMBERSHIP】THE GRINCH 2018 Watch-A-Long ~! 💄",
+      "talent": "Elizabeth",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=-hJ8asy9peI"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T10:00:00+09:00",
+      "title": "RAGNA FROM STRIVE IS FROM HERE?【Blazblue: Centralfiction】-",
+      "talent": "Flayon",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=Vt4-YjCXud4"
+    },
+    {
+      "start": "23:40",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T23:40:00+09:00",
+      "title": "【#アキちょこナイパレ｜第65回】プレゼントは実用性 VS 特別感｜ちょこのお悩み相談室 💋～深夜のひとくちラジオ～",
+      "talent": "アキロゼ",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=8UK2m1UWjxQ"
     }
   ]
 }
