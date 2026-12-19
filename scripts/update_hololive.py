@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import json
 import re
-import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta
 from html.parser import HTMLParser
@@ -79,7 +78,7 @@ def main() -> None:
             previous = {
                 item.get("url"): item.get("title")
                 for item in old.get("streams", [])
-                if item.get("url") and item.get("title")
+                if item.get("url") and item.get("title") and item.get("title") != "配信予定"
             }
         except (OSError, json.JSONDecodeError, AttributeError):
             previous = {}
