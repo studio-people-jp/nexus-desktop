@@ -84,13 +84,35 @@ def fetch(url: str, timeout: int = 25) -> str:
 
 
 def get_video_title(video_url: str) -> str | None:
+    # Prefer YouTube oEmbed, then fall back to the watch page metadata.
     endpoint = "https://www.youtube.com/oembed?format=json&url=" + quote(video_url, safe="")
     try:
         data = json.loads(fetch(endpoint, timeout=12))
         title = str(data.get("title", "")).strip()
-        return title or None
-    except Exception:
-        return None
+        if title:
+            return title
+    except Exception as error:
+        print(f"oEmbed title lookup failed for {video_url}: {type(error).__name__}")
+
+    try:
+        html = fetch(video_url, timeout=15)
+        patterns = (
+            r'<meta[^>]+property=["\\']og:title["\\'][^>]+content=["\\']([^"\\']+)',
+            r'<meta[^>]+content=["\\']([^"\\']+)["\\'][^>]+property=["\\']og:title["\\']',
+            r'<meta[^>]+name=["\\']title["\\'][^>]+content=["\\']([^"\\']+)',
+            r'<title>(.*?)</title>',
+        )
+        for pattern in patterns:
+            match = re.search(pattern, html, flags=re.IGNORECASE | re.DOTALL)
+            if match:
+                title = match.group(1).strip()
+                title = re.sub(r"\\s*-\\s*YouTube$", "", title)
+                title = title.replace("\\u0026", "&")
+                if title:
+                    return title
+    except Exception as error:
+        print(f"YouTube page title lookup failed for {video_url}: {type(error).__name__}")
+    return None
 
 
 def resolve_schedule_date(month_day: tuple[int, int], today: date) -> date:
@@ -186,13 +208,16 @@ def main() -> None:
         raise RuntimeError("Could not find any Holodule date headings; refusing to publish guessed dates.")
 
     # Enrich only upcoming videos; titles are retained between refreshes.
-    pending = [s for s in streams if not s["title"]][:40]
+    pending = [s for s in streams if not s["title"]]
+    title_success = 0
     with ThreadPoolExecutor(max_workers=8) as pool:
         futures = {pool.submit(get_video_title, s["url"]): s for s in pending}
         for future in as_completed(futures):
             title = future.result()
             if title:
                 futures[future]["title"] = title
+                title_success += 1
+    print(f"Retrieved {title_success}/{len(pending)} YouTube titles.")
 
     for stream in streams:
         if not stream["title"]:
