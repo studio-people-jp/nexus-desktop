@@ -1,232 +1,7 @@
 {
-  "updatedAt": "2026-12-19T16:57:33.824760+09:00",
+  "updatedAt": "2026-12-19T17:10:27.859954+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
-    {
-      "start": "00:31",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T00:31:00+09:00",
-      "title": "VCRSTORY #5｜チルい時間から出勤 - 夜十神封魔",
-      "talent": "夜十神封魔",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=YGzRwbY-o1c"
-    },
-    {
-      "start": "00:35",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T00:35:00+09:00",
-      "title": "(until) MIDNIGHT TRUCK DRIVING ?!!?",
-      "talent": "Risu",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=_iWimKjxcfk"
-    },
-    {
-      "start": "03:08",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T03:08:00+09:00",
-      "title": "death and tax fraud #hololive #anime #story #vtuberclips #vtuber",
-      "talent": "Calli",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=m-nbOm6m-08"
-    },
-    {
-      "start": "05:18",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T05:18:00+09:00",
-      "title": "【RESIDENT EVIL 2】OOOOOOOOOOOOOPSIE WE FIGHT ZOMBIES INSTED【RAVIOLIN】",
-      "talent": "Raora",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=uAWQa8jaNUA"
-    },
-    {
-      "start": "06:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T06:00:00+09:00",
-      "title": "「◯帯◯任」この四字熟語はなんでしょう？【 #今日のわため 】 #shorts #hololive  #vtuber",
-      "talent": "角巻わため",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=B4j2YxGkSBY"
-    },
-    {
-      "start": "07:01",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T07:01:00+09:00",
-      "title": "【#クリスマスむかえ隊】3人で朝活！クリスマスまであと7日…🎄✨【戌神ころね/雪花ラミィ/AZKi】",
-      "talent": "雪花ラミィ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=GLc9E8eV_68"
-    },
-    {
-      "start": "07:01",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T07:01:00+09:00",
-      "title": "【朝活雑談】儚すぎるさやなのミームが知りたい朝・・・🥳　#墨汐さやな ＃さやな時間",
-      "talent": "ACHRORA",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=G9Il6ekbCfE"
-    },
-    {
-      "start": "08:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T08:00:00+09:00",
-      "title": "【マリオカート8DX】根性と気合の朝練最終日🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
-      "talent": "風真いろは",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Oj9XFwfBodk"
-    },
-    {
-      "start": "08:41",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T08:41:00+09:00",
-      "title": "I THINK I BROKE HER... 💀 #shorts #animation",
-      "talent": "Raora",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=-hkzVMVAhNY"
-    },
-    {
-      "start": "09:02",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T09:02:00+09:00",
-      "title": "South Park Imagination Land: Uncensored 【Members Only】",
-      "talent": "Shiori",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=NousWDGhD_k"
-    },
-    {
-      "start": "09:14",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T09:14:00+09:00",
-      "title": "【VOLCANO PRINCESS】MY DAUGHTER WILL BE GOATED AND I WILL MAKE HER THE MOST POWERFUL QUEEN EVER 🐦‍⬛👧👑✨",
-      "talent": "Hakka",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=vuMRwsQcgy0"
-    },
-    {
-      "start": "09:59",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T09:59:00+09:00",
-      "title": "【EN】It looks so nice and Scawy!!  | Scawy Game【Hyakuto Kyoko/Hololive】",
-      "talent": "百灯キョーコ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=dcx_-8n5Xzo"
-    },
-    {
-      "start": "10:07",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T10:07:00+09:00",
-      "title": "Knife Sharpening ASMR【MEMBERSHIP】",
-      "talent": "Crimzon",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=lxpT3poEoXE"
-    },
-    {
-      "start": "11:01",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T11:01:00+09:00",
-      "title": "【SOMBRAS: negative frames】2 - What do ghosts say when they're getting their pictures taken?",
-      "talent": "Shinri",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=ogue36x5AeM"
-    },
-    {
-      "start": "11:58",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T11:58:00+09:00",
-      "title": "【マイクラ箱企画始動！】水宮枢初主催『ホロ幸運研究所』＆新曲・観察者グッズ登場！【#昼ホロ/#花園さやか】",
-      "talent": "holoAN room",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=FzCAYpk8JxA"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T12:00:00+09:00",
-      "title": "【ドラゴンクエストモンスターズ４】ゾルバルド(ボス)再戦から😣💥次は絶対に勝つ✌✨枯れ木の国のビアンカ・フローラ #4【#琉海垣りらら #りららだいびんぐ】※ネタバレあり",
-      "talent": "ACHRORA",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=n3R0FSSHNpc"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T12:00:00+09:00",
-      "title": "【アニメ】中身は大人のまま赤ちゃんに！？親友兼同期にお世話されることになりました",
-      "talent": "ホロライブ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=S58YyHZ9Cxc"
-    },
-    {
-      "start": "12:08",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T12:08:00+09:00",
-      "title": "【They Breathe】Hope That's Okay",
-      "talent": "Kronii",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=4FC98Cx5-eg"
-    },
-    {
-      "start": "13:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T13:00:00+09:00",
-      "title": "【EN】#2 Let's see how this awesome story end!!  | Scawy Game【Hyakuto Kyoko/Hololive】",
-      "talent": "百灯キョーコ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=1Rnoo9epT7k"
-    },
-    {
-      "start": "13:34",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T13:34:00+09:00",
-      "title": "【#FGとおやつ食べよ】「🎄🎁クリスマスプレゼントの思い出🎅✨」についてもぐもぐしながらトークしてみた🤤",
-      "talent": "FLOW GLOW",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=DP7FBFw3T10"
-    },
-    {
-      "start": "13:58",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T13:58:00+09:00",
-      "title": "【ドラクエ3リメイク】火山のその先へ！オーブ集めます！！【 #UNIT_B / #玲銘ミラ】",
-      "talent": "UNIT B",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=A_Q0ySXXmEM"
-    },
-    {
-      "start": "16:30",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T16:30:00+09:00",
-      "title": "【新ボイス】二度ある幕は、三度ある!!!",
-      "talent": "ホロライブ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=_IzyUJA80kU"
-    },
-    {
-      "start": "16:34",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T16:34:00+09:00",
-      "title": "BeepBeep／Hoshimatic #vtuber #hololive #dance",
-      "talent": "水宮枢",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=suK3fT5uIFo"
-    },
-    {
-      "start": "17:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T17:00:00+09:00",
-      "title": "ピンクになってこ全人類💗コールしつつ「ピンクになっちゃえ」 #踊ってみた 🧪 #dance #shorts #ホロライブ #hololive #vtuber #ダンス #博衣こより",
-      "talent": "博衣こより",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=ckX27CsDebg"
-    },
-    {
-      "start": "17:03",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T17:03:00+09:00",
-      "title": "【】テキトーリョク#踊ってみた 【】#vtuber #ホロライブ #dance #shorts",
-      "talent": "綺々羅々ヴィヴィ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=tf98cIu5SZE"
-    },
     {
       "start": "17:56",
       "date": "2026-12-19",
@@ -366,7 +141,7 @@
       "start": "18:30",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:30:00+09:00",
-      "title": "配信予定",
+      "title": "【#ホロ年末CUP2026】暴走車が通ります【一条莉々華/hololive ReGLOSS】",
       "talent": "一条莉々華",
       "live": false,
       "url": "https://www.youtube.com/watch?v=9-Za9JK2LB4"
@@ -375,7 +150,7 @@
       "start": "18:30",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:30:00+09:00",
-      "title": "配信予定",
+      "title": "【MARIO KART 8 DELUXE】the strong, silent type!! #calliolive 【 #ホロ年末CUP2026 】",
       "talent": "Calli",
       "live": false,
       "url": "https://www.youtube.com/watch?v=VlVQVB21kT4"
@@ -384,7 +159,7 @@
       "start": "18:30",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:30:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】魔境のグループCからつよ杯へ行け！！！！！！！【博衣こより視点/ホロライブ】",
       "talent": "博衣こより",
       "live": false,
       "url": "https://www.youtube.com/watch?v=Mx4-ZIRkxe4"
@@ -393,7 +168,7 @@
       "start": "18:30",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:30:00+09:00",
-      "title": "配信予定",
+      "title": "【本番】#ホロ年末CUP2026 優勝配信【ホロライブ/兎田ぺこら】",
       "talent": "兎田ぺこら",
       "live": false,
       "url": "https://www.youtube.com/watch?v=Gnt_CAIy3Lk"
@@ -402,7 +177,7 @@
       "start": "18:30",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:30:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026】マリカ杯がんばるしゅばあああああああああああああああああああああああああああああ！！！！！！【ホロライブ/大空スバル】",
       "talent": "大空スバル",
       "live": false,
       "url": "https://www.youtube.com/watch?v=io0ng-I3Cq0"
@@ -411,7 +186,7 @@
       "start": "18:31",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:31:00+09:00",
-      "title": "配信予定",
+      "title": "【#ホロ年末CUP2026 】本番マリオカート８　頑張って勝つんだ！！【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
       "talent": "鈴鳴つづり",
       "live": false,
       "url": "https://www.youtube.com/watch?v=UKZMdDmfbqI"
@@ -420,7 +195,7 @@
       "start": "18:32",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:32:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】予選前半！マリカ大会本番なのら！！！( ・o・🍬)ぶぅん【姫森ルーナ/ホロライブ】",
       "talent": "姫森ルーナ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=QF5MR5fC9Hc"
@@ -429,7 +204,7 @@
       "start": "18:33",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:33:00+09:00",
-      "title": "配信予定",
+      "title": "【#ホロ年末CUP2026】ヨッシーバイク本当にありがとう、乗り換えて良かったぜ相棒！！【ホロライブ/白上フブキ】",
       "talent": "白上フブキ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=pKraX7XDtxw"
@@ -438,7 +213,7 @@
       "start": "18:46",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:46:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】DRIVE...ADAPT.....BULLET...",
       "talent": "Ina",
       "live": false,
       "url": "https://www.youtube.com/watch?v=hZL4SbyaRBk"
@@ -447,7 +222,7 @@
       "start": "18:46",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:46:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】走れッッッ咆えろッAグループだ！！！【大神ミオ視点】",
       "talent": "大神ミオ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=sdBeuXseS2o"
@@ -456,7 +231,7 @@
       "start": "18:50",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:50:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】予選Aグループ！行くぞ～っ！！【​雪花ラミィ /ホロライブ】",
       "talent": "雪花ラミィ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=OHekTFDMlh0"
@@ -465,7 +240,7 @@
       "start": "18:53",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:53:00+09:00",
-      "title": "配信予定",
+      "title": "【#ホロ年末CUP2026】優勝へ！！！！！！！！！！！！！！！！！！！！🚙💨【星街すいせい / ＃ほしまちすたじお】",
       "talent": "星街すいせい",
       "live": false,
       "url": "https://www.youtube.com/watch?v=D2JrHwrKrdY"
@@ -474,7 +249,7 @@
       "start": "18:55",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:55:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】本番！！！【 桃鈴ねね / hololive 】",
       "talent": "桃鈴ねね",
       "live": false,
       "url": "https://www.youtube.com/watch?v=UaqtMzs0OkQ"
@@ -483,7 +258,7 @@
       "start": "18:58",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:58:00+09:00",
-      "title": "配信予定",
+      "title": "≪#ホロ年末CUP2026≫ GROUP B!! .... yolo",
       "talent": "Baelz",
       "live": false,
       "url": "https://www.youtube.com/watch?v=4n9uXTb3f70"
@@ -492,7 +267,7 @@
       "start": "18:59",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T18:59:00+09:00",
-      "title": "配信予定",
+      "title": "【歌枠】オタクギャルの激アツ歌枠💕【 #UNIT_B / #宵凪ネオン】",
       "talent": "UNIT B",
       "live": false,
       "url": "https://www.youtube.com/watch?v=QaurUroh8ok"
@@ -501,7 +276,7 @@
       "start": "19:00",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:00:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】Bグループ本番！！きあい【水宮枢／ホロライブ】",
       "talent": "水宮枢",
       "live": false,
       "url": "https://www.youtube.com/watch?v=2J4u5SVX_U0"
@@ -510,7 +285,7 @@
       "start": "19:00",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:00:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】本番きちゃ！！！【轟はじめ視点】",
       "talent": "轟はじめ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=BiFPBVcznGo"
@@ -519,7 +294,7 @@
       "start": "19:00",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:00:00+09:00",
-      "title": "配信予定",
+      "title": "この日の給食、キャビアだってさ！/Today's School Lunch: Caviar #存在しない架空のアニメ #hololive #ホロライブ",
       "talent": "ホロライブ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=sqgdvnrmVTc"
@@ -528,7 +303,7 @@
       "start": "19:00",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:00:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】予選Bグループ！突破したい🔥【響咲リオナ/ホロライブ】",
       "talent": "響咲リオナ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=JBU2fUVeq1Y"
@@ -537,7 +312,7 @@
       "start": "19:14",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:14:00+09:00",
-      "title": "配信予定",
+      "title": "【#ホロ年末CUP2026】マリカ歴1週間、いざ大会へ！！！【ホロライブ/熱千めら】",
       "talent": "熱千めら",
       "live": false,
       "url": "https://www.youtube.com/watch?v=QALBaRk2jRI"
@@ -546,7 +321,7 @@
       "start": "19:18",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:18:00+09:00",
-      "title": "配信予定",
+      "title": "【#ホロ年末CUP2026】ケツカッチンですらない太郎【白銀ノエル/ホロライブ】",
       "talent": "白銀ノエル",
       "live": false,
       "url": "https://www.youtube.com/watch?v=IHLQCTR3o50"
@@ -555,7 +330,7 @@
       "start": "19:19",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:19:00+09:00",
-      "title": "配信予定",
+      "title": "【#ホロ年末CUP2026】大会本番！！！目指せ優勝！！！！！！！！今年は本気でいきます。【百鬼あやめ/ホロライブ】",
       "talent": "百鬼あやめ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=YD37OQtILAQ"
@@ -564,7 +339,7 @@
       "start": "19:25",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:25:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】back in time to race in the year-end tournament🐾【FUWAWA SOLO】",
       "talent": "FUWAMOCO",
       "live": false,
       "url": "https://www.youtube.com/watch?v=4R15RXEDHY8"
@@ -573,7 +348,7 @@
       "start": "19:30",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:30:00+09:00",
-      "title": "配信予定",
+      "title": "ぐへぐへ…最推し…// #ニコたんアニメ",
       "talent": "虎金妃笑虎",
       "live": false,
       "url": "https://www.youtube.com/watch?v=AZlrF7nhyAU"
@@ -582,7 +357,7 @@
       "start": "19:30",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:30:00+09:00",
-      "title": "配信予定",
+      "title": "【GTA5 / #VCRSTORY】いい車でも買うか 12/18 【 #奏手イヅル 】",
       "talent": "奏手イヅル",
       "live": false,
       "url": "https://www.youtube.com/watch?v=8t7k4ynGTCI"
@@ -591,7 +366,7 @@
       "start": "19:48",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:48:00+09:00",
-      "title": "配信予定",
+      "title": "【Mario Kart 8 Deluxe】Group C ovo #ホロ年末CUP2026",
       "talent": "IRyS",
       "live": false,
       "url": "https://www.youtube.com/watch?v=Ls1nn6uI3Po"
@@ -600,7 +375,7 @@
       "start": "19:49",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:49:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】本番！ブレーキはいらねえ！！！！【儒烏風亭らでん #ReGLOSS 】",
       "talent": "儒烏風亭らでん",
       "live": false,
       "url": "https://www.youtube.com/watch?v=FpwSlMkxNqc"
@@ -609,7 +384,7 @@
       "start": "19:56",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:56:00+09:00",
-      "title": "配信予定",
+      "title": "【マリオカート8DX】#ホロ年末CUP2026 本番🔥いい子にしてました！運！気合！根性！！！優勝！！！！【風真いろは/ホロライブ】",
       "talent": "風真いろは",
       "live": false,
       "url": "https://www.youtube.com/watch?v=bfHT6gzE_F0"
@@ -618,7 +393,7 @@
       "start": "19:58",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T19:58:00+09:00",
-      "title": "配信予定",
+      "title": "【PUKEY GODDESS SHOT TRICK】(๑﹏๑//) ※spoilers",
       "talent": "Zeta",
       "live": false,
       "url": "https://www.youtube.com/watch?v=oYahEC95aV0"
@@ -627,7 +402,7 @@
       "start": "20:07",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T20:07:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026】最弱だけど楽しむぞおおお！！！！！【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
       "talent": "綺々羅々ヴィヴィ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=Rq3li2k43PU"
@@ -636,7 +411,7 @@
       "start": "20:40",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T20:40:00+09:00",
-      "title": "配信予定",
+      "title": "【#ホロ年末CUP2026】きのこの呪いver.2026【ホロライブ/夏色まつり】",
       "talent": "夏色まつり",
       "live": false,
       "url": "https://www.youtube.com/watch?v=GKXsduPV470"
@@ -645,7 +420,7 @@
       "start": "20:45",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T20:45:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】予選後半！残念ながらマリカ大会は中止になりました…。なのら。【姫森ルーナ/ホロライブ】",
       "talent": "姫森ルーナ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=sAPi2fWszyI"
@@ -654,7 +429,7 @@
       "start": "20:59",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T20:59:00+09:00",
-      "title": "配信予定",
+      "title": "【#ホロ年末CUP2026 】本番マリオカート８# ２　まだまだいけるぞー！！【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
       "talent": "鈴鳴つづり",
       "live": false,
       "url": "https://www.youtube.com/watch?v=qpR22fnJnAc"
@@ -663,7 +438,7 @@
       "start": "20:59",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T20:59:00+09:00",
-      "title": "配信予定",
+      "title": "【 #ホロ年末CUP2026 】予選DかE！！！突破したい🔥【響咲リオナ/ホロライブ】",
       "talent": "響咲リオナ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=WKcfdqyPZM4"
@@ -672,7 +447,7 @@
       "start": "21:00",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T21:00:00+09:00",
-      "title": "配信予定",
+      "title": "【ホロドリ】『NEVERLAND』Hakos Baelz (Full ver.)",
       "talent": "ホロドリ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=aSawOQ8BgoE"
@@ -681,7 +456,7 @@
       "start": "21:01",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T21:01:00+09:00",
-      "title": "配信予定",
+      "title": "【GTA VI】Goodbye Kitty Litter (More Chapter 4)【Pavolia Reine/hololive】",
       "talent": "Reine",
       "live": false,
       "url": "https://www.youtube.com/watch?v=ixgkuTc7b_c"
@@ -690,7 +465,7 @@
       "start": "21:01",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T21:01:00+09:00",
-      "title": "配信予定",
+      "title": "【MemberOnly】ちょっとお話【不知火フレア/ホロライブ】",
       "talent": "不知火フレア",
       "live": false,
       "url": "https://www.youtube.com/watch?v=Bd6QgiiMDHc"
@@ -699,7 +474,7 @@
       "start": "21:05",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T21:05:00+09:00",
-      "title": "配信予定",
+      "title": "Varsity Athlete VS Uncle Apple | Nintendo Switch Sports Resort w/ @jankenpomme!",
       "talent": "Altare",
       "live": false,
       "url": "https://www.youtube.com/watch?v=WMKOdI4Ey5U"
@@ -708,7 +483,7 @@
       "start": "21:30",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T21:30:00+09:00",
-      "title": "配信予定",
+      "title": "【生誕カウントダウン】めくぱアソビ大全凸待ち💖みなさんといっぱいあそびたい！！！【 #UNIT_B / #清澄ライラ/ #清澄ライラ生誕祭】",
       "talent": "UNIT B",
       "live": false,
       "url": "https://www.youtube.com/watch?v=kEqOISechlw"
@@ -717,7 +492,7 @@
       "start": "21:58",
       "date": "2026-12-19",
       "startsAt": "2026-12-19T21:58:00+09:00",
-      "title": "配信予定",
+      "title": "【メン限】今後やるゲーム決めたりするチル雑【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
       "talent": "百灯キョーコ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=oYDqxA0N4YQ"
@@ -1024,15 +799,6 @@
       "date": "2026-12-20",
       "startsAt": "2026-12-20T18:00:00+09:00",
       "title": "配信予定",
-      "talent": "常闇トワ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=N2ceXGfhRto"
-    },
-    {
-      "start": "18:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T18:00:00+09:00",
-      "title": "配信予定",
       "talent": "水宮枢",
       "live": false,
       "url": "https://www.youtube.com/watch?v=HhYw2jQ3D_I"
@@ -1045,6 +811,15 @@
       "talent": "綺々羅々ヴィヴィ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=oG6JqQvgzIc"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T18:00:00+09:00",
+      "title": "配信予定",
+      "talent": "常闇トワ",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=N2ceXGfhRto"
     },
     {
       "start": "19:00",
@@ -1069,24 +844,6 @@
       "date": "2026-12-20",
       "startsAt": "2026-12-20T20:00:00+09:00",
       "title": "配信予定",
-      "talent": "さくらみこ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=dabPXAppHa8"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T20:00:00+09:00",
-      "title": "配信予定",
-      "talent": "獅白ぼたん",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=fzOmYrKDHJg"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T20:00:00+09:00",
-      "title": "配信予定",
       "talent": "姫森ルーナ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=z2Gdu35dSiI"
@@ -1096,18 +853,18 @@
       "date": "2026-12-20",
       "startsAt": "2026-12-20T20:00:00+09:00",
       "title": "配信予定",
-      "talent": "熱千めら",
+      "talent": "一条莉々華",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=5CumhTtWF-Y"
+      "url": "https://www.youtube.com/watch?v=FFSQWjZnH1A"
     },
     {
       "start": "20:00",
       "date": "2026-12-20",
       "startsAt": "2026-12-20T20:00:00+09:00",
       "title": "配信予定",
-      "talent": "ロボ子さん",
+      "talent": "さくらみこ",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=ifGSIlYODVA"
+      "url": "https://www.youtube.com/watch?v=dabPXAppHa8"
     },
     {
       "start": "20:00",
@@ -1123,9 +880,27 @@
       "date": "2026-12-20",
       "startsAt": "2026-12-20T20:00:00+09:00",
       "title": "配信予定",
-      "talent": "一条莉々華",
+      "talent": "ロボ子さん",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=FFSQWjZnH1A"
+      "url": "https://www.youtube.com/watch?v=ifGSIlYODVA"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T20:00:00+09:00",
+      "title": "配信予定",
+      "talent": "獅白ぼたん",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=fzOmYrKDHJg"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T20:00:00+09:00",
+      "title": "配信予定",
+      "talent": "熱千めら",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=5CumhTtWF-Y"
     },
     {
       "start": "20:00",
@@ -1144,6 +919,15 @@
       "talent": "水宮枢",
       "live": false,
       "url": "https://www.youtube.com/watch?v=J-LBAK1AYYA"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T20:00:00+09:00",
+      "title": "配信予定",
+      "talent": "夏色まつり",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=QxCB_K8as94"
     },
     {
       "start": "20:00",
@@ -1225,6 +1009,15 @@
       "talent": "常闇トワ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=nOIH8ja_WKw"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T22:00:00+09:00",
+      "title": "配信予定",
+      "talent": "UNIT B",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=sqxO80vltfQ"
     },
     {
       "start": "23:00",
