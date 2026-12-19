@@ -3,8 +3,11 @@ name: Update hololive schedule
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"
-      timezone: "Asia/Tokyo"
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/update-hololive.yml"
+      - "scripts/update_hololive.py"
 
 permissions:
   contents: write
