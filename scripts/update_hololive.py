@@ -6,7 +6,7 @@ from __future__ import annotations
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timedelta
+from datetime import date, datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import quote, urlparse
@@ -25,11 +25,22 @@ class ScheduleParser(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.current = None
         self.items = []
+        self.div_depth = 0
+        self.date_capture_depth = None
+        self.date_buffer = []
+        self.current_month_day = None
 
     def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag.lower() == "div":
+            self.div_depth += 1
+            classes = set(attrs.get("class", "").split())
+            if {"holodule", "navbar-text"}.issubset(classes):
+                self.date_capture_depth = self.div_depth
+                self.date_buffer = []
+
         if tag.lower() != "a":
             return
-        attrs = dict(attrs)
         href = attrs.get("href", "")
         host = urlparse(href).netloc.lower()
         if "youtube.com" not in host and "youtu.be" not in host:
@@ -39,9 +50,12 @@ class ScheduleParser(HTMLParser):
             "text": [],
             "title_hint": attrs.get("title") or attrs.get("aria-label") or "",
             "classes": attrs.get("class", ""),
+            "month_day": self.current_month_day,
         }
 
     def handle_data(self, data):
+        if self.date_capture_depth is not None:
+            self.date_buffer.append(data)
         if self.current is not None:
             self.current["text"].append(data)
 
@@ -49,6 +63,15 @@ class ScheduleParser(HTMLParser):
         if tag.lower() == "a" and self.current is not None:
             self.items.append(self.current)
             self.current = None
+
+        if tag.lower() == "div":
+            if self.date_capture_depth == self.div_depth:
+                match = re.search(r"([0-9]{1,2})/([0-9]{1,2})", " ".join(self.date_buffer))
+                if match:
+                    self.current_month_day = (int(match.group(1)), int(match.group(2)))
+                self.date_capture_depth = None
+                self.date_buffer = []
+            self.div_depth = max(0, self.div_depth - 1)
 
 
 def fetch(url: str, timeout: int = 25) -> str:
@@ -70,6 +93,17 @@ def get_video_title(video_url: str) -> str | None:
         return None
 
 
+def resolve_schedule_date(month_day: tuple[int, int], today: date) -> date:
+    month, day = month_day
+    year = today.year
+    # Holodule shows the current and following dates, including year boundaries.
+    if month < today.month and today.month - month > 6:
+        year += 1
+    elif month > today.month and month - today.month > 6:
+        year -= 1
+    return date(year, month, day)
+
+
 def main() -> None:
     previous = {}
     if OUTPUT.exists():
@@ -88,9 +122,7 @@ def main() -> None:
     parser.feed(html)
 
     now = datetime.now(JST)
-    current_day = now.date()
-    day_offset = 0
-    previous_minutes = None
+    today = now.date()
     streams = []
     seen = set()
     parsed_count = 0
@@ -106,10 +138,12 @@ def main() -> None:
         if hour > 23:
             continue
         parsed_count += 1
-        minutes = hour * 60 + minute
-        if previous_minutes is not None and previous_minutes - minutes > 12 * 60:
-            day_offset += 1
-        previous_minutes = minutes
+        month_day = item.get("month_day")
+        if month_day is None:
+            raise RuntimeError(
+                "A YouTube schedule entry had no Holodule date heading; refusing to guess its date."
+            )
+        stream_date = resolve_schedule_date(month_day, today)
 
         talent = (text[:match.start()] + text[match.end():]).strip(" -–—|")
         if not talent:
@@ -119,7 +153,6 @@ def main() -> None:
             continue
         seen.add(url)
 
-        stream_date = current_day + timedelta(days=day_offset)
         starts_at = datetime(
             stream_date.year, stream_date.month, stream_date.day,
             hour, minute, tzinfo=JST
@@ -147,6 +180,10 @@ def main() -> None:
         raise RuntimeError(
             f"Found {len(parser.items)} YouTube links but could not parse any schedule times."
         )
+    if parser.items and parser.current_month_day is None and not any(
+        item.get("month_day") for item in parser.items
+    ):
+        raise RuntimeError("Could not find any Holodule date headings; refusing to publish guessed dates.")
 
     # Enrich only upcoming videos; titles are retained between refreshes.
     pending = [s for s in streams if not s["title"]][:40]
