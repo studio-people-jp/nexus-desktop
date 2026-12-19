@@ -49,7 +49,7 @@ let scrollTimer = null;
 
 function renderHololiveSchedule(payload) {
   const streams = Array.isArray(payload.streams) ? payload.streams.slice() : [];
-  streams.sort((a, b) => String(a.start || "").localeCompare(String(b.start || "")));
+  streams.sort((a, b) => String(a.startsAt || a.start || "").localeCompare(String(b.startsAt || b.start || "")));
 
   if (!streams.length) {
     hololiveList.innerHTML = '<div class="hololive-empty">配信予定データを取得できていません。<br>公式データ連携を設定すると、ここに一覧表示されます。</div>';
