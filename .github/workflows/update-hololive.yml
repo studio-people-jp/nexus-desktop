@@ -40,5 +40,7 @@ jobs:
             echo "No schedule changes."
           else
             git commit -m "chore: update hololive schedule"
+            git fetch origin main
+            git rebase origin/main
             git push
           fi
