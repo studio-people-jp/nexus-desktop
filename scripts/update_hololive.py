@@ -97,10 +97,10 @@ def get_video_title(video_url: str) -> str | None:
     try:
         html = fetch(video_url, timeout=15)
         patterns = (
-            r'<meta[^>]+property=["\\']og:title["\\'][^>]+content=["\\']([^"\\']+)',
-            r'<meta[^>]+content=["\\']([^"\\']+)["\\'][^>]+property=["\\']og:title["\\']',
-            r'<meta[^>]+name=["\\']title["\\'][^>]+content=["\\']([^"\\']+)',
-            r'<title>(.*?)</title>',
+            r"""<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)""",
+            r"""<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:title["']""",
+            r"""<meta[^>]+name=["']title["'][^>]+content=["']([^"']+)""",
+            r"""<title>(.*?)</title>""",
         )
         for pattern in patterns:
             match = re.search(pattern, html, flags=re.IGNORECASE | re.DOTALL)
