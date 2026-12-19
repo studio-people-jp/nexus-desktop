@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="NEXUS — a calm, glass-inspired desktop dashboard.">
+  <meta name="description" content="NEXUS — a calm, glass-inspired personal desktop dashboard.">
   <title>NEXUS — Desktop</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,23 +42,35 @@
         <div class="orb orb-large"></div><div class="orb orb-small"></div>
       </aside>
 
-      <section class="feed-panel glass-panel" aria-labelledby="feed-title">
+      <section class="feed-panel glass-panel" aria-labelledby="schedule-title">
         <div class="feed-heading">
           <div>
-            <div class="panel-kicker"><span class="kicker-line"></span> THE SOCIAL STREAM <span class="panel-index">02</span></div>
-            <h1 id="feed-title">Trending<span class="heading-period">.</span></h1>
-            <p class="feed-description">What people are talking about in Japan.</p>
+            <div class="panel-kicker"><span class="kicker-line"></span> WHAT'S NEXT <span class="panel-index">02</span></div>
+            <h1 id="schedule-title">Your schedule<span class="heading-period">.</span></h1>
+            <p class="feed-description">A place for the things you follow.</p>
           </div>
-          <div class="feed-controls">
-            <span class="demo-pill" id="feed-status"><span class="demo-dot"></span> WAITING FOR API</span>
-            <button class="icon-button" id="refresh-button" type="button" aria-label="Reload saved trends" title="Reload saved trends">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9a7 7 0 0 1 11.6-2L20 12M4 12l2.8 5a7 7 0 0 0 11.6-2"/></svg>
-            </button>
-          </div>
+          <span class="demo-pill"><span class="demo-dot"></span> INTEGRATION PENDING</span>
         </div>
-        <div class="feed-divider"><span>JAPAN · TOP TRENDS</span><span class="divider-line"></span><span id="post-count">— ITEMS</span></div>
-        <div class="trend-list" id="post-list"><div class="trend-empty">Waiting for the first X API update.</div></div>
-        <div class="feed-note"><span class="note-icon">i</span><span>Trend data is supplied by the official X API. Select a topic to open X search.</span></div>
+        <div class="feed-divider"><span>YOUR DAILY UPDATES</span><span class="divider-line"></span><span>JST</span></div>
+        <div class="schedule-list">
+          <article class="schedule-item">
+            <span class="schedule-icon stationery-icon">✎</span>
+            <div class="schedule-details"><strong>文房具ニュース</strong><span>新製品・限定品・公式発表</span></div>
+            <span class="schedule-arrow">01</span>
+          </article>
+          <article class="schedule-item">
+            <span class="schedule-icon gadget-icon">⌘</span>
+            <div class="schedule-details"><strong>ガジェットニュース</strong><span>スマートフォン・PC・周辺機器</span></div>
+            <span class="schedule-arrow">02</span>
+          </article>
+          <article class="schedule-item">
+            <span class="schedule-icon hololive-icon">▶</span>
+            <div class="schedule-details"><strong>hololive 配信予定</strong><span>配信スケジュール・開始時刻</span></div>
+            <span class="schedule-arrow">03</span>
+          </article>
+        </div>
+        <div class="schedule-empty"><span class="empty-orbit">＋</span><span>スケジュール連携はこれから設定します。</span></div>
+        <div class="feed-note"><span class="note-icon">i</span><span>各スケジュールの情報源を接続すると、ここに最新情報が表示されます。</span></div>
       </section>
     </section>
     <footer class="bottom-bar"><span> NEXUS <span class="bottom-muted">— DESKTOP CONCEPT</span></span><span>DESIGNED FOR FOCUS <span class="bottom-muted">·</span> <span id="year"></span></span></footer>
