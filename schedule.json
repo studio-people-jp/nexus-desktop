@@ -1,70 +1,7 @@
 {
-  "updatedAt": "2026-12-19T20:09:29.573825+09:00",
+  "updatedAt": "2026-12-19T23:01:25.246571+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
-    {
-      "start": "20:15",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T20:15:00+09:00",
-      "title": "君のグレア / 清澄ライラ【demo】",
-      "talent": "UNIT B",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=CpPkI5bdkZw"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T21:00:00+09:00",
-      "title": "#ホロ年末CUP2026 幻の大会本番、ぺこら視点！ぺこ！【ホロライブ/兎田ぺこら】",
-      "talent": "兎田ぺこら",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=i3LAcSeVznY"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T22:00:00+09:00",
-      "title": "【ガンダム同時視聴】最終回！HDリマスター版初見！「機動戦士ガンダムSEED DESTINY」同時視聴！Ep44～50！ #こよりとガンダム 【博衣こより/ホロライブ】",
-      "talent": "博衣こより",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=_Dg-2tMU-Wk"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T22:00:00+09:00",
-      "title": "【PUKEY GODDESS SHOT TRICK】話題の悪魔 VS 小悪魔あずきち【ホロライブ / AZKi】",
-      "talent": "AZKi",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=DsrQcG7X_YQ"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T22:00:00+09:00",
-      "title": "【雑談＆お礼】もういくつ寝ると................【角巻わため/ホロライブ４期生】",
-      "talent": "角巻わため",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=hjnSVPcBCCo"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T22:00:00+09:00",
-      "title": "【Memberships only/同時視聴】冬だし『キラー・スノーマン ～悪魔の雪だるま～』を一緒に観よう！【戌神ころね/ホロライブ】",
-      "talent": "戌神ころね",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=LsCObXUfOAg"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-19",
-      "startsAt": "2026-12-19T22:00:00+09:00",
-      "title": "#11 レベル上げ禁止！死んだら最初から！の縛りでダークソウル！！※ネタバレ注意【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
-      "talent": "百灯キョーコ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=zl193mHK8OA"
-    },
     {
       "start": "02:00",
       "date": "2026-12-20",
@@ -84,6 +21,15 @@
       "url": "https://www.youtube.com/watch?v=lGHR1WBuy8k"
     },
     {
+      "start": "05:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T05:00:00+09:00",
+      "title": "【PUKEY GODDESS SHOT TRICK】shot for shot but it&#39;s beer",
+      "talent": "Cecilia",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=QUzTUAHezsI"
+    },
+    {
       "start": "11:00",
       "date": "2026-12-20",
       "startsAt": "2026-12-20T11:00:00+09:00",
@@ -91,6 +37,15 @@
       "talent": "博衣こより",
       "live": false,
       "url": "https://www.youtube.com/watch?v=Ea1wCfoX4Rs"
+    },
+    {
+      "start": "11:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T11:00:00+09:00",
+      "title": "【Zelda Ocarina of Time Remake】7 - it is time to get WET",
+      "talent": "Shinri",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=RjhYJ0L2ggg"
     },
     {
       "start": "12:00",
@@ -136,6 +91,15 @@
       "talent": "猫又おかゆ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=5F53lffDe7s"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T20:00:00+09:00",
+      "title": "【 1stライブ直前 】凸待ち！！！ライブに向けてコール練習など準備もしてこーーー！！！【博衣こより/ホロライブ】",
+      "talent": "博衣こより",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=DvYwfKaF7Xo"
     },
     {
       "start": "21:00",
