@@ -46,29 +46,19 @@
         <div class="feed-heading">
           <div>
             <div class="panel-kicker"><span class="kicker-line"></span> THE SOCIAL STREAM <span class="panel-index">02</span></div>
-            <h1 id="feed-title">Your feed<span class="heading-period">.</span></h1>
-            <p class="feed-description">A quiet window into the conversation.</p>
+            <h1 id="feed-title">Trending<span class="heading-period">.</span></h1>
+            <p class="feed-description">What people are talking about in Japan.</p>
           </div>
           <div class="feed-controls">
-            <span class="demo-pill"><span class="demo-dot"></span> DEMO FEED</span>
-            <button class="icon-button" id="refresh-button" type="button" aria-label="Refresh demo posts" title="Refresh demo posts">
+            <span class="demo-pill" id="feed-status"><span class="demo-dot"></span> WAITING FOR API</span>
+            <button class="icon-button" id="refresh-button" type="button" aria-label="Reload saved trends" title="Reload saved trends">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9a7 7 0 0 1 11.6-2L20 12M4 12l2.8 5a7 7 0 0 0 11.6-2"/></svg>
             </button>
           </div>
         </div>
-        <div class="feed-divider"><span>RECENT POSTS</span><span class="divider-line"></span><span id="post-count">03 ITEMS</span></div>
-        <div class="post-list" id="post-list">
-          <article class="post-card">
-            <div class="post-avatar avatar-blue">S</div><div class="post-body"><div class="post-meta"><strong>Studio Notes</strong><span class="handle">@studio_notes</span><span class="post-time">12m</span></div><p>Good design is often the art of removing everything that doesn't need to be there.</p><div class="post-actions"><span>♡ <b>128</b></span><span>↻ <b>24</b></span><span>◇ <b>1.2K</b></span></div></div><span class="post-menu">···</span>
-          </article>
-          <article class="post-card">
-            <div class="post-avatar avatar-violet">M</div><div class="post-body"><div class="post-meta"><strong>Minimal Living</strong><span class="handle">@minimal_living</span><span class="post-time">38m</span></div><p>Somewhere between function and beauty, there's a sweet spot worth finding.</p><div class="post-actions"><span>♡ <b>86</b></span><span>↻ <b>11</b></span><span>◇ <b>642</b></span></div></div><span class="post-menu">···</span>
-          </article>
-          <article class="post-card">
-            <div class="post-avatar avatar-amber">D</div><div class="post-body"><div class="post-meta"><strong>Daily Technology</strong><span class="handle">@daily_tech</span><span class="post-time">1h</span></div><p>The best interface is the one that lets you focus on what you came to do.</p><div class="post-actions"><span>♡ <b>204</b></span><span>↻ <b>39</b></span><span>◇ <b>2.4K</b></span></div></div><span class="post-menu">···</span>
-          </article>
-        </div>
-        <div class="feed-note"><span class="note-icon">i</span><span>Sample posts are displayed here. X integration can be added separately.</span></div>
+        <div class="feed-divider"><span>JAPAN · TOP TRENDS</span><span class="divider-line"></span><span id="post-count">— ITEMS</span></div>
+        <div class="trend-list" id="post-list"><div class="trend-empty">Waiting for the first X API update.</div></div>
+        <div class="feed-note"><span class="note-icon">i</span><span>Trend data is supplied by the official X API. Select a topic to open X search.</span></div>
       </section>
     </section>
     <footer class="bottom-bar"><span> NEXUS <span class="bottom-muted">— DESKTOP CONCEPT</span></span><span>DESIGNED FOR FOCUS <span class="bottom-muted">·</span> <span id="year"></span></span></footer>
