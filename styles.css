@@ -80,3 +80,25 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:Manrope,"Noto Sans J
 @media(max-width:560px){
   .hololive-frame{height:620px;min-height:620px}
 }
+
+/* NEXUS native hololive timeline */
+.hololive-tools{display:flex;align-items:center;gap:14px}
+.hololive-tools>span{font:8px "DM Mono",monospace;letter-spacing:.08em;color:#7185a7}
+.hololive-stream-viewport{height:620px;min-height:620px;overflow:hidden;position:relative;border:1px solid rgba(205,221,255,.13);border-radius:13px;background:rgba(5,11,24,.42);mask-image:linear-gradient(to bottom,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%)}
+.hololive-stream-list{padding:10px 16px}
+.hololive-stream{display:grid;grid-template-columns:116px minmax(0,1fr) auto;align-items:center;gap:14px;padding:16px 8px;border-bottom:1px solid rgba(210,224,255,.09);min-height:76px}
+.hololive-stream-time{font:500 12px "DM Mono",monospace;color:#9fc4ff;white-space:nowrap;font-variant-numeric:tabular-nums}
+.hololive-stream-body{display:flex;flex-direction:column;gap:6px;min-width:0}
+.hololive-stream-title{font-size:12px;line-height:1.55;font-weight:600;color:#edf3ff;overflow-wrap:anywhere}
+.hololive-stream-talent{font-size:10px;color:#8292af}
+.hololive-stream.is-live{background:linear-gradient(90deg,rgba(225,78,111,.11),transparent 85%);border-left:2px solid #f06c89}
+.hololive-live-badge{font:9px "DM Mono",monospace;color:#ff91a7;letter-spacing:.08em}
+.hololive-empty{padding:36px 14px;text-align:center;color:#8493ae;font-size:11px;line-height:2}
+.hololive-caption{margin:9px 2px 0;color:#7786a1;font-size:9px;line-height:1.6}
+@media(max-width:900px){.hololive-stream-viewport{height:650px;min-height:650px}}
+@media(max-width:560px){
+ .hololive-stream-viewport{height:620px;min-height:620px}
+ .hololive-stream{grid-template-columns:94px minmax(0,1fr) auto;gap:9px;padding:14px 4px}
+ .hololive-stream-time{font-size:10px}
+ .hololive-stream-title{font-size:11px}
+}
