@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Refresh NEXUS hololive schedule data from the official Holodule page."""
+
+from __future__ import annotations
+
+import json
+import re
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timedelta
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import quote, urlparse
+from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+OUTPUT = ROOT / "schedule.json"
+SOURCE_URL = "https://schedule.hololive.tv/"
+JST = ZoneInfo("Asia/Tokyo")
+TIME_RE = re.compile(r"(?<!\\d)([0-2]?\\d):([0-5]\\d)(?!\\d)")
+
+
+class ScheduleParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.current = None
+        self.items = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() != "a":
+            return
+        attrs = dict(attrs)
+        href = attrs.get("href", "")
+        host = urlparse(href).netloc.lower()
+        if "youtube.com" not in host and "youtu.be" not in host:
+            return
+        self.current = {
+            "url": href,
+            "text": [],
+            "title_hint": attrs.get("title") or attrs.get("aria-label") or "",
+            "classes": attrs.get("class", ""),
+        }
+
+    def handle_data(self, data):
+        if self.current is not None:
+            self.current["text"].append(data)
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "a" and self.current is not None:
+            self.items.append(self.current)
+            self.current = None
+
+
+def fetch(url: str, timeout: int = 25) -> str:
+    request = Request(
+        url,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; NEXUS-Desktop/1.0)"},
+    )
+    with urlopen(request, timeout=timeout) as response:
+        return response.read().decode("utf-8", errors="replace")
+
+
+def get_video_title(video_url: str) -> str | None:
+    endpoint = "https://www.youtube.com/oembed?format=json&url=" + quote(video_url, safe="")
+    try:
+        data = json.loads(fetch(endpoint, timeout=12))
+        title = str(data.get("title", "")).strip()
+        return title or None
+    except Exception:
+        return None
+
+
+def main() -> None:
+    previous = {}
+    if OUTPUT.exists():
+        try:
+            old = json.loads(OUTPUT.read_text(encoding="utf-8"))
+            previous = {
+                item.get("url"): item.get("title")
+                for item in old.get("streams", [])
+                if item.get("url") and item.get("title")
+            }
+        except (OSError, json.JSONDecodeError, AttributeError):
+            previous = {}
+
+    html = fetch(SOURCE_URL)
+    parser = ScheduleParser()
+    parser.feed(html)
+
+    now = datetime.now(JST)
+    current_day = now.date()
+    day_offset = 0
+    previous_minutes = None
+    streams = []
+    seen = set()
+
+    for item in parser.items:
+        text = " ".join(" ".join(item["text"]).split())
+        match = TIME_RE.search(text)
+        if not match:
+            continue
+
+        hour, minute = int(match.group(1)), int(match.group(2))
+        if hour > 23:
+            continue
+        minutes = hour * 60 + minute
+        if previous_minutes is not None and previous_minutes - minutes > 12 * 60:
+            day_offset += 1
+        previous_minutes = minutes
+
+        talent = (text[:match.start()] + text[match.end():]).strip(" -–—|")
+        if not talent:
+            continue
+        url = item["url"]
+        if url in seen:
+            continue
+        seen.add(url)
+
+        stream_date = current_day + timedelta(days=day_offset)
+        starts_at = datetime(
+            stream_date.year, stream_date.month, stream_date.day,
+            hour, minute, tzinfo=JST
+        )
+        class_text = item.get("classes", "").lower()
+        live = any(token in class_text for token in ("live", "on-air", "onair"))
+        streams.append({
+            "start": f"{hour:02d}:{minute:02d}",
+            "date": stream_date.isoformat(),
+            "startsAt": starts_at.isoformat(),
+            "title": item.get("title_hint") or previous.get(url) or "",
+            "talent": talent,
+            "live": live,
+            "url": url,
+        })
+
+    # Enrich only uncached videos; titles are retained between refreshes.
+    pending = [s for s in streams if not s["title"]][:40]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futures = {pool.submit(get_video_title, s["url"]): s for s in pending}
+        for future in as_completed(futures):
+            title = future.result()
+            if title:
+                futures[future]["title"] = title
+
+    for stream in streams:
+        if not stream["title"]:
+            stream["title"] = "配信予定"
+
+    streams.sort(key=lambda item: item["startsAt"])
+    payload = {
+        "updatedAt": datetime.now(JST).isoformat(),
+        "source": SOURCE_URL,
+        "streams": streams,
+    }
+    OUTPUT.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\\n",
+        encoding="utf-8",
+    )
+    print(f"Saved {len(streams)} streams to {OUTPUT}")
+
+
+if __name__ == "__main__":
+    main()
