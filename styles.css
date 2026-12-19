@@ -48,3 +48,6 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:Manrope,"Noto Sans J
 .schedule-empty{display:flex;align-items:center;justify-content:center;gap:11px;padding:25px 8px;color:#8796b1;font-size:11px}
 .empty-orbit{width:25px;height:25px;border:1px solid rgba(139,184,255,.35);border-radius:50%;display:grid;place-items:center;color:#a8c8fa;font-size:16px}
 @media(max-width:560px){.schedule-item{gap:11px;padding:16px 0}.schedule-icon{width:34px;height:34px;flex-basis:34px}}
+
+.schedule-link{color:inherit;text-decoration:none;transition:background .2s,transform .2s;border-radius:10px}
+.schedule-link:hover{background:rgba(139,184,255,.07);transform:translateX(3px)}
