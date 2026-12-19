@@ -1,25 +1,7 @@
 {
-  "updatedAt": "2026-12-20T03:16:32.075651+09:00",
+  "updatedAt": "2026-12-20T06:29:12.353990+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
-    {
-      "start": "05:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T05:00:00+09:00",
-      "title": "【REANIMAL: The Prisoner】We Were Barely Evil With @holoen_raorapanthera",
-      "talent": "Kronii",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=lGHR1WBuy8k"
-    },
-    {
-      "start": "05:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T05:00:00+09:00",
-      "title": "【PUKEY GODDESS SHOT TRICK】shot for shot but it&#39;s beer",
-      "talent": "Cecilia",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=QUzTUAHezsI"
-    },
     {
       "start": "10:00",
       "date": "2026-12-20",
@@ -51,10 +33,10 @@
       "start": "12:00",
       "date": "2026-12-20",
       "startsAt": "2026-12-20T12:00:00+09:00",
-      "title": "【EN】MY FIRST TIME PLAYING WARFRAME!!  | Warframe【Hyakuto Kyoko/Hololive】",
-      "talent": "百灯キョーコ",
+      "title": "【 #常闇祭3 】👾 STREET FIGHTER6 3on3 トーナメント👑常闇祭3【常闇トワ/ホロライブ】",
+      "talent": "常闇トワ",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=5tbPIfJcBzI"
+      "url": "https://www.youtube.com/watch?v=nOIH8ja_WKw"
     },
     {
       "start": "12:00",
@@ -69,10 +51,19 @@
       "start": "12:00",
       "date": "2026-12-20",
       "startsAt": "2026-12-20T12:00:00+09:00",
-      "title": "【 #常闇祭3 】👾 STREET FIGHTER6 3on3 トーナメント👑常闇祭3【常闇トワ/ホロライブ】",
-      "talent": "常闇トワ",
+      "title": "STREET FIGHTER 6 × 常闇祭3｜(先鋒) 夜十神封魔　(次鋒) 斜落せつな　(大将) マゴ",
+      "talent": "夜十神封魔",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=nOIH8ja_WKw"
+      "url": "https://www.youtube.com/watch?v=WEQie38BZOE"
+    },
+    {
+      "start": "12:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T12:00:00+09:00",
+      "title": "【EN】MY FIRST TIME PLAYING WARFRAME!!  | Warframe【Hyakuto Kyoko/Hololive】",
+      "talent": "百灯キョーコ",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=5tbPIfJcBzI"
     },
     {
       "start": "13:00",
@@ -141,10 +132,10 @@
       "start": "20:00",
       "date": "2026-12-20",
       "startsAt": "2026-12-20T20:00:00+09:00",
-      "title": "【 #ホロ年末CUP2026 】★★★ 大会振り返り配信 ★★★【 猫又おかゆ/ホロライブ 】",
-      "talent": "猫又おかゆ",
+      "title": "みなさんへのありがとうと、新曲のお話【 #UNIT_B / #清澄ライラ】",
+      "talent": "UNIT B",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=5F53lffDe7s"
+      "url": "https://www.youtube.com/watch?v=FIYS1WIUGBg"
     },
     {
       "start": "20:00",
@@ -159,10 +150,10 @@
       "start": "20:00",
       "date": "2026-12-20",
       "startsAt": "2026-12-20T20:00:00+09:00",
-      "title": "みなさんへのありがとうと、新曲のお話【 #UNIT_B / #清澄ライラ】",
-      "talent": "UNIT B",
+      "title": "【 #ホロ年末CUP2026 】★★★ 大会振り返り配信 ★★★【 猫又おかゆ/ホロライブ 】",
+      "talent": "猫又おかゆ",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=FIYS1WIUGBg"
+      "url": "https://www.youtube.com/watch?v=5F53lffDe7s"
     },
     {
       "start": "21:00",
@@ -177,10 +168,28 @@
       "start": "22:00",
       "date": "2026-12-20",
       "startsAt": "2026-12-20T22:00:00+09:00",
+      "title": "【 めっちゃカメレオン 】絶対見つからないし、全員見つけちゃうぞっ！！！【角巻わため/ホロライブ４期生】",
+      "talent": "角巻わため",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=0DXCW3t1hPs"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T22:00:00+09:00",
       "title": "【作業雑談】新しいメンシスタンプ一緒に作ろ♪【 #UNIT_B / #宵凪ネオン】",
       "talent": "UNIT B",
       "live": false,
       "url": "https://www.youtube.com/watch?v=sqxO80vltfQ"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T22:00:00+09:00",
+      "title": "【めっちゃカメレオン】見つけるのも隠れるのも余裕ですわよ！【ホロライブ/夏色まつり】",
+      "talent": "夏色まつり",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=ZbFsm4HBn8E"
     },
     {
       "start": "23:00",
