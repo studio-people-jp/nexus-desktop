@@ -93,6 +93,8 @@ def main() -> None:
     previous_minutes = None
     streams = []
     seen = set()
+    parsed_count = 0
+    skipped_past = 0
 
     for item in parser.items:
         text = " ".join(" ".join(item["text"]).split())
@@ -103,6 +105,7 @@ def main() -> None:
         hour, minute = int(match.group(1)), int(match.group(2))
         if hour > 23:
             continue
+        parsed_count += 1
         minutes = hour * 60 + minute
         if previous_minutes is not None and previous_minutes - minutes > 12 * 60:
             day_offset += 1
@@ -121,6 +124,12 @@ def main() -> None:
             stream_date.year, stream_date.month, stream_date.day,
             hour, minute, tzinfo=JST
         )
+
+        # Only retain streams whose scheduled start is still in the future.
+        if starts_at <= now:
+            skipped_past += 1
+            continue
+
         class_text = item.get("classes", "").lower()
         live = any(token in class_text for token in ("live", "on-air", "onair"))
         streams.append({
@@ -133,7 +142,13 @@ def main() -> None:
             "url": url,
         })
 
-    # Enrich only uncached videos; titles are retained between refreshes.
+    # Avoid publishing an empty schedule if the source markup unexpectedly changes.
+    if parser.items and parsed_count == 0:
+        raise RuntimeError(
+            f"Found {len(parser.items)} YouTube links but could not parse any schedule times."
+        )
+
+    # Enrich only upcoming videos; titles are retained between refreshes.
     pending = [s for s in streams if not s["title"]][:40]
     with ThreadPoolExecutor(max_workers=8) as pool:
         futures = {pool.submit(get_video_title, s["url"]): s for s in pending}
@@ -156,7 +171,10 @@ def main() -> None:
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"Saved {len(streams)} streams to {OUTPUT}")
+    print(
+        f"Found {len(parser.items)} YouTube links; parsed {parsed_count} times; "
+        f"excluded {skipped_past} past streams; saved {len(streams)} upcoming streams."
+    )
 
 
 if __name__ == "__main__":
