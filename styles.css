@@ -32,15 +32,3 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:Manrope,"Noto Sans J
 @media(max-width:900px){.desktop-shell{padding:22px 24px 18px}.workspace{grid-template-columns:1fr;min-height:0;padding:28px 0}.clock-panel{min-height:390px}.clock{font-size:clamp(68px,14vw,100px)}.feed-panel{min-height:520px}}
 @media(max-width:560px){.desktop-shell{padding:18px 14px 16px}.topbar-center{display:none}.workspace{gap:14px;padding:22px 0}.clock-panel,.feed-panel{padding:22px 20px;border-radius:18px}.clock-panel{min-height:340px}.clock{font-size:clamp(60px,15vw,82px)}.feed-heading{gap:8px}.feed-controls{gap:7px}.demo-pill{font-size:8px;padding:7px 8px}.feed-heading h1{font-size:37px}.post-card{gap:10px;padding:19px 0}.post-avatar{width:34px;height:34px;flex-basis:34px}.post-actions{gap:15px}.bottom-bar{font-size:7px;letter-spacing:.06em}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-
-/* X trends */
-.trend-list{display:flex;flex-direction:column;margin-top:8px}
-.trend-item{display:flex;align-items:center;gap:17px;padding:17px 5px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;transition:background .2s,transform .2s;border-radius:9px}
-.trend-item:hover{background:rgba(139,184,255,.07);transform:translateX(3px)}
-.trend-rank{font-family:"DM Mono",monospace;font-size:13px;color:#8298bb;flex:0 0 28px}
-.trend-details{display:flex;flex-direction:column;gap:5px;min-width:0;flex:1}
-.trend-name{font-size:14px;font-weight:600;color:#edf3ff;overflow-wrap:anywhere}
-.trend-meta{font-family:"DM Mono",monospace;font-size:9px;letter-spacing:.04em;color:#8190ab}
-.trend-arrow{font-size:17px;color:#8cb8ff}
-.trend-empty{padding:35px 8px;text-align:center;color:#8998b3;font-size:12px;line-height:1.8}
-.icon-button:disabled{opacity:.5;cursor:wait}
