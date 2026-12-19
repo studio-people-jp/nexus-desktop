@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "schedule.json"
 SOURCE_URL = "https://schedule.hololive.tv/"
 JST = ZoneInfo("Asia/Tokyo")
-TIME_RE = re.compile(r"(?<!\\d)([0-2]?\\d):([0-5]\\d)(?!\\d)")
+TIME_RE = re.compile(r"(?<!\d)([0-2]?\d):([0-5]\d)(?!\d)")
 
 
 class ScheduleParser(HTMLParser):
@@ -154,7 +154,7 @@ def main() -> None:
         "streams": streams,
     }
     OUTPUT.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     print(f"Saved {len(streams)} streams to {OUTPUT}")
