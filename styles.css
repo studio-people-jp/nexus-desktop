@@ -32,3 +32,19 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:Manrope,"Noto Sans J
 @media(max-width:900px){.desktop-shell{padding:22px 24px 18px}.workspace{grid-template-columns:1fr;min-height:0;padding:28px 0}.clock-panel{min-height:390px}.clock{font-size:clamp(68px,14vw,100px)}.feed-panel{min-height:520px}}
 @media(max-width:560px){.desktop-shell{padding:18px 14px 16px}.topbar-center{display:none}.workspace{gap:14px;padding:22px 0}.clock-panel,.feed-panel{padding:22px 20px;border-radius:18px}.clock-panel{min-height:340px}.clock{font-size:clamp(60px,15vw,82px)}.feed-heading{gap:8px}.feed-controls{gap:7px}.demo-pill{font-size:8px;padding:7px 8px}.feed-heading h1{font-size:37px}.post-card{gap:10px;padding:19px 0}.post-avatar{width:34px;height:34px;flex-basis:34px}.post-actions{gap:15px}.bottom-bar{font-size:7px;letter-spacing:.06em}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Personal schedule */
+.schedule-list{display:flex;flex-direction:column;margin-top:8px}
+.schedule-item{display:flex;align-items:center;gap:15px;padding:19px 4px;border-bottom:1px solid var(--line)}
+.schedule-icon{width:38px;height:38px;flex:0 0 38px;border-radius:13px;display:grid;place-items:center;font-size:17px;border:1px solid rgba(255,255,255,.12)}
+.stationery-icon{color:#b8d5ff;background:linear-gradient(145deg,rgba(65,111,166,.42),rgba(31,54,87,.42))}
+.gadget-icon{color:#c4bbff;background:linear-gradient(145deg,rgba(105,91,166,.42),rgba(57,49,99,.42))}
+.hololive-icon{color:#ffb9d4;background:linear-gradient(145deg,rgba(166,82,125,.38),rgba(91,43,78,.42))}
+.schedule-details{display:flex;flex-direction:column;gap:5px;min-width:0;flex:1}
+.schedule-details strong{font-size:13px;font-weight:600;color:#edf3ff}
+.schedule-details span{font-size:10px;color:#8190ab}
+.schedule-arrow{font-family:"DM Mono",monospace;font-size:10px;color:#7285a7}
+.schedule-empty{display:flex;align-items:center;justify-content:center;gap:11px;padding:25px 8px;color:#8796b1;font-size:11px}
+.empty-orbit{width:25px;height:25px;border:1px solid rgba(139,184,255,.35);border-radius:50%;display:grid;place-items:center;color:#a8c8fa;font-size:16px}
+@media(max-width:560px){.schedule-item{gap:11px;padding:16px 0}.schedule-icon{width:34px;height:34px;flex-basis:34px}}
