@@ -47,13 +47,36 @@ const hololiveList = document.getElementById("hololive-stream-list");
 const hololiveUpdated = document.getElementById("hololive-updated");
 let scrollTimer = null;
 
+function getStreamStartTime(stream) {
+  if (stream.startsAt) {
+    const timestamp = Date.parse(stream.startsAt);
+    return Number.isFinite(timestamp) ? timestamp : null;
+  }
+
+  // Fallback for schedule entries that contain a date and a HH:mm start only.
+  if (stream.date && stream.start) {
+    const timestamp = Date.parse(`${stream.date}T${stream.start}:00+09:00`);
+    return Number.isFinite(timestamp) ? timestamp : null;
+  }
+
+  return null;
+}
+
 function renderHololiveSchedule(payload) {
-  const streams = Array.isArray(payload.streams) ? payload.streams.slice() : [];
-  streams.sort((a, b) => String(a.startsAt || a.start || "").localeCompare(String(b.startsAt || b.start || "")));
+  const now = Date.now();
+  const streams = (Array.isArray(payload.streams) ? payload.streams : [])
+    .filter((stream) => {
+      const startTime = getStreamStartTime(stream);
+      return startTime !== null && startTime > now;
+    })
+    .sort((a, b) => getStreamStartTime(a) - getStreamStartTime(b));
 
   if (!streams.length) {
-    hololiveList.innerHTML = '<div class="hololive-empty">現在、表示できる配信予定がありません。</div>';
-    hololiveUpdated.textContent = "NO SCHEDULE DATA";
+    hololiveList.innerHTML = '<div class="hololive-empty">現在、これ以降の配信予定はありません。</div>';
+    hololiveUpdated.textContent = payload.updatedAt
+      ? "UPDATED " + new Date(payload.updatedAt).toLocaleTimeString("ja-JP", {hour:"2-digit",minute:"2-digit",timeZone:"Asia/Tokyo"})
+      : "NO UPCOMING STREAMS";
+    if (scrollTimer) clearInterval(scrollTimer);
     return;
   }
 
@@ -126,6 +149,7 @@ async function loadHololiveSchedule() {
 
 if (hololiveViewport && hololiveList && hololiveUpdated) {
   loadHololiveSchedule();
-  setInterval(loadHololiveSchedule, 15 * 60 * 1000);
+  // Re-check the current time regularly so streams disappear once their start time passes.
+  setInterval(loadHololiveSchedule, 60 * 1000);
   window.addEventListener("resize", startHololiveAutoScroll);
 }
