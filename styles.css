@@ -305,3 +305,72 @@ body {
     overflow:hidden;
   }
 }
+
+
+/* Apple-inspired refinement: quiet graphite, crisp typography, restrained blue */
+:root{
+  color-scheme:dark;
+  --ink:#f5f5f7;
+  --muted:#a1a1a6;
+  --line:rgba(255,255,255,.10);
+  --glass:rgba(28,28,30,.88);
+  --accent:#0a84ff;
+}
+html{background:#000}
+body{
+  color:#f5f5f7;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Noto Sans JP",sans-serif;
+  background:#000;
+}
+.ambient{opacity:.09;filter:blur(120px)}
+.ambient-one{background:#0a84ff}
+.ambient-two{background:#5e5ce6}
+.glass-panel{
+  border:1px solid rgba(255,255,255,.09);
+  background:rgba(28,28,30,.82);
+  -webkit-backdrop-filter:blur(32px) saturate(145%);
+  backdrop-filter:blur(32px) saturate(145%);
+  box-shadow:0 18px 55px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.045);
+  border-radius:26px;
+}
+.dashboard-column{
+  border:1px solid rgba(255,255,255,.085);
+  background:rgba(44,44,46,.48);
+  border-radius:19px;
+}
+.column-heading{border-bottom-color:rgba(255,255,255,.09)}
+.column-heading .schedule-icon{
+  border:0;border-radius:11px;
+  background:rgba(10,132,255,.13);
+  color:#64b5ff;
+}
+.stationery-icon,.gadget-icon,.hololive-icon{
+  background:rgba(10,132,255,.13);
+  color:#64b5ff;
+}
+.clock{font-weight:500;letter-spacing:-.075em;color:#f5f5f7}
+.clock span,.date-icon{color:#0a84ff}
+.date-row{color:#d1d1d6}
+.hololive-stream-viewport{
+  border:1px solid rgba(255,255,255,.085);
+  border-radius:17px;
+  background:rgba(0,0,0,.22);
+}
+.hololive-stream{border-bottom-color:rgba(255,255,255,.075)}
+.hololive-stream-time,.column-status{color:#64b5ff}
+.hololive-stream-title,.news-item-title{color:#f5f5f7}
+.news-item-meta,.news-item-summary,.schedule-details span{color:#a1a1a6}
+.news-source-badge{
+  border-color:rgba(10,132,255,.25);
+  color:#64b5ff;
+}
+.hololive-stream.is-live{
+  background:linear-gradient(90deg,rgba(255,69,58,.10),transparent 85%);
+  border-left-color:#ff453a;
+}
+.hololive-live-badge{color:#ff6961}
+.hololive-tools a,.schedule-arrow{color:#64b5ff}
+.schedule-link:hover{background:rgba(255,255,255,.045)}
+@media(prefers-reduced-motion:no-preference){
+  .glass-panel,.dashboard-column,.news-item,.hololive-stream{transition:background-color .25s ease,border-color .25s ease}
+}
