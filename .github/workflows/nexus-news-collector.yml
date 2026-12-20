@@ -29,6 +29,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Check Python syntax
+        run: python -m py_compile scripts/collect_news.py
       - name: Collect RSS feeds
         run: python scripts/collect_news.py
       - name: Commit updated news feeds
