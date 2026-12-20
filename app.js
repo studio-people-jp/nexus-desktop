@@ -151,7 +151,18 @@ function renderHololiveSchedule(payload) {
     hololiveUpdated.textContent = "SCHEDULE";
   }
   applyNexusMarquees(hololiveList);
-  startHololiveAutoScroll();
+  // Size the viewport to at most the height of the first ten stream rows.
+  requestAnimationFrame(() => {
+    const rows = Array.from(hololiveList.children).slice(0, 10);
+    const listStyle = getComputedStyle(hololiveList);
+    const verticalPadding = parseFloat(listStyle.paddingTop) + parseFloat(listStyle.paddingBottom);
+    const rowsHeight = rows.reduce((total, row) => total + row.getBoundingClientRect().height, 0);
+    const targetHeight = Math.ceil(rowsHeight + verticalPadding);
+    hololiveViewport.style.height = targetHeight + "px";
+    hololiveViewport.style.minHeight = "0px";
+    hololiveViewport.style.flex = "0 0 auto";
+    startHololiveAutoScroll();
+  });
 }
 
 function startHololiveAutoScroll() {
