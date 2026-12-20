@@ -613,3 +613,8 @@ body{
     padding:6px 0;
   }
 }
+
+/* Apple-style high-contrast category headings */
+.dashboard-column .column-heading .schedule-details strong{
+  color:#1d1d1f;
+}
