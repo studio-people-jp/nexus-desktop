@@ -154,7 +154,7 @@ function setupNewsAutoScroll(list) {
 
   requestAnimationFrame(() => {
     const listTop = list.getBoundingClientRect().top;
-    const visibleHeight = originals[3].getBoundingClientRect().bottom - listTop;
+    const visibleHeight = originals[3].getBoundingClientRect().bottom - columnContent.getBoundingClientRect().top;
     const cycleHeight = originals[originals.length - 1].getBoundingClientRect().bottom - listTop;
     if (!visibleHeight || !cycleHeight || cycleHeight <= visibleHeight + 2) return;
 
