@@ -495,3 +495,60 @@ body{
   .quick-access-grid{gap:8px}
   .quick-access-link{padding:8px 4px;font-size:10px}
 }
+
+
+/* Refined brand shortcuts: logo-first, quiet iPadOS-style tiles */
+.quick-access-panel{
+  padding:14px 17px 13px;
+  border:1px solid rgba(139,169,198,.18);
+  border-radius:21px;
+  background:rgba(255,255,255,.78);
+  box-shadow:0 10px 30px rgba(70,105,140,.055),inset 0 1px rgba(255,255,255,.95);
+}
+.quick-access-heading{margin-bottom:9px}
+.quick-access-grid{gap:12px}
+.quick-access-link{
+  gap:8px;
+  padding:8px 5px 6px;
+  border-radius:16px;
+  color:#526b84;
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:.01em;
+}
+.quick-access-link:hover{
+  background:rgba(93,157,203,.075);
+  transform:translateY(-2px);
+}
+.quick-access-icon{
+  width:58px;height:58px;
+  border:0;
+  border-radius:17px;
+  background:transparent;
+  box-shadow:0 5px 14px rgba(55,91,125,.09);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.quick-access-link:hover .quick-access-icon{
+  transform:scale(1.045);
+  box-shadow:0 8px 19px rgba(55,91,125,.13);
+}
+.youtube-mark{background:#fff; padding:11px}
+.youtube-mark svg{display:block;width:100%;height:auto}
+.google-mark{
+  background:#fff;
+  font-family:Arial,sans-serif;
+  font-size:42px;
+  font-weight:700;
+  line-height:1;
+  background-image:conic-gradient(from -45deg,#4285F4 0deg 90deg,#34A853 90deg 180deg,#FBBC05 180deg 250deg,#EA4335 250deg 315deg,#4285F4 315deg);
+  color:transparent;
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+.chatgpt-mark{background:#fff;padding:14px}
+.chatgpt-mark img{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:650px){
+  .quick-access-panel{padding:14px 15px;border-radius:19px}
+  .quick-access-grid{gap:10px}
+  .quick-access-icon{width:54px;height:54px}
+}
