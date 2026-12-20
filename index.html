@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261220-4">
-  <script src="app.js?v=20261220-6" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261220-5">
+  <script src="app.js?v=20261220-7" defer></script>
 </head>
 <body>
   <div class="ambient ambient-one"></div>
@@ -60,8 +60,8 @@
               <span class="schedule-arrow">01</span>
             </div>
             <div class="column-content">
-              <span class="column-status">STATIONERY NEWS</span>
-              <p>文房具の最新ニュースをここに表示します。</p>
+              <div class="column-feed-meta"><span class="column-status">STATIONERY NEWS</span><span id="stationery-updated">DATA WAITING</span></div>
+              <div class="news-feed-list" id="stationery-news-list"><p class="news-empty">ニュースデータを読み込み中…</p></div>
             </div>
           </section>
           <section class="dashboard-column news-column" aria-label="ガジェットニュース">
@@ -71,8 +71,8 @@
               <span class="schedule-arrow">02</span>
             </div>
             <div class="column-content">
-              <span class="column-status">GADGET NEWS</span>
-              <p>ガジェットの最新ニュースをここに表示します。</p>
+              <div class="column-feed-meta"><span class="column-status">GADGET NEWS</span><span id="gadget-updated">DATA WAITING</span></div>
+              <div class="news-feed-list" id="gadget-news-list"><p class="news-empty">ニュースデータを読み込み中…</p></div>
             </div>
           </section>
           <section class="dashboard-column hololive-column" aria-label="hololive 配信予定">
