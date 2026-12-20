@@ -234,3 +234,16 @@ a.news-item-title:hover{color:#a9ccff;text-decoration:underline;text-underline-o
   .hololive-column{width:auto}
   .hololive-column .hololive-stream-viewport{height:520px;min-height:520px}
 }
+
+
+/* Let the hololive scrolling frame reach the bottom of the right column */
+@media (min-width:651px){
+  .hololive-column{display:flex;min-height:0;height:100%}
+  .hololive-column .hololive-live{display:flex;flex:1;min-height:0}
+  .hololive-column .hololive-stream-viewport{
+    height:auto;
+    min-height:0;
+    max-height:none;
+    flex:1 1 0;
+  }
+}
