@@ -150,3 +150,12 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:Manrope,"Noto Sans J
   .hololive-stream{grid-template-columns:88px minmax(0,1fr) auto}
   .feed-divider{margin-top:20px}
 }
+
+
+/* Keep the three information categories side by side on tablet widths too */
+@media(min-width:651px) and (max-width:1150px){
+  .dashboard-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hololive-column{grid-column:auto}
+  .hololive-stream-viewport{height:520px;min-height:360px}
+  .hololive-stream{grid-template-columns:1fr;gap:5px}
+}
