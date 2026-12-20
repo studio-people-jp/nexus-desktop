@@ -153,7 +153,7 @@ function renderHololiveSchedule(payload) {
   applyNexusMarquees(hololiveList);
   // Size the viewport to at most the height of the first ten stream rows.
   requestAnimationFrame(() => {
-    const rows = Array.from(hololiveList.children).slice(0, 10);
+    const rows = Array.from(hololiveList.children).slice(0, 5);
     const listStyle = getComputedStyle(hololiveList);
     const verticalPadding = parseFloat(listStyle.paddingTop) + parseFloat(listStyle.paddingBottom);
     const rowsHeight = rows.reduce((total, row) => total + row.getBoundingClientRect().height, 0);
