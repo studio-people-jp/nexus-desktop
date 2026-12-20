@@ -166,17 +166,38 @@ function renderHololiveSchedule(payload) {
 }
 
 function startHololiveAutoScroll() {
-  if (scrollTimer) clearInterval(scrollTimer);
+  if (scrollTimer) cancelAnimationFrame(scrollTimer);
   hololiveViewport.scrollTop = 0;
-  if (hololiveViewport.scrollHeight <= hololiveViewport.clientHeight) return;
+  if (hololiveViewport.scrollHeight <= hololiveViewport.clientHeight + 2) return;
+
   let direction = 1;
-  scrollTimer = setInterval(() => {
+  let previousTime = 0;
+  let pauseUntil = 0;
+  const speed = 24; // pixels per second
+
+  const tick = (now) => {
+    if (!previousTime) previousTime = now;
+    const elapsed = Math.min((now - previousTime) / 1000, 0.05);
+    previousTime = now;
+
     const max = hololiveViewport.scrollHeight - hololiveViewport.clientHeight;
-    if (max <= 0) return;
-    hololiveViewport.scrollTop += direction * 0.55;
-    if (hololiveViewport.scrollTop >= max) direction = -1;
-    if (hololiveViewport.scrollTop <= 0) direction = 1;
-  }, 30);
+    if (max > 2 && now >= pauseUntil) {
+      hololiveViewport.scrollTop += direction * speed * elapsed;
+
+      if (hololiveViewport.scrollTop >= max) {
+        hololiveViewport.scrollTop = max;
+        direction = -1;
+        pauseUntil = now + 900;
+      } else if (hololiveViewport.scrollTop <= 0 && direction < 0) {
+        hololiveViewport.scrollTop = 0;
+        direction = 1;
+        pauseUntil = now + 900;
+      }
+    }
+    scrollTimer = requestAnimationFrame(tick);
+  };
+
+  scrollTimer = requestAnimationFrame(tick);
 }
 
 async function loadHololiveSchedule() {
