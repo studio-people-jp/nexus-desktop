@@ -126,7 +126,7 @@ function loadAllNewsFeeds() {
 }
 
 loadAllNewsFeeds();
-setInterval(loadAllNewsFeeds, 15 * 60 * 1000);
+setInterval(loadAllNewsFeeds, 5 * 60 * 1000);
 
 // NEXUS hololive schedule renderer
 const hololiveViewport = document.getElementById("hololive-viewport");
