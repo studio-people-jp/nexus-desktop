@@ -247,3 +247,33 @@ a.news-item-title:hover{color:#a9ccff;text-decoration:underline;text-underline-o
     flex:1 1 0;
   }
 }
+
+
+/* Make the desktop grid height definite so the hololive timeline fills its full column */
+@media (min-width:651px){
+  .desktop-shell{
+    height:100vh;
+    min-height:100vh;
+  }
+  .workspace{
+    flex:1 1 0;
+    min-height:0;
+  }
+  .hololive-column{
+    align-self:stretch;
+    display:flex;
+    min-height:0;
+    height:auto;
+  }
+  .hololive-column .hololive-live{
+    display:flex;
+    flex:1 1 0;
+    min-height:0;
+  }
+  .hololive-column .hololive-stream-viewport{
+    flex:1 1 0;
+    height:auto;
+    min-height:0;
+    max-height:none;
+  }
+}
