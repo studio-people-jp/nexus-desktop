@@ -1,0 +1,197 @@
+#!/usr/bin/env python3
+"""Collect recent stationery and gadget headlines from public RSS feeds."""
+from __future__ import annotations
+
+import email.utils
+import html
+import json
+import re
+import sys
+import time
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
+
+JST = timezone(timedelta(hours=9))
+ROOT = Path(__file__).resolve().parents[1]
+MAX_ITEMS = 8
+MAX_AGE = timedelta(days=7)
+USER_AGENT = "NEXUS-Desktop-NewsCollector/1.0 (+https://github.com/studio-people-jp/nexus-desktop)"
+
+FEEDS = {
+    "stationery": [
+        ("文具のとびら", "https://www.buntobi.com/rss.xml"),
+        ("Google News・文房具", "https://news.google.com/rss/search?q=%E6%96%87%E6%88%BF%E5%85%B7+OR+%E6%96%87%E5%85%B7+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
+    ],
+    "gadget": [
+        ("PC Watch", "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf"),
+        ("AV Watch", "https://av.watch.impress.co.jp/data/rss/1.0/avw/feed.rdf"),
+        ("ケータイ Watch", "https://k-tai.watch.impress.co.jp/data/rss/1.0/ktw/feed.rdf"),
+        ("家電 Watch", "https://kaden.watch.impress.co.jp/data/rss/1.0/kdw/feed.rdf"),
+        ("ITmedia PC USER", "https://rss.itmedia.co.jp/rss/2.0/pcuser.xml"),
+        ("ITmedia Mobile", "https://rss.itmedia.co.jp/rss/2.0/mobile.xml"),
+        ("GIGAZINE", "https://gigazine.net/news/rss_2.0/"),
+        ("Google News・ガジェット", "https://news.google.com/rss/search?q=%E3%82%AC%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88+OR+%E6%96%B0%E8%A3%BD%E5%93%81+%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3+OR+PC&hl=ja&gl=JP&ceid=JP:ja"),
+    ],
+}
+
+STATIONERY_TERMS = re.compile(r"文具|文房具|筆記具|シャープペン|シャープペンシル|ボールペン|万年筆|ノート|手帳|インク|消しゴム|のり|はさみ|マーカー|ペンケース|新製品|新商品|発売|限定")
+GADGET_TERMS = re.compile(r"スマホ|スマートフォン|タブレット|ノートPC|ノートパソコン|パソコン|PC|Mac|iPhone|iPad|Android|Windows|イヤホン|ヘッドホン|カメラ|レンズ|モニター|ディスプレイ|キーボード|マウス|充電器|モバイルバッテリー|SSD|メモリ|CPU|GPU|Wi-Fi|ルーター|テレビ|オーディオ|DAC|XR|AR|VR|ガジェット|新製品|新商品|発売|発表|予約|アップデート", re.I)
+
+class TextOnly(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+    def handle_data(self, data):
+        self.parts.append(data)
+    def text(self):
+        return re.sub(r"\\s+", " ", " ".join(self.parts)).strip()
+
+def clean_text(value: str) -> str:
+    parser = TextOnly()
+    parser.feed(html.unescape(value or ""))
+    return parser.text()
+
+def local_name(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1].lower()
+
+def child_text(node, names):
+    for child in list(node):
+        if local_name(child.tag) in names:
+            if child.text:
+                return child.text.strip()
+            href = child.attrib.get("href")
+            if href:
+                return href.strip()
+    return ""
+
+def parse_date(value: str):
+    if not value:
+        return None
+    value = value.strip()
+    try:
+        dt = email.utils.parsedate_to_datetime(value)
+    except (TypeError, ValueError, OverflowError):
+        try:
+            dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(JST)
+
+def normalize_url(url: str) -> str:
+    if not url:
+        return ""
+    parts = urlsplit(url.strip())
+    # Remove common tracking parameters while preserving meaningful query strings.
+    if parts.query:
+        kept = [p for p in parts.query.split("&") if not p.lower().startswith(("utm_", "fbclid=", "gclid="))]
+        query = "&".join(kept)
+    else:
+        query = ""
+    return urlunsplit((parts.scheme, parts.netloc, parts.path, query, ""))
+
+def parse_feed(xml_bytes: bytes, source: str):
+    root = ET.fromstring(xml_bytes)
+    found = []
+    for node in root.iter():
+        if local_name(node.tag) not in ("item", "entry"):
+            continue
+        title = clean_text(child_text(node, {"title"}))
+        link = child_text(node, {"link"})
+        # RSS 1.0/2.0 link is text; Atom link is an href attribute.
+        if not link:
+            for child in list(node):
+                if local_name(child.tag) == "link" and child.attrib.get("href"):
+                    link = child.attrib["href"]
+                    break
+        summary = clean_text(child_text(node, {"description", "summary", "encoded", "content"}))
+        date_value = child_text(node, {"pubdate", "date", "published", "updated", "issued"})
+        published = parse_date(date_value)
+        source_name = child_text(node, {"source"}) or source
+        link = normalize_url(link)
+        if not title or not link or not published:
+            continue
+        found.append({
+            "title": title[:180],
+            "url": link,
+            "published_dt": published,
+            "publishedAt": published.date().isoformat(),
+            "summary": summary[:260],
+            "source": clean_text(source_name)[:80],
+        })
+    return found
+
+def fetch_feed(source: str, url: str):
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"})
+    with urllib.request.urlopen(request, timeout=20) as response:
+        if response.status != 200:
+            raise RuntimeError(f"HTTP {response.status}")
+        return parse_feed(response.read(3_000_000), source)
+
+def load_existing(path: Path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8")).get("items", [])
+    except (OSError, json.JSONDecodeError):
+        return []
+
+def collect(category: str):
+    path = ROOT / f"{category}-news.json"
+    now = datetime.now(JST)
+    cutoff = now - MAX_AGE
+    by_url = {}
+
+    for item in load_existing(path):
+        url = normalize_url(item.get("url", ""))
+        published = parse_date(item.get("publishedAt", ""))
+        if url and published and cutoff <= published <= now + timedelta(days=1):
+            by_url[url] = item
+
+    for source, url in FEEDS[category]:
+        try:
+            entries = fetch_feed(source, url)
+            print(f"[{category}] {source}: {len(entries)} entries")
+        except Exception as exc:
+            print(f"[{category}] feed error {source}: {exc}", file=sys.stderr)
+            continue
+
+        for entry in entries:
+            if entry["published_dt"] < cutoff or entry["published_dt"] > now + timedelta(days=1):
+                continue
+            matcher = STATIONERY_TERMS if category == "stationery" else GADGET_TERMS
+            if not matcher.search(entry["title"]):
+                continue
+            if category == "stationery" and source == "Google News・文房具" and not re.search(r"文具|文房具|筆記具|シャープペン|ボールペン|万年筆|ノート|手帳|インク", entry["title"]):
+                continue
+            by_url[entry["url"]] = {
+                "title": entry["title"],
+                "brand": "",
+                "publishedAt": entry["publishedAt"],
+                "summary": entry["summary"] or f"{entry['source']} の新着記事。",
+                "url": entry["url"],
+                "category": "文房具" if category == "stationery" else "ガジェット",
+                "price": "",
+                "releaseDate": "",
+                "sourceType": "industry_media",
+            }
+        time.sleep(0.25)
+
+    items = list(by_url.values())
+    items.sort(key=lambda item: (item.get("publishedAt", ""), item.get("title", "")), reverse=True)
+    payload = {
+        "updatedAt": now.isoformat(timespec="seconds"),
+        "items": items[:MAX_ITEMS],
+    }
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"[{category}] saved {len(payload['items'])} items to {path.name}")
+
+def main():
+    collect("stationery")
+    collect("gadget")
+
+if __name__ == "__main__":
+    main()
