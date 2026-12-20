@@ -570,3 +570,15 @@ body{
   color:#17212b;
 }
 .chatgpt-mark svg{display:block;width:100%;height:100%;overflow:visible}
+
+
+/* Keep quick access compact instead of stretching into the remaining grid row */
+@media (min-width:651px){
+  .workspace{
+    grid-template-rows:auto auto auto;
+  }
+  .quick-access-panel{
+    align-self:start;
+    height:auto;
+  }
+}
