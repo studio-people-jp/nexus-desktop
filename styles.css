@@ -178,3 +178,7 @@ a.news-item-title:hover{color:#a9ccff;text-decoration:underline;text-underline-o
  .news-item-title{font-size:9px}
  .news-item-summary{font-size:8px}
 }
+
+
+/* Compact clock sizing for iPad and narrow panels */
+.clock{font-size:clamp(42px,14cqi,88px);max-width:100%;}
