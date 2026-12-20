@@ -17,7 +17,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 JST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parents[1]
-MAX_ITEMS = 8
+MAX_ITEMS = 4
 MAX_AGE = timedelta(days=7)
 USER_AGENT = "NEXUS-Desktop-NewsCollector/1.0 (+https://github.com/studio-people-jp/nexus-desktop)"
 
@@ -186,7 +186,26 @@ def collect(category: str):
         time.sleep(0.25)
 
     items = list(by_url.values())
-    items.sort(key=lambda item: (item.get("publishedAt", ""), item.get("title", "")), reverse=True)
+
+    def is_official(item):
+        # Explicit labels only: do not mistake a media article that mentions
+        # a manufacturer's announcement for the manufacturer's own source.
+        source_type = str(item.get("sourceType", "")).lower()
+        return (
+            item.get("isOfficial") is True
+            or source_type in {"official", "official_release", "manufacturer_official"}
+        )
+
+    # Newer publication dates come first. Within the same day, official
+    # manufacturer information is prioritized over industry-media coverage.
+    items.sort(
+        key=lambda item: (
+            item.get("publishedAt", ""),
+            1 if is_official(item) else 0,
+            item.get("title", ""),
+        ),
+        reverse=True,
+    )
     final_items = items[:MAX_ITEMS]
     # Keep the displayed update time stable when polling finds no new content.
     changed = final_items != previous_items
