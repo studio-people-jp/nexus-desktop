@@ -182,3 +182,17 @@ a.news-item-title:hover{color:#a9ccff;text-decoration:underline;text-underline-o
 
 /* Compact clock sizing for iPad and narrow panels */
 .clock{font-size:clamp(42px,14cqi,88px);max-width:100%;}
+
+
+/* Quiet, content-first dashboard */
+.topbar-center,.topbar-right,.clock-footer,.bottom-bar{display:none!important}
+.topbar{border-bottom:0;padding-bottom:0}
+.clock-content{padding:0;margin:auto 0}
+.news-item-summary,.news-item-detail{display:none!important}
+.news-item{padding:9px 0}
+.news-item-meta{margin-bottom:4px;font-size:7px;color:#7789a7}
+.news-source-badge{font-size:6px}
+.column-content{padding-top:12px}
+.column-feed-meta{justify-content:flex-end;min-height:10px}
+.column-feed-meta>span:last-child{font-size:7px;color:#687c9e}
+.hololive-caption{display:none}
