@@ -70,6 +70,8 @@ FEEDS = {
         ("Google News・スマートフォン", "https://news.google.com/rss/search?q=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3+OR+Android+OR+Galaxy+OR+Pixel+%E7%99%BA%E8%A1%A8&hl=ja&gl=JP&ceid=JP:ja"),
         ("Google News・PC", "https://news.google.com/rss/search?q=PC+OR+Windows+OR+MacBook+OR+%E3%83%8E%E3%83%BC%E3%83%88PC+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
         ("Google News・オーディオ", "https://news.google.com/rss/search?q=%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3+OR+%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3+OR+%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
+        ("公式・Apple Newsroom", "https://www.apple.com/jp/newsroom/rss-feed.rss"),
+        ("公式・Panasonic Newsroom", "https://news.panasonic.com/jp/rss/press/index.xml"),
     ],
 }
 
@@ -212,7 +214,7 @@ def collect(category: str):
             matcher = STATIONERY_TERMS if category == "stationery" else GADGET_TERMS
             if not matcher.search(entry["title"]):
                 continue
-            if category == "stationery" and source == "Google News・文房具" and not re.search(r"文具|文房具|筆記具|シャープペン|ボールペン|万年筆|ノート|手帳|インク", entry["title"]):
+            if category == "stationery" and source.startswith("Google News・文房具") and not re.search(r"文具|文房具|筆記具|シャープペン|ボールペン|万年筆|ノート|手帳|インク", entry["title"]):
                 continue
             by_url[entry["url"]] = {
                 "title": entry["title"],
@@ -238,12 +240,12 @@ def collect(category: str):
             or source_type in {"official", "official_release", "manufacturer_official"}
         )
 
-    # Newer publication dates come first. Within the same day, official
-    # manufacturer information is prioritized over industry-media coverage.
+    # Manufacturer-owned sources are prioritized first; newest items lead
+    # within each source class. Media coverage fills remaining display slots.
     items.sort(
         key=lambda item: (
-            item.get("publishedAt", ""),
             1 if is_official(item) else 0,
+            item.get("publishedAt", ""),
             item.get("title", ""),
         ),
         reverse=True,
