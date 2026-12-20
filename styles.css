@@ -600,13 +600,6 @@ body{
 .news-column .news-column-updated{margin-left:auto;font:7px "DM Mono",monospace;color:#687c9e;white-space:nowrap;}
 
 
-/* Pack the dashboard sections upward and remove stretched empty grid space */
-@media (min-width:651px){
-  .workspace{
-    align-content:start;
-  }
-}
-
 
 /* Remove the dead gap below news headings and recover clipped feed items */
 @media (min-width:651px){
