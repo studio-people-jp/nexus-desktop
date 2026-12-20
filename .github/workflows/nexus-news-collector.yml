@@ -41,23 +41,30 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stationery-news.json gadget-news.json
-          git commit -m "Update NEXUS news feeds"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          # Another workflow or a manual edit may update main after checkout.
-          # Rebase the generated JSON commit and retry instead of failing on a
-          # non-fast-forward push.
+          # If another collector run updates the same JSON files first, do not
+          # rebase two generated snapshots. Refresh main and collect again.
           for attempt in 1 2 3; do
-            if git push origin HEAD:main; then
+            git add stationery-news.json gadget-news.json
+            if git diff --cached --quiet; then
+              echo "No news changes to commit."
               exit 0
             fi
-            echo "Push attempt $attempt failed; syncing with origin/main."
-            git fetch origin main
-            if ! git rebase origin/main; then
-              git rebase --abort || true
-              echo "Rebase conflict: refusing to overwrite newer repository data."
-              exit 1
+
+            git commit -m "Update NEXUS news feeds"
+            if git push origin HEAD:main; then
+              echo "News feeds pushed successfully."
+              exit 0
             fi
+
+            echo "Push attempt $attempt was rejected; refreshing and recollecting."
+            git fetch origin main
+            git reset --hard origin/main
+            python -m py_compile scripts/collect_news.py
+            python scripts/collect_news.py
           done
-          echo "Could not push after 3 attempts."
+
+          echo "Could not push after 3 fresh collection attempts."
           exit 1
