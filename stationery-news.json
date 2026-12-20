@@ -1,25 +1,49 @@
 {
-  "updatedAt": "2026-12-20T12:53:21.460+09:00",
+  "updatedAt": "2026-12-20T12:00:00+09:00",
   "items": [
     {
-      "title": "ハンズ限定デザインの文具を発売、ロルバーンのオリジナルノートも登場",
-      "brand": "ハンズ",
-      "publishedAt": "2026-12-17",
-      "summary": "ハンズ限定デザインの文具を各店・ネットストアで順次販売。ロルバーン ポケット付メモLのハンズオリジナルデザインは、クリア表紙とPPポケット5枚付き。ステッドラー ヘキサゴナルの限定カラーなど筆記具も展開。",
-      "url": "https://prtimes.jp/main/html/rd/p/000000782.000070824.html",
-      "category": "ノート・筆記具",
-      "price": "ロルバーン ポケット付メモL 各1,280円（税込）／ステッドラー ヘキサゴナル 0.5mm カーキ 4,800円（税込）",
-      "releaseDate": "2026-12-19から順次"
+      "title": "ゼブラ、5機能ペン「ブレン4＋S Lu」を発売",
+      "brand": "ゼブラ",
+      "publishedAt": "2026-12-20",
+      "summary": "文マガが新製品として報道。ブレンシステムを搭載した4色ボールペン＋シャープペンの多機能ペンで、ダスティグリーン、ピンクベージュ、ネイビー、ブラウンの4色展開。価格・発売日は公式一次情報で未確認。",
+      "url": "https://www.nichima.co.jp/product-47561/",
+      "category": "多機能ペン",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
     },
     {
-      "title": "paraglass for HERBINを文具女子博で先行販売、一般発売は12月21日予定",
-      "brand": "クオバディス・ジャパン",
-      "publishedAt": "2026-12-08",
-      "summary": "paraglassとHERBINのコラボレーションガラスペン。オーシャンブルー、ターコイズペルシャ、ヴィオレアンペリアルの3色を展開し、専用化粧箱とペンレストが付属。",
-      "url": "https://prtimes.com/main/html/rd/p/000000012.000177284.html",
-      "category": "ガラスペン",
-      "price": "40,700円（税込）",
-      "releaseDate": "2026-12-21一般発売予定"
+      "title": "ヤマト「アラビックヤマト スタンプ」を発売",
+      "brand": "ヤマト",
+      "publishedAt": "2026-12-19",
+      "summary": "文マガが新製品として報道。スタンプヘッドで液状のりを紙の端まで塗りやすくし、従来の液状のりで起きやすい紙のシワやはみ出しを抑える設計。価格・発売日は公式一次情報で未確認。",
+      "url": "https://www.nichima.co.jp/product-47553/",
+      "category": "のり・接着用品",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "レイメイ藤井、リール付キー＆パスケースを発売",
+      "brand": "レイメイ藤井",
+      "publishedAt": "2026-12-19",
+      "summary": "文マガが新製品として報道。カギとICカードをまとめて収納でき、バッグに装着したまま伸縮リールで取り出せるキー＆パスケース。ブラックとブルーグレーの2色展開。価格・発売日は公式一次情報で未確認。",
+      "url": "https://www.nichima.co.jp/product-47542/",
+      "category": "文具収納・パスケース",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "コクヨ「ジブン手帳Biz 2027」4月始まり版を発売",
+      "brand": "コクヨ",
+      "publishedAt": "2026-12-19",
+      "summary": "文マガが新製品として報道。A5スリム・B6スリム（mini）の2サイズで、マットブラックのカバータイプとカバーなしリフィルを用意。MIO PAPERや週間バーチカルなどを採用。価格・発売日は公式一次情報で未確認。",
+      "url": "https://www.nichima.co.jp/product-47535/",
+      "category": "手帳",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
     }
   ]
 }
