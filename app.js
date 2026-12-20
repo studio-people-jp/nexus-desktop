@@ -182,7 +182,20 @@ function renderHololiveSchedule(payload) {
 
     const time = document.createElement("div");
     time.className = "hololive-stream-time";
-    time.textContent = stream.end ? stream.start + "〜" + stream.end : stream.start + "〜";
+    const date = document.createElement("span");
+    date.className = "hololive-stream-date";
+    const dateValue = stream.date || (stream.startsAt ? stream.startsAt.slice(0, 10) : "");
+    if (dateValue) {
+      const dateObject = new Date(dateValue + "T12:00:00+09:00");
+      date.textContent = new Intl.DateTimeFormat("ja-JP", {
+        timeZone: "Asia/Tokyo", month: "numeric", day: "numeric", weekday: "short"
+      }).format(dateObject);
+    }
+    const timeValue = document.createElement("span");
+    timeValue.className = "hololive-stream-time-value";
+    timeValue.textContent = stream.end ? stream.start + "〜" + stream.end : stream.start + "〜";
+    if (date.textContent) time.append(date);
+    time.append(timeValue);
 
     const body = document.createElement("div");
     body.className = "hololive-stream-body";
