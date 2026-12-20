@@ -12,10 +12,10 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:Manrope,"Noto Sans J
 .topbar-center{display:flex;align-items:center;gap:10px}.status-dot,.live-indicator,.timezone-dot{width:6px;height:6px;border-radius:50%;background:#83b8ff;box-shadow:0 0 10px #83b8ff}.topbar-divider{color:#485570}.topbar-right{display:flex;align-items:center;gap:9px}
 .workspace{display:grid;grid-template-columns:minmax(330px,.88fr) minmax(480px,1.32fr);gap:22px;flex:1;padding:42px 0 34px;min-height:620px}
 .glass-panel{position:relative;overflow:hidden;border:1px solid rgba(205,221,255,.16);background:linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.018)),var(--glass);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);box-shadow:0 24px 70px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.09);border-radius:22px}
-.clock-panel{display:flex;flex-direction:column;justify-content:space-between;padding:28px 30px;min-height:570px}
+.clock-panel{display:flex;flex-direction:column;justify-content:space-between;padding:28px 30px;min-height:570px;container-type:inline-size}
 .panel-kicker{display:flex;align-items:center;gap:10px;color:#a8b8d6}.kicker-line{height:1px;width:19px;background:#8cb8ff}.panel-index{margin-left:auto;color:#64718d}
 .clock-content{position:relative;z-index:1;margin-top:auto;margin-bottom:auto;padding:30px 0}
-.eyebrow{color:#8da1c3;margin:0 0 16px}.clock{font-size:clamp(62px,7.2vw,104px);font-weight:500;letter-spacing:-.085em;line-height:1.05;font-variant-numeric:tabular-nums;white-space:nowrap}.clock span{font-size:.48em;color:#91a9ce;letter-spacing:-.04em}
+.eyebrow{color:#8da1c3;margin:0 0 16px}.clock{font-size:clamp(48px,18cqi,104px);font-weight:500;letter-spacing:-.085em;line-height:1.05;font-variant-numeric:tabular-nums;white-space:nowrap}.clock span{font-size:.48em;color:#91a9ce;letter-spacing:-.04em}
 .date-row{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:15px;color:#dce6f8}.date-icon{font-size:19px;color:#8eb7f4}
 .timezone{display:flex;align-items:center;gap:9px;margin-top:24px;color:#91a1bf}.timezone-dot{width:5px;height:5px}
 .clock-footer{position:relative;z-index:1}.footer-rule{height:1px;background:linear-gradient(90deg,rgba(167,197,245,.36),transparent);margin-bottom:17px}.footer-label{margin:0 0 8px;color:#aabbd9}.footer-sub{font-size:11px;color:#71809e;margin:0}
