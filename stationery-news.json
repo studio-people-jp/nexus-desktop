@@ -1,5 +1,6 @@
 {
-  "updatedAt": "2026-12-20T22:21:00+09:00",
+  "updatedAt": "2026-12-21T00:54:44+09:00",
+  "checkedAt": "2026-12-21T00:54:44+09:00",
   "items": [
     {
       "title": "ゼブラ、5機能ペン「ブレン4＋S Lu」を発売",
@@ -19,21 +20,37 @@
       "productUrl": ""
     },
     {
-      "title": "ヤマト「アラビックヤマト スタンプ」を発売",
-      "brand": "ヤマト",
-      "publishedAt": "2026-12-19",
-      "summary": "文マガが12月19日に紹介。スタンプヘッドで液状のりを角や端まで薄く均一に塗れる補充式のり。ヤマト公式発表は12月9日付。価格792円（税込）、2027年1月27日発売。",
-      "url": "https://www.nichima.co.jp/product-47553/",
-      "category": "のり・接着用品",
-      "price": "792円（税込）",
-      "releaseDate": "2027年1月27日",
-      "sourceType": "industry_media",
-      "productName": "アラビックヤマト スタンプ",
-      "manufacturer": "ヤマト",
-      "productImageUrl": "",
-      "productPrice": "792円（税込）",
-      "productReleaseDate": "2027年1月27日",
-      "productUrl": "https://www.yamato.co.jp/products/na-stp/"
+      "title": "【新製品】ペン先にエゾオコジョがちょこん！万年筆「星冴ゆるエゾオコジョ」",
+      "brand": "",
+      "publishedAt": "2026-12-20",
+      "summary": "ホームショッピングは、セーラー万年筆とのコラボレーションによるオリジナル万年筆「星冴ゆるエゾオコジョ」を2026年12月11日に発売した。税込48,500〜49,500円。 『星冴ゆるエゾオコジョ』を楽天でチェック",
+      "url": "https://www.buntobi.com/articles/entry/news/023041/",
+      "category": "文房具",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "【新製品】まいにちはむちま「おうちで見つけた小さい幸せ。」テーマの新アイテム",
+      "brand": "",
+      "publishedAt": "2026-12-20",
+      "summary": "サンエックスは、2025年11月にデビューした新キャラクター「まいにちはむちま」から、「おうちで見つけた小さい幸せ。」テーマの新商品を、2026年12月から順次発売。 『おうちで見つけた小さい幸せ。』を楽天でチェック 『おうちで見つけた小さい幸せ。』をAmazonでチェック",
+      "url": "https://www.buntobi.com/articles/entry/news/023042/",
+      "category": "文房具",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "「これなんだ？」文房具プレゼンターがおすすめする玄関に置きたい、かわいくて役に立つ文房具3選 - HugKum",
+      "brand": "",
+      "publishedAt": "2026-12-20",
+      "summary": "「これなんだ？」文房具プレゼンターがおすすめする玄関に置きたい、かわいくて役に立つ文房具3選 HugKum",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1oQlhGYkwxcl9iMFNyaGFGT21HWU1uWGZWbGVqaUVuVms5aF9uSlFRRzV3d0x6WnRKbUVwTG5MQ3ctQQ?oc=5",
+      "category": "文房具",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
     },
     {
       "title": "レイメイ藤井「リール付キー＆パスケース」を発売",
@@ -53,6 +70,23 @@
       "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/30_RSP1576/main.html"
     },
     {
+      "title": "ヤマト「アラビックヤマト スタンプ」を発売",
+      "brand": "ヤマト",
+      "publishedAt": "2026-12-19",
+      "summary": "文マガが12月19日に紹介。スタンプヘッドで液状のりを角や端まで薄く均一に塗れる補充式のり。ヤマト公式発表は12月9日付。価格792円（税込）、2027年1月27日発売。",
+      "url": "https://www.nichima.co.jp/product-47553/",
+      "category": "のり・接着用品",
+      "price": "792円（税込）",
+      "releaseDate": "2027年1月27日",
+      "sourceType": "industry_media",
+      "productName": "アラビックヤマト スタンプ",
+      "manufacturer": "ヤマト",
+      "productImageUrl": "",
+      "productPrice": "792円（税込）",
+      "productReleaseDate": "2027年1月27日",
+      "productUrl": "https://www.yamato.co.jp/products/na-stp/"
+    },
+    {
       "title": "コクヨ「ジブン手帳Biz 2027」4月始まり版を発売",
       "brand": "コクヨ",
       "publishedAt": "2026-12-19",
@@ -70,67 +104,15 @@
       "productUrl": "https://www.kokuyo.com/news/release/261209st2/"
     },
     {
-      "title": "サクラクレパス「さんかくクーピーペンシル20色」を発売",
-      "brand": "サクラクレパス",
+      "title": "【新製品】蛍光3色入り！転がりにくい三角軸の「さんかくクーピーペンシル20色」",
+      "brand": "",
       "publishedAt": "2026-12-19",
-      "summary": "文具のとびらが12月19日に紹介。基本色に蛍光色3色を加えた20色セットで、20色ぬりえ・凹凸ぬりえを同梱。公式発表は12月16日付、税込3,190円、2027年1月中旬発売。",
+      "summary": "サクラクレパスは、「さんかくクーピーペンシル20色」（税込3,190円）を2027年1月中旬に発売する。 『さんかくクーピーペンシル』を楽天でチェック 『さんかくクーピーペンシル』をAmazonでチェック",
       "url": "https://www.buntobi.com/articles/entry/news/023034/",
-      "category": "画材・色鉛筆",
-      "price": "3,190円（税込）",
-      "releaseDate": "2027年1月中旬",
-      "sourceType": "industry_media",
-      "productName": "さんかくクーピーペンシル20色",
-      "manufacturer": "サクラクレパス",
-      "productImageUrl": "",
-      "productPrice": "3,190円（税込）",
-      "productReleaseDate": "2027年1月中旬",
-      "productUrl": "https://www.craypas.co.jp/products/painting-school/013/0032/288129.html"
-    },
-    {
-      "title": "ハンズ、ロルバーンなど人気文房具の限定デザインを順次販売",
-      "brand": "ハンズ",
-      "publishedAt": "2026-12-17",
-      "summary": "文マガが12月17日に紹介。ハンズ初のオリジナル「ロルバーン ポケット付メモL」は2026年12月19日発売、各1,280円（税込）。5mm方眼・140ページ・PPポケット5枚付き。YACHO×HANDS測量野帳の限定デザインは12月26日発売予定、各580円（税込）。",
-      "url": "https://www.nichima.co.jp/product-47495/",
-      "category": "ノート・手帳",
-      "price": "1,280円（税込）／580円（税込）",
-      "releaseDate": "2026年12月19日／12月26日",
-      "sourceType": "industry_media",
-      "products": [
-        {
-          "productName": "ハンズオリジナル ロルバーン ポケット付メモL",
-          "manufacturer": "ハンズ／デルフォニックス",
-          "productImageUrl": "https://prcdn.freetls.fastly.net/release_image/70824/782/70824-782-6a0f84d72a0f4cbda85355ec36f3b345-1385x1126.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950",
-          "productPrice": "1,280円（税込）",
-          "productReleaseDate": "2026年12月19日",
-          "productUrl": ""
-        },
-        {
-          "productName": "YACHO×HANDS 測量野帳 限定デザイン",
-          "manufacturer": "ハンズ／コクヨ",
-          "productImageUrl": "",
-          "productPrice": "580円（税込）",
-          "productReleaseDate": "2026年12月26日",
-          "productUrl": ""
-        }
-      ]
-    },
-    {
-      "title": "パイロット、シャープペン「S20」初の限定色を発売",
-      "brand": "パイロット",
-      "publishedAt": "2026-12-15",
-      "summary": "文具のとびらが12月15日に紹介。木軸シャープペン「S20」にチャコールグレーとナチュラルの数量限定色を追加。公式発表は12月9日付、税込2,970円、2026年12月発売。",
-      "url": "https://www.buntobi.com/articles/entry/news/023020/",
-      "category": "シャープペンシル",
-      "price": "2,970円（税込）",
-      "releaseDate": "2026年12月",
-      "sourceType": "industry_media",
-      "productName": "シャープペンシル S20（限定色）",
-      "manufacturer": "パイロット",
-      "productImageUrl": "",
-      "productPrice": "2,970円（税込）",
-      "productReleaseDate": "2026年12月",
-      "productUrl": "https://www.pilot.co.jp/press_release/2026/12/09/s20.html"
+      "category": "文房具",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
     }
   ]
 }
