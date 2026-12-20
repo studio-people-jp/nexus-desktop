@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:46:00+09:00",
+  "updatedAt": "2026-12-20T22:21:00+09:00",
   "items": [
     {
       "title": "ゼブラ、5機能ペン「ブレン4＋S Lu」を発売",
@@ -119,7 +119,7 @@
       "title": "パイロット、シャープペン「S20」初の限定色を発売",
       "brand": "パイロット",
       "publishedAt": "2026-12-15",
-      "summary": "文具のとびらが12月15日に紹介。木軸シャープペン「S20」にチャコールグレーとナチュラルの数量限定色を追加。公式発表は12月9日付、税込2,970円、2026年12月発売。限定色のためStudio Peopleの筆記具カタログ登録対象外。",
+      "summary": "文具のとびらが12月15日に紹介。木軸シャープペン「S20」にチャコールグレーとナチュラルの数量限定色を追加。公式発表は12月9日付、税込2,970円、2026年12月発売。",
       "url": "https://www.buntobi.com/articles/entry/news/023020/",
       "category": "シャープペンシル",
       "price": "2,970円（税込）",
@@ -131,35 +131,6 @@
       "productPrice": "2,970円（税込）",
       "productReleaseDate": "2026年12月",
       "productUrl": "https://www.pilot.co.jp/press_release/2026/12/09/s20.html"
-    },
-    {
-      "title": "ナカバヤシ、万年筆用インク「空想レトロ商店街」「OB1TOY」を発売",
-      "brand": "ナカバヤシ",
-      "publishedAt": "2026-12-13",
-      "summary": "文具のとびらが12月13日に紹介。イラストレーター・オビワンの世界観を表現した2シリーズの万年筆用インク。2026年12月下旬から順次発売し、文具女子博2026で先行販売。価格は確認できた一次情報が見つからず空欄。",
-      "url": "https://www.buntobi.com/articles/entry/news/023015/",
-      "category": "万年筆インク",
-      "price": "",
-      "releaseDate": "2026年12月下旬から順次",
-      "sourceType": "industry_media",
-      "products": [
-        {
-          "productName": "万年筆用インク 空想レトロ商店街",
-          "manufacturer": "ナカバヤシ",
-          "productImageUrl": "",
-          "productPrice": "",
-          "productReleaseDate": "2026年12月下旬から順次",
-          "productUrl": ""
-        },
-        {
-          "productName": "万年筆用インク OB1TOY",
-          "manufacturer": "ナカバヤシ",
-          "productImageUrl": "",
-          "productPrice": "",
-          "productReleaseDate": "2026年12月下旬から順次",
-          "productUrl": ""
-        }
-      ]
     }
   ]
 }
