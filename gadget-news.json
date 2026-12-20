@@ -1,4 +1,25 @@
 {
-  "updatedAt": null,
-  "items": []
+  "updatedAt": "2026-12-20T12:00:00+09:00",
+  "items": [
+    {
+      "title": "ノートPCのバッテリー保護機能を備えた「Anker Laptop Charger Pro」を発売",
+      "brand": "Anker",
+      "publishedAt": "2026-12-18",
+      "summary": "専用デスクトップアプリから充電上限を設定でき、保護モードでは出力を自動調整。最大100WのUSB-C出力とスマートディスプレイを搭載するUSB急速充電器。",
+      "url": "https://corp.ankerjapan.com/news/664",
+      "category": "USB充電器",
+      "price": "8,990円（税込）",
+      "releaseDate": "2026-12-25"
+    },
+    {
+      "title": "「One UI 9 Watch」がGalaxy Watch現行モデルに順次対応開始",
+      "brand": "Samsung",
+      "publishedAt": "2026-12-15",
+      "summary": "Galaxy Watch8／Watch8 Classicなどに最新UIを順次提供。バイタルサイン、心臓の健康スコア、進化した睡眠コーチングなどに対応。機種・通信事業者ごとに提供時期が異なる。",
+      "url": "https://news.samsung.com/jp/one-ui-9-watch2612",
+      "category": "スマートウォッチ・ソフトウェア",
+      "price": "",
+      "releaseDate": "2026年12月中旬以降順次"
+    }
+  ]
 }
