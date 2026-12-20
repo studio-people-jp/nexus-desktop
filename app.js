@@ -52,7 +52,7 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
   const updated = document.getElementById(updatedId);
   if (!list || !updated) return;
 
-  const items = Array.isArray(payload.items) ? payload.items.slice(0, 8) : [];
+  const items = Array.isArray(payload.items) ? payload.items.slice(0, 4) : [];
   list.replaceChildren();
 
   if (!items.length) {
@@ -102,7 +102,6 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
     }
   }
 
-  setupNewsAutoScroll(list);
 
   updated.textContent = payload.updatedAt
     ? "更新 " + new Date(payload.updatedAt).toLocaleTimeString("ja-JP", {hour:"2-digit", minute:"2-digit", timeZone:"Asia/Tokyo"})
@@ -129,66 +128,7 @@ function loadAllNewsFeeds() {
 
 loadAllNewsFeeds();
 setInterval(loadAllNewsFeeds, 5 * 60 * 1000);
-window.addEventListener("resize", restartNewsAutoScroll);
 
-
-// News ticker: keep four cards visible and loop upward when there are more.
-const newsScrollStates = new Map();
-
-function setupNewsAutoScroll(list) {
-  if (!list) return;
-  const listId = list.id;
-  const previous = newsScrollStates.get(listId);
-  if (previous?.frame) cancelAnimationFrame(previous.frame);
-  newsScrollStates.delete(listId);
-
-  list.querySelectorAll("[data-news-clone]").forEach((clone) => clone.remove());
-  list.style.transform = "translate3d(0, 0, 0)";
-  const columnContent = list.closest(".column-content");
-  if (!columnContent) return;
-  columnContent.style.height = "auto";
-  columnContent.style.overflow = "hidden";
-
-  const originals = Array.from(list.children);
-  if (originals.length <= 4) return;
-
-  requestAnimationFrame(() => {
-    const listTop = list.getBoundingClientRect().top;
-    const visibleHeight = originals[3].getBoundingClientRect().bottom - columnContent.getBoundingClientRect().top;
-    const cycleHeight = originals[originals.length - 1].getBoundingClientRect().bottom - listTop;
-    if (!visibleHeight || !cycleHeight || cycleHeight <= visibleHeight + 2) return;
-
-    columnContent.style.height = visibleHeight + "px";
-    originals.forEach((item) => {
-      const clone = item.cloneNode(true);
-      clone.dataset.newsClone = "true";
-      list.append(clone);
-    });
-
-    let offset = 0;
-    let previousTime = 0;
-    const speed = 22;
-    const state = { frame: 0 };
-    const tick = (now) => {
-      if (!previousTime) previousTime = now;
-      const elapsed = Math.min((now - previousTime) / 1000, 0.05);
-      previousTime = now;
-      offset += speed * elapsed;
-      if (offset >= cycleHeight) offset -= cycleHeight;
-      list.style.transform = `translate3d(0, ${-offset}px, 0)`;
-      state.frame = requestAnimationFrame(tick);
-    };
-    state.frame = requestAnimationFrame(tick);
-    newsScrollStates.set(listId, state);
-  });
-}
-
-function restartNewsAutoScroll() {
-  ["stationery-news-list", "gadget-news-list"].forEach((id) => {
-    const list = document.getElementById(id);
-    if (list) setupNewsAutoScroll(list);
-  });
-}
 
 // NEXUS hololive schedule renderer
 const hololiveViewport = document.getElementById("hololive-viewport");
