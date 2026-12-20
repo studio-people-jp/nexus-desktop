@@ -24,17 +24,21 @@ function updateClock() {
     weekday: "long"
   }).format(now);
 
-  todayLabel.textContent = new Intl.DateTimeFormat("en", {
-    timeZone: "Asia/Tokyo",
-    month: "short",
-    day: "2-digit",
-    year: "numeric"
-  }).format(now).toUpperCase();
+  if (todayLabel) {
+    todayLabel.textContent = new Intl.DateTimeFormat("en", {
+      timeZone: "Asia/Tokyo",
+      month: "short",
+      day: "2-digit",
+      year: "numeric"
+    }).format(now).toUpperCase();
+  }
 
-  yearEl.textContent = new Intl.DateTimeFormat("en", {
-    timeZone: "Asia/Tokyo",
-    year: "numeric"
-  }).format(now);
+  if (yearEl) {
+    yearEl.textContent = new Intl.DateTimeFormat("en", {
+      timeZone: "Asia/Tokyo",
+      year: "numeric"
+    }).format(now);
+  }
 }
 
 updateClock();
