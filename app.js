@@ -63,7 +63,15 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
 
       const meta = document.createElement("div");
       meta.className = "news-item-meta";
-      meta.textContent = [item.brand, item.publishedAt].filter(Boolean).join(" · ");
+      const metaText = document.createElement("span");
+      metaText.textContent = [item.brand, item.publishedAt].filter(Boolean).join(" · ");
+      meta.append(metaText);
+      if (item.sourceType) {
+        const sourceBadge = document.createElement("span");
+        sourceBadge.className = "news-source-badge";
+        sourceBadge.textContent = item.sourceType === "official" ? "公式" : "専門メディア";
+        meta.append(sourceBadge);
+      }
 
       const title = document.createElement(item.url ? "a" : "strong");
       title.className = "news-item-title";
