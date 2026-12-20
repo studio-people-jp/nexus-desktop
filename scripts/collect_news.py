@@ -144,8 +144,13 @@ def collect(category: str):
     now = datetime.now(JST)
     cutoff = now - MAX_AGE
     by_url = {}
+    try:
+        previous_payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        previous_payload = {}
+    previous_items = previous_payload.get("items", [])
 
-    for item in load_existing(path):
+    for item in previous_items:
         url = normalize_url(item.get("url", ""))
         published = parse_date(item.get("publishedAt", ""))
         if url and published and cutoff <= published <= now + timedelta(days=1):
@@ -182,9 +187,12 @@ def collect(category: str):
 
     items = list(by_url.values())
     items.sort(key=lambda item: (item.get("publishedAt", ""), item.get("title", "")), reverse=True)
+    final_items = items[:MAX_ITEMS]
+    # Keep the displayed update time stable when polling finds no new content.
+    changed = final_items != previous_items
     payload = {
-        "updatedAt": now.isoformat(timespec="seconds"),
-        "items": items[:MAX_ITEMS],
+        "updatedAt": now.isoformat(timespec="seconds") if changed or not previous_payload.get("updatedAt") else previous_payload["updatedAt"],
+        "items": final_items,
     }
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"[{category}] saved {len(payload['items'])} items to {path.name}")
