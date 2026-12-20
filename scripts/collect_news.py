@@ -48,7 +48,7 @@ class TextOnly(HTMLParser):
     def handle_data(self, data):
         self.parts.append(data)
     def text(self):
-        return re.sub(r"\\s+", " ", " ".join(self.parts)).strip()
+        return re.sub(r"\s+", " ", " ".join(self.parts)).strip()
 
 def clean_text(value: str) -> str:
     parser = TextOnly()
@@ -191,7 +191,10 @@ def collect(category: str):
     # Keep the displayed update time stable when polling finds no new content.
     changed = final_items != previous_items
     payload = {
+        # updatedAt is the time the displayed news content last changed.
         "updatedAt": now.isoformat(timespec="seconds") if changed or not previous_payload.get("updatedAt") else previous_payload["updatedAt"],
+        # checkedAt is refreshed on every successful collection run.
+        "checkedAt": now.isoformat(timespec="seconds"),
         "items": final_items,
     }
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
