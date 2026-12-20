@@ -196,3 +196,9 @@ a.news-item-title:hover{color:#a9ccff;text-decoration:underline;text-underline-o
 .column-feed-meta{justify-content:flex-end;min-height:10px}
 .column-feed-meta>span:last-child{font-size:7px;color:#687c9e}
 .hololive-caption{display:none}
+
+
+/* Keep news cards fitted to their content; only the schedule column fills height */
+.dashboard-grid{align-items:start}
+.news-column{align-self:start}
+.hololive-column{align-self:stretch}
