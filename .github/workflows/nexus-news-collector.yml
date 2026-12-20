@@ -1,8 +1,12 @@
 name: NEXUS News Collector
 
 on:
+  # Run once when this workflow definition changes, so configuration changes are testable.
+  push:
+    paths:
+      - ".github/workflows/nexus-news-collector.yml"
   schedule:
-    - cron: "2-59/5 * * * *"
+    - cron: "3/5 * * * *"
       timezone: "Asia/Tokyo"
   workflow_dispatch:
 
