@@ -6,7 +6,7 @@ on:
     paths:
       - ".github/workflows/nexus-news-collector.yml"
   schedule:
-    - cron: "2-59/10 * * * *"
+    - cron: "2,12,22,32,42,52 * * * *"
       timezone: "Asia/Tokyo"
   workflow_dispatch:
 
