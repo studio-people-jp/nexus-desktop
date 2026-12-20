@@ -163,7 +163,7 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:Manrope,"Noto Sans J
 
 /* Single-line marquee for labels with 10+ characters */
 .nexus-marquee{display:block;min-width:0;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:clip}
-.nexus-marquee-track{display:inline-flex;align-items:center;width:max-content;white-space:nowrap;animation:nexus-marquee-scroll var(--marquee-duration,16s) linear infinite;will-change:transform}
+.nexus-marquee-track{display:inline-flex;align-items:center;width:max-content;white-space:nowrap;animation:nexus-marquee-scroll var(--marquee-duration,8s) steps(var(--marquee-steps,16),end) infinite;will-change:transform}
 .nexus-marquee-track>span{display:block;flex:none;white-space:nowrap;padding-right:3rem}
 @keyframes nexus-marquee-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .nexus-marquee:hover .nexus-marquee-track{animation-play-state:paused}
