@@ -1,88 +1,7 @@
 {
-  "updatedAt": "2026-12-20T08:59:11.946993+09:00",
+  "updatedAt": "2026-12-20T13:46:47.049249+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
-    {
-      "start": "10:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T10:00:00+09:00",
-      "title": "【朝活雑談】日曜10時はさんでーまっする！だんちょはおおいたカボスだ～ッ！【白銀ノエル/ホロライブ】",
-      "talent": "白銀ノエル",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=t3Z_s1v5R5w"
-    },
-    {
-      "start": "11:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T11:00:00+09:00",
-      "title": "【テイルズ オブ ジ アビス】完全初見！宝鐘マリンおすすめのテイルズ、オリジナルをやってみる！！コーラル城から！ #2 【博衣こより/ホロライブ】※ネタバレを含みます",
-      "talent": "博衣こより",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Ea1wCfoX4Rs"
-    },
-    {
-      "start": "11:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T11:00:00+09:00",
-      "title": "【Zelda Ocarina of Time Remake】7 - it is time to get WET",
-      "talent": "Shinri",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=RjhYJ0L2ggg"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T12:00:00+09:00",
-      "title": "【スーパーマリオブラザーズ】2時間でどこまで進める⁉️りらひな協力ガチプレイ🍄🔥【コラボ配信】 #琉海垣りらら #由比河ひなみ",
-      "talent": "ACHRORA",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=UXM-tpZXN48"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T12:00:00+09:00",
-      "title": "【 #常闇祭3 】👾 STREET FIGHTER6 3on3 トーナメント👑常闇祭3【常闇トワ/ホロライブ】",
-      "talent": "常闇トワ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=nOIH8ja_WKw"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T12:00:00+09:00",
-      "title": "STREET FIGHTER 6 × 常闇祭3｜(先鋒) 夜十神封魔　(次鋒) 斜落せつな　(大将) マゴ",
-      "talent": "夜十神封魔",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=WEQie38BZOE"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T12:00:00+09:00",
-      "title": "【EN】MY FIRST TIME PLAYING WARFRAME!!  | Warframe【Hyakuto Kyoko/Hololive】",
-      "talent": "百灯キョーコ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=5tbPIfJcBzI"
-    },
-    {
-      "start": "13:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T13:00:00+09:00",
-      "title": "【】ドラクエ２【ホロライブ/大空スバル】",
-      "talent": "大空スバル",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=N3ugRIcaiug"
-    },
-    {
-      "start": "13:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T13:00:00+09:00",
-      "title": "【FIND THE NEEDLE】ENDURANCE STREAM",
-      "talent": "Jurard",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=gRXXSroO4b0"
-    },
     {
       "start": "14:00",
       "date": "2026-12-20",
@@ -91,15 +10,6 @@
       "talent": "響咲リオナ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=_ZYnguBoVb0"
-    },
-    {
-      "start": "14:30",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T14:30:00+09:00",
-      "title": "【 朝日杯FS 】来年注目の牡馬達がしのぎを削る！！【鷹嶺ルイ/ホロライブ】",
-      "talent": "鷹嶺ルイ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=bKtUJNWBR9Y"
     },
     {
       "start": "15:00",
@@ -129,9 +39,9 @@
       "url": "https://www.youtube.com/watch?v=3XBbZ3j5mNQ"
     },
     {
-      "start": "20:00",
+      "start": "19:00",
       "date": "2026-12-20",
-      "startsAt": "2026-12-20T20:00:00+09:00",
+      "startsAt": "2026-12-20T19:00:00+09:00",
       "title": "【 1stライブ直前 】凸待ち！！！ライブに向けてコール練習など準備もしてこーーー！！！【博衣こより/ホロライブ】",
       "talent": "博衣こより",
       "live": false,
@@ -159,6 +69,15 @@
       "start": "21:00",
       "date": "2026-12-20",
       "startsAt": "2026-12-20T21:00:00+09:00",
+      "title": "帰ってきたらやりたい！！",
+      "talent": "戌神ころね",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=jjbqFWLAsjY"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-20",
+      "startsAt": "2026-12-20T21:00:00+09:00",
       "title": "【初心者ソロARK】#6 テイム編!!いっぱい話しながら恐竜めちゃめちゃテイムしていくぞ！！！  【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 ＃ASA",
       "talent": "ACHRORA",
       "live": false,
@@ -177,19 +96,19 @@
       "start": "22:00",
       "date": "2026-12-20",
       "startsAt": "2026-12-20T22:00:00+09:00",
-      "title": "【作業雑談】新しいメンシスタンプ一緒に作ろ♪【 #UNIT_B / #宵凪ネオン】",
-      "talent": "UNIT B",
+      "title": "【めっちゃカメレオン】見つけるのも隠れるのも余裕ですわよ！【ホロライブ/夏色まつり】",
+      "talent": "夏色まつり",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=sqxO80vltfQ"
+      "url": "https://www.youtube.com/watch?v=ZbFsm4HBn8E"
     },
     {
       "start": "22:00",
       "date": "2026-12-20",
       "startsAt": "2026-12-20T22:00:00+09:00",
-      "title": "【めっちゃカメレオン】見つけるのも隠れるのも余裕ですわよ！【ホロライブ/夏色まつり】",
-      "talent": "夏色まつり",
+      "title": "【作業雑談】新しいメンシスタンプ一緒に作ろ♪【 #UNIT_B / #宵凪ネオン】",
+      "talent": "UNIT B",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=ZbFsm4HBn8E"
+      "url": "https://www.youtube.com/watch?v=sqxO80vltfQ"
     },
     {
       "start": "23:00",
@@ -208,6 +127,15 @@
       "talent": "Elizabeth",
       "live": false,
       "url": "https://www.youtube.com/watch?v=-hJ8asy9peI"
+    },
+    {
+      "start": "04:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T04:00:00+09:00",
+      "title": "【ARKNIGHTS: ENDFIELD】playing Darkjack with Molly Zhang, Christina Coltello and Giada Sabellico!",
+      "talent": "Kiara",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=E1vWtWvO4c8"
     },
     {
       "start": "10:00",
