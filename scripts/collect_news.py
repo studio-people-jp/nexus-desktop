@@ -21,6 +21,24 @@ MAX_ITEMS = 4
 MAX_AGE = timedelta(days=7)
 USER_AGENT = "NEXUS-Desktop-NewsCollector/1.0 (+https://github.com/studio-people-jp/nexus-desktop)"
 
+# Known manufacturer-owned domains. Official status is assigned only on an exact
+# domain or subdomain match; media coverage is never promoted to official.
+OFFICIAL_DOMAINS = {
+    "stationery": {
+        "mpuni.co.jp", "pilot.co.jp", "pentel.co.jp", "zebra.co.jp",
+        "tombow.com", "sailor.co.jp", "platinum-pen.co.jp", "kokuyo.com",
+        "kingjim.co.jp", "midori-japan.co.jp", "lihit-lab.com",
+        "maruman.co.jp", "life-st.jp",
+    },
+    "gadget": {
+        "apple.com", "samsung.com", "google.com", "microsoft.com",
+        "sony.com", "sony.jp", "fujifilm.com", "canon.jp", "canon-europe.com",
+        "nikon.com", "panasonic.com", "sharp.co.jp", "dynabook.com",
+        "lenovo.com", "hp.com", "dell.com", "asus.com", "acer.com",
+        "intel.com", "amd.com", "nvidia.com", "qualcomm.com",
+    },
+}
+
 FEEDS = {
     "stationery": [
         ("文具のとびら", "https://www.buntobi.com/rss.xml"),
@@ -82,6 +100,13 @@ def parse_date(value: str):
     if dt.tzinfo is None:
         dt = dt.replace(tzinfo=timezone.utc)
     return dt.astimezone(JST)
+
+def is_official_url(category: str, url: str) -> bool:
+    host = (urlsplit(url).hostname or "").lower().rstrip(".")
+    return any(
+        host == domain or host.endswith("." + domain)
+        for domain in OFFICIAL_DOMAINS.get(category, set())
+    )
 
 def normalize_url(url: str) -> str:
     if not url:
@@ -181,7 +206,7 @@ def collect(category: str):
                 "category": "文房具" if category == "stationery" else "ガジェット",
                 "price": "",
                 "releaseDate": "",
-                "sourceType": "industry_media",
+                "sourceType": "official" if is_official_url(category, entry["url"]) else "industry_media",
             }
         time.sleep(0.25)
 
