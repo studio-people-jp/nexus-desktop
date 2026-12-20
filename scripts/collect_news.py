@@ -8,6 +8,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -173,10 +174,25 @@ def parse_feed(xml_bytes: bytes, source: str):
 
 def fetch_feed(source: str, url: str):
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"})
-    with urllib.request.urlopen(request, timeout=20) as response:
-        if response.status != 200:
-            raise RuntimeError(f"HTTP {response.status}")
-        return parse_feed(response.read(3_000_000), source)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=20) as response:
+                if response.status != 200:
+                    raise RuntimeError(f"HTTP {response.status}")
+                return parse_feed(response.read(3_000_000), source)
+        except urllib.error.HTTPError as exc:
+            # Retry temporary throttling and upstream failures instead of
+            # dropping the source after its first transient response.
+            if exc.code not in {429, 500, 502, 503, 504} or attempt == 2:
+                raise
+            retry_after = exc.headers.get("Retry-After")
+            try:
+                delay = min(30, max(1, int(retry_after))) if retry_after else 2 ** (attempt + 1)
+            except ValueError:
+                delay = 2 ** (attempt + 1)
+            print(f"[retry] {source}: HTTP {exc.code}; waiting {delay}s (attempt {attempt + 1}/3)", file=sys.stderr)
+            time.sleep(delay)
+    raise RuntimeError(f"Failed to fetch feed after retries: {source}")
 
 def load_existing(path: Path):
     try:
