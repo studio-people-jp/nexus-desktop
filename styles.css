@@ -598,3 +598,11 @@ body{
 /* Align news update timestamps with their section headings */
 .news-column .column-heading{display:flex;align-items:center;}
 .news-column .news-column-updated{margin-left:auto;font:7px "DM Mono",monospace;color:#687c9e;white-space:nowrap;}
+
+
+/* Pack the dashboard sections upward and remove stretched empty grid space */
+@media (min-width:651px){
+  .workspace{
+    align-content:start;
+  }
+}
