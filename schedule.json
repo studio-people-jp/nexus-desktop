@@ -1,16 +1,7 @@
 {
-  "updatedAt": "2026-12-21T04:39:05.342449+09:00",
+  "updatedAt": "2026-12-21T07:54:26.671692+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
-    {
-      "start": "05:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T05:00:00+09:00",
-      "title": "【OTOMO BOOK CLUB】Did you read the book otomos? [All Systems Red]",
-      "talent": "Cecilia",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=OkpzQSG97k8"
-    },
     {
       "start": "08:00",
       "date": "2026-12-21",
@@ -33,15 +24,6 @@
       "start": "10:00",
       "date": "2026-12-21",
       "startsAt": "2026-12-21T10:00:00+09:00",
-      "title": "【CHATTING STREAM】HOLIDAY YAP YAP",
-      "talent": "Bijou",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Mc_MqvD3oVY"
-    },
-    {
-      "start": "10:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T10:00:00+09:00",
       "title": "≪Yakuza 7: Like a Dragon≫ MAJIMA...First Playthrough #14【SPOILER WARNING】",
       "talent": "Baelz",
       "live": false,
@@ -51,10 +33,10 @@
       "start": "10:00",
       "date": "2026-12-21",
       "startsAt": "2026-12-21T10:00:00+09:00",
-      "title": "RAGNA FROM STRIVE IS FROM HERE?【Blazblue: Centralfiction】-",
-      "talent": "Flayon",
+      "title": "【CHATTING STREAM】HOLIDAY YAP YAP",
+      "talent": "Bijou",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=Vt4-YjCXud4"
+      "url": "https://www.youtube.com/watch?v=Mc_MqvD3oVY"
     },
     {
       "start": "11:00",
@@ -64,24 +46,6 @@
       "talent": "Zeta",
       "live": false,
       "url": "https://www.youtube.com/watch?v=oVE_94dh0EQ"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T12:00:00+09:00",
-      "title": "【FINALS WEEK】it&#39;s not the head trauma i&#39;m just dumb #grindstone",
-      "talent": "Bijou",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Kc-eovCUcsw"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T12:00:00+09:00",
-      "title": "【FF10】#2 純愛好きによるFF10！可愛くて頑張ってるユウナが好きだよ ⚠️ネタバレあり⚠️　#墨汐さやな ＃さやな時間",
-      "talent": "ACHRORA",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=mHRE_u8rqtM"
     },
     {
       "start": "12:00",
@@ -100,6 +64,24 @@
       "talent": "Kaela",
       "live": false,
       "url": "https://www.youtube.com/watch?v=svGu6F4JsjQ"
+    },
+    {
+      "start": "12:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T12:00:00+09:00",
+      "title": "【FF10】#2 純愛好きによるFF10！可愛くて頑張ってるユウナが好きだよ ⚠️ネタバレあり⚠️　#墨汐さやな ＃さやな時間",
+      "talent": "ACHRORA",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=mHRE_u8rqtM"
+    },
+    {
+      "start": "12:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T12:00:00+09:00",
+      "title": "【FINALS WEEK】it&#39;s not the head trauma i&#39;m just dumb #grindstone",
+      "talent": "Bijou",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=Kc-eovCUcsw"
     },
     {
       "start": "15:00",
@@ -192,6 +174,15 @@
       "url": "https://www.youtube.com/watch?v=8UK2m1UWjxQ"
     },
     {
+      "start": "05:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T05:00:00+09:00",
+      "title": "【WINE TASTING】hehehehe YUMMY WINE!【Wohlgemuth-Schnürr Winery】",
+      "talent": "Cecilia",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=RDDOtSJciR8"
+    },
+    {
       "start": "07:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T07:00:00+09:00",
@@ -199,6 +190,15 @@
       "talent": "博衣こより",
       "live": false,
       "url": "https://www.youtube.com/watch?v=cGlUakm1mSE"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T10:00:00+09:00",
+      "title": "RAGNA FROM STRIVE IS FROM HERE?【Blazblue: Centralfiction】-",
+      "talent": "Flayon",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=Vt4-YjCXud4"
     },
     {
       "start": "11:00",
