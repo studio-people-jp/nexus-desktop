@@ -159,3 +159,21 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:Manrope,"Noto Sans J
   .hololive-stream-viewport{height:520px;min-height:360px}
   .hololive-stream{grid-template-columns:1fr;gap:5px}
 }
+
+
+/* NEXUS news feed cards */
+.column-feed-meta{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}
+.column-feed-meta>span:last-child{font:7px "DM Mono",monospace;color:#687c9e;white-space:nowrap}
+.news-feed-list{display:flex;flex-direction:column;gap:0;margin-top:9px;min-width:0}
+.news-item{padding:11px 0;border-bottom:1px solid rgba(210,224,255,.09);min-width:0}
+.news-item-meta{font:7px "DM Mono","Noto Sans JP",sans-serif;color:#8195b6;letter-spacing:.03em;line-height:1.5;margin-bottom:5px}
+.news-item-title{display:block;color:#e5edff;font-size:10px;font-weight:600;line-height:1.55;text-decoration:none;overflow-wrap:anywhere}
+a.news-item-title:hover{color:#a9ccff;text-decoration:underline;text-underline-offset:3px}
+.news-item-summary{font-size:9px;line-height:1.65;color:#91a0ba;margin:5px 0 0;overflow-wrap:anywhere}
+.news-item-detail{font-size:8px;line-height:1.5;color:#9fc4ff;margin-top:5px;overflow-wrap:anywhere}
+.news-empty{font-size:9px;line-height:1.8;color:#8190ab;margin:12px 0}
+@media(max-width:900px){
+ .news-item{padding:9px 0}
+ .news-item-title{font-size:9px}
+ .news-item-summary{font-size:8px}
+}
