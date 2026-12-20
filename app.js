@@ -206,18 +206,16 @@ function renderHololiveSchedule(payload) {
   } else {
     hololiveUpdated.textContent = "SCHEDULE";
   }
-  // Size the viewport to at most the height of the first five stream rows.
-  requestAnimationFrame(() => {
-    const rows = Array.from(hololiveList.children).slice(0, 5);
-    const listStyle = getComputedStyle(hololiveList);
-    const verticalPadding = parseFloat(listStyle.paddingTop) + parseFloat(listStyle.paddingBottom);
-    const rowsHeight = rows.reduce((total, row) => total + row.getBoundingClientRect().height, 0);
-    const targetHeight = Math.ceil(rowsHeight + verticalPadding);
-    hololiveViewport.style.height = targetHeight + "px";
-    hololiveViewport.style.minHeight = "0px";
-    hololiveViewport.style.flex = "0 0 auto";
-    startHololiveAutoScroll();
+  // Duplicate the schedule once so the upward ticker can loop seamlessly.
+  const originalRows = Array.from(hololiveList.children);
+  originalRows.forEach((row, index) => {
+    const clone = row.cloneNode(true);
+    if (streams[index]?.url) {
+      clone.addEventListener("click", () => window.open(streams[index].url, "_blank", "noopener,noreferrer"));
+    }
+    hololiveList.append(clone);
   });
+  startHololiveAutoScroll();
 }
 
 function startHololiveAutoScroll() {
@@ -225,13 +223,12 @@ function startHololiveAutoScroll() {
   hololiveList.style.transform = "translate3d(0, 0, 0)";
 
   requestAnimationFrame(() => {
-    const maxOffset = hololiveList.scrollHeight - hololiveViewport.clientHeight;
-    if (maxOffset <= 2) return;
+    // The second half is a copy of the first, allowing a seamless upward loop.
+    const cycleHeight = hololiveList.scrollHeight / 2;
+    if (cycleHeight <= hololiveViewport.clientHeight + 2) return;
 
     let offset = 0;
-    let direction = 1;
     let previousTime = 0;
-    let pauseUntil = 0;
     const speed = 34;
 
     const tick = (now) => {
@@ -239,19 +236,9 @@ function startHololiveAutoScroll() {
       const elapsed = Math.min((now - previousTime) / 1000, 0.05);
       previousTime = now;
 
-      if (now >= pauseUntil) {
-        offset += direction * speed * elapsed;
-        if (offset >= maxOffset) {
-          offset = maxOffset;
-          direction = -1;
-          pauseUntil = now + 800;
-        } else if (offset <= 0) {
-          offset = 0;
-          direction = 1;
-          pauseUntil = now + 800;
-        }
-        hololiveList.style.transform = `translate3d(0, ${-offset}px, 0)`;
-      }
+      offset += speed * elapsed;
+      if (offset >= cycleHeight) offset -= cycleHeight;
+      hololiveList.style.transform = `translate3d(0, ${-offset}px, 0)`;
       scrollTimer = requestAnimationFrame(tick);
     };
 
