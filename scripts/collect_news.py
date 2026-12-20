@@ -42,17 +42,34 @@ OFFICIAL_DOMAINS = {
 FEEDS = {
     "stationery": [
         ("文具のとびら", "https://www.buntobi.com/rss.xml"),
-        ("Google News・文房具", "https://news.google.com/rss/search?q=%E6%96%87%E6%88%BF%E5%85%B7+OR+%E6%96%87%E5%85%B7+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
+        ("Google News・文房具総合", "https://news.google.com/rss/search?q=%E6%96%87%E6%88%BF%E5%85%B7+OR+%E6%96%87%E5%85%B7+%E7%AD%86%E8%A8%98%E5%85%B7+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
+        ("Google News・文マガ", "https://news.google.com/rss/search?q=site%3Anichima.co.jp+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E6%96%87%E5%85%B7&hl=ja&gl=JP&ceid=JP:ja"),
+        ("Google News・オフィスマガジン", "https://news.google.com/rss/search?q=site%3Aofmaga.com+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E6%96%87%E5%85%B7&hl=ja&gl=JP&ceid=JP:ja"),
+        ("Google News・みんなの文房具", "https://news.google.com/rss/search?q=site%3Abunbougu.net+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E6%96%87%E6%88%BF%E5%85%B7&hl=ja&gl=JP&ceid=JP:ja"),
+        ("Google News・文房具メーカー", "https://news.google.com/rss/search?q=%E4%B8%89%E8%8F%B1%E9%89%9B%E7%AD%86+OR+%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88+OR+%E3%82%BC%E3%83%96%E3%83%A9+OR+%E3%82%B3%E3%82%AF%E3%83%A8+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
     ],
     "gadget": [
         ("PC Watch", "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf"),
         ("AV Watch", "https://av.watch.impress.co.jp/data/rss/1.0/avw/feed.rdf"),
         ("ケータイ Watch", "https://k-tai.watch.impress.co.jp/data/rss/1.0/ktw/feed.rdf"),
         ("家電 Watch", "https://kaden.watch.impress.co.jp/data/rss/1.0/kdw/feed.rdf"),
+        ("デジカメ Watch", "https://dc.watch.impress.co.jp/data/rss/1.0/dcw/feed.rdf"),
+        ("INTERNET Watch", "https://internet.watch.impress.co.jp/data/rss/1.0/iw/feed.rdf"),
+        ("Akiba PC Hotline", "https://akiba-pc.watch.impress.co.jp/data/rss/1.0/ah/feed.rdf"),
+        ("Impress Watch", "https://www.watch.impress.co.jp/data/rss/1.0/ipw/feed.rdf"),
         ("ITmedia PC USER", "https://rss.itmedia.co.jp/rss/2.0/pcuser.xml"),
         ("ITmedia Mobile", "https://rss.itmedia.co.jp/rss/2.0/mobile.xml"),
+        ("ITmedia NEWS", "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml"),
+        ("GIZMODO JAPAN", "https://www.gizmodo.jp/feed/index.xml"),
+        ("ASCII.jp デジタル", "https://ascii.jp/digital/rss.xml"),
+        ("ASCII.jp iPhone/Mac", "https://ascii.jp/mac/rss.xml"),
+        ("ASCII.jp 自作PC", "https://ascii.jp/pc/rss.xml"),
         ("GIGAZINE", "https://gigazine.net/news/rss_2.0/"),
         ("Google News・ガジェット", "https://news.google.com/rss/search?q=%E3%82%AC%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88+OR+%E6%96%B0%E8%A3%BD%E5%93%81+%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3+OR+PC&hl=ja&gl=JP&ceid=JP:ja"),
+        ("Google News・Apple", "https://news.google.com/rss/search?q=Apple+OR+iPhone+OR+iPad+OR+Mac+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
+        ("Google News・スマートフォン", "https://news.google.com/rss/search?q=%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%95%E3%82%A9%E3%83%B3+OR+Android+OR+Galaxy+OR+Pixel+%E7%99%BA%E8%A1%A8&hl=ja&gl=JP&ceid=JP:ja"),
+        ("Google News・PC", "https://news.google.com/rss/search?q=PC+OR+Windows+OR+MacBook+OR+%E3%83%8E%E3%83%BC%E3%83%88PC+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
+        ("Google News・オーディオ", "https://news.google.com/rss/search?q=%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3+OR+%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3+OR+%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
     ],
 }
 
@@ -206,7 +223,7 @@ def collect(category: str):
                 "category": "文房具" if category == "stationery" else "ガジェット",
                 "price": "",
                 "releaseDate": "",
-                "sourceType": "official" if is_official_url(category, entry["url"]) else "industry_media",
+                "sourceType": "official" if not source.startswith("Google News") and is_official_url(category, entry["url"]) else "industry_media",
             }
         time.sleep(0.25)
 
