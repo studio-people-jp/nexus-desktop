@@ -52,30 +52,45 @@
           <span class="demo-pill"><span class="demo-dot"></span> OFFICIAL LIVE SCHEDULE</span>
         </div>
         <div class="feed-divider"><span>YOUR DAILY UPDATES</span><span class="divider-line"></span><span>JST</span></div>
-        <div class="schedule-list">
-          <article class="schedule-item">
-            <span class="schedule-icon stationery-icon">✎</span>
-            <div class="schedule-details"><strong>文房具ニュース</strong><span>新製品・限定品・公式発表</span></div>
-            <span class="schedule-arrow">01</span>
-          </article>
-          <article class="schedule-item">
-            <span class="schedule-icon gadget-icon">⌘</span>
-            <div class="schedule-details"><strong>ガジェットニュース</strong><span>スマートフォン・PC・周辺機器</span></div>
-            <span class="schedule-arrow">02</span>
-          </article>
-        </div>
-        <section class="hololive-live" aria-label="hololive schedule">
-          <div class="hololive-live-heading">
-            <span><span class="live-indicator"></span> hololive 配信予定</span>
-            <div class="hololive-tools"><span id="hololive-updated">DATA WAITING</span><a href="https://schedule.hololive.tv/" target="_blank" rel="noopener noreferrer">公式サイト ↗</a></div>
-          </div>
-          <div class="hololive-stream-viewport" id="hololive-viewport">
-            <div class="hololive-stream-list" id="hololive-stream-list">
-              <div class="hololive-empty">配信スケジュールのデータ接続を準備中…</div>
+        <div class="dashboard-grid">
+          <section class="dashboard-column news-column" aria-label="文房具ニュース">
+            <div class="column-heading">
+              <span class="schedule-icon stationery-icon">✎</span>
+              <div class="schedule-details"><strong>文房具</strong><span>新製品・限定品・公式発表</span></div>
+              <span class="schedule-arrow">01</span>
             </div>
-          </div>
-          <p class="hololive-caption">開始時刻順に表示・自動スクロール。終了時刻が公開されていない枠は開始時刻のみ表示します。</p>
-        </section>
+            <div class="column-content">
+              <span class="column-status">STATIONERY NEWS</span>
+              <p>文房具の最新ニュースをここに表示します。</p>
+            </div>
+          </section>
+          <section class="dashboard-column news-column" aria-label="ガジェットニュース">
+            <div class="column-heading">
+              <span class="schedule-icon gadget-icon">⌘</span>
+              <div class="schedule-details"><strong>ガジェット</strong><span>スマートフォン・PC・周辺機器</span></div>
+              <span class="schedule-arrow">02</span>
+            </div>
+            <div class="column-content">
+              <span class="column-status">GADGET NEWS</span>
+              <p>ガジェットの最新ニュースをここに表示します。</p>
+            </div>
+          </section>
+          <section class="dashboard-column hololive-column" aria-label="hololive 配信予定">
+            <div class="hololive-live">
+              <div class="column-heading hololive-column-heading">
+                <span class="schedule-icon hololive-icon">▶</span>
+                <div class="schedule-details"><strong>hololive</strong><span>配信予定</span></div>
+                <div class="hololive-tools"><span id="hololive-updated">DATA WAITING</span><a href="https://schedule.hololive.tv/" target="_blank" rel="noopener noreferrer">公式 ↗</a></div>
+              </div>
+              <div class="hololive-stream-viewport" id="hololive-viewport">
+                <div class="hololive-stream-list" id="hololive-stream-list">
+                  <div class="hololive-empty">配信スケジュールのデータ接続を準備中…</div>
+                </div>
+              </div>
+              <p class="hololive-caption">開始時刻順・自動スクロール</p>
+            </div>
+          </section>
+        </div>
       </section>
     </section>
     <footer class="bottom-bar"><span> NEXUS <span class="bottom-muted">— DESKTOP CONCEPT</span></span><span>DESIGNED FOR FOCUS <span class="bottom-muted">·</span> <span id="year"></span></span></footer>
