@@ -1,186 +1,15 @@
 {
-  "updatedAt": "2026-12-20T19:27:46.743309+09:00",
+  "updatedAt": "2026-12-21T00:48:09.070326+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
     {
-      "start": "19:30",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T19:30:00+09:00",
-      "title": "【GTA5 / #VCRSTORY】走り切れｽﾊﾟ店 12/20 【 #奏手イヅル 】",
-      "talent": "奏手イヅル",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=VaKzpQg1t-U"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T20:00:00+09:00",
-      "title": "【#8】Hollow Knight: Silksong【ホロライブ/白上フブキ】",
-      "talent": "白上フブキ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=e4JzI7kjjvk"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T20:00:00+09:00",
-      "title": "【 #ホロ年末CUP2026 】★★★ 大会振り返り配信 ★★★【 猫又おかゆ/ホロライブ 】",
-      "talent": "猫又おかゆ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=5F53lffDe7s"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T20:00:00+09:00",
-      "title": "VCRSTORY #8｜夜勤勤務 - 夜十神封魔",
-      "talent": "夜十神封魔",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=c9gsWCXSBjo"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T20:00:00+09:00",
-      "title": "帰ってきたらやりたい！！",
-      "talent": "戌神ころね",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=jjbqFWLAsjY"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T20:00:00+09:00",
-      "title": "みなさんへのありがとうと、新曲のお話【 #UNIT_B / #清澄ライラ】",
-      "talent": "UNIT B",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=FIYS1WIUGBg"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T21:00:00+09:00",
-      "title": "【初心者ソロARK】#6 テイム編!!いっぱい話しながら恐竜めちゃめちゃテイムしていくぞ！！！  【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 ＃ASA",
-      "talent": "ACHRORA",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=2HXQVrExWls"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T21:00:00+09:00",
-      "title": "【Super Bunny Man】そぴあとつづりでクリアできるのか！？　【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
-      "talent": "鈴鳴つづり",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=dQX7PMOHJNM"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T22:00:00+09:00",
-      "title": "【めっちゃカメレオン】見つけるのも隠れるのも余裕ですわよ！【ホロライブ/夏色まつり】",
-      "talent": "夏色まつり",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=ZbFsm4HBn8E"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T22:00:00+09:00",
-      "title": "【めっちゃカメレオン】全員みつける✋すう視点【水宮枢／ホロライブ】",
-      "talent": "水宮枢",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=enon7aZ0ubM"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T22:00:00+09:00",
-      "title": "【作業雑談】新しいメンシスタンプ一緒に作ろ♪【 #UNIT_B / #宵凪ネオン】",
-      "talent": "UNIT B",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=sqxO80vltfQ"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T22:00:00+09:00",
-      "title": "熱千めら先生はじめてのめっちゃカメレオン【ホロライブ/熱千めら】",
-      "talent": "熱千めら",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=VXhkmOmlLpc"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T22:00:00+09:00",
-      "title": "【ホラゲ】日本家屋が舞台のホラーは大体超怖い！！！！  | 終焉介護【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
-      "talent": "百灯キョーコ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=2LoPsTGhqSw"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T22:00:00+09:00",
-      "title": "【 めっちゃカメレオン 】お絵描き頑張るのらぞおおお！！！【姫森ルーナ/ホロライブ】",
-      "talent": "姫森ルーナ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=a_lVEpYiKvE"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T22:00:00+09:00",
-      "title": "【めっちゃカメレオン】初めてのめちゃカメ！上手く隠れられるかな？【​雪花ラミィ /ホロライブ】",
-      "talent": "雪花ラミィ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=0PIZCUG0y1Q"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T22:00:00+09:00",
-      "title": "【 めっちゃカメレオン 】絶対見つからないし、全員見つけちゃうぞっ！！！【角巻わため/ホロライブ４期生】",
-      "talent": "角巻わため",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=0DXCW3t1hPs"
-    },
-    {
-      "start": "23:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T23:00:00+09:00",
-      "title": "【配信予定地】【ときのそら/ホロライブ】",
-      "talent": "ときのそら",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=YqhbfkllnTA"
-    },
-    {
-      "start": "23:00",
-      "date": "2026-12-20",
-      "startsAt": "2026-12-20T23:00:00+09:00",
-      "title": "【Hachishakusama | 八尺様がいた夏休み】SEMUANYA LARIII !!! BIAR AKU YANG TAHAN DIA!!!! 😱😱😱",
-      "talent": "Kobo",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=OGWGVJdeUWY"
-    },
-    {
-      "start": "00:30",
+      "start": "01:00",
       "date": "2026-12-21",
-      "startsAt": "2026-12-21T00:30:00+09:00",
-      "title": "風真いろはの #ねるまえらじお 📻❣ #32",
-      "talent": "風真いろは",
+      "startsAt": "2026-12-21T01:00:00+09:00",
+      "title": "【Grand Theft Auto VI】Italian driving simulator",
+      "talent": "Raora",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=ACEvEQCu52M"
-    },
-    {
-      "start": "04:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T04:00:00+09:00",
-      "title": "【ARKNIGHTS: ENDFIELD】playing Darkjack with Molly Zhang, Christina Coltello and Giada Sabellico!",
-      "talent": "Kiara",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=E1vWtWvO4c8"
+      "url": "https://www.youtube.com/watch?v=Sl1DoZsSg28"
     },
     {
       "start": "04:00",
@@ -192,6 +21,24 @@
       "url": "https://www.youtube.com/watch?v=-hJ8asy9peI"
     },
     {
+      "start": "04:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T04:00:00+09:00",
+      "title": "【ARKNIGHTS: ENDFIELD】playing Darkjack with Molly Zhang, Christina Coltello and Giada Sabellico!",
+      "talent": "Kiara",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=E1vWtWvO4c8"
+    },
+    {
+      "start": "09:15",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T09:15:00+09:00",
+      "title": "【TENGU TALK】NOBODY WANTS IT LIKE BANZOIN HAKKA BABY, SURVIVED SKP. LET&#39;S YAP ABOUT IT HEHE 🇲🇾🐦‍⬛✨",
+      "talent": "Hakka",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=LLXqozuTmZk"
+    },
+    {
       "start": "10:00",
       "date": "2026-12-21",
       "startsAt": "2026-12-21T10:00:00+09:00",
@@ -199,6 +46,33 @@
       "talent": "Flayon",
       "live": false,
       "url": "https://www.youtube.com/watch?v=Vt4-YjCXud4"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T10:00:00+09:00",
+      "title": "≪Yakuza 7: Like a Dragon≫ MAJIMA...First Playthrough #14【SPOILER WARNING】",
+      "talent": "Baelz",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=b3eR43imaMs"
+    },
+    {
+      "start": "11:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T11:00:00+09:00",
+      "title": "【Overcooked 2】IT&#39;S TIME",
+      "talent": "Zeta",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=oVE_94dh0EQ"
+    },
+    {
+      "start": "12:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T12:00:00+09:00",
+      "title": "【Finals Week】GRINDSTONE ASMR part 2. we&#39;re totally getting smarter",
+      "talent": "Kaela",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=svGu6F4JsjQ"
     },
     {
       "start": "12:00",
@@ -222,6 +96,15 @@
       "start": "18:00",
       "date": "2026-12-21",
       "startsAt": "2026-12-21T18:00:00+09:00",
+      "title": "【 #ホロ年末CUP2026 】予選後半！グループＤ走るのら！！！(・o・🍬)ぶぅん【姫森ルーナ/ホロライブ】",
+      "talent": "姫森ルーナ",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=rFkKlNVUaqM"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T18:00:00+09:00",
       "title": "#風真いろは5周年 京都にご褒美ロケに行ってきた📍【風真いろは/ホロライブ】",
       "talent": "風真いろは",
       "live": false,
@@ -240,10 +123,28 @@
       "start": "21:00",
       "date": "2026-12-21",
       "startsAt": "2026-12-21T21:00:00+09:00",
+      "title": "【アークナイツ：エンドフィールド】二人で行くぞー【水宮枢／ホロライブ】＃PR",
+      "talent": "水宮枢",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=zbN3nEhUor8"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T21:00:00+09:00",
       "title": "【アークナイツ：エンドフィールド】すうまちゅで巫数バトル✨【ホロライブ/夏色まつり】",
       "talent": "夏色まつり",
       "live": false,
       "url": "https://www.youtube.com/watch?v=npB-KPYA9sU"
+    },
+    {
+      "start": "23:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T23:00:00+09:00",
+      "title": "【Agreeee】i wanna practice but i wanna chill and yap so member ok【Kaeluarga】",
+      "talent": "Kaela",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=b9p6I5Xq_tg"
     },
     {
       "start": "23:40",
@@ -253,6 +154,42 @@
       "talent": "アキロゼ",
       "live": false,
       "url": "https://www.youtube.com/watch?v=8UK2m1UWjxQ"
+    },
+    {
+      "start": "11:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T11:00:00+09:00",
+      "title": "【HOLOSTARS English Collab】MATCHMAKING for VRCBoxing #FirstLight2027",
+      "talent": "HOLOSTARS EN",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=YNxcT9vvuKI"
+    },
+    {
+      "start": "12:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T12:00:00+09:00",
+      "title": "3CLIPSE",
+      "talent": "Octavio",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=d2oIj0pCJGE"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T18:00:00+09:00",
+      "title": "【チラ見せ枠】博衣こより 1st Live “Dream Spark”【 #夢煌めけこより 】",
+      "talent": "博衣こより",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=9ZQ4eOjYX1w"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T21:00:00+09:00",
+      "title": "🔴 LIVE | 【UNARCHIVED CHRISTMAS KARAOKE】2026 クリスマス歌枠・アーカイブなし | 💄",
+      "talent": "Elizabeth",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=jKVnLZOQQxY"
     }
   ]
 }
