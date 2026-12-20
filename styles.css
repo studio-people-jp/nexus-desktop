@@ -202,3 +202,7 @@ a.news-item-title:hover{color:#a9ccff;text-decoration:underline;text-underline-o
 .dashboard-grid{align-items:start}
 .news-column{align-self:start}
 .hololive-column{align-self:stretch}
+
+
+/* Header removed: reclaim its vertical space */
+.desktop-shell{padding-top:22px}
