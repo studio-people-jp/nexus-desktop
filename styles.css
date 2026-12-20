@@ -606,3 +606,17 @@ body{
     align-content:start;
   }
 }
+
+
+/* Remove the dead gap below news headings and recover clipped feed items */
+@media (min-width:651px){
+  .news-column .column-content{
+    padding-top:0;
+  }
+  .news-column .news-feed-list{
+    margin-top:0;
+  }
+  .news-column .news-item{
+    padding:6px 0;
+  }
+}
