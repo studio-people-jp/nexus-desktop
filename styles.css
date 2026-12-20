@@ -206,3 +206,31 @@ a.news-item-title:hover{color:#a9ccff;text-decoration:underline;text-underline-o
 
 /* Header removed: reclaim its vertical space */
 .desktop-shell{padding-top:22px}
+
+
+/* Requested layout: clock and news stacked on the left, hololive on the right */
+@media (min-width:651px){
+  .workspace{
+    grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);
+    grid-template-rows:auto minmax(0,1fr);
+    grid-template-areas:"clock holo" "news holo";
+    align-items:stretch;
+    gap:14px 18px;
+    padding:0 0 18px;
+    min-height:0;
+  }
+  .clock-panel{grid-area:clock;min-height:0;padding:18px 22px;justify-content:center}
+  .feed-panel{grid-area:news;min-width:0;padding:14px}
+  .dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:0;flex:initial}
+  .news-column{align-self:start;padding:12px 10px}
+  .hololive-column{grid-area:holo;align-self:stretch;min-width:0}
+  .hololive-column .hololive-stream-viewport{height:calc(100vh - 100px);min-height:420px;max-height:900px}
+}
+@media (max-width:650px){
+  .workspace{display:flex;flex-direction:column;gap:14px;padding:0 0 18px}
+  .clock-panel{min-height:0;padding:22px}
+  .feed-panel{padding:14px}
+  .dashboard-grid{grid-template-columns:1fr}
+  .hololive-column{width:auto}
+  .hololive-column .hololive-stream-viewport{height:520px;min-height:520px}
+}
