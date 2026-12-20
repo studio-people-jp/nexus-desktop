@@ -277,3 +277,31 @@ a.news-item-title:hover{color:#a9ccff;text-decoration:underline;text-underline-o
     max-height:none;
   }
 }
+
+
+/* Lock the dashboard canvas: only the hololive ticker moves vertically */
+html, body {
+  width:100%;
+  height:100%;
+  overflow:hidden;
+  overscroll-behavior:none;
+}
+body {
+  position:fixed;
+  inset:0;
+}
+.desktop-shell {
+  height:100vh;
+  height:100dvh;
+  min-height:0;
+  overflow:hidden;
+}
+@media (min-width:651px) {
+  .workspace {
+    height:calc(100vh - 22px);
+    height:calc(100dvh - 22px);
+    max-height:calc(100vh - 22px);
+    max-height:calc(100dvh - 22px);
+    overflow:hidden;
+  }
+}
