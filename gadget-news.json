@@ -1,25 +1,49 @@
 {
-  "updatedAt": "2026-12-20T12:53:21.460+09:00",
+  "updatedAt": "2026-12-20T12:00:00+09:00",
   "items": [
     {
-      "title": "ノートPCのバッテリー保護機能を備えた「Anker Laptop Charger Pro」を発売",
+      "title": "Cambridge Audio、ネットワークプレーヤー「CXN100 SE」を発売",
+      "brand": "Cambridge Audio",
+      "publishedAt": "2026-12-18",
+      "summary": "AV Watchが報道。HDMI eARCやUSB入力を備えるネットワークプレーヤー。Wi-Fi／LAN、AirPlay 2、Chromecast built-inなどに対応。価格・発売日は記事掲載情報であり、公式一次情報での再確認は未了。",
+      "url": "https://av.watch.impress.co.jp/docs/news/2165803.html",
+      "category": "ネットワークオーディオ",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "FIIO、USB DAC「KA11 Type-C」にレッドを追加",
+      "brand": "FIIO",
+      "publishedAt": "2026-12-18",
+      "summary": "AV Watchが報道。既存USB DAC「KA11 Type-C」に新色Redを追加。小型USB-C接続モデルで、Android・iPhone・iPad・Windows・Macなどに対応。価格・発売日は記事掲載情報であり、公式一次情報での再確認は未了。",
+      "url": "https://av.watch.impress.co.jp/docs/news/2165775.html",
+      "category": "USB DAC",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "VITURE、サイバーパンクコラボのXRグラスを国内予約開始",
+      "brand": "VITURE",
+      "publishedAt": "2026-12-17",
+      "summary": "ケータイ Watchが報道。Luma Cyber Ultraのコラボモデルで、本体内蔵の空間認識機能による6DoFに対応。国内公式オンラインストアで予約受付が始まった。価格・発送時期は公式一次情報で再確認していない。",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165588.html",
+      "category": "XR・ARグラス",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "Anker、ノートPCのバッテリー保護機能付き充電器を発表",
       "brand": "Anker",
       "publishedAt": "2026-12-18",
-      "summary": "専用デスクトップアプリから充電上限を設定でき、保護モードでは出力を自動調整。最大100WのUSB-C出力とスマートディスプレイを搭載するUSB急速充電器。",
+      "summary": "専用デスクトップアプリで充電上限を設定でき、保護モードでは出力を自動調整。最大100WのUSB-C出力とスマートディスプレイを搭載。メーカー公式発表を出典として掲載。",
       "url": "https://corp.ankerjapan.com/news/664",
       "category": "USB充電器",
       "price": "8,990円（税込）",
-      "releaseDate": "2026-12-25"
-    },
-    {
-      "title": "「One UI 9 Watch」がGalaxy Watch現行モデルに順次対応開始",
-      "brand": "Samsung",
-      "publishedAt": "2026-12-15",
-      "summary": "Galaxy Watch8／Watch8 Classicなどに最新UIを順次提供。バイタルサイン、心臓の健康スコア、進化した睡眠コーチングなどに対応。機種・通信事業者ごとに提供時期が異なる。",
-      "url": "https://news.samsung.com/jp/one-ui-9-watch2612",
-      "category": "スマートウォッチ・ソフトウェア",
-      "price": "",
-      "releaseDate": "2026年12月中旬以降順次"
+      "releaseDate": "2026-12-25",
+      "sourceType": "official"
     }
   ]
 }
