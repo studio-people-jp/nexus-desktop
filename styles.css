@@ -102,3 +102,51 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:Manrope,"Noto Sans J
  .hololive-stream-time{font-size:10px}
  .hololive-stream-title{font-size:11px}
 }
+
+
+/* Three-column NEXUS dashboard */
+.workspace{grid-template-columns:minmax(250px,.58fr) minmax(0,1.9fr);gap:20px}
+.feed-panel{min-width:0;overflow:hidden}
+.feed-heading .demo-pill{display:none}
+.dashboard-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;flex:1;min-height:0;margin-top:12px}
+.dashboard-column{min-width:0;min-height:0;padding:15px 13px;border:1px solid rgba(205,221,255,.12);border-radius:15px;background:rgba(5,11,24,.24);display:flex;flex-direction:column}
+.column-heading{display:flex;align-items:center;gap:9px;min-width:0;padding:3px 0 13px;border-bottom:1px solid var(--line)}
+.column-heading .schedule-icon{width:32px;height:32px;flex-basis:32px;border-radius:10px;font-size:15px}
+.column-heading .schedule-details{gap:4px}
+.column-heading .schedule-details strong{font-size:12px}
+.column-heading .schedule-details span{font-size:9px;line-height:1.4}
+.column-heading .schedule-arrow{font-size:9px}
+.column-content{padding:17px 2px;color:#8292af}
+.column-status{font:8px "DM Mono",monospace;letter-spacing:.1em;color:#9fc4ff}
+.column-content p{font-size:10px;line-height:1.8;margin:12px 0 0;color:#8b99b4}
+.hololive-column{padding:12px 10px}
+.hololive-column .hololive-live{margin:0;flex:1}
+.hololive-column-heading{gap:7px}
+.hololive-column-heading .schedule-details{flex:1}
+.hololive-tools{flex-direction:column;align-items:flex-end;gap:5px;min-width:0}
+.hololive-tools>span{font-size:7px;white-space:nowrap}
+.hololive-tools a{font-size:9px;white-space:nowrap}
+.hololive-stream-viewport{height:560px;min-height:360px;flex:1;margin-top:10px}
+.hololive-stream-list{padding:5px 8px}
+.hololive-stream{grid-template-columns:1fr;gap:5px;padding:12px 4px;min-height:0}
+.hololive-stream-time{font-size:10px}
+.hololive-stream-title{font-size:10px;line-height:1.5}
+.hololive-stream-talent{font-size:9px}
+.hololive-live-badge{justify-self:start}
+.hololive-caption{font-size:8px}
+@media(max-width:1150px){
+  .workspace{grid-template-columns:1fr;min-height:0}
+  .clock-panel{min-height:340px}
+  .clock-content{padding:15px 0}
+  .dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hololive-column{grid-column:1/-1}
+  .hololive-stream-viewport{height:420px;min-height:420px}
+  .hololive-stream{grid-template-columns:100px minmax(0,1fr) auto}
+}
+@media(max-width:650px){
+  .dashboard-grid{grid-template-columns:1fr}
+  .hololive-column{grid-column:auto}
+  .hololive-stream-viewport{height:520px;min-height:520px}
+  .hololive-stream{grid-template-columns:88px minmax(0,1fr) auto}
+  .feed-divider{margin-top:20px}
+}
