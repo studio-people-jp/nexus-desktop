@@ -103,9 +103,15 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
   }
 
 
-  updated.textContent = payload.updatedAt
-    ? "更新 " + new Date(payload.updatedAt).toLocaleTimeString("ja-JP", {hour:"2-digit", minute:"2-digit", timeZone:"Asia/Tokyo"})
-    : "更新時刻不明";
+  const formatTime = (value) => value
+    ? new Date(value).toLocaleTimeString("ja-JP", {hour:"2-digit", minute:"2-digit", timeZone:"Asia/Tokyo"})
+    : null;
+  const contentTime = formatTime(payload.updatedAt);
+  const checkTime = formatTime(payload.checkedAt);
+  updated.textContent = [
+    contentTime ? "更新 " + contentTime : "更新時刻不明",
+    checkTime ? "確認 " + checkTime : "確認待ち"
+  ].join(" · ");
 }
 
 async function loadNewsFeed(file, listId, updatedId, emptyMessage) {
