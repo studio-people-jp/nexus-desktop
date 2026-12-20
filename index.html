@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261220-9">
-  <script src="app.js?v=20261220-8" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261220-10">
+  <script src="app.js?v=20261220-9" defer></script>
 </head>
 <body>
   <div class="ambient ambient-one"></div>
@@ -21,47 +21,36 @@
         <span class="brand-mark"><span></span><span></span><span></span></span>
         <span>NEXUS</span>
       </a>
-      <div class="topbar-center"><span class="status-dot"></span> PERSONAL DASHBOARD <span class="topbar-divider">/</span> <span id="today-label">JAPAN STANDARD TIME</span></div>
-      <div class="topbar-right"><span class="live-indicator"></span><span>LOCAL TIME</span></div>
     </header>
 
     <section class="workspace" aria-label="Dashboard">
       <aside class="clock-panel glass-panel">
         <div class="clock-content">
-          <p class="eyebrow">A MOMENT IN TIME</p>
           <div class="clock" id="clock" aria-live="off">--:--<span>:--</span></div>
           <div class="date-row"><span class="date-icon">◷</span><span id="date">Loading date…</span></div>
-          <div class="timezone"><span class="timezone-dot"></span> TOKYO · UTC+09:00</div>
-        </div>
-        <div class="clock-footer">
-          <div class="footer-rule"></div>
-          <p class="footer-label">MAKE ROOM FOR WHAT MATTERS.</p>
-          <p class="footer-sub">A little clarity, in a busy world.</p>
         </div>
         <div class="orb orb-large"></div><div class="orb orb-small"></div>
       </aside>
 
-      <section class="feed-panel glass-panel" aria-labelledby="schedule-title">
+      <section class="feed-panel glass-panel" aria-label="ニュースと配信予定">
         <div class="dashboard-grid">
           <section class="dashboard-column news-column" aria-label="文房具ニュース">
             <div class="column-heading">
               <span class="schedule-icon stationery-icon">✎</span>
-              <div class="schedule-details"><strong>文房具</strong><span>新製品・限定品・公式発表</span></div>
-              <span class="schedule-arrow">01</span>
+              <div class="schedule-details"><strong>文房具</strong></div>
             </div>
             <div class="column-content">
-              <div class="column-feed-meta"><span class="column-status">STATIONERY NEWS</span><span id="stationery-updated">DATA WAITING</span></div>
+              <div class="column-feed-meta"><span id="stationery-updated">更新待ち</span></div>
               <div class="news-feed-list" id="stationery-news-list"><p class="news-empty">ニュースデータを読み込み中…</p></div>
             </div>
           </section>
           <section class="dashboard-column news-column" aria-label="ガジェットニュース">
             <div class="column-heading">
               <span class="schedule-icon gadget-icon">⌘</span>
-              <div class="schedule-details"><strong>ガジェット</strong><span>スマートフォン・PC・周辺機器</span></div>
-              <span class="schedule-arrow">02</span>
+              <div class="schedule-details"><strong>ガジェット</strong></div>
             </div>
             <div class="column-content">
-              <div class="column-feed-meta"><span class="column-status">GADGET NEWS</span><span id="gadget-updated">DATA WAITING</span></div>
+              <div class="column-feed-meta"><span id="gadget-updated">更新待ち</span></div>
               <div class="news-feed-list" id="gadget-news-list"><p class="news-empty">ニュースデータを読み込み中…</p></div>
             </div>
           </section>
@@ -69,7 +58,7 @@
             <div class="hololive-live">
               <div class="column-heading hololive-column-heading">
                 <span class="schedule-icon hololive-icon">▶</span>
-                <div class="schedule-details"><strong>hololive</strong><span>配信予定</span></div>
+                <div class="schedule-details"><strong>hololive</strong></div>
                 <div class="hololive-tools"><span id="hololive-updated">DATA WAITING</span><a href="https://schedule.hololive.tv/" target="_blank" rel="noopener noreferrer">公式 ↗</a></div>
               </div>
               <div class="hololive-stream-viewport" id="hololive-viewport">
@@ -77,13 +66,11 @@
                   <div class="hololive-empty">配信スケジュールのデータ接続を準備中…</div>
                 </div>
               </div>
-              <p class="hololive-caption">開始時刻順・自動スクロール</p>
             </div>
           </section>
         </div>
       </section>
     </section>
-    <footer class="bottom-bar"><span> NEXUS <span class="bottom-muted">— DESKTOP CONCEPT</span></span><span>DESIGNED FOR FOCUS <span class="bottom-muted">·</span> <span id="year"></span></span></footer>
   </main>
 </body>
 </html>
