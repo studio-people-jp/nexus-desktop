@@ -593,3 +593,8 @@ body{
   max-height:100%;
   object-fit:contain;
 }
+
+
+/* Align news update timestamps with their section headings */
+.news-column .column-heading{display:flex;align-items:center;}
+.news-column .news-column-updated{margin-left:auto;font:7px "DM Mono",monospace;color:#687c9e;white-space:nowrap;}
