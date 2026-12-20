@@ -41,37 +41,6 @@ updateClock();
 setInterval(updateClock, 1000);
 
 
-// Long labels stay on one line and scroll gently instead of wrapping.
-function applyNexusMarquees(root = document) {
-  const targets = root.querySelectorAll(
-    ".schedule-details strong, .schedule-details span, .column-content p, .hololive-stream-title, .hololive-stream-talent"
-  );
-
-  for (const element of targets) {
-    if (element.dataset.marqueeReady === "true") continue;
-    const value = element.textContent.trim();
-    if (Array.from(value).length < 10) continue;
-
-    element.dataset.marqueeReady = "true";
-    element.classList.add("nexus-marquee");
-    element.setAttribute("aria-label", value);
-
-    const track = document.createElement("span");
-    track.className = "nexus-marquee-track";
-    const first = document.createElement("span");
-    first.textContent = value;
-    const second = document.createElement("span");
-    second.textContent = value;
-    second.setAttribute("aria-hidden", "true");
-    track.append(first, second);
-    element.replaceChildren(track);
-    track.style.setProperty("--marquee-duration", `${Math.max(5, Array.from(value).length * 0.32)}s`);
-    track.style.setProperty("--marquee-steps", String(Array.from(value).length + 6));
-  }
-}
-
-applyNexusMarquees();
-
 // NEXUS hololive schedule renderer
 const hololiveViewport = document.getElementById("hololive-viewport");
 const hololiveList = document.getElementById("hololive-stream-list");
@@ -107,7 +76,7 @@ function renderHololiveSchedule(payload) {
     hololiveUpdated.textContent = payload.updatedAt
       ? "UPDATED " + new Date(payload.updatedAt).toLocaleTimeString("ja-JP", {hour:"2-digit",minute:"2-digit",timeZone:"Asia/Tokyo"})
       : "NO UPCOMING STREAMS";
-    if (scrollTimer) clearInterval(scrollTimer);
+    if (scrollTimer) cancelAnimationFrame(scrollTimer);
     return;
   }
 
@@ -150,8 +119,7 @@ function renderHololiveSchedule(payload) {
   } else {
     hololiveUpdated.textContent = "SCHEDULE";
   }
-  applyNexusMarquees(hololiveList);
-  // Size the viewport to at most the height of the first ten stream rows.
+  // Size the viewport to at most the height of the first five stream rows.
   requestAnimationFrame(() => {
     const rows = Array.from(hololiveList.children).slice(0, 5);
     const listStyle = getComputedStyle(hololiveList);
