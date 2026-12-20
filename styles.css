@@ -166,6 +166,7 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:Manrope,"Noto Sans J
 .column-feed-meta>span:last-child{font:7px "DM Mono",monospace;color:#687c9e;white-space:nowrap}
 .news-feed-list{display:flex;flex-direction:column;gap:0;margin-top:9px;min-width:0}
 .news-item{padding:11px 0;border-bottom:1px solid rgba(210,224,255,.09);min-width:0}
+.news-source-badge{display:inline-block;margin-left:6px;padding:1px 5px;border:1px solid rgba(159,196,255,.24);border-radius:999px;color:#a9caff;font:6px "Noto Sans JP",sans-serif;letter-spacing:.02em;vertical-align:1px}
 .news-item-meta{font:7px "DM Mono","Noto Sans JP",sans-serif;color:#8195b6;letter-spacing:.03em;line-height:1.5;margin-bottom:5px}
 .news-item-title{display:block;color:#e5edff;font-size:10px;font-weight:600;line-height:1.55;text-decoration:none;overflow-wrap:anywhere}
 a.news-item-title:hover{color:#a9ccff;text-decoration:underline;text-underline-offset:3px}
