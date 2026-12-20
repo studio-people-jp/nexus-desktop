@@ -167,37 +167,41 @@ function renderHololiveSchedule(payload) {
 
 function startHololiveAutoScroll() {
   if (scrollTimer) cancelAnimationFrame(scrollTimer);
-  hololiveViewport.scrollTop = 0;
-  if (hololiveViewport.scrollHeight <= hololiveViewport.clientHeight + 2) return;
+  hololiveList.style.transform = "translate3d(0, 0, 0)";
 
-  let direction = 1;
-  let previousTime = 0;
-  let pauseUntil = 0;
-  const speed = 24; // pixels per second
+  requestAnimationFrame(() => {
+    const maxOffset = hololiveList.scrollHeight - hololiveViewport.clientHeight;
+    if (maxOffset <= 2) return;
 
-  const tick = (now) => {
-    if (!previousTime) previousTime = now;
-    const elapsed = Math.min((now - previousTime) / 1000, 0.05);
-    previousTime = now;
+    let offset = 0;
+    let direction = 1;
+    let previousTime = 0;
+    let pauseUntil = 0;
+    const speed = 34;
 
-    const max = hololiveViewport.scrollHeight - hololiveViewport.clientHeight;
-    if (max > 2 && now >= pauseUntil) {
-      hololiveViewport.scrollTop += direction * speed * elapsed;
+    const tick = (now) => {
+      if (!previousTime) previousTime = now;
+      const elapsed = Math.min((now - previousTime) / 1000, 0.05);
+      previousTime = now;
 
-      if (hololiveViewport.scrollTop >= max) {
-        hololiveViewport.scrollTop = max;
-        direction = -1;
-        pauseUntil = now + 900;
-      } else if (hololiveViewport.scrollTop <= 0 && direction < 0) {
-        hololiveViewport.scrollTop = 0;
-        direction = 1;
-        pauseUntil = now + 900;
+      if (now >= pauseUntil) {
+        offset += direction * speed * elapsed;
+        if (offset >= maxOffset) {
+          offset = maxOffset;
+          direction = -1;
+          pauseUntil = now + 800;
+        } else if (offset <= 0) {
+          offset = 0;
+          direction = 1;
+          pauseUntil = now + 800;
+        }
+        hololiveList.style.transform = `translate3d(0, ${-offset}px, 0)`;
       }
-    }
-    scrollTimer = requestAnimationFrame(tick);
-  };
+      scrollTimer = requestAnimationFrame(tick);
+    };
 
-  scrollTimer = requestAnimationFrame(tick);
+    scrollTimer = requestAnimationFrame(tick);
+  });
 }
 
 async function loadHololiveSchedule() {
