@@ -43,4 +43,21 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add stationery-news.json gadget-news.json
           git commit -m "Update NEXUS news feeds"
-          git push
+
+          # Another workflow or a manual edit may update main after checkout.
+          # Rebase the generated JSON commit and retry instead of failing on a
+          # non-fast-forward push.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; syncing with origin/main."
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "Rebase conflict: refusing to overwrite newer repository data."
+              exit 1
+            fi
+          done
+          echo "Could not push after 3 attempts."
+          exit 1
