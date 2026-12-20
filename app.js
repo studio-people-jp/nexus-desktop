@@ -65,7 +65,8 @@ function applyNexusMarquees(root = document) {
     second.setAttribute("aria-hidden", "true");
     track.append(first, second);
     element.replaceChildren(track);
-    track.style.setProperty("--marquee-duration", `${Math.max(12, Array.from(value).length * 0.65)}s`);
+    track.style.setProperty("--marquee-duration", `${Math.max(5, Array.from(value).length * 0.32)}s`);
+    track.style.setProperty("--marquee-steps", String(Array.from(value).length + 6));
   }
 }
 
