@@ -449,3 +449,49 @@ body{
 @media(prefers-reduced-motion:no-preference){
   .glass-panel,.dashboard-column,.news-item,.hololive-stream{transition:background-color .25s ease,border-color .25s ease,box-shadow .25s ease}
 }
+
+
+/* Three-site quick access panel */
+@media (min-width:651px){
+  .workspace{
+    grid-template-rows:auto auto minmax(0,1fr);
+    grid-template-areas:"clock holo" "news holo" "quick holo";
+  }
+}
+.quick-access-panel{
+  grid-area:quick;
+  align-self:stretch;
+  min-width:0;
+  padding:13px 15px 14px;
+  border:1px solid rgba(139,169,198,.22);
+  border-radius:19px;
+  background:rgba(255,255,255,.72);
+  box-shadow:0 8px 24px rgba(70,105,140,.045);
+}
+.quick-access-heading{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-bottom:11px;color:#7d91a7;
+  font:8px "DM Mono",monospace;letter-spacing:.14em;
+}
+.quick-access-heading span:last-child{color:#a0b1c2}
+.quick-access-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.quick-access-link{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  min-width:0;padding:9px 4px 7px;border-radius:13px;
+  color:#38536d;text-decoration:none;font-size:10px;font-weight:600;
+  transition:background .18s ease,transform .18s ease;
+}
+.quick-access-link:hover{background:rgba(87,153,204,.10);transform:translateY(-2px)}
+.quick-access-icon{
+  width:38px;height:38px;display:grid;place-items:center;border-radius:12px;
+  background:#edf5fb;border:1px solid rgba(114,158,194,.14);
+  font-size:20px;font-weight:700;
+}
+.youtube-mark{background:#fff0ef;color:#e62117;font-size:17px}
+.google-mark{font-family:Arial,sans-serif;font-size:23px;font-weight:700;color:#4285f4}
+.chatgpt-mark{background:#eaf4f2;color:#287b70;font-size:24px}
+@media(max-width:650px){
+  .quick-access-panel{padding:13px 15px;border-radius:18px}
+  .quick-access-grid{gap:8px}
+  .quick-access-link{padding:8px 4px;font-size:10px}
+}
