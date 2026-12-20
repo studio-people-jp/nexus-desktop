@@ -5,6 +5,7 @@ on:
   push:
     paths:
       - ".github/workflows/nexus-news-collector.yml"
+      - "scripts/collect_news.py"
   schedule:
     - cron: "2,12,22,32,42,52 * * * *"
       timezone: "Asia/Tokyo"
