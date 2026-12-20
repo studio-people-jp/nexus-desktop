@@ -41,6 +41,81 @@ updateClock();
 setInterval(updateClock, 1000);
 
 
+
+// NEXUS stationery and gadget news feeds
+function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
+  const list = document.getElementById(listId);
+  const updated = document.getElementById(updatedId);
+  if (!list || !updated) return;
+
+  const items = Array.isArray(payload.items) ? payload.items.slice(0, 8) : [];
+  list.replaceChildren();
+
+  if (!items.length) {
+    const empty = document.createElement("p");
+    empty.className = "news-empty";
+    empty.textContent = emptyMessage;
+    list.append(empty);
+  } else {
+    for (const item of items) {
+      const article = document.createElement("article");
+      article.className = "news-item";
+
+      const meta = document.createElement("div");
+      meta.className = "news-item-meta";
+      meta.textContent = [item.brand, item.publishedAt].filter(Boolean).join(" · ");
+
+      const title = document.createElement(item.url ? "a" : "strong");
+      title.className = "news-item-title";
+      title.textContent = item.title || "タイトル未設定";
+      if (item.url) {
+        title.href = item.url;
+        title.target = "_blank";
+        title.rel = "noopener noreferrer";
+      }
+
+      const summary = document.createElement("p");
+      summary.className = "news-item-summary";
+      summary.textContent = item.summary || "";
+
+      article.append(meta, title);
+      if (summary.textContent) article.append(summary);
+      if (item.price || item.releaseDate) {
+        const detail = document.createElement("div");
+        detail.className = "news-item-detail";
+        detail.textContent = [item.price, item.releaseDate].filter(Boolean).join(" ／ ");
+        article.append(detail);
+      }
+      list.append(article);
+    }
+  }
+
+  updated.textContent = payload.updatedAt
+    ? "更新 " + new Date(payload.updatedAt).toLocaleTimeString("ja-JP", {hour:"2-digit", minute:"2-digit", timeZone:"Asia/Tokyo"})
+    : "更新時刻不明";
+}
+
+async function loadNewsFeed(file, listId, updatedId, emptyMessage) {
+  try {
+    const response = await fetch(file + "?ts=" + Date.now(), {cache:"no-store"});
+    if (!response.ok) throw new Error(file + " unavailable");
+    renderNewsFeed(await response.json(), listId, updatedId, emptyMessage);
+  } catch (error) {
+    const list = document.getElementById(listId);
+    const updated = document.getElementById(updatedId);
+    if (list) list.textContent = "ニュースデータを取得できません。";
+    if (updated) updated.textContent = "接続エラー";
+  }
+}
+
+function loadAllNewsFeeds() {
+  loadNewsFeed("stationery-news.json", "stationery-news-list", "stationery-updated", "現在、新しい文房具ニュースはありません。");
+  loadNewsFeed("gadget-news.json", "gadget-news-list", "gadget-updated", "現在、新しいガジェットニュースはありません。");
+}
+
+loadAllNewsFeeds();
+setInterval(loadAllNewsFeeds, 15 * 60 * 1000);
+
 // NEXUS hololive schedule renderer
 const hololiveViewport = document.getElementById("hololive-viewport");
 const hololiveList = document.getElementById("hololive-stream-list");
