@@ -623,3 +623,12 @@ body{
 /* Make each hololive stream's calendar date explicit above its start time */
 .hololive-stream-date{display:block;margin-bottom:3px;font:8px "DM Mono","Noto Sans JP",sans-serif;color:#7f91aa;letter-spacing:.02em}
 .hololive-stream-time-value{display:block;font:500 10px "DM Mono",monospace;color:#269ac1;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+
+/* Single-item news ticker: gentle fade between headlines */
+.news-feed-list{position:relative;min-height:76px}
+.news-item-enter{opacity:0;transition:opacity .22s ease}
+.news-item-enter.is-visible{opacity:1}
+@media(prefers-reduced-motion:reduce){
+  .news-item-enter{transition:none}
+}
