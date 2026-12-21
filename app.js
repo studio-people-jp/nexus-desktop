@@ -119,11 +119,14 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
     if (items.length > 1) {
       const timer = setInterval(() => {
         const current = list.querySelector(".news-item");
-        if (current) current.classList.remove("is-visible");
+        if (current) {
+          current.classList.remove("is-visible");
+          current.classList.add("is-exiting");
+        }
         window.setTimeout(() => {
           currentIndex = (currentIndex + 1) % items.length;
           showItem(currentIndex);
-        }, 220);
+        }, 320);
       }, 5000);
       newsRotationTimers.set(listId, timer);
     }
