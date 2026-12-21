@@ -877,3 +877,14 @@ body{
   border:1.5px solid #ffb84d;
   box-shadow:0 0 0 2px rgba(255,159,10,.16),0 0 9px rgba(255,159,10,.24);
 }
+
+
+/* Keep every pagination dot grey; mark only the selected dot with an orange outline. */
+.news-pagination-dot{
+  background:rgba(105,119,139,.48);
+}
+.news-pagination-dot.is-active{
+  background:rgba(105,119,139,.48);
+  border:1.5px solid #ff9f0a;
+  box-shadow:0 0 0 2px rgba(255,159,10,.14);
+}
