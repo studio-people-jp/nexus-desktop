@@ -279,9 +279,9 @@ function renderHololiveSchedule(payload) {
       return startTime !== null && startTime > now;
     })
     .sort((a, b) => getStreamStartTime(a) - getStreamStartTime(b));
+  const streams = [...liveStreams, ...upcomingStreams];
 
-  if (!streams.length) {
-    hololiveList.replaceChildren();
+  hololiveList.replaceChildren();
 
   const liveHeading = document.createElement("div");
   liveHeading.className = "hololive-section-label is-live-label";
@@ -327,6 +327,7 @@ function renderHololiveSchedule(payload) {
       row.append(badge);
     }
     if (stream.url) {
+      row.dataset.url = stream.url;
       row.tabIndex = 0;
       row.setAttribute("role", "link");
       row.addEventListener("click", () => window.open(stream.url, "_blank", "noopener,noreferrer"));
@@ -351,23 +352,21 @@ function renderHololiveSchedule(payload) {
     upcomingStreams.forEach((stream) => hololiveList.append(createStreamRow(stream)));
   }
 
-  const streams = [...liveStreams, ...upcomingStreams];
   if (payload.updatedAt) {
     hololiveUpdated.textContent = "UPDATED " + new Date(payload.updatedAt).toLocaleTimeString("ja-JP", {hour:"2-digit",minute:"2-digit",timeZone:"Asia/Tokyo"});
   } else {
     hololiveUpdated.textContent = "SCHEDULE";
   }
-  // Only duplicate the schedule when the original list is taller than the viewport.
-  // Short lists stay single, preventing repeated entries from appearing at once.
+
   const originalRows = Array.from(hololiveList.children);
   hololiveList.dataset.loop = "false";
   requestAnimationFrame(() => {
     const originalHeight = hololiveList.scrollHeight;
     if (originalHeight > hololiveViewport.clientHeight + 2) {
-      originalRows.forEach((row, index) => {
+      originalRows.forEach((row) => {
         const clone = row.cloneNode(true);
-        if (streams[index]?.url) {
-          clone.addEventListener("click", () => window.open(streams[index].url, "_blank", "noopener,noreferrer"));
+        if (clone.dataset.url) {
+          clone.addEventListener("click", () => window.open(clone.dataset.url, "_blank", "noopener,noreferrer"));
         }
         hololiveList.append(clone);
       });
@@ -376,7 +375,6 @@ function renderHololiveSchedule(payload) {
     startHololiveAutoScroll();
   });
 }
-
 function startHololiveAutoScroll() {
   if (scrollTimer) cancelAnimationFrame(scrollTimer);
   hololiveList.style.transform = "translate3d(0, 0, 0)";
