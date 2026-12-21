@@ -365,12 +365,12 @@ def collect(category: str):
             or source_type in {"official", "official_release", "manufacturer_official"}
         )
 
-    # Manufacturer-owned sources are prioritized first; newest items lead
-    # within each source class. Media coverage fills remaining display slots.
+    # Group by publication date first, then prioritize official sources
+    # within each date: newest day official -> newest day media -> prior day.
     items.sort(
         key=lambda item: (
-            1 if is_official(item) else 0,
             item.get("publishedAt", ""),
+            1 if is_official(item) else 0,
             item.get("title", ""),
         ),
         reverse=True,
