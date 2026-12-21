@@ -844,8 +844,8 @@ body{
   border-radius:inherit;
   pointer-events:none;
   background:linear-gradient(90deg,
-    rgba(104,211,255,.95) 0%,
-    rgba(104,211,255,.95) var(--second-progress),
+    rgba(255,159,10,.95) 0%,
+    rgba(255,159,10,.95) var(--second-progress),
     rgba(205,221,255,.16) var(--second-progress),
     rgba(205,221,255,.16) 100%);
   -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
