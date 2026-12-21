@@ -852,6 +852,11 @@ body{
   -webkit-mask-composite:xor;
   mask-composite:exclude;
 }
-@media(prefers-reduced-motion:no-preference){
-  .clock-panel::after{transition:background .85s linear;}
+/* The sweep is driven frame-by-frame for continuous motion. */
+.clock-panel::after{
+  transition:none;
+  will-change:background;
+}
+@media(prefers-reduced-motion:reduce){
+  .clock-panel::after{will-change:auto;}
 }
