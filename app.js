@@ -320,12 +320,6 @@ function renderHololiveSchedule(payload) {
     body.append(title, talent);
 
     row.append(time, body);
-    if (stream.live) {
-      const badge = document.createElement("span");
-      badge.className = "hololive-live-badge";
-      badge.textContent = "NOW ON AIR";
-      row.append(badge);
-    }
     if (stream.url) {
       row.dataset.url = stream.url;
       row.tabIndex = 0;
