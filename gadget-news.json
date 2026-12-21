@@ -1,50 +1,57 @@
 {
-  "updatedAt": "2026-12-21T19:23:06+09:00",
-  "checkedAt": "2026-12-21T19:23:06+09:00",
+  "updatedAt": "2026-12-21T22:43:56+09:00",
+  "checkedAt": "2026-12-21T22:43:56+09:00",
   "items": [
     {
-      "title": "音声会話AI「GPT-Live-1.2」をOpenAIが発表、聞き取りと発話を同時に行う全二重モデルのベンチマークで世界一",
-      "brand": "",
+      "title": "Samsung、CES 2027に向け次世代テレビのティザー映像を公開",
+      "brand": "Samsung",
       "publishedAt": "2026-12-21",
-      "summary": "「OpenAI史上最も賢く、最も自然な声で話す」という音声モデル「GPT‑Live‑1.2」が発表されました。 続きを読む...",
-      "url": "https://gigazine.net/news/20261221-gpt-live-1-2/",
-      "category": "ガジェット",
+      "summary": "Samsungが2027年テレビラインアップを予告する映像を公開。The First Look 2027の記者会見は米国太平洋時間2027年1月4日19時開始予定。製品仕様・価格は未発表。",
+      "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
+      "category": "テレビ・ディスプレイ",
       "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "releaseDate": "2027年1月4日に発表イベント予定",
+      "sourceType": "official"
     },
     {
-      "title": "難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由",
-      "brand": "",
-      "publishedAt": "2026-12-21",
-      "summary": "2026年に発売され、注目を集めたスマホといえば、多くの人はAppleの「iPhone Duo」を思い起こすのではないだろうか。iPhone Duoは同社初となる、ディスプレイを折り曲げて畳むことができる「折りたたみスマホ」ということもあって、さまざまな面で注目を集めたことは確かだ。",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html",
-      "category": "ガジェット",
+      "title": "ASUS、ProArt P16／P14に24GBユニファイドメモリモデルを追加",
+      "brand": "ASUS",
+      "publishedAt": "2026-12-16",
+      "summary": "ASUS JAPANがNVIDIA RTX Spark搭載の16型ProArt P16と14型ProArt P14に24GBユニファイドメモリモデルを追加し、2026年12月16日から発売。追加モデルの希望小売価格はこのページのテキスト抽出では確認できず。",
+      "url": "https://www.asus.com/jp/news/nvidia-rtx-spark-24gb-add/",
+      "category": "ノートPC",
       "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "releaseDate": "2026年12月16日",
+      "sourceType": "official",
+      "products": [
+        {
+          "productName": "ProArt P16 (H7607) 24GBユニファイドメモリモデル",
+          "manufacturer": "ASUS",
+          "productImageUrl": "https://dlcdnwebimgs.asus.com/files/media/202612/5c94762f-1e38-4679-bb30-67947974917a/.main-content-uploads/b6f962b1-ebc6-4ceb-83d1-f4871a09ff27/f863d9f9-3ebb-4207-8ce1-63541036831d.jpg",
+          "productPrice": "",
+          "productReleaseDate": "2026年12月16日",
+          "productUrl": "https://www.asus.com/jp/laptops/for-creators/proart/proart-p16-h7607/"
+        },
+        {
+          "productName": "ProArt P14 (H7407) 24GBユニファイドメモリモデル",
+          "manufacturer": "ASUS",
+          "productImageUrl": "https://dlcdnwebimgs.asus.com/files/media/202612/5c94762f-1e38-4679-bb30-67947974917a/.main-content-uploads/b6f962b1-ebc6-4ceb-83d1-f4871a09ff27/f863d9f9-3ebb-4207-8ce1-63541036831d.jpg",
+          "productPrice": "",
+          "productReleaseDate": "2026年12月16日",
+          "productUrl": "https://www.asus.com/jp/laptops/for-creators/proart/proart-p14-h7407/"
+        }
+      ]
     },
     {
-      "title": "週刊アンケート：【質問】新製品、予約して買う？",
-      "brand": "",
-      "publishedAt": "2026-12-21",
-      "summary": "デジカメ Watch の新着記事。",
-      "url": "https://dc.watch.impress.co.jp/docs/enquete/2166417.html",
-      "category": "ガジェット",
+      "title": "ASUS、2027年の法人向けPCに耐量子暗号技術を拡大",
+      "brand": "ASUS",
+      "publishedAt": "2026-12-18",
+      "summary": "ASUSはExpertGuardianで耐量子暗号（PQC）をハードウェアの信頼基点に統合。2027年のExpertBook／ExpertCenterの大半に拡大し、一部2026年モデルにも対応すると発表。特定モデル・日本向け提供時期の詳細は未確認。",
+      "url": "https://press.asus.com/news/press-releases/asus-expertguardian-post-quantum-cryptography-pqc-commercial-pcs/",
+      "category": "PCセキュリティ",
       "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "背面モニターのない「スケルトンデジカメ」が先行販売 Makuakeで1万4,454円から",
-      "brand": "",
-      "publishedAt": "2026-12-21",
-      "summary": "01X合同会社は12月19日（土）、スクリーンレスデジタルカメラ「V01D（ヴォイド）」の先行販売プロジェクトを、クラウドファンディングサイト「Makuake」で開始した。プロジェクト期間は2027年2月27日（土）22時00分まで。一般販売予定価格は1万9,800円。",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2166447.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "releaseDate": "2027年モデルから順次",
+      "sourceType": "official"
     }
   ]
 }
