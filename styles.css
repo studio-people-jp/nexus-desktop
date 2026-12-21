@@ -766,3 +766,12 @@ body{
 .hololive-section-label.is-live-label{
   color:#239dbd;
 }
+
+
+/* Give the clock more visual weight without clipping on smaller screens */
+.clock{
+  font-size:clamp(84px,23cqi,144px);
+}
+@media(max-width:650px){
+  .clock{font-size:clamp(68px,18cqi,112px)}
+}
