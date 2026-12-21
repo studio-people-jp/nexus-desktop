@@ -625,7 +625,8 @@ body{
 .hololive-stream-time-value{display:block;font:500 10px "DM Mono",monospace;color:#269ac1;white-space:nowrap;font-variant-numeric:tabular-nums}
 
 
-/* News ticker: force each card completely beyond the clipped viewport. */
+/* News ticker: use clip-path wipes instead of WebKit mask gradients.
+   This avoids a persistent transparent strip after the entry transition. */
 .news-feed-list{
   position:relative;
   display:block;
@@ -640,37 +641,30 @@ body{
   min-width:100%;
   box-sizing:border-box;
   transform:translate3d(200%,0,0);
-  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 38%,#000 100%);
-  mask-image:linear-gradient(90deg,transparent 0%,#000 38%,#000 100%);
-  -webkit-mask-size:220% 100%;
-  mask-size:220% 100%;
-  -webkit-mask-position:100% 0;
-  mask-position:100% 0;
+  clip-path:inset(0 100% 0 0);
+  opacity:.72;
   transition:
     transform .48s cubic-bezier(.16,1,.3,1),
-    -webkit-mask-position .48s cubic-bezier(.16,1,.3,1),
-    mask-position .48s cubic-bezier(.16,1,.3,1);
-  will-change:transform,mask-position;
+    clip-path .48s cubic-bezier(.16,1,.3,1),
+    opacity .48s ease;
+  will-change:transform,clip-path,opacity;
 }
 .news-item-enter.is-visible{
   transform:translate3d(0,0,0);
-  -webkit-mask-position:0 0;
-  mask-position:0 0;
+  clip-path:inset(0 0 0 0);
+  opacity:1;
 }
 .news-item-enter.is-settled{
-  -webkit-mask:none;
-  mask:none;
+  clip-path:none;
+  opacity:1;
   will-change:auto;
 }
 .news-item-enter.is-exiting{
   transform:translate3d(-200%,0,0);
-  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 62%,transparent 100%);
-  mask-image:linear-gradient(90deg,#000 0%,#000 62%,transparent 100%);
-  -webkit-mask-position:0 0;
-  mask-position:0 0;
+  clip-path:inset(0 0 0 100%);
+  opacity:.72;
   transition-timing-function:cubic-bezier(.4,0,1,1);
 }
-/* Keep the requested ticker motion even when the device prefers reduced motion. */
 @media(prefers-reduced-motion:reduce){
   .news-item-enter{transition-duration:.48s}
 }
