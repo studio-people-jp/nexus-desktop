@@ -326,6 +326,7 @@ function renderHololiveSchedule(payload) {
     if (stream.url) {
       row.tabIndex = 0;
       row.setAttribute("role", "link");
+      row.dataset.streamUrl = stream.url;
       row.addEventListener("click", () => window.open(stream.url, "_blank", "noopener,noreferrer"));
     }
     hololiveList.append(row);
@@ -359,12 +360,8 @@ function startHololiveAutoScroll() {
   while (hololiveList.scrollHeight < hololiveViewport.clientHeight + cycleHeight + 2) {
     baseRows.forEach((row) => {
       const clone = row.cloneNode(true);
-      const link = row.getAttribute("role") === "link" ? row : null;
-      if (link) {
-        const originalIndex = baseRows.indexOf(row);
-        const streamUrl = row.dataset.streamUrl;
-        if (streamUrl) clone.addEventListener("click", () => window.open(streamUrl, "_blank", "noopener,noreferrer"));
-      }
+      const streamUrl = row.dataset.streamUrl;
+      if (streamUrl) clone.addEventListener("click", () => window.open(streamUrl, "_blank", "noopener,noreferrer"));
       hololiveList.append(clone);
     });
   }
