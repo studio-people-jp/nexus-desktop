@@ -1,57 +1,50 @@
 {
-  "updatedAt": "2026-12-21T22:43:56+09:00",
-  "checkedAt": "2026-12-21T22:43:56+09:00",
+  "updatedAt": "2026-12-22T04:55:27+09:00",
+  "checkedAt": "2026-12-22T04:55:27+09:00",
   "items": [
     {
-      "title": "Samsung、CES 2027に向け次世代テレビのティザー映像を公開",
-      "brand": "Samsung",
-      "publishedAt": "2026-12-21",
-      "summary": "Samsungが2027年テレビラインアップを予告する映像を公開。The First Look 2027の記者会見は米国太平洋時間2027年1月4日19時開始予定。製品仕様・価格は未発表。",
-      "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
-      "category": "テレビ・ディスプレイ",
+      "title": "週刊アスキー特別編集 週アス2027January - ASCII.jp",
+      "brand": "",
+      "publishedAt": "2026-12-22",
+      "summary": "週刊アスキー特別編集 週アス2027January ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GOWUyQ2hvU0FYTUpZSzF2eUxaUldaUnM3RXhLQTVyUjVlYW85SXRBWC15M0tZd2plckJfcVE5ZUdCcUJpX3dBdC1OWDgwZWNfWi04cA?oc=5",
+      "category": "ガジェット",
       "price": "",
-      "releaseDate": "2027年1月4日に発表イベント予定",
-      "sourceType": "official"
+      "releaseDate": "",
+      "sourceType": "industry_media"
     },
     {
-      "title": "ASUS、ProArt P16／P14に24GBユニファイドメモリモデルを追加",
-      "brand": "ASUS",
-      "publishedAt": "2026-12-16",
-      "summary": "ASUS JAPANがNVIDIA RTX Spark搭載の16型ProArt P16と14型ProArt P14に24GBユニファイドメモリモデルを追加し、2026年12月16日から発売。追加モデルの希望小売価格はこのページのテキスト抽出では確認できず。",
-      "url": "https://www.asus.com/jp/news/nvidia-rtx-spark-24gb-add/",
-      "category": "ノートPC",
+      "title": "iPhone18の量産画像にAI生成疑惑〜最新のカメラデザインを反映 - iPhone Mania - iPhone Mania",
+      "brand": "",
+      "publishedAt": "2026-12-22",
+      "summary": "iPhone18の量産画像にAI生成疑惑〜最新のカメラデザインを反映 - iPhone Mania iPhone Mania",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fZGVUa3dna2xCbk50S3c4bFhYUjhUR09sNU9wTG5PMTBkWmtfUkx2YmE5bnNGc09HY3NWS3NSbjhxS09VMWdmV3BFZzFOOTlzVlHSAVdBVV95cUxNcGdFOXcxMnhOcnV1N25ubm9lQ3Fhamo0aVc2ZlVxYW9HRWtvRGJ4QkVyTElCYzc2U1E0bzI1bUpkN0ZyZENaajZOOGFsYXJSeTdha25HeXM?oc=5",
+      "category": "ガジェット",
       "price": "",
-      "releaseDate": "2026年12月16日",
-      "sourceType": "official",
-      "products": [
-        {
-          "productName": "ProArt P16 (H7607) 24GBユニファイドメモリモデル",
-          "manufacturer": "ASUS",
-          "productImageUrl": "https://dlcdnwebimgs.asus.com/files/media/202612/5c94762f-1e38-4679-bb30-67947974917a/.main-content-uploads/b6f962b1-ebc6-4ceb-83d1-f4871a09ff27/f863d9f9-3ebb-4207-8ce1-63541036831d.jpg",
-          "productPrice": "",
-          "productReleaseDate": "2026年12月16日",
-          "productUrl": "https://www.asus.com/jp/laptops/for-creators/proart/proart-p16-h7607/"
-        },
-        {
-          "productName": "ProArt P14 (H7407) 24GBユニファイドメモリモデル",
-          "manufacturer": "ASUS",
-          "productImageUrl": "https://dlcdnwebimgs.asus.com/files/media/202612/5c94762f-1e38-4679-bb30-67947974917a/.main-content-uploads/b6f962b1-ebc6-4ceb-83d1-f4871a09ff27/f863d9f9-3ebb-4207-8ce1-63541036831d.jpg",
-          "productPrice": "",
-          "productReleaseDate": "2026年12月16日",
-          "productUrl": "https://www.asus.com/jp/laptops/for-creators/proart/proart-p14-h7407/"
-        }
-      ]
+      "releaseDate": "",
+      "sourceType": "industry_media"
     },
     {
-      "title": "ASUS、2027年の法人向けPCに耐量子暗号技術を拡大",
-      "brand": "ASUS",
-      "publishedAt": "2026-12-18",
-      "summary": "ASUSはExpertGuardianで耐量子暗号（PQC）をハードウェアの信頼基点に統合。2027年のExpertBook／ExpertCenterの大半に拡大し、一部2026年モデルにも対応すると発表。特定モデル・日本向け提供時期の詳細は未確認。",
-      "url": "https://press.asus.com/news/press-releases/asus-expertguardian-post-quantum-cryptography-pqc-commercial-pcs/",
-      "category": "PCセキュリティ",
+      "title": "[石川温の「スマホ業界 Watch」]国内4キャリアは「2強2弱」、5G SAで競うKDDI・ソフトバンクとドコモを分けた「2.6GHz帯」",
+      "brand": "",
+      "publishedAt": "2026-12-22",
+      "summary": "いま、国内4キャリアのネットワークは「2強2弱」となっている。安定した通信品質を誇るKDDIとソフトバンク、一方で苦戦を強いられているNTTドコモと楽天モバイルという構図だ。",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2166706.html",
+      "category": "ガジェット",
       "price": "",
-      "releaseDate": "2027年モデルから順次",
-      "sourceType": "official"
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "[本日の一品]ケースをつなげばペアリング不要！ “3台目”のパソコンや機内エンタメでも使いやすい「JBL TOUR PRO 3」",
+      "brand": "",
+      "publishedAt": "2026-12-22",
+      "summary": "家電量販店の店頭に行くと、今やイヤホン・ヘッドホンのコーナーでもっとも売り場が広くとられているのはフルワイヤレスイヤホンです。",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162094.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
     }
   ]
 }
