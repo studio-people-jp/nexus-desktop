@@ -283,41 +283,13 @@ function renderHololiveSchedule(payload) {
 
   if (!streams.length) {
     hololiveList.replaceChildren();
-    const liveHeading = document.createElement("div");
-    liveHeading.className = "hololive-section-label is-live-label";
-    liveHeading.textContent = "NOW ON AIR";
-    hololiveList.append(liveHeading);
-    const empty = document.createElement("div");
-    empty.className = "hololive-empty";
-    empty.textContent = "現在配信中のライバーはいません。";
-    hololiveList.append(empty);
-    hololiveUpdated.textContent = payload.updatedAt
-      ? "UPDATED " + new Date(payload.updatedAt).toLocaleTimeString("ja-JP", {hour:"2-digit",minute:"2-digit",timeZone:"Asia/Tokyo"})
-      : "NO UPCOMING STREAMS";
-    hololiveList.dataset.loop = "false";
-    hololiveList.style.transform = "translate3d(0, 0, 0)";
-    if (scrollTimer) cancelAnimationFrame(scrollTimer);
-    return;
-  }
 
-  hololiveList.replaceChildren();
   const liveHeading = document.createElement("div");
   liveHeading.className = "hololive-section-label is-live-label";
   liveHeading.textContent = "NOW ON AIR";
   hololiveList.append(liveHeading);
-  if (!liveStreams.length) {
-    const emptyLive = document.createElement("div");
-    emptyLive.className = "hololive-empty";
-    emptyLive.textContent = "現在配信中のライバーはいません。";
-    hololiveList.append(emptyLive);
-  }
-  if (upcomingStreams.length) {
-    const upcomingHeading = document.createElement("div");
-    upcomingHeading.className = "hololive-section-label";
-    upcomingHeading.textContent = "UPCOMING";
-    hololiveList.append(upcomingHeading);
-  }
-  for (const [index, stream] of streams.entries()) {
+
+  function createStreamRow(stream) {
     const row = document.createElement("article");
     row.className = "hololive-stream" + (stream.live ? " is-live" : "");
 
@@ -360,9 +332,27 @@ function renderHololiveSchedule(payload) {
       row.setAttribute("role", "link");
       row.addEventListener("click", () => window.open(stream.url, "_blank", "noopener,noreferrer"));
     }
-    hololiveList.append(row);
+    return row;
   }
 
+  if (liveStreams.length) {
+    liveStreams.forEach((stream) => hololiveList.append(createStreamRow(stream)));
+  } else {
+    const emptyLive = document.createElement("div");
+    emptyLive.className = "hololive-empty";
+    emptyLive.textContent = "現在配信中のライバーはいません。";
+    hololiveList.append(emptyLive);
+  }
+
+  if (upcomingStreams.length) {
+    const upcomingHeading = document.createElement("div");
+    upcomingHeading.className = "hololive-section-label";
+    upcomingHeading.textContent = "UPCOMING";
+    hololiveList.append(upcomingHeading);
+    upcomingStreams.forEach((stream) => hololiveList.append(createStreamRow(stream)));
+  }
+
+  const streams = [...liveStreams, ...upcomingStreams];
   if (payload.updatedAt) {
     hololiveUpdated.textContent = "UPDATED " + new Date(payload.updatedAt).toLocaleTimeString("ja-JP", {hour:"2-digit",minute:"2-digit",timeZone:"Asia/Tokyo"});
   } else {
