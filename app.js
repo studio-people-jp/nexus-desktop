@@ -252,9 +252,11 @@ function getStreamStartTime(stream) {
 const HOLOSTARS_JP_NAMES = new Set([
   "花咲みやび", "奏手イヅル", "アルランディス", "律可", "アステル・レダ",
   "岸堂天真", "夕刻ロベル", "影山シエン", "荒咬オウガ", "夜十神封魔",
-  "羽継烏有"
+  "羽継烏有", "水無世燐央"
 ]);
-const NON_TALENT_CHANNEL_NAMES = new Set(["ホロライブ", "ホロドリ"]);
+const NON_TALENT_CHANNEL_NAMES = new Set([
+  "ホロライブ", "ホロドリ", "ホロスターズ", "アソビ★まわり隊！", "UNIT B"
+]);
 
 function isJapaneseHololiveTalent(stream) {
   const talent = String(stream.talent || "").trim();
