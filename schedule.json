@@ -1,70 +1,7 @@
 {
-  "updatedAt": "2026-12-21T10:58:21.596922+09:00",
+  "updatedAt": "2026-12-21T17:45:20.538068+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
-    {
-      "start": "11:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T11:00:00+09:00",
-      "title": "【Members Only】Backrooms Watchalong",
-      "talent": "Kronii",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=psGpX0JNrHY"
-    },
-    {
-      "start": "11:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T11:00:00+09:00",
-      "title": "【Overcooked 2】IT&#39;S TIME",
-      "talent": "Zeta",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=oVE_94dh0EQ"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T12:00:00+09:00",
-      "title": "【FF10】#2 純愛好きによるFF10！可愛くて頑張ってるユウナが好きだよ ⚠️ネタバレあり⚠️　#墨汐さやな ＃さやな時間",
-      "talent": "ACHRORA",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=mHRE_u8rqtM"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T12:00:00+09:00",
-      "title": "【FINALS WEEK】it&#39;s not the head trauma i&#39;m just dumb #grindstone",
-      "talent": "Bijou",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Kc-eovCUcsw"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T12:00:00+09:00",
-      "title": "【EN】I AM BACK HERE ALREADY!!!  | Warframe【Hyakuto Kyoko/Hololive】",
-      "talent": "百灯キョーコ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Uhch7ywCt1E"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T12:00:00+09:00",
-      "title": "【Finals Week】GRINDSTONE ASMR part 2. we&#39;re totally getting smarter",
-      "talent": "Kaela",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=svGu6F4JsjQ"
-    },
-    {
-      "start": "15:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T15:00:00+09:00",
-      "title": "【ポケモンダイパリメイク】ポケモン初心者、でんきだま持ちピカチュウ捕獲耐久するおりゅん！#8【初見プレイ】#ひなみ通信 #由比河ひなみ",
-      "talent": "ACHRORA",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=YWcYECYJ_mk"
-    },
     {
       "start": "18:00",
       "date": "2026-12-21",
@@ -84,6 +21,24 @@
       "url": "https://www.youtube.com/watch?v=rFkKlNVUaqM"
     },
     {
+      "start": "18:15",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T18:15:00+09:00",
+      "title": "【GTA VI】初めてのグランド・セフト・オートVIの世界へ！#2【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "talent": "綺々羅々ヴィヴィ",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=tH2PGzj8_v0"
+    },
+    {
+      "start": "18:30",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T18:30:00+09:00",
+      "title": "【 #ホロ年末CUP2026 】予選後半D！1位から11位に転落する衝撃映像を刮目せよ！！！！！😭ｗ～ノーカット映像～【博衣こより視点/ホロライブ】",
+      "talent": "博衣こより",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=GF_U54bJCYk"
+    },
+    {
       "start": "19:00",
       "date": "2026-12-21",
       "startsAt": "2026-12-21T19:00:00+09:00",
@@ -93,6 +48,24 @@
       "url": "https://www.youtube.com/watch?v=C_v_vQSTEvQ"
     },
     {
+      "start": "19:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T19:00:00+09:00",
+      "title": "【雑談/告知アリ】話したかったこといっぱいあるよおおおおおおおおおおお【星街すいせい / ＃ほしまちすたじお】",
+      "talent": "星街すいせい",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=fOOfAStGgpg"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T19:00:00+09:00",
+      "title": "【宇宙恐竜-ゼットン-に恋して Winter Episode】ゼットン君とクリスマスデート！？🎄💓",
+      "talent": "戌神ころね",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=wAuQ2x-jZvk"
+    },
+    {
       "start": "20:00",
       "date": "2026-12-21",
       "startsAt": "2026-12-21T20:00:00+09:00",
@@ -100,6 +73,51 @@
       "talent": "ACHRORA",
       "live": false,
       "url": "https://www.youtube.com/watch?v=iWaaOCsodR8"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T20:00:00+09:00",
+      "title": "【NowLoadingが終わらない】今日こそ終わらせたい『NowLoading』をッッ！ぺこ！【ホロライブ/兎田ぺこら】",
+      "talent": "兎田ぺこら",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=sPIvFchXaKg"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T20:00:00+09:00",
+      "title": "【Don&#39;t Let It Starve】弁当を詰めないと死ぬぜ！【獅白ぼたん/ホロライブ】",
+      "talent": "獅白ぼたん",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=Dx6jWgxRLp0"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T20:00:00+09:00",
+      "title": "【Minecraft】初心者によるホロ鯖マイクラ【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
+      "talent": "宙科そぴあ",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=xA6_jaRvMEU"
+    },
+    {
+      "start": "20:30",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T20:30:00+09:00",
+      "title": "家庭教師ヒットマンリボーンの曲を歌う!! / アステル【歌枠 / karaoke】",
+      "talent": "アステル・レダ",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=LOw6nhVHTjk"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T21:00:00+09:00",
+      "title": "【アークナイツ：エンドフィールド】すうまちゅで巫数バトル✨【ホロライブ/夏色まつり】",
+      "talent": "夏色まつり",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=npB-KPYA9sU"
     },
     {
       "start": "21:00",
@@ -120,15 +138,6 @@
       "url": "https://www.youtube.com/watch?v=7YMz-3W2HVs"
     },
     {
-      "start": "21:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T21:00:00+09:00",
-      "title": "【アークナイツ：エンドフィールド】すうまちゅで巫数バトル✨【ホロライブ/夏色まつり】",
-      "talent": "夏色まつり",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=npB-KPYA9sU"
-    },
-    {
       "start": "23:00",
       "date": "2026-12-21",
       "startsAt": "2026-12-21T23:00:00+09:00",
@@ -136,6 +145,15 @@
       "talent": "Kaela",
       "live": false,
       "url": "https://www.youtube.com/watch?v=b9p6I5Xq_tg"
+    },
+    {
+      "start": "23:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T23:00:00+09:00",
+      "title": "【ASMR】こんなのが好きなんだ？ 君って本当に情けないね♡【#ひなみ通信】由比河ひなみ",
+      "talent": "ACHRORA",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=DNDFPczkqT4"
     },
     {
       "start": "23:40",
@@ -165,6 +183,15 @@
       "url": "https://www.youtube.com/watch?v=cGlUakm1mSE"
     },
     {
+      "start": "07:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T07:00:00+09:00",
+      "title": "【AGREEEE】LET&#39;S REMEMBER HOW TO PLAY AGREEEE...!??!!?",
+      "talent": "Gigi",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=RDXckdiCOEM"
+    },
+    {
       "start": "10:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T10:00:00+09:00",
@@ -183,6 +210,15 @@
       "url": "https://www.youtube.com/watch?v=YNxcT9vvuKI"
     },
     {
+      "start": "11:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T11:00:00+09:00",
+      "title": "It&#39;s Time for a Holiday FEAST!【Deep Dish Dungeon】",
+      "talent": "Shiori",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=lxmZgBibeCU"
+    },
+    {
       "start": "12:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T12:00:00+09:00",
@@ -199,6 +235,24 @@
       "talent": "博衣こより",
       "live": false,
       "url": "https://www.youtube.com/watch?v=9ZQ4eOjYX1w"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T20:00:00+09:00",
+      "title": "【初心者ソロARK】#6 テイム編!いっぱい話しながら恐竜めちゃめちゃテイムしていくぞ！！！  【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 ＃ASA",
+      "talent": "ACHRORA",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=om7bJfWID0c"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T21:00:00+09:00",
+      "title": "【】猫又塾REPO【ホロライブ/大空スバル】",
+      "talent": "大空スバル",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=t1JF2e8BK4Y"
     },
     {
       "start": "21:00",
