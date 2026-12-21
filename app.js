@@ -289,7 +289,19 @@ function renderHololiveSchedule(payload) {
   }
 
   hololiveList.replaceChildren();
-  for (const stream of streams) {
+  if (liveStreams.length) {
+    const liveHeading = document.createElement("div");
+    liveHeading.className = "hololive-section-label is-live-label";
+    liveHeading.textContent = "NOW ON AIR";
+    hololiveList.append(liveHeading);
+  }
+  for (const [index, stream] of streams.entries()) {
+    if (upcomingStreams.length && index === liveStreams.length && liveStreams.length) {
+      const upcomingHeading = document.createElement("div");
+      upcomingHeading.className = "hololive-section-label";
+      upcomingHeading.textContent = "UPCOMING";
+      hololiveList.append(upcomingHeading);
+    }
     const row = document.createElement("article");
     row.className = "hololive-stream" + (stream.live ? " is-live" : "");
 
