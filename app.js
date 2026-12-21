@@ -125,12 +125,16 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
         if (event.target !== article || event.propertyName !== "transform") return;
         article.removeEventListener("transitionend", onEnterEnd);
         article.classList.add("is-settled");
+        article.style.webkitMaskImage = "none";
+        article.style.maskImage = "none";
         isTransitioning = false;
       };
       article.addEventListener("transitionend", onEnterEnd);
       window.setTimeout(() => {
         article.removeEventListener("transitionend", onEnterEnd);
         article.classList.add("is-settled");
+        article.style.webkitMaskImage = "none";
+        article.style.maskImage = "none";
         isTransitioning = false;
       }, 700);
     };
