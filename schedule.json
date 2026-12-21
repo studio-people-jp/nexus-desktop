@@ -1,25 +1,7 @@
 {
-  "updatedAt": "2026-12-21T22:58:45.978837+09:00",
+  "updatedAt": "2026-12-21T23:03:54.743161+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
-    {
-      "start": "23:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T23:00:00+09:00",
-      "title": "【ASMR】こんなのが好きなんだ？ 君って本当に情けないね♡【#ひなみ通信】由比河ひなみ",
-      "talent": "ACHRORA",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=DNDFPczkqT4"
-    },
-    {
-      "start": "23:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T23:00:00+09:00",
-      "title": "【Agreeee】i wanna practice but i wanna chill and yap so member ok【Kaeluarga】",
-      "talent": "Kaela",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=b9p6I5Xq_tg"
-    },
     {
       "start": "23:40",
       "date": "2026-12-21",
@@ -27,6 +9,8 @@
       "title": "【#アキちょこナイパレ｜第65回】プレゼントは実用性 VS 特別感｜ちょこのお悩み相談室 💋～深夜のひとくちラジオ～",
       "talent": "アキロゼ",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=8UK2m1UWjxQ"
     },
     {
@@ -36,6 +20,8 @@
       "title": "【WINE TASTING】hehehehe YUMMY WINE!【Wohlgemuth-Schnürr Winery】",
       "talent": "Cecilia",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=RDDOtSJciR8"
     },
     {
@@ -45,6 +31,8 @@
       "title": "【AGREEEE】LET&#39;S REMEMBER HOW TO PLAY AGREEEE...!??!!?",
       "talent": "Gigi",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=RDXckdiCOEM"
     },
     {
@@ -54,6 +42,8 @@
       "title": "【 #朝こよ 】ソロライブ当日⁉️な火曜日の朝はぷち朝こよ特別版！☀️ #312 【博衣こより/hololive】",
       "talent": "博衣こより",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=cGlUakm1mSE"
     },
     {
@@ -63,6 +53,8 @@
       "title": "RAGNA FROM STRIVE IS FROM HERE?【Blazblue: Centralfiction】-",
       "talent": "Flayon",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=Vt4-YjCXud4"
     },
     {
@@ -72,6 +64,8 @@
       "title": "≪JUST CHATTING≫ REGALIA was a SUPER SUPER TIME!!",
       "talent": "Baelz",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=bwBqWH__Sas"
     },
     {
@@ -81,6 +75,8 @@
       "title": "It&#39;s Time for a Holiday FEAST!【Deep Dish Dungeon】",
       "talent": "Shiori",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=lxmZgBibeCU"
     },
     {
@@ -90,6 +86,8 @@
       "title": "【HOLOSTARS English Collab】MATCHMAKING for VRCBoxing #FirstLight2027",
       "talent": "HOLOSTARS EN",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=YNxcT9vvuKI"
     },
     {
@@ -99,6 +97,8 @@
       "title": "3CLIPSE",
       "talent": "Octavio",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=d2oIj0pCJGE"
     },
     {
@@ -108,6 +108,8 @@
       "title": "【勝利の女神:NIKKE】メイン進めて行く男【夕刻ロベル/ホロスターズ】",
       "talent": "夕刻ロベル",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=cbdRmtwW9aM"
     },
     {
@@ -117,6 +119,8 @@
       "title": "【NieR:Automata】音楽のギミックがすごいくて大感激！！！！ ※ネタバレあり【 #UNIT_B / #清澄ライラ】",
       "talent": "UNIT B",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=a26EbSFYh7k"
     },
     {
@@ -126,6 +130,8 @@
       "title": "【チラ見せ枠】博衣こより 1st Live “Dream Spark”【 #夢煌めけこより 】",
       "talent": "博衣こより",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=9ZQ4eOjYX1w"
     },
     {
@@ -135,6 +141,8 @@
       "title": "【初心者ソロARK】#6 テイム編!いっぱい話しながら恐竜めちゃめちゃテイムしていくぞ！！！  【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 ＃ASA",
       "talent": "ACHRORA",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=om7bJfWID0c"
     },
     {
@@ -144,6 +152,8 @@
       "title": "🔴 LIVE | 【UNARCHIVED CHRISTMAS KARAOKE】2026 クリスマス歌枠・アーカイブなし | 💄",
       "talent": "Elizabeth",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=jKVnLZOQQxY"
     },
     {
@@ -153,6 +163,8 @@
       "title": "【】猫又塾REPO【ホロライブ/大空スバル】",
       "talent": "大空スバル",
       "live": false,
+      "broadcastState": "",
+      "channelId": "",
       "url": "https://www.youtube.com/watch?v=t1JF2e8BK4Y"
     }
   ]
