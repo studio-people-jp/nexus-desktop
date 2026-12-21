@@ -15,6 +15,10 @@ function updateClock() {
 
   const part = (type) => time.find((item) => item.type === type)?.value ?? "00";
   clockEl.textContent = `${part("hour")}:${part("minute")}`;
+  const clockPanel = clockEl.closest(".clock-panel");
+  if (clockPanel) {
+    clockPanel.style.setProperty("--second-progress", `${(now.getSeconds() / 60) * 100}%`);
+  }
 
   dateEl.textContent = new Intl.DateTimeFormat("ja-JP", {
     timeZone: "Asia/Tokyo",
