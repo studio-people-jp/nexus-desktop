@@ -801,3 +801,14 @@ body{
   transform:scaleY(1.08);
   transform-origin:center center;
 }
+
+
+/* Clamp stationery and gadget news headlines to two lines with an ellipsis */
+.news-column .news-item-title{
+  display:-webkit-box;
+  -webkit-box-orient:vertical;
+  -webkit-line-clamp:2;
+  line-clamp:2;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
