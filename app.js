@@ -146,7 +146,7 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
         const current = list.querySelector(".news-item");
         if (!current) return;
         isTransitioning = true;
-        current.classList.remove("is-visible", "is-settled");
+        current.classList.remove("is-visible");
         current.classList.add("is-exiting");
 
         let advanced = false;
