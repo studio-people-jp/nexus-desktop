@@ -101,6 +101,25 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
   const items = Array.isArray(payload.items) ? payload.items.slice(0, 4) : [];
   list.replaceChildren();
 
+  const columnContent = list.parentElement;
+  let pagination = columnContent?.querySelector(".news-pagination");
+  if (!pagination && columnContent) {
+    pagination = document.createElement("div");
+    pagination.className = "news-pagination";
+    pagination.setAttribute("aria-label", "ニュースの表示位置");
+    columnContent.append(pagination);
+  }
+  if (pagination) {
+    pagination.replaceChildren();
+    pagination.hidden = items.length <= 1;
+    items.forEach((_, index) => {
+      const dot = document.createElement("span");
+      dot.className = "news-pagination-dot";
+      dot.setAttribute("aria-label", `${index + 1}件目`);
+      pagination.append(dot);
+    });
+  }
+
   if (!items.length) {
     const empty = document.createElement("p");
     empty.className = "news-empty";
@@ -111,6 +130,14 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
     let isTransitioning = false;
 
     const showItem = (index) => {
+      if (pagination) {
+        Array.from(pagination.children).forEach((dot, dotIndex) => {
+          const active = dotIndex === index;
+          dot.classList.toggle("is-active", active);
+          if (active) dot.setAttribute("aria-current", "true");
+          else dot.removeAttribute("aria-current");
+        });
+      }
       const article = createNewsArticle(items[index]);
       article.classList.add("news-item-enter");
       list.replaceChildren(article);
