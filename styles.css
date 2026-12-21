@@ -860,3 +860,20 @@ body{
 @media(prefers-reduced-motion:reduce){
   .clock-panel::after{will-change:auto;}
 }
+
+
+/* NEXUS orange accent for news source labels and article position dots. */
+.news-source-badge{
+  border-color:rgba(255,159,10,.42);
+  background:rgba(255,159,10,.10);
+  color:#ffb84d;
+}
+.news-pagination-dot{
+  background:rgba(255,159,10,.28);
+  transition:background .22s ease,transform .22s ease,box-shadow .22s ease;
+}
+.news-pagination-dot.is-active{
+  background:#ff9f0a;
+  border:1.5px solid #ffb84d;
+  box-shadow:0 0 0 2px rgba(255,159,10,.16),0 0 9px rgba(255,159,10,.24);
+}
