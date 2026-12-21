@@ -628,8 +628,12 @@ body{
 /* Single-item news ticker: enter from the right, swipe out to the left */
 .news-feed-list{position:relative;min-height:76px;overflow:hidden}
 .news-item-enter{
+  display:block;
+  width:100%;
+  box-sizing:border-box;
   opacity:1;
-  transform:translateX(28px);
+  /* Start fully outside the right edge of the news viewport. */
+  transform:translateX(110%);
   /* Reveal from the leading edge with a soft gradient, then decelerate. */
   -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 20%,#000 100%);
   mask-image:linear-gradient(90deg,transparent 0%,#000 20%,#000 100%);
@@ -647,7 +651,8 @@ body{
   mask:none;
 }
 .news-item-enter.is-exiting{
-  transform:translateX(-28px);
+  /* Travel beyond the entire left edge before the next article is mounted. */
+  transform:translateX(-110%);
   /* Fade away progressively from the left edge, accelerating outward. */
   -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 80%,transparent 100%);
   mask-image:linear-gradient(90deg,#000 0%,#000 80%,transparent 100%);
