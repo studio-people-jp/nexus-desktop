@@ -812,3 +812,15 @@ body{
   overflow:hidden;
   text-overflow:ellipsis;
 }
+
+
+/* Use the remaining desktop height for the news row, reducing the blank area below it. */
+@media (min-width:651px){
+  .workspace{
+    grid-template-rows:auto minmax(0,1fr) auto;
+  }
+  .news-column{
+    align-self:stretch;
+    min-height:0;
+  }
+}
