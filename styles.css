@@ -896,3 +896,17 @@ body{
   background:rgba(225,240,251,.5);
   color:#477fae;
 }
+
+
+/* Four balanced shortcuts, including Studio People. */
+.quick-access-grid{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+}
+.studio-people-mark{
+  background:#fff;
+}
+.studio-people-mark svg{
+  display:block;
+  width:27px;
+  height:27px;
+}
