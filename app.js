@@ -157,9 +157,27 @@ function getStreamStartTime(stream) {
   return null;
 }
 
+// NEXUS displays Japanese Hololive talents only (not EN/ID or HOLOSTARS).
+const HOLOSTARS_JP_NAMES = new Set([
+  "花咲みやび", "奏手イヅル", "アルランディス", "律可", "アステル・レダ",
+  "岸堂天真", "夕刻ロベル", "影山シエン", "荒咬オウガ", "夜十神封魔",
+  "羽継烏有"
+]);
+const NON_TALENT_CHANNEL_NAMES = new Set(["ホロライブ", "ホロドリ"]);
+
+function isJapaneseHololiveTalent(stream) {
+  const talent = String(stream.talent || "").trim();
+  if (!talent || HOLOSTARS_JP_NAMES.has(talent) || NON_TALENT_CHANNEL_NAMES.has(talent)) {
+    return false;
+  }
+  // AZKi is the active JP talent whose schedule label is Latin-only.
+  return talent === "AZKi" || /[ぁ-んァ-ヶ一-龯]/u.test(talent);
+}
+
 function renderHololiveSchedule(payload) {
   const now = Date.now();
   const streams = (Array.isArray(payload.streams) ? payload.streams : [])
+    .filter(isJapaneseHololiveTalent)
     .filter((stream) => {
       const startTime = getStreamStartTime(stream);
       return startTime !== null && startTime > now;
