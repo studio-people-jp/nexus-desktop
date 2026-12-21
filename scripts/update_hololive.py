@@ -36,7 +36,7 @@ class ScheduleParser(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         tag_name = tag.lower()
-        self.tag_stack.append((tag_name, attrs.get("class", "")))
+        self.tag_stack.append((tag_name, attrs.get("class", ""), attrs))
 
         if tag_name == "div":
             self.div_depth += 1
@@ -52,13 +52,15 @@ class ScheduleParser(HTMLParser):
         if "youtube.com" not in host and "youtu.be" not in host:
             return
         inherited_classes = " ".join(
-            class_name for _, class_name in self.tag_stack if class_name
+            class_name for _, class_name, _ in self.tag_stack if class_name
         )
+        inherited_attributes = [attributes for _, _, attributes in self.tag_stack]
         self.current = {
             "url": href,
             "text": [],
             "title_hint": attrs.get("title") or attrs.get("aria-label") or "",
             "classes": inherited_classes,
+            "attributes": inherited_attributes,
             "month_day": self.current_month_day,
         }
 
@@ -200,7 +202,21 @@ def main() -> None:
         # The official Holodule marks currently live streams on the link itself.
         # Keep those even when their scheduled start time has already passed.
         class_text = item.get("classes", "").lower()
-        live = any(token in class_text for token in ("live", "on-air", "onair"))
+        # Holodule indicates live cards with a red border. Its DOM status is
+        # exposed as stream-status="live" on the card wrapper, not necessarily
+        # as a CSS class on the YouTube anchor.
+        status_values = [
+            str(attributes.get("stream-status", "")).strip().lower()
+            for attributes in item.get("attributes", [])
+        ]
+        status_values.extend(
+            str(attributes.get("data-status", "")).strip().lower()
+            for attributes in item.get("attributes", [])
+        )
+        live = (
+            any(value == "live" for value in status_values)
+            or any(token in class_text for token in ("live", "on-air", "onair"))
+        )
         if starts_at <= now and not live:
             skipped_past += 1
             continue
