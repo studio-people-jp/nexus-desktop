@@ -669,3 +669,17 @@ body{
 @media(prefers-reduced-motion:reduce){
   .news-item-enter{transition-duration:.48s}
 }
+
+
+/* Center the clock and date within the clock panel */
+.clock-panel{
+  align-items:center;
+}
+.clock-content{
+  width:100%;
+  text-align:center;
+  margin:auto 0;
+}
+.date-row{
+  justify-content:center;
+}
