@@ -794,3 +794,10 @@ body{
   letter-spacing:0;
   white-space:nowrap;
 }
+
+
+/* Slightly taller clock numerals */
+.clock{
+  transform:scaleY(1.08);
+  transform-origin:center center;
+}
