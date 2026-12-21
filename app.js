@@ -336,44 +336,56 @@ function renderHololiveSchedule(payload) {
   } else {
     hololiveUpdated.textContent = "SCHEDULE";
   }
-  // Duplicate the schedule once so the upward ticker can loop seamlessly.
-  const originalRows = Array.from(hololiveList.children);
-  originalRows.forEach((row, index) => {
-    const clone = row.cloneNode(true);
-    if (streams[index]?.url) {
-      clone.addEventListener("click", () => window.open(streams[index].url, "_blank", "noopener,noreferrer"));
-    }
-    hololiveList.append(clone);
-  });
+  // Keep the original schedule group identifiable; the scroll routine
+  // creates enough repeated copies to fill the viewport and loop seamlessly.
+  hololiveList.dataset.baseCount = String(hololiveList.children.length);
   startHololiveAutoScroll();
 }
 
 function startHololiveAutoScroll() {
   if (scrollTimer) cancelAnimationFrame(scrollTimer);
+  scrollTimer = null;
+
+  const baseCount = Number(hololiveList.dataset.baseCount || hololiveList.children.length);
+  const baseRows = Array.from(hololiveList.children).slice(0, baseCount);
+  if (!baseRows.length) return;
+
+  // Rebuild the repeated portion on resize so even a short schedule
+  // always has enough content to scroll through the visible frame.
+  hololiveList.replaceChildren(...baseRows);
+  const cycleHeight = baseRows.reduce((height, row) => height + row.getBoundingClientRect().height, 0);
+  if (cycleHeight <= 0) return;
+
+  while (hololiveList.scrollHeight < hololiveViewport.clientHeight + cycleHeight + 2) {
+    baseRows.forEach((row) => {
+      const clone = row.cloneNode(true);
+      const link = row.getAttribute("role") === "link" ? row : null;
+      if (link) {
+        const originalIndex = baseRows.indexOf(row);
+        const streamUrl = row.dataset.streamUrl;
+        if (streamUrl) clone.addEventListener("click", () => window.open(streamUrl, "_blank", "noopener,noreferrer"));
+      }
+      hololiveList.append(clone);
+    });
+  }
+
   hololiveList.style.transform = "translate3d(0, 0, 0)";
 
-  requestAnimationFrame(() => {
-    // The second half is a copy of the first, allowing a seamless upward loop.
-    const cycleHeight = hololiveList.scrollHeight / 2;
-    if (cycleHeight <= hololiveViewport.clientHeight + 2) return;
+  let offset = 0;
+  let previousTime = 0;
+  const speed = 34;
 
-    let offset = 0;
-    let previousTime = 0;
-    const speed = 34;
+  const tick = (now) => {
+    if (!previousTime) previousTime = now;
+    const elapsed = Math.min((now - previousTime) / 1000, 0.05);
+    previousTime = now;
 
-    const tick = (now) => {
-      if (!previousTime) previousTime = now;
-      const elapsed = Math.min((now - previousTime) / 1000, 0.05);
-      previousTime = now;
-
-      offset += speed * elapsed;
-      if (offset >= cycleHeight) offset -= cycleHeight;
-      hololiveList.style.transform = `translate3d(0, ${-offset}px, 0)`;
-      scrollTimer = requestAnimationFrame(tick);
-    };
-
+    offset = (offset + speed * elapsed) % cycleHeight;
+    hololiveList.style.transform = `translate3d(0, ${-offset}px, 0)`;
     scrollTimer = requestAnimationFrame(tick);
-  });
+  };
+
+  scrollTimer = requestAnimationFrame(tick);
 }
 
 async function loadHololiveSchedule() {
