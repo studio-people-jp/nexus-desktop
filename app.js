@@ -279,7 +279,6 @@ function renderHololiveSchedule(payload) {
       return startTime !== null && startTime > now;
     })
     .sort((a, b) => getStreamStartTime(a) - getStreamStartTime(b));
-  const streams = [...liveStreams, ...upcomingStreams];
 
   if (!streams.length) {
     hololiveList.replaceChildren();
