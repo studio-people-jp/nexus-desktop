@@ -91,10 +91,11 @@ class PanasonicPanelParser(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        void_tags = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
         if attrs.get("id") == PANASONIC_PANEL_ID:
             self.in_panel = True
             self.panel_depth = 1
-        elif self.in_panel:
+        elif self.in_panel and tag not in void_tags:
             self.panel_depth += 1
 
         if self.in_panel and tag in {"li", "article"}:
@@ -117,7 +118,7 @@ class PanasonicPanelParser(HTMLParser):
                     if text_value:
                         self.items.append((text_value, frame["links"]))
                     break
-        if self.in_panel:
+        if self.in_panel and tag not in {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}:
             self.panel_depth -= 1
             if self.panel_depth <= 0:
                 self.in_panel = False
@@ -305,17 +306,18 @@ def collect(category: str):
             by_url[url] = item
 
     sources = list(FEEDS[category])
+    panasonic_entries = None
     if category == "gadget":
         try:
-            entries = fetch_panasonic_products()
-            print(f"[{category}] Panasonic 商品情報（公式）: {len(entries)} entries")
+            panasonic_entries = fetch_panasonic_products()
+            print(f"[{category}] Panasonic 商品情報（公式）: {len(panasonic_entries)} entries")
             sources.append(("__PANASONIC_ALREADY_FETCHED__", ""))
         except Exception as exc:
             print(f"[{category}] page error Panasonic 商品情報（公式）: {exc}", file=sys.stderr)
 
     for source, url in sources:
         if source == "__PANASONIC_ALREADY_FETCHED__":
-            entries = fetch_panasonic_products()
+            entries = panasonic_entries or []
         else:
             try:
                 entries = fetch_feed(source, url)
