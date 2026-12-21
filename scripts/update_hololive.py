@@ -29,27 +29,36 @@ class ScheduleParser(HTMLParser):
         self.date_capture_depth = None
         self.date_buffer = []
         self.current_month_day = None
+        # Keep ancestor classes as well as the anchor's own class. Holodule
+        # marks live cards on a surrounding element, not necessarily the link.
+        self.tag_stack = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        if tag.lower() == "div":
+        tag_name = tag.lower()
+        self.tag_stack.append((tag_name, attrs.get("class", "")))
+
+        if tag_name == "div":
             self.div_depth += 1
             classes = set(attrs.get("class", "").split())
             if {"holodule", "navbar-text"}.issubset(classes):
                 self.date_capture_depth = self.div_depth
                 self.date_buffer = []
 
-        if tag.lower() != "a":
+        if tag_name != "a":
             return
         href = attrs.get("href", "")
         host = urlparse(href).netloc.lower()
         if "youtube.com" not in host and "youtu.be" not in host:
             return
+        inherited_classes = " ".join(
+            class_name for _, class_name in self.tag_stack if class_name
+        )
         self.current = {
             "url": href,
             "text": [],
             "title_hint": attrs.get("title") or attrs.get("aria-label") or "",
-            "classes": attrs.get("class", ""),
+            "classes": inherited_classes,
             "month_day": self.current_month_day,
         }
 
@@ -60,11 +69,12 @@ class ScheduleParser(HTMLParser):
             self.current["text"].append(data)
 
     def handle_endtag(self, tag):
-        if tag.lower() == "a" and self.current is not None:
+        tag_name = tag.lower()
+        if tag_name == "a" and self.current is not None:
             self.items.append(self.current)
             self.current = None
 
-        if tag.lower() == "div":
+        if tag_name == "div":
             if self.date_capture_depth == self.div_depth:
                 match = re.search(r"([0-9]{1,2})/([0-9]{1,2})", " ".join(self.date_buffer))
                 if match:
@@ -72,6 +82,13 @@ class ScheduleParser(HTMLParser):
                 self.date_capture_depth = None
                 self.date_buffer = []
             self.div_depth = max(0, self.div_depth - 1)
+
+        # HTMLParser does not build a DOM; unwind through the matching tag
+        # so nested card/list wrappers cannot leave stale classes behind.
+        for index in range(len(self.tag_stack) - 1, -1, -1):
+            if self.tag_stack[index][0] == tag_name:
+                del self.tag_stack[index:]
+                break
 
 
 def fetch(url: str, timeout: int = 25) -> str:
@@ -235,7 +252,8 @@ def main() -> None:
     )
     print(
         f"Found {len(parser.items)} YouTube links; parsed {parsed_count} times; "
-        f"excluded {skipped_past} past streams; saved {len(streams)} upcoming streams."
+        f"excluded {skipped_past} past streams; saved {len(streams)} upcoming/live streams; "
+        f"kept {sum(1 for stream in streams if stream['live'])} live streams."
     )
 
 
