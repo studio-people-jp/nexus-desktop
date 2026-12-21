@@ -814,13 +814,18 @@ body{
 }
 
 
-/* Keep news cards compact and leave remaining desktop space below quick access. */
+/* Keep the news row content-sized; reserve all remaining height below quick access. */
 @media (min-width:651px){
   .workspace{
-    grid-template-rows:auto auto auto;
+    grid-template-rows:max-content max-content minmax(0,1fr);
+    align-content:stretch;
   }
   .news-column{
     align-self:start;
     min-height:0;
+  }
+  .quick-access-panel{
+    align-self:start;
+    height:auto;
   }
 }
