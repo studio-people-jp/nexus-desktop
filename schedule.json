@@ -1,50 +1,28 @@
 {
-  "updatedAt": "2026-12-22T03:16:27.884981+09:00",
+  "updatedAt": "2026-12-22T07:17:24.176272+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
     {
-      "start": "23:35",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T14:35:55Z",
-      "title": "【Agreeee】i wanna practice but i wanna chill and yap so member ok【Kaeluarga】",
-      "talent": "Kaela",
-      "live": true,
-      "broadcastState": "live",
-      "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
-      "url": "https://www.youtube.com/watch?v=b9p6I5Xq_tg"
-    },
-    {
-      "start": "05:00",
-      "date": "2026-12-22",
-      "startsAt": "2026-12-22T05:00:00+09:00",
-      "title": "【WINE TASTING】hehehehe YUMMY WINE!【Wohlgemuth-Schnürr Winery】",
-      "talent": "Cecilia",
-      "live": false,
-      "broadcastState": "upcoming",
-      "channelId": "UCvN5h1ShZtc7nly3pezRayg",
-      "url": "https://www.youtube.com/watch?v=RDDOtSJciR8"
-    },
-    {
       "start": "07:00",
       "date": "2026-12-22",
-      "startsAt": "2026-12-22T07:00:00+09:00",
-      "title": "【AGREEEE】LET'S REMEMBER HOW TO PLAY AGREEEE...!??!!?",
-      "talent": "Gigi",
-      "live": false,
-      "broadcastState": "upcoming",
-      "channelId": "UCDHABijvPBnJm7F-KlNME3w",
-      "url": "https://www.youtube.com/watch?v=RDXckdiCOEM"
-    },
-    {
-      "start": "07:00",
-      "date": "2026-12-22",
-      "startsAt": "2026-12-22T07:00:00+09:00",
+      "startsAt": "2026-12-21T22:00:20Z",
       "title": "【 #朝こよ 】ソロライブ当日⁉️な火曜日の朝はぷち朝こよ特別版！☀️ #312 【博衣こより/hololive】",
       "talent": "博衣こより",
-      "live": false,
-      "broadcastState": "upcoming",
+      "live": true,
+      "broadcastState": "live",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=cGlUakm1mSE"
+    },
+    {
+      "start": "07:05",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-21T22:05:25Z",
+      "title": "【AGREEEE】LET'S REMEMBER HOW TO PLAY AGREEEE...!??!!?",
+      "talent": "Gigi",
+      "live": true,
+      "broadcastState": "live",
+      "channelId": "UCDHABijvPBnJm7F-KlNME3w",
+      "url": "https://www.youtube.com/watch?v=RDXckdiCOEM"
     },
     {
       "start": "09:00",
@@ -56,6 +34,28 @@
       "broadcastState": "upcoming",
       "channelId": "UCMwGHR0BTZuLsmjY_NT5Pwg",
       "url": "https://www.youtube.com/watch?v=kjGP0hu8b34"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T10:00:00+09:00",
+      "title": "RAGNA FROM STRIVE ?【Blazblue: Centralfiction】",
+      "talent": "Flayon",
+      "live": false,
+      "broadcastState": "upcoming",
+      "channelId": "UC060r4zABV18vcahAWR1n7w",
+      "url": "https://www.youtube.com/watch?v=Vt4-YjCXud4"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T10:00:00+09:00",
+      "title": "【Grand Theft Auto VI】yeah, okay",
+      "talent": "Bijou",
+      "live": false,
+      "broadcastState": "upcoming",
+      "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
+      "url": "https://www.youtube.com/watch?v=YoG0tN2gUOc"
     },
     {
       "start": "10:00",
@@ -80,50 +80,6 @@
       "url": "https://www.youtube.com/watch?v=39VvVwpt3XY"
     },
     {
-      "start": "10:00",
-      "date": "2026-12-22",
-      "startsAt": "2026-12-22T10:00:00+09:00",
-      "title": "RAGNA FROM STRIVE IS FROM HERE?【Blazblue: Centralfiction】-",
-      "talent": "Flayon",
-      "live": false,
-      "broadcastState": "upcoming",
-      "channelId": "UC060r4zABV18vcahAWR1n7w",
-      "url": "https://www.youtube.com/watch?v=Vt4-YjCXud4"
-    },
-    {
-      "start": "11:00",
-      "date": "2026-12-22",
-      "startsAt": "2026-12-22T11:00:00+09:00",
-      "title": "【EN】Can I get a whole bunch of pizza!?  | Pizza Tower【Hyakuto Kyoko/Hololive】",
-      "talent": "百灯キョーコ",
-      "live": false,
-      "broadcastState": "upcoming",
-      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
-      "url": "https://www.youtube.com/watch?v=B66XidVkKnU"
-    },
-    {
-      "start": "11:00",
-      "date": "2026-12-22",
-      "startsAt": "2026-12-22T11:00:00+09:00",
-      "title": "【Deep Dish Dungeon】Doing exploration with @OuroKronii and @ShioriNovella",
-      "talent": "Kobo",
-      "live": false,
-      "broadcastState": "upcoming",
-      "channelId": "UCjLEmnpCNeisMxy134KPwWw",
-      "url": "https://www.youtube.com/watch?v=2keN4heWlbg"
-    },
-    {
-      "start": "11:00",
-      "date": "2026-12-22",
-      "startsAt": "2026-12-22T11:00:00+09:00",
-      "title": "【HOLOSTARS English Collab】MATCHMAKING for VRCBoxing #FirstLight2027",
-      "talent": "HOLOSTARS EN",
-      "live": false,
-      "broadcastState": "upcoming",
-      "channelId": "UCJxZpzx4wHzEYD-eCiZPikg",
-      "url": "https://www.youtube.com/watch?v=YNxcT9vvuKI"
-    },
-    {
       "start": "11:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T11:00:00+09:00",
@@ -146,15 +102,37 @@
       "url": "https://www.youtube.com/watch?v=VJ52f7hbeZ8"
     },
     {
-      "start": "12:00",
+      "start": "11:00",
       "date": "2026-12-22",
-      "startsAt": "2026-12-22T12:00:00+09:00",
-      "title": "3CLIPSE",
-      "talent": "Octavio",
+      "startsAt": "2026-12-22T11:00:00+09:00",
+      "title": "【HOLOSTARS English Collab】MATCHMAKING for VRCBoxing #FirstLight2027",
+      "talent": "HOLOSTARS EN",
       "live": false,
       "broadcastState": "upcoming",
-      "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
-      "url": "https://www.youtube.com/watch?v=d2oIj0pCJGE"
+      "channelId": "UCJxZpzx4wHzEYD-eCiZPikg",
+      "url": "https://www.youtube.com/watch?v=YNxcT9vvuKI"
+    },
+    {
+      "start": "11:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T11:00:00+09:00",
+      "title": "【Deep Dish Dungeon】Doing exploration with @OuroKronii and @ShioriNovella",
+      "talent": "Kobo",
+      "live": false,
+      "broadcastState": "upcoming",
+      "channelId": "UCjLEmnpCNeisMxy134KPwWw",
+      "url": "https://www.youtube.com/watch?v=2keN4heWlbg"
+    },
+    {
+      "start": "11:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T11:00:00+09:00",
+      "title": "【EN】Can I get a whole bunch of pizza!?  | Pizza Tower【Hyakuto Kyoko/Hololive】",
+      "talent": "百灯キョーコ",
+      "live": false,
+      "broadcastState": "upcoming",
+      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
+      "url": "https://www.youtube.com/watch?v=B66XidVkKnU"
     },
     {
       "start": "12:00",
@@ -166,6 +144,17 @@
       "broadcastState": "upcoming",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=vnpAKftLPiU"
+    },
+    {
+      "start": "12:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T12:00:00+09:00",
+      "title": "3CLIPSE",
+      "talent": "Octavio",
+      "live": false,
+      "broadcastState": "upcoming",
+      "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
+      "url": "https://www.youtube.com/watch?v=d2oIj0pCJGE"
     },
     {
       "start": "13:00",
@@ -201,6 +190,17 @@
       "url": "https://www.youtube.com/watch?v=a26EbSFYh7k"
     },
     {
+      "start": "18:15",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T18:15:00+09:00",
+      "title": "【 #夢煌めけこより 】Hakui Koyori 1st Live “Dream Spark” 同時視聴（気相席）【白上フブキ/鷹嶺ルイ/ホロライブ】",
+      "talent": "鷹嶺ルイ",
+      "live": false,
+      "broadcastState": "upcoming",
+      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+      "url": "https://www.youtube.com/watch?v=mj2nMTwKr-c"
+    },
+    {
       "start": "20:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T20:00:00+09:00",
@@ -210,6 +210,28 @@
       "broadcastState": "upcoming",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=om7bJfWID0c"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T21:00:00+09:00",
+      "title": "さ～～～て、R.E.P.O😈🚑🍙【 猫又おかゆ視点 / ホロライブ 】",
+      "talent": "猫又おかゆ",
+      "live": false,
+      "broadcastState": "upcoming",
+      "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
+      "url": "https://www.youtube.com/watch?v=ysffLBxQg0E"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T21:00:00+09:00",
+      "title": "🔴 LIVE | 【UNARCHIVED CHRISTMAS KARAOKE】2026 クリスマス歌枠・アーカイブなし | 💄",
+      "talent": "Elizabeth",
+      "live": false,
+      "broadcastState": "upcoming",
+      "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
+      "url": "https://www.youtube.com/watch?v=jKVnLZOQQxY"
     },
     {
       "start": "21:00",
@@ -234,28 +256,6 @@
       "url": "https://www.youtube.com/watch?v=t1JF2e8BK4Y"
     },
     {
-      "start": "21:00",
-      "date": "2026-12-22",
-      "startsAt": "2026-12-22T21:00:00+09:00",
-      "title": "🔴 LIVE | 【UNARCHIVED CHRISTMAS KARAOKE】2026 クリスマス歌枠・アーカイブなし | 💄",
-      "talent": "Elizabeth",
-      "live": false,
-      "broadcastState": "upcoming",
-      "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
-      "url": "https://www.youtube.com/watch?v=jKVnLZOQQxY"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-22",
-      "startsAt": "2026-12-22T21:00:00+09:00",
-      "title": "さ～～～て、R.E.P.O😈🚑🍙【 猫又おかゆ視点 / ホロライブ 】",
-      "talent": "猫又おかゆ",
-      "live": false,
-      "broadcastState": "upcoming",
-      "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
-      "url": "https://www.youtube.com/watch?v=ysffLBxQg0E"
-    },
-    {
       "start": "22:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T22:00:00+09:00",
@@ -265,6 +265,17 @@
       "broadcastState": "upcoming",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=ad1knoqtz4U"
+    },
+    {
+      "start": "22:30",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T22:30:00+09:00",
+      "title": "【 ゼルダの伝説 時のオカリナ 】完全初見！時オカリメイク版で大冒険始めます💨 #最終回 【角巻わため/ホロライブ４期生】",
+      "talent": "角巻わため",
+      "live": false,
+      "broadcastState": "upcoming",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "url": "https://www.youtube.com/watch?v=nVLAGJTD7f4"
     },
     {
       "start": "22:30",
