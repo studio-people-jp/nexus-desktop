@@ -886,5 +886,5 @@ body{
 .news-pagination-dot.is-active{
   background:rgba(105,119,139,.48);
   border:1.5px solid #ff9f0a;
-  box-shadow:0 0 0 2px rgba(255,159,10,.14);
+  box-shadow:none;
 }
