@@ -28,7 +28,9 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch official Holodule data
+      - name: Fetch official Holodule and YouTube data
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python scripts/update_hololive.py
 
       - name: Commit updated schedule
