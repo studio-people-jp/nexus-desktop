@@ -829,3 +829,29 @@ body{
     height:auto;
   }
 }
+
+
+/* Clock accent: the frame fills from left to right once per minute. */
+.clock-panel{
+  --second-progress:0%;
+}
+.clock-panel::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  padding:1px;
+  border-radius:inherit;
+  pointer-events:none;
+  background:linear-gradient(90deg,
+    rgba(104,211,255,.95) 0%,
+    rgba(104,211,255,.95) var(--second-progress),
+    rgba(205,221,255,.16) var(--second-progress),
+    rgba(205,221,255,.16) 100%);
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;
+  mask-composite:exclude;
+}
+@media(prefers-reduced-motion:no-preference){
+  .clock-panel::after{transition:background .85s linear;}
+}
