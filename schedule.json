@@ -1,7 +1,95 @@
 {
-  "updatedAt": "2026-12-21T23:03:54.743161+09:00",
+  "updatedAt": "2026-12-21T23:18:12.030738+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
+    {
+      "start": "18:15",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T09:15:42Z",
+      "title": "【GTA VI】初めてのグランド・セフト・オートVIの世界へ！#2【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "talent": "綺々羅々ヴィヴィ",
+      "live": true,
+      "broadcastState": "live",
+      "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+      "url": "https://www.youtube.com/watch?v=tH2PGzj8_v0"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T11:00:08Z",
+      "title": "【NowLoadingが終わらない】今日こそ終わらせたい『NowLoading』をッッ！ぺこ！【ホロライブ/兎田ぺこら】",
+      "talent": "兎田ぺこら",
+      "live": true,
+      "broadcastState": "live",
+      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
+      "url": "https://www.youtube.com/watch?v=sPIvFchXaKg"
+    },
+    {
+      "start": "21:03",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T12:03:10Z",
+      "title": "【Minecraft】初心者によるホロ鯖マイクラ【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
+      "talent": "宙科そぴあ",
+      "live": true,
+      "broadcastState": "live",
+      "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
+      "url": "https://www.youtube.com/watch?v=xA6_jaRvMEU"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T13:00:54Z",
+      "title": "最近MUSEにハマってる女。超久しぶりの月曜日定期雑談～～！！！ #ホロライブ #一条莉々華",
+      "talent": "一条莉々華",
+      "live": true,
+      "broadcastState": "live",
+      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
+      "url": "https://www.youtube.com/watch?v=Rcv5yCHsQC8"
+    },
+    {
+      "start": "22:01",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T13:01:06Z",
+      "title": "【雑談】コミフェスの話とかアベンジャーズの話とか【荒咬オウガ /ホロスターズ】",
+      "talent": "荒咬オウガ",
+      "live": true,
+      "broadcastState": "live",
+      "channelId": "UCwL7dgTxKo8Y4RFIKWaf8gA",
+      "url": "https://www.youtube.com/watch?v=6FVXY-dat1c"
+    },
+    {
+      "start": "22:30",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T13:30:16Z",
+      "title": "【雑談】マリカ大会とか最近の話！！【轟はじめ】",
+      "talent": "轟はじめ",
+      "live": true,
+      "broadcastState": "live",
+      "channelId": "UC1iA6_NT4mtAcIII6ygrvCw",
+      "url": "https://www.youtube.com/watch?v=SN-KcGzy5X8"
+    },
+    {
+      "start": "22:33",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T13:33:32Z",
+      "title": "【FINAL FANTASY VII REBIRTH】WE'RE AT NIBELHEIM #11 | SPOILER WARNING",
+      "talent": "Syrios",
+      "live": true,
+      "broadcastState": "live",
+      "channelId": "UC2hx0xVkMoHGWijwr_lA01w",
+      "url": "https://www.youtube.com/watch?v=eEq0Dg_vRBY"
+    },
+    {
+      "start": "23:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T14:00:49Z",
+      "title": "【ASMR】こんなのが好きなんだ？ 君って本当に情けないね♡【#ひなみ通信】由比河ひなみ",
+      "talent": "ACHRORA",
+      "live": true,
+      "broadcastState": "live",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=DNDFPczkqT4"
+    },
     {
       "start": "23:40",
       "date": "2026-12-21",
@@ -9,8 +97,8 @@
       "title": "【#アキちょこナイパレ｜第65回】プレゼントは実用性 VS 特別感｜ちょこのお悩み相談室 💋～深夜のひとくちラジオ～",
       "talent": "アキロゼ",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UCFTLzh12_nrtzqBPsTCqenA",
       "url": "https://www.youtube.com/watch?v=8UK2m1UWjxQ"
     },
     {
@@ -20,20 +108,9 @@
       "title": "【WINE TASTING】hehehehe YUMMY WINE!【Wohlgemuth-Schnürr Winery】",
       "talent": "Cecilia",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UCvN5h1ShZtc7nly3pezRayg",
       "url": "https://www.youtube.com/watch?v=RDDOtSJciR8"
-    },
-    {
-      "start": "07:00",
-      "date": "2026-12-22",
-      "startsAt": "2026-12-22T07:00:00+09:00",
-      "title": "【AGREEEE】LET&#39;S REMEMBER HOW TO PLAY AGREEEE...!??!!?",
-      "talent": "Gigi",
-      "live": false,
-      "broadcastState": "",
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=RDXckdiCOEM"
     },
     {
       "start": "07:00",
@@ -42,9 +119,20 @@
       "title": "【 #朝こよ 】ソロライブ当日⁉️な火曜日の朝はぷち朝こよ特別版！☀️ #312 【博衣こより/hololive】",
       "talent": "博衣こより",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=cGlUakm1mSE"
+    },
+    {
+      "start": "07:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T07:00:00+09:00",
+      "title": "【AGREEEE】LET'S REMEMBER HOW TO PLAY AGREEEE...!??!!?",
+      "talent": "Gigi",
+      "live": false,
+      "broadcastState": "upcoming",
+      "channelId": "UCDHABijvPBnJm7F-KlNME3w",
+      "url": "https://www.youtube.com/watch?v=RDXckdiCOEM"
     },
     {
       "start": "10:00",
@@ -53,8 +141,8 @@
       "title": "RAGNA FROM STRIVE IS FROM HERE?【Blazblue: Centralfiction】-",
       "talent": "Flayon",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=Vt4-YjCXud4"
     },
     {
@@ -64,19 +152,19 @@
       "title": "≪JUST CHATTING≫ REGALIA was a SUPER SUPER TIME!!",
       "talent": "Baelz",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
       "url": "https://www.youtube.com/watch?v=bwBqWH__Sas"
     },
     {
       "start": "11:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T11:00:00+09:00",
-      "title": "It&#39;s Time for a Holiday FEAST!【Deep Dish Dungeon】",
+      "title": "It's Time for a Holiday FEAST!【Deep Dish Dungeon】",
       "talent": "Shiori",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=lxmZgBibeCU"
     },
     {
@@ -86,8 +174,8 @@
       "title": "【HOLOSTARS English Collab】MATCHMAKING for VRCBoxing #FirstLight2027",
       "talent": "HOLOSTARS EN",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UCJxZpzx4wHzEYD-eCiZPikg",
       "url": "https://www.youtube.com/watch?v=YNxcT9vvuKI"
     },
     {
@@ -97,8 +185,8 @@
       "title": "3CLIPSE",
       "talent": "Octavio",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=d2oIj0pCJGE"
     },
     {
@@ -108,8 +196,8 @@
       "title": "【勝利の女神:NIKKE】メイン進めて行く男【夕刻ロベル/ホロスターズ】",
       "talent": "夕刻ロベル",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=cbdRmtwW9aM"
     },
     {
@@ -119,8 +207,8 @@
       "title": "【NieR:Automata】音楽のギミックがすごいくて大感激！！！！ ※ネタバレあり【 #UNIT_B / #清澄ライラ】",
       "talent": "UNIT B",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=a26EbSFYh7k"
     },
     {
@@ -130,8 +218,8 @@
       "title": "【チラ見せ枠】博衣こより 1st Live “Dream Spark”【 #夢煌めけこより 】",
       "talent": "博衣こより",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=9ZQ4eOjYX1w"
     },
     {
@@ -141,8 +229,8 @@
       "title": "【初心者ソロARK】#6 テイム編!いっぱい話しながら恐竜めちゃめちゃテイムしていくぞ！！！  【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 ＃ASA",
       "talent": "ACHRORA",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=om7bJfWID0c"
     },
     {
@@ -152,9 +240,20 @@
       "title": "🔴 LIVE | 【UNARCHIVED CHRISTMAS KARAOKE】2026 クリスマス歌枠・アーカイブなし | 💄",
       "talent": "Elizabeth",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=jKVnLZOQQxY"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T21:00:00+09:00",
+      "title": "【歌枠】家庭教師ヒットマンREBORN!曲限定歌枠♬【ホロライブ/夏色まつり】",
+      "talent": "夏色まつり",
+      "live": false,
+      "broadcastState": "upcoming",
+      "channelId": "UCQ0UDLQCjY0rmuxCDE38FGg",
+      "url": "https://www.youtube.com/watch?v=FEIO3P2z7bQ"
     },
     {
       "start": "21:00",
@@ -163,8 +262,8 @@
       "title": "【】猫又塾REPO【ホロライブ/大空スバル】",
       "talent": "大空スバル",
       "live": false,
-      "broadcastState": "",
-      "channelId": "",
+      "broadcastState": "upcoming",
+      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=t1JF2e8BK4Y"
     }
   ]
