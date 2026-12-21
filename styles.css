@@ -719,3 +719,9 @@ body{
 .clock{
   font-size:clamp(60px,15cqi,96px);
 }
+
+
+/* Make the clock display more prominent */
+.clock{
+  font-size:clamp(72px,19cqi,120px);
+}
