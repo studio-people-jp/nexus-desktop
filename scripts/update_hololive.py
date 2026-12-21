@@ -18,7 +18,7 @@ OUTPUT = ROOT / "schedule.json"
 SOURCE_URL = "https://schedule.hololive.tv/"
 JST = ZoneInfo("Asia/Tokyo")
 TIME_RE = re.compile(r"(?<!\d)([0-2]?\d):([0-5]\d)(?!\d)")
-VIDEO_ID_RE = re.compile(r'(?:v=|youtu\\.be/)([A-Za-z0-9_-]{11})')
+VIDEO_ID_RE = re.compile(r'(?:v=|youtu\.be/)([A-Za-z0-9_-]{11})')
 
 def extract_video_id(url: str) -> str | None:
     match = VIDEO_ID_RE.search(url)
