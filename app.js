@@ -48,6 +48,26 @@ function updateClock() {
 updateClock();
 setInterval(updateClock, 1000);
 
+// Smoothly sweep the orange frame clockwise from 12 o'clock.
+const clockPanel = clockEl.closest(".clock-panel");
+const reduceClockMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+function animateClockAccent() {
+  if (clockPanel) {
+    const now = new Date();
+    const progress = (now.getSeconds() + now.getMilliseconds() / 1000) / 60;
+    clockPanel.style.setProperty("--second-angle", `${progress * 360}deg`);
+  }
+  if (!reduceClockMotion.matches) requestAnimationFrame(animateClockAccent);
+}
+if (reduceClockMotion.matches) {
+  if (clockPanel) clockPanel.style.setProperty("--second-angle", `${(new Date().getSeconds() / 60) * 360}deg`);
+} else {
+  requestAnimationFrame(animateClockAccent);
+}
+reduceClockMotion.addEventListener?.("change", () => {
+  if (!reduceClockMotion.matches) requestAnimationFrame(animateClockAccent);
+});
+
 
 
 // NEXUS stationery and gadget news feeds
