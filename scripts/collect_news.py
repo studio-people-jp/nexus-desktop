@@ -50,6 +50,7 @@ FEEDS = {
         ("Google News・文房具メーカー", "https://news.google.com/rss/search?q=%E4%B8%89%E8%8F%B1%E9%89%9B%E7%AD%86+OR+%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88+OR+%E3%82%BC%E3%83%96%E3%83%A9+OR+%E3%82%B3%E3%82%AF%E3%83%A8+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
         ("note・すま。", "https://note.com/summmmmmmmmma/rss"),
         ("note・ねはん", "https://note.com/materier_god3081/rss"),
+        ("note・花桜", "https://note.com/alive_loris7553/rss"),
     ],
     "gadget": [
         ("PC Watch", "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf"),
