@@ -14,7 +14,7 @@ function updateClock() {
   }).formatToParts(now);
 
   const part = (type) => time.find((item) => item.type === type)?.value ?? "00";
-  clockEl.innerHTML = `${part("hour")}:${part("minute")}<span>:${part("second")}</span>`;
+  clockEl.textContent = `${part("hour")}:${part("minute")}`;
 
   dateEl.textContent = new Intl.DateTimeFormat("ja-JP", {
     timeZone: "Asia/Tokyo",
