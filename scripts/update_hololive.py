@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import quote, urlparse
+from urllib.parse import quote, urlencode, urlparse
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -18,6 +18,30 @@ OUTPUT = ROOT / "schedule.json"
 SOURCE_URL = "https://schedule.hololive.tv/"
 JST = ZoneInfo("Asia/Tokyo")
 TIME_RE = re.compile(r"(?<!\d)([0-2]?\d):([0-5]\d)(?!\d)")
+VIDEO_ID_RE = re.compile(r'(?:v=|youtu\\.be/)([A-Za-z0-9_-]{11})')
+
+def extract_video_id(url: str) -> str | None:
+    match = VIDEO_ID_RE.search(url)
+    return match.group(1) if match else None
+
+def get_youtube_video_details(video_ids: list[str]) -> dict[str, dict]:
+    import os
+    api_key = os.environ.get('YOUTUBE_API_KEY', '').strip()
+    if not api_key:
+        print('YOUTUBE_API_KEY is not configured; using Holodule-only status.')
+        return {}
+    details: dict[str, dict] = {}
+    unique_ids = list(dict.fromkeys(video_ids))
+    for offset in range(0, len(unique_ids), 50):
+        batch = unique_ids[offset:offset + 50]
+        params = {'part': 'snippet,liveStreamingDetails', 'id': ','.join(batch), 'key': api_key, 'fields': 'items(id,snippet(title,channelTitle,channelId,liveBroadcastContent),liveStreamingDetails(actualStartTime,scheduledStartTime,actualEndTime))'}
+        endpoint = 'https://www.googleapis.com/youtube/v3/videos?' + urlencode(params)
+        payload = json.loads(fetch(endpoint, timeout=20))
+        for video in payload.get('items', []):
+            details[video['id']] = video
+    print(f'YouTube Data API: checked {len(unique_ids)} videos; received {len(details)} records.')
+    return details
+
 
 
 class ScheduleParser(HTMLParser):
@@ -168,6 +192,8 @@ def main() -> None:
     seen = set()
     parsed_count = 0
     skipped_past = 0
+    video_ids = [extract_video_id(item['url']) for item in parser.items]
+    youtube_details = get_youtube_video_details([value for value in video_ids if value])
 
     for item in parser.items:
         text = " ".join(" ".join(item["text"]).split())
@@ -199,35 +225,31 @@ def main() -> None:
             hour, minute, tzinfo=JST
         )
 
-        # The official Holodule marks currently live streams on the link itself.
-        # Keep those even when their scheduled start time has already passed.
-        class_text = item.get("classes", "").lower()
-        # Holodule indicates live cards with a red border. Its DOM status is
-        # exposed as stream-status="live" on the card wrapper, not necessarily
-        # as a CSS class on the YouTube anchor.
-        status_values = [
-            str(attributes.get("stream-status", "")).strip().lower()
-            for attributes in item.get("attributes", [])
-        ]
-        status_values.extend(
-            str(attributes.get("data-status", "")).strip().lower()
-            for attributes in item.get("attributes", [])
-        )
-        live = (
-            any(value == "live" for value in status_values)
-            or any(token in class_text for token in ("live", "on-air", "onair"))
-        )
+        # YouTube Data API is authoritative for live state; Holodule supplies schedule entries.
+        video_id = extract_video_id(url)
+        video = youtube_details.get(video_id, {}) if video_id else {}
+        snippet = video.get('snippet', {})
+        live_details = video.get('liveStreamingDetails', {})
+        class_text = item.get('classes', '').lower()
+        status_values = [str(a.get('stream-status', '')).strip().lower() for a in item.get('attributes', [])]
+        status_values.extend(str(a.get('data-status', '')).strip().lower() for a in item.get('attributes', []))
+        youtube_live = snippet.get('liveBroadcastContent') == 'live'
+        if live_details.get('actualStartTime') and not live_details.get('actualEndTime'):
+            youtube_live = True
+        live = youtube_live or any(value == 'live' for value in status_values) or any(token in class_text for token in ('live', 'on-air', 'onair'))
         if starts_at <= now and not live:
             skipped_past += 1
             continue
         streams.append({
-            "start": f"{hour:02d}:{minute:02d}",
-            "date": stream_date.isoformat(),
-            "startsAt": starts_at.isoformat(),
-            "title": item.get("title_hint") or previous.get(url) or "",
-            "talent": talent,
-            "live": live,
-            "url": url,
+            'start': f'{hour:02d}:{minute:02d}',
+            'date': stream_date.isoformat(),
+            'startsAt': live_details.get('actualStartTime') or starts_at.isoformat(),
+            'title': snippet.get('title') or item.get('title_hint') or previous.get(url) or '',
+            'talent': talent,
+            'live': live,
+            'broadcastState': snippet.get('liveBroadcastContent', ''),
+            'channelId': snippet.get('channelId', ''),
+            'url': url,
         })
 
     # Avoid publishing an empty schedule if the source markup unexpectedly changes.
