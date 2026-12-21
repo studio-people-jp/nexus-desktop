@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-21T09:49:50+09:00",
-  "checkedAt": "2026-12-21T11:52:31+09:00",
+  "updatedAt": "2026-12-21T19:23:06+09:00",
+  "checkedAt": "2026-12-21T19:23:06+09:00",
   "items": [
+    {
+      "title": "音声会話AI「GPT-Live-1.2」をOpenAIが発表、聞き取りと発話を同時に行う全二重モデルのベンチマークで世界一",
+      "brand": "",
+      "publishedAt": "2026-12-21",
+      "summary": "「OpenAI史上最も賢く、最も自然な声で話す」という音声モデル「GPT‑Live‑1.2」が発表されました。 続きを読む...",
+      "url": "https://gigazine.net/news/20261221-gpt-live-1-2/",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由",
       "brand": "",
@@ -14,33 +25,22 @@
       "sourceType": "industry_media"
     },
     {
-      "title": "第11世代Core i7搭載の13.5型ノートPC「Surface Laptop 4」が57,800円！中古Cランク品のクリスマスセール",
+      "title": "週刊アンケート：【質問】新製品、予約して買う？",
       "brand": "",
       "publishedAt": "2026-12-21",
-      "summary": "Core i7-1185G7（4コア/8スレッド）搭載の13.5インチノートPC「Surface Laptop 4（LEB-00003）」の中古品が、イオシス各店でセール中。セール期間は25日（金）まで。",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2166251.html",
+      "summary": "デジカメ Watch の新着記事。",
+      "url": "https://dc.watch.impress.co.jp/docs/enquete/2166417.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
       "sourceType": "industry_media"
     },
     {
-      "title": "第10世代CoreやDVDドライブを搭載した15.6型ノートPCが36,980円、パソコン工房で中古品が販売中",
+      "title": "背面モニターのない「スケルトンデジカメ」が先行販売 Makuakeで1万4,454円から",
       "brand": "",
       "publishedAt": "2026-12-21",
-      "summary": "Core i3-10110U(2コア/4スレッド)を搭載した15.6型ノートPC「LIFEBOOK A5510/EX」の中古品が、パソコン工房の通販サイトで販売中。",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2166273.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "画質も速さも妥協なし。いまゲーミングモニター選ぶなら「Tandem WOLED」が最強でしょ！[Sponsored]",
-      "brand": "",
-      "publishedAt": "2026-12-21",
-      "summary": "グラフィックが持つ高精細なディテールまで描き出せる高画質と、ミリ秒(ms)単位の高速応答性の両立が求められるゲーミングモニター。これまで両立が難しかった2つの要素を高次元で実現するのが、LGディスプレイのTandem WOLED(タンデムWOLED)だ。",
-      "url": "https://av.watch.impress.co.jp/docs/topic/special/2164362.html",
+      "summary": "01X合同会社は12月19日（土）、スクリーンレスデジタルカメラ「V01D（ヴォイド）」の先行販売プロジェクトを、クラウドファンディングサイト「Makuake」で開始した。プロジェクト期間は2027年2月27日（土）22時00分まで。一般販売予定価格は1万9,800円。",
+      "url": "https://dc.watch.impress.co.jp/docs/news/2166447.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
