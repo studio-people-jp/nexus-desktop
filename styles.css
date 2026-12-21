@@ -747,6 +747,7 @@ body{
   transition:background .22s ease,transform .22s ease;
 }
 .news-pagination-dot.is-active{
-  background:#fff;
+  background:#a9c9f2;
+  box-shadow:0 0 7px rgba(125,174,235,.22);
   transform:scale(1.12);
 }
