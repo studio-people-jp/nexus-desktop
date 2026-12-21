@@ -747,7 +747,10 @@ body{
   transition:background .22s ease,transform .22s ease;
 }
 .news-pagination-dot.is-active{
-  background:#a9c9f2;
-  box-shadow:0 0 7px rgba(125,174,235,.22);
-  transform:scale(1.12);
+  width:9px;
+  height:9px;
+  flex-basis:9px;
+  background:rgba(255,255,255,.18);
+  border:1.5px solid #4b91d1;
+  box-shadow:0 0 0 2px rgba(75,145,209,.12);
 }
