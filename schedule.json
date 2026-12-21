@@ -1,142 +1,7 @@
 {
-  "updatedAt": "2026-12-21T17:45:20.538068+09:00",
+  "updatedAt": "2026-12-21T22:34:39.694226+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
-    {
-      "start": "18:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T18:00:00+09:00",
-      "title": "#風真いろは5周年 京都にご褒美ロケに行ってきた📍【風真いろは/ホロライブ】",
-      "talent": "風真いろは",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=eI8f-nD1Xzg"
-    },
-    {
-      "start": "18:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T18:00:00+09:00",
-      "title": "【 #ホロ年末CUP2026 】予選後半！グループＤ走るのら！！！(・o・🍬)ぶぅん【姫森ルーナ/ホロライブ】",
-      "talent": "姫森ルーナ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=rFkKlNVUaqM"
-    },
-    {
-      "start": "18:15",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T18:15:00+09:00",
-      "title": "【GTA VI】初めてのグランド・セフト・オートVIの世界へ！#2【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
-      "talent": "綺々羅々ヴィヴィ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=tH2PGzj8_v0"
-    },
-    {
-      "start": "18:30",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T18:30:00+09:00",
-      "title": "【 #ホロ年末CUP2026 】予選後半D！1位から11位に転落する衝撃映像を刮目せよ！！！！！😭ｗ～ノーカット映像～【博衣こより視点/ホロライブ】",
-      "talent": "博衣こより",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=GF_U54bJCYk"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T19:00:00+09:00",
-      "title": "【ホロカ開封(カメラあり)】　初ホロカに登場～!!!『グローリー・エコー』でつづりを当てたい！！【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊  #つづり配達中",
-      "talent": "鈴鳴つづり",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=C_v_vQSTEvQ"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T19:00:00+09:00",
-      "title": "【雑談/告知アリ】話したかったこといっぱいあるよおおおおおおおおおおお【星街すいせい / ＃ほしまちすたじお】",
-      "talent": "星街すいせい",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=fOOfAStGgpg"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T19:00:00+09:00",
-      "title": "【宇宙恐竜-ゼットン-に恋して Winter Episode】ゼットン君とクリスマスデート！？🎄💓",
-      "talent": "戌神ころね",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=wAuQ2x-jZvk"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T20:00:00+09:00",
-      "title": "【ドラゴンクエストモンスターズ４】バエネー(ボス)再戦から💋🍍モンスター配合Aランク目前‼️👏枯れ木の国のビアンカ・フローラ #5【#琉海垣りらら #りららだいびんぐ】※ネタバレあり",
-      "talent": "ACHRORA",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=iWaaOCsodR8"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T20:00:00+09:00",
-      "title": "【NowLoadingが終わらない】今日こそ終わらせたい『NowLoading』をッッ！ぺこ！【ホロライブ/兎田ぺこら】",
-      "talent": "兎田ぺこら",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=sPIvFchXaKg"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T20:00:00+09:00",
-      "title": "【Don&#39;t Let It Starve】弁当を詰めないと死ぬぜ！【獅白ぼたん/ホロライブ】",
-      "talent": "獅白ぼたん",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Dx6jWgxRLp0"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T20:00:00+09:00",
-      "title": "【Minecraft】初心者によるホロ鯖マイクラ【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
-      "talent": "宙科そぴあ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=xA6_jaRvMEU"
-    },
-    {
-      "start": "20:30",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T20:30:00+09:00",
-      "title": "家庭教師ヒットマンリボーンの曲を歌う!! / アステル【歌枠 / karaoke】",
-      "talent": "アステル・レダ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=LOw6nhVHTjk"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T21:00:00+09:00",
-      "title": "【アークナイツ：エンドフィールド】すうまちゅで巫数バトル✨【ホロライブ/夏色まつり】",
-      "talent": "夏色まつり",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=npB-KPYA9sU"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T21:00:00+09:00",
-      "title": "【アークナイツ：エンドフィールド】二人で行くぞー【水宮枢／ホロライブ】＃PR",
-      "talent": "水宮枢",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=zbN3nEhUor8"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T21:00:00+09:00",
-      "title": "【えかきうた大合戦】絵心あるおれたちの戦い【#みっころねねち】",
-      "talent": "さくらみこ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=7YMz-3W2HVs"
-    },
     {
       "start": "23:00",
       "date": "2026-12-21",
@@ -177,19 +42,19 @@
       "start": "07:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T07:00:00+09:00",
-      "title": "【 #朝こよ 】ソロライブ当日⁉️な火曜日の朝はぷち朝こよ特別版！☀️ #312 【博衣こより/hololive】",
-      "talent": "博衣こより",
+      "title": "【AGREEEE】LET&#39;S REMEMBER HOW TO PLAY AGREEEE...!??!!?",
+      "talent": "Gigi",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=cGlUakm1mSE"
+      "url": "https://www.youtube.com/watch?v=RDXckdiCOEM"
     },
     {
       "start": "07:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T07:00:00+09:00",
-      "title": "【AGREEEE】LET&#39;S REMEMBER HOW TO PLAY AGREEEE...!??!!?",
-      "talent": "Gigi",
+      "title": "【 #朝こよ 】ソロライブ当日⁉️な火曜日の朝はぷち朝こよ特別版！☀️ #312 【博衣こより/hololive】",
+      "talent": "博衣こより",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=RDXckdiCOEM"
+      "url": "https://www.youtube.com/watch?v=cGlUakm1mSE"
     },
     {
       "start": "10:00",
@@ -199,6 +64,15 @@
       "talent": "Flayon",
       "live": false,
       "url": "https://www.youtube.com/watch?v=Vt4-YjCXud4"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T10:00:00+09:00",
+      "title": "配信予定",
+      "talent": "Baelz",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=bwBqWH__Sas"
     },
     {
       "start": "11:00",
@@ -231,6 +105,15 @@
       "start": "18:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T18:00:00+09:00",
+      "title": "配信予定",
+      "talent": "UNIT B",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=a26EbSFYh7k"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T18:00:00+09:00",
       "title": "【チラ見せ枠】博衣こより 1st Live “Dream Spark”【 #夢煌めけこより 】",
       "talent": "博衣こより",
       "live": false,
@@ -249,19 +132,19 @@
       "start": "21:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T21:00:00+09:00",
-      "title": "【】猫又塾REPO【ホロライブ/大空スバル】",
-      "talent": "大空スバル",
+      "title": "🔴 LIVE | 【UNARCHIVED CHRISTMAS KARAOKE】2026 クリスマス歌枠・アーカイブなし | 💄",
+      "talent": "Elizabeth",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=t1JF2e8BK4Y"
+      "url": "https://www.youtube.com/watch?v=jKVnLZOQQxY"
     },
     {
       "start": "21:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T21:00:00+09:00",
-      "title": "🔴 LIVE | 【UNARCHIVED CHRISTMAS KARAOKE】2026 クリスマス歌枠・アーカイブなし | 💄",
-      "talent": "Elizabeth",
+      "title": "【】猫又塾REPO【ホロライブ/大空スバル】",
+      "talent": "大空スバル",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=jKVnLZOQQxY"
+      "url": "https://www.youtube.com/watch?v=t1JF2e8BK4Y"
     }
   ]
 }
