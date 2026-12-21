@@ -725,3 +725,28 @@ body{
 .clock{
   font-size:clamp(72px,19cqi,120px);
 }
+
+
+/* News position indicator: muted dots with only the current item highlighted */
+.news-pagination{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  min-height:14px;
+  margin:5px 0 0;
+}
+.news-pagination[hidden]{display:none}
+.news-pagination-dot{
+  display:block;
+  width:6px;
+  height:6px;
+  flex:0 0 6px;
+  border-radius:50%;
+  background:rgba(105,119,139,.48);
+  transition:background .22s ease,transform .22s ease;
+}
+.news-pagination-dot.is-active{
+  background:#fff;
+  transform:scale(1.12);
+}
