@@ -888,3 +888,11 @@ body{
   border:1.5px solid #ff9f0a;
   box-shadow:none;
 }
+
+
+/* Keep source labels in the original cool blue palette. */
+.news-source-badge{
+  border-color:rgba(75,145,209,.25);
+  background:rgba(225,240,251,.5);
+  color:#477fae;
+}
