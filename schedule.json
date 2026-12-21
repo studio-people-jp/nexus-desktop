@@ -1,42 +1,15 @@
 {
-  "updatedAt": "2026-12-21T07:54:26.671692+09:00",
+  "updatedAt": "2026-12-21T10:58:21.596922+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
     {
-      "start": "08:00",
+      "start": "11:00",
       "date": "2026-12-21",
-      "startsAt": "2026-12-21T08:00:00+09:00",
-      "title": "【メン限】メン限月曜日討伐朝活☀08【風真いろは/ホロライブ】",
-      "talent": "風真いろは",
+      "startsAt": "2026-12-21T11:00:00+09:00",
+      "title": "【Members Only】Backrooms Watchalong",
+      "talent": "Kronii",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=KF_RrnE3bhc"
-    },
-    {
-      "start": "09:15",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T09:15:00+09:00",
-      "title": "【TENGU TALK】NOBODY WANTS IT LIKE BANZOIN HAKKA BABY, SURVIVED SKP. LET&#39;S YAP ABOUT IT HEHE 🇲🇾🐦‍⬛✨",
-      "talent": "Hakka",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=LLXqozuTmZk"
-    },
-    {
-      "start": "10:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T10:00:00+09:00",
-      "title": "≪Yakuza 7: Like a Dragon≫ MAJIMA...First Playthrough #14【SPOILER WARNING】",
-      "talent": "Baelz",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=b3eR43imaMs"
-    },
-    {
-      "start": "10:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T10:00:00+09:00",
-      "title": "【CHATTING STREAM】HOLIDAY YAP YAP",
-      "talent": "Bijou",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Mc_MqvD3oVY"
+      "url": "https://www.youtube.com/watch?v=psGpX0JNrHY"
     },
     {
       "start": "11:00",
@@ -46,24 +19,6 @@
       "talent": "Zeta",
       "live": false,
       "url": "https://www.youtube.com/watch?v=oVE_94dh0EQ"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T12:00:00+09:00",
-      "title": "【EN】I AM BACK HERE ALREADY!!!  | Warframe【Hyakuto Kyoko/Hololive】",
-      "talent": "百灯キョーコ",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Uhch7ywCt1E"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T12:00:00+09:00",
-      "title": "【Finals Week】GRINDSTONE ASMR part 2. we&#39;re totally getting smarter",
-      "talent": "Kaela",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=svGu6F4JsjQ"
     },
     {
       "start": "12:00",
@@ -82,6 +37,24 @@
       "talent": "Bijou",
       "live": false,
       "url": "https://www.youtube.com/watch?v=Kc-eovCUcsw"
+    },
+    {
+      "start": "12:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T12:00:00+09:00",
+      "title": "【EN】I AM BACK HERE ALREADY!!!  | Warframe【Hyakuto Kyoko/Hololive】",
+      "talent": "百灯キョーコ",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=Uhch7ywCt1E"
+    },
+    {
+      "start": "12:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T12:00:00+09:00",
+      "title": "【Finals Week】GRINDSTONE ASMR part 2. we&#39;re totally getting smarter",
+      "talent": "Kaela",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=svGu6F4JsjQ"
     },
     {
       "start": "15:00",
@@ -132,19 +105,19 @@
       "start": "21:00",
       "date": "2026-12-21",
       "startsAt": "2026-12-21T21:00:00+09:00",
-      "title": "【えかきうた大合戦】絵心あるおれたちの戦い【#みっころねねち】",
-      "talent": "さくらみこ",
+      "title": "【アークナイツ：エンドフィールド】二人で行くぞー【水宮枢／ホロライブ】＃PR",
+      "talent": "水宮枢",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=7YMz-3W2HVs"
+      "url": "https://www.youtube.com/watch?v=zbN3nEhUor8"
     },
     {
       "start": "21:00",
       "date": "2026-12-21",
       "startsAt": "2026-12-21T21:00:00+09:00",
-      "title": "【アークナイツ：エンドフィールド】二人で行くぞー【水宮枢／ホロライブ】＃PR",
-      "talent": "水宮枢",
+      "title": "【えかきうた大合戦】絵心あるおれたちの戦い【#みっころねねち】",
+      "talent": "さくらみこ",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=zbN3nEhUor8"
+      "url": "https://www.youtube.com/watch?v=7YMz-3W2HVs"
     },
     {
       "start": "21:00",
