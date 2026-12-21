@@ -713,3 +713,9 @@ body{
   font-size:12px;
   color:#71839a;
 }
+
+
+/* Increase the clock numerals while keeping them responsive */
+.clock{
+  font-size:clamp(60px,15cqi,96px);
+}
