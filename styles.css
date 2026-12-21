@@ -642,6 +642,11 @@ body{
 }
 .news-item-enter.is-visible{
   transform:translateX(0);
+  /* Fully opaque mask at rest: never leave the left edge faded. */
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 100%);
+  mask-image:linear-gradient(90deg,#000 0%,#000 100%);
+  -webkit-mask-size:100% 100%;
+  mask-size:100% 100%;
   -webkit-mask-position:0 0;
   mask-position:0 0;
 }
