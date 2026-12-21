@@ -47,10 +47,56 @@ setInterval(updateClock, 1000);
 
 
 // NEXUS stationery and gadget news feeds
+const newsRotationTimers = new Map();
+
+function createNewsArticle(item) {
+  const article = document.createElement("article");
+  article.className = "news-item";
+
+  const meta = document.createElement("div");
+  meta.className = "news-item-meta";
+  const metaText = document.createElement("span");
+  metaText.textContent = [item.brand, item.publishedAt].filter(Boolean).join(" · ");
+  meta.append(metaText);
+  if (item.sourceType) {
+    const sourceBadge = document.createElement("span");
+    sourceBadge.className = "news-source-badge";
+    sourceBadge.textContent = item.sourceType === "official" ? "公式" : "専門メディア";
+    meta.append(sourceBadge);
+  }
+
+  const title = document.createElement(item.url ? "a" : "strong");
+  title.className = "news-item-title";
+  title.textContent = item.title || "タイトル未設定";
+  if (item.url) {
+    title.href = item.url;
+    title.target = "_blank";
+    title.rel = "noopener noreferrer";
+  }
+
+  const summary = document.createElement("p");
+  summary.className = "news-item-summary";
+  summary.textContent = item.summary || "";
+
+  article.append(meta, title);
+  if (summary.textContent) article.append(summary);
+  if (item.price || item.releaseDate) {
+    const detail = document.createElement("div");
+    detail.className = "news-item-detail";
+    detail.textContent = [item.price, item.releaseDate].filter(Boolean).join(" ／ ");
+    article.append(detail);
+  }
+  return article;
+}
+
 function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
   const list = document.getElementById(listId);
   const updated = document.getElementById(updatedId);
   if (!list || !updated) return;
+
+  const previousTimer = newsRotationTimers.get(listId);
+  if (previousTimer) clearInterval(previousTimer);
+  newsRotationTimers.delete(listId);
 
   const items = Array.isArray(payload.items) ? payload.items.slice(0, 4) : [];
   list.replaceChildren();
@@ -61,47 +107,27 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
     empty.textContent = emptyMessage;
     list.append(empty);
   } else {
-    for (const item of items) {
-      const article = document.createElement("article");
-      article.className = "news-item";
+    let currentIndex = 0;
+    const showItem = (index) => {
+      const article = createNewsArticle(items[index]);
+      article.classList.add("news-item-enter");
+      list.replaceChildren(article);
+      requestAnimationFrame(() => article.classList.add("is-visible"));
+    };
 
-      const meta = document.createElement("div");
-      meta.className = "news-item-meta";
-      const metaText = document.createElement("span");
-      metaText.textContent = [item.brand, item.publishedAt].filter(Boolean).join(" · ");
-      meta.append(metaText);
-      if (item.sourceType) {
-        const sourceBadge = document.createElement("span");
-        sourceBadge.className = "news-source-badge";
-        sourceBadge.textContent = item.sourceType === "official" ? "公式" : "専門メディア";
-        meta.append(sourceBadge);
-      }
-
-      const title = document.createElement(item.url ? "a" : "strong");
-      title.className = "news-item-title";
-      title.textContent = item.title || "タイトル未設定";
-      if (item.url) {
-        title.href = item.url;
-        title.target = "_blank";
-        title.rel = "noopener noreferrer";
-      }
-
-      const summary = document.createElement("p");
-      summary.className = "news-item-summary";
-      summary.textContent = item.summary || "";
-
-      article.append(meta, title);
-      if (summary.textContent) article.append(summary);
-      if (item.price || item.releaseDate) {
-        const detail = document.createElement("div");
-        detail.className = "news-item-detail";
-        detail.textContent = [item.price, item.releaseDate].filter(Boolean).join(" ／ ");
-        article.append(detail);
-      }
-      list.append(article);
+    showItem(currentIndex);
+    if (items.length > 1) {
+      const timer = setInterval(() => {
+        const current = list.querySelector(".news-item");
+        if (current) current.classList.remove("is-visible");
+        window.setTimeout(() => {
+          currentIndex = (currentIndex + 1) % items.length;
+          showItem(currentIndex);
+        }, 220);
+      }, 5000);
+      newsRotationTimers.set(listId, timer);
     }
   }
-
 
   const formatTime = (value) => value
     ? new Date(value).toLocaleTimeString("ja-JP", {hour:"2-digit", minute:"2-digit", timeZone:"Asia/Tokyo"})
@@ -134,7 +160,6 @@ function loadAllNewsFeeds() {
 
 loadAllNewsFeeds();
 setInterval(loadAllNewsFeeds, 5 * 60 * 1000);
-
 
 // NEXUS hololive schedule renderer
 const hololiveViewport = document.getElementById("hololive-viewport");
