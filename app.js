@@ -119,14 +119,32 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
     if (items.length > 1) {
       const timer = setInterval(() => {
         const current = list.querySelector(".news-item");
-        if (current) {
-          current.classList.remove("is-visible");
-          current.classList.add("is-exiting");
-        }
-        window.setTimeout(() => {
+        if (!current) {
           currentIndex = (currentIndex + 1) % items.length;
           showItem(currentIndex);
-        }, 320);
+          return;
+        }
+
+        current.classList.remove("is-visible");
+        current.classList.add("is-exiting");
+
+        // Wait for the outgoing article's slide transition to finish before
+        // replacing it, so the next article never appears over the exit.
+        let advanced = false;
+        const advance = () => {
+          if (advanced) return;
+          advanced = true;
+          current.removeEventListener("transitionend", onTransitionEnd);
+          currentIndex = (currentIndex + 1) % items.length;
+          showItem(currentIndex);
+        };
+        const onTransitionEnd = (event) => {
+          if (event.target === current && event.propertyName === "transform") {
+            advance();
+          }
+        };
+        current.addEventListener("transitionend", onTransitionEnd);
+        window.setTimeout(advance, 600);
       }, 5000);
       newsRotationTimers.set(listId, timer);
     }
