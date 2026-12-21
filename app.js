@@ -352,16 +352,24 @@ function renderHololiveSchedule(payload) {
   } else {
     hololiveUpdated.textContent = "SCHEDULE";
   }
-  // Duplicate the schedule once so the upward ticker can loop seamlessly.
+  // Only duplicate the schedule when the original list is taller than the viewport.
+  // Short lists stay single, preventing repeated entries from appearing at once.
   const originalRows = Array.from(hololiveList.children);
-  originalRows.forEach((row, index) => {
-    const clone = row.cloneNode(true);
-    if (streams[index]?.url) {
-      clone.addEventListener("click", () => window.open(streams[index].url, "_blank", "noopener,noreferrer"));
+  hololiveList.dataset.loop = "false";
+  requestAnimationFrame(() => {
+    const originalHeight = hololiveList.scrollHeight;
+    if (originalHeight > hololiveViewport.clientHeight + 2) {
+      originalRows.forEach((row, index) => {
+        const clone = row.cloneNode(true);
+        if (streams[index]?.url) {
+          clone.addEventListener("click", () => window.open(streams[index].url, "_blank", "noopener,noreferrer"));
+        }
+        hololiveList.append(clone);
+      });
+      hololiveList.dataset.loop = "true";
     }
-    hololiveList.append(clone);
+    startHololiveAutoScroll();
   });
-  startHololiveAutoScroll();
 }
 
 function startHololiveAutoScroll() {
@@ -369,6 +377,7 @@ function startHololiveAutoScroll() {
   hololiveList.style.transform = "translate3d(0, 0, 0)";
 
   requestAnimationFrame(() => {
+    if (hololiveList.dataset.loop !== "true") return;
     // The second half is a copy of the first, allowing a seamless upward loop.
     const cycleHeight = hololiveList.scrollHeight / 2;
     if (cycleHeight <= hololiveViewport.clientHeight + 2) return;
