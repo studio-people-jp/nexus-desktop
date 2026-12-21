@@ -831,9 +831,9 @@ body{
 }
 
 
-/* Clock accent: the frame fills from left to right once per minute. */
+/* Clock accent: trace the frame clockwise from 12 o'clock once per minute. */
 .clock-panel{
-  --second-progress:0%;
+  --second-angle:0deg;
 }
 .clock-panel::after{
   content:"";
@@ -843,11 +843,11 @@ body{
   padding:1px;
   border-radius:inherit;
   pointer-events:none;
-  background:linear-gradient(90deg,
-    rgba(255,159,10,.95) 0%,
-    rgba(255,159,10,.95) var(--second-progress),
-    rgba(205,221,255,.16) var(--second-progress),
-    rgba(205,221,255,.16) 100%);
+  background:conic-gradient(from 0deg,
+    rgba(255,159,10,.95) 0deg,
+    rgba(255,159,10,.95) var(--second-angle),
+    rgba(205,221,255,.16) var(--second-angle),
+    rgba(205,221,255,.16) 360deg);
   -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
   -webkit-mask-composite:xor;
   mask-composite:exclude;
