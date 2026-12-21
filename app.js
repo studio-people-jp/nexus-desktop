@@ -108,43 +108,58 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
     list.append(empty);
   } else {
     let currentIndex = 0;
+    let isTransitioning = false;
+
     const showItem = (index) => {
       const article = createNewsArticle(items[index]);
       article.classList.add("news-item-enter");
       list.replaceChildren(article);
-      requestAnimationFrame(() => article.classList.add("is-visible"));
+
+      // Start fully outside the right edge, then slide in while the edge
+      // mask reveals the text. Remove the mask only after the motion ends.
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => article.classList.add("is-visible"));
+      });
+
+      const onEnterEnd = (event) => {
+        if (event.target !== article || event.propertyName !== "transform") return;
+        article.removeEventListener("transitionend", onEnterEnd);
+        article.classList.add("is-settled");
+        isTransitioning = false;
+      };
+      article.addEventListener("transitionend", onEnterEnd);
+      window.setTimeout(() => {
+        article.removeEventListener("transitionend", onEnterEnd);
+        article.classList.add("is-settled");
+        isTransitioning = false;
+      }, 700);
     };
 
     showItem(currentIndex);
     if (items.length > 1) {
       const timer = setInterval(() => {
+        if (isTransitioning) return;
         const current = list.querySelector(".news-item");
-        if (!current) {
-          currentIndex = (currentIndex + 1) % items.length;
-          showItem(currentIndex);
-          return;
-        }
-
-        current.classList.remove("is-visible");
+        if (!current) return;
+        isTransitioning = true;
+        current.classList.remove("is-visible", "is-settled");
         current.classList.add("is-exiting");
 
-        // Wait for the outgoing article's slide transition to finish before
-        // replacing it, so the next article never appears over the exit.
         let advanced = false;
         const advance = () => {
           if (advanced) return;
           advanced = true;
-          current.removeEventListener("transitionend", onTransitionEnd);
+          current.removeEventListener("transitionend", onExitEnd);
           currentIndex = (currentIndex + 1) % items.length;
           showItem(currentIndex);
         };
-        const onTransitionEnd = (event) => {
+        const onExitEnd = (event) => {
           if (event.target === current && event.propertyName === "transform") {
             advance();
           }
         };
-        current.addEventListener("transitionend", onTransitionEnd);
-        window.setTimeout(advance, 600);
+        current.addEventListener("transitionend", onExitEnd);
+        window.setTimeout(advance, 900);
       }, 5000);
       newsRotationTimers.set(listId, timer);
     }
@@ -160,7 +175,6 @@ function renderNewsFeed(payload, listId, updatedId, emptyMessage) {
     checkTime ? "確認 " + checkTime : "確認待ち"
   ].join(" · ");
 }
-
 async function loadNewsFeed(file, listId, updatedId, emptyMessage) {
   try {
     const response = await fetch(file + "?ts=" + Date.now(), {cache:"no-store"});
