@@ -76,6 +76,7 @@ FEEDS = {
         ("Google News・オーディオ", "https://news.google.com/rss/search?q=%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3+OR+%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3+OR+%E3%82%B9%E3%83%94%E3%83%BC%E3%82%AB%E3%83%BC+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
         ("公式・Apple Newsroom", "https://www.apple.com/jp/newsroom/rss-feed.rss"),
         ("公式・Nikon Imaging 製品情報", "https://nij.nikon.com/news/rss/products/rss2.rss"),
+        ("ポールの浪漫・YouTube", "https://www.youtube.com/feeds/videos.xml?channel_id=UCYAXL87Y5YmSMgnKvLDZTAw"),
     ],
 }
 
