@@ -775,3 +775,21 @@ body{
 @media(max-width:650px){
   .clock{font-size:clamp(68px,18cqi,112px)}
 }
+
+
+/* Keep stationery and gadget headings on a single line */
+.news-column .column-heading{
+  gap:7px;
+}
+.news-column .column-heading .schedule-details{
+  flex:0 0 auto;
+  min-width:max-content;
+}
+.news-column .column-heading .schedule-details strong{
+  white-space:nowrap;
+}
+.news-column .news-column-updated{
+  font-size:6px;
+  letter-spacing:0;
+  white-space:nowrap;
+}
