@@ -1,16 +1,7 @@
 {
-  "updatedAt": "2026-12-21T22:34:39.694226+09:00",
+  "updatedAt": "2026-12-21T22:53:36.218039+09:00",
   "source": "https://schedule.hololive.tv/",
   "streams": [
-    {
-      "start": "23:00",
-      "date": "2026-12-21",
-      "startsAt": "2026-12-21T23:00:00+09:00",
-      "title": "【Agreeee】i wanna practice but i wanna chill and yap so member ok【Kaeluarga】",
-      "talent": "Kaela",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=b9p6I5Xq_tg"
-    },
     {
       "start": "23:00",
       "date": "2026-12-21",
@@ -19,6 +10,15 @@
       "talent": "ACHRORA",
       "live": false,
       "url": "https://www.youtube.com/watch?v=DNDFPczkqT4"
+    },
+    {
+      "start": "23:00",
+      "date": "2026-12-21",
+      "startsAt": "2026-12-21T23:00:00+09:00",
+      "title": "【Agreeee】i wanna practice but i wanna chill and yap so member ok【Kaeluarga】",
+      "talent": "Kaela",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=b9p6I5Xq_tg"
     },
     {
       "start": "23:40",
@@ -60,28 +60,19 @@
       "start": "10:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T10:00:00+09:00",
-      "title": "RAGNA FROM STRIVE IS FROM HERE?【Blazblue: Centralfiction】-",
-      "talent": "Flayon",
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Vt4-YjCXud4"
-    },
-    {
-      "start": "10:00",
-      "date": "2026-12-22",
-      "startsAt": "2026-12-22T10:00:00+09:00",
-      "title": "配信予定",
+      "title": "≪JUST CHATTING≫ REGALIA was a SUPER SUPER TIME!!",
       "talent": "Baelz",
       "live": false,
       "url": "https://www.youtube.com/watch?v=bwBqWH__Sas"
     },
     {
-      "start": "11:00",
+      "start": "10:00",
       "date": "2026-12-22",
-      "startsAt": "2026-12-22T11:00:00+09:00",
-      "title": "【HOLOSTARS English Collab】MATCHMAKING for VRCBoxing #FirstLight2027",
-      "talent": "HOLOSTARS EN",
+      "startsAt": "2026-12-22T10:00:00+09:00",
+      "title": "RAGNA FROM STRIVE IS FROM HERE?【Blazblue: Centralfiction】-",
+      "talent": "Flayon",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=YNxcT9vvuKI"
+      "url": "https://www.youtube.com/watch?v=Vt4-YjCXud4"
     },
     {
       "start": "11:00",
@@ -91,6 +82,15 @@
       "talent": "Shiori",
       "live": false,
       "url": "https://www.youtube.com/watch?v=lxmZgBibeCU"
+    },
+    {
+      "start": "11:00",
+      "date": "2026-12-22",
+      "startsAt": "2026-12-22T11:00:00+09:00",
+      "title": "【HOLOSTARS English Collab】MATCHMAKING for VRCBoxing #FirstLight2027",
+      "talent": "HOLOSTARS EN",
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=YNxcT9vvuKI"
     },
     {
       "start": "12:00",
@@ -105,19 +105,19 @@
       "start": "18:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T18:00:00+09:00",
-      "title": "配信予定",
-      "talent": "UNIT B",
+      "title": "【チラ見せ枠】博衣こより 1st Live “Dream Spark”【 #夢煌めけこより 】",
+      "talent": "博衣こより",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=a26EbSFYh7k"
+      "url": "https://www.youtube.com/watch?v=9ZQ4eOjYX1w"
     },
     {
       "start": "18:00",
       "date": "2026-12-22",
       "startsAt": "2026-12-22T18:00:00+09:00",
-      "title": "【チラ見せ枠】博衣こより 1st Live “Dream Spark”【 #夢煌めけこより 】",
-      "talent": "博衣こより",
+      "title": "【NieR:Automata】音楽のギミックがすごいくて大感激！！！！ ※ネタバレあり【 #UNIT_B / #清澄ライラ】",
+      "talent": "UNIT B",
       "live": false,
-      "url": "https://www.youtube.com/watch?v=9ZQ4eOjYX1w"
+      "url": "https://www.youtube.com/watch?v=a26EbSFYh7k"
     },
     {
       "start": "20:00",
