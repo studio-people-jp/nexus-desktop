@@ -267,13 +267,17 @@ function isJapaneseHololiveTalent(stream) {
 
 function renderHololiveSchedule(payload) {
   const now = Date.now();
-  const streams = (Array.isArray(payload.streams) ? payload.streams : [])
-    .filter(isJapaneseHololiveTalent)
+  const japaneseStreams = (Array.isArray(payload.streams) ? payload.streams : [])
+    .filter(isJapaneseHololiveTalent);
+  const liveStreams = japaneseStreams.filter((stream) => stream.live);
+  const upcomingStreams = japaneseStreams
+    .filter((stream) => !stream.live)
     .filter((stream) => {
       const startTime = getStreamStartTime(stream);
       return startTime !== null && startTime > now;
     })
     .sort((a, b) => getStreamStartTime(a) - getStreamStartTime(b));
+  const streams = [...liveStreams, ...upcomingStreams];
 
   if (!streams.length) {
     hololiveList.innerHTML = '<div class="hololive-empty">現在、これ以降の配信予定はありません。</div>';
@@ -320,7 +324,7 @@ function renderHololiveSchedule(payload) {
     if (stream.live) {
       const badge = document.createElement("span");
       badge.className = "hololive-live-badge";
-      badge.textContent = "LIVE";
+      badge.textContent = "NOW ON AIR";
       row.append(badge);
     }
     if (stream.url) {
