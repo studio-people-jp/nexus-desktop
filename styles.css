@@ -754,3 +754,15 @@ body{
   border:1.5px solid #4b91d1;
   box-shadow:0 0 0 2px rgba(75,145,209,.12);
 }
+
+
+/* Distinguish currently live streams from upcoming schedule entries */
+.hololive-section-label{
+  padding:10px 13px 6px;
+  color:#71849a;
+  font:600 9px "DM Mono",monospace;
+  letter-spacing:.14em;
+}
+.hololive-section-label.is-live-label{
+  color:#239dbd;
+}
