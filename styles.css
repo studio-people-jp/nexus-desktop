@@ -625,8 +625,7 @@ body{
 .hololive-stream-time-value{display:block;font:500 10px "DM Mono",monospace;color:#269ac1;white-space:nowrap;font-variant-numeric:tabular-nums}
 
 
-/* News ticker: use clip-path wipes instead of WebKit mask gradients.
-   This avoids a persistent transparent strip after the entry transition. */
+/* News ticker: smooth full-card entrance and clearly visible fade-out. */
 .news-feed-list{
   position:relative;
   display:block;
@@ -661,9 +660,11 @@ body{
 }
 .news-item-enter.is-exiting{
   transform:translate3d(-200%,0,0);
-  clip-path:inset(0 0 0 100%);
-  opacity:.72;
-  transition-timing-function:cubic-bezier(.4,0,1,1);
+  clip-path:inset(0);
+  opacity:0;
+  transition:
+    transform .62s cubic-bezier(.4,0,1,1),
+    opacity .62s ease;
 }
 @media(prefers-reduced-motion:reduce){
   .news-item-enter{transition-duration:.48s}
