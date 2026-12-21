@@ -180,13 +180,13 @@ def main() -> None:
             hour, minute, tzinfo=JST
         )
 
-        # Only retain streams whose scheduled start is still in the future.
-        if starts_at <= now:
-            skipped_past += 1
-            continue
-
+        # The official Holodule marks currently live streams on the link itself.
+        # Keep those even when their scheduled start time has already passed.
         class_text = item.get("classes", "").lower()
         live = any(token in class_text for token in ("live", "on-air", "onair"))
+        if starts_at <= now and not live:
+            skipped_past += 1
+            continue
         streams.append({
             "start": f"{hour:02d}:{minute:02d}",
             "date": stream_date.isoformat(),
