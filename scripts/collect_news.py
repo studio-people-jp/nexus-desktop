@@ -48,6 +48,8 @@ FEEDS = {
         ("Google News・オフィスマガジン", "https://news.google.com/rss/search?q=site%3Aofmaga.com+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E6%96%87%E5%85%B7&hl=ja&gl=JP&ceid=JP:ja"),
         ("Google News・みんなの文房具", "https://news.google.com/rss/search?q=site%3Abunbougu.net+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E6%96%87%E6%88%BF%E5%85%B7&hl=ja&gl=JP&ceid=JP:ja"),
         ("Google News・文房具メーカー", "https://news.google.com/rss/search?q=%E4%B8%89%E8%8F%B1%E9%89%9B%E7%AD%86+OR+%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88+OR+%E3%82%BC%E3%83%96%E3%83%A9+OR+%E3%82%B3%E3%82%AF%E3%83%A8+%E6%96%B0%E8%A3%BD%E5%93%81&hl=ja&gl=JP&ceid=JP:ja"),
+        ("note・すま。", "https://note.com/summmmmmmmmma/rss"),
+        ("note・ねはん", "https://note.com/materier_god3081/rss"),
     ],
     "gadget": [
         ("PC Watch", "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf"),
@@ -330,7 +332,10 @@ def collect(category: str):
             if entry["published_dt"] < cutoff or entry["published_dt"] > now + timedelta(days=1):
                 continue
             matcher = STATIONERY_TERMS if category == "stationery" else GADGET_TERMS
-            if not matcher.search(entry["title"]):
+            # These two creator feeds are intentionally curated stationery accounts;
+            # retain their posts even when a title does not contain a generic keyword.
+            is_curated_note = category == "stationery" and source.startswith("note・")
+            if not is_curated_note and not matcher.search(entry["title"]):
                 continue
             if category == "stationery" and source.startswith("Google News・文房具") and not re.search(r"文具|文房具|筆記具|シャープペン|ボールペン|万年筆|ノート|手帳|インク", entry["title"]):
                 continue
