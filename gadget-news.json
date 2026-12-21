@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-21T07:46:48+09:00",
-  "checkedAt": "2026-12-21T09:42:44+09:00",
+  "updatedAt": "2026-12-21T09:49:50+09:00",
+  "checkedAt": "2026-12-21T09:49:50+09:00",
   "items": [
-    {
-      "title": "パナソニック、東京科学大学と共同で、子どもが歯垢検出カメラ付きブラシを家庭で使った際の歯垢付着状況の変化を検証",
-      "brand": "",
-      "publishedAt": "2026-12-17",
-      "summary": "パナソニック、東京科学大学と共同で、子どもが歯垢検出カメラ付きブラシを家庭で使った際の歯垢付着状況の変化を検証",
-      "url": "https://news.panasonic.com/jp/press/jn261217-1",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "official"
-    },
-    {
-      "title": "セルロースファイバー55%配合で難燃性を実現した「kinari」の新グレードを開発",
-      "brand": "",
-      "publishedAt": "2026-12-16",
-      "summary": "セルロースファイバー55%配合で難燃性を実現した「kinari」の新グレードを開発",
-      "url": "https://news.panasonic.com/jp/press/jn261216-1",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "official"
-    },
-    {
-      "title": "Apple、27.3のソフトウェアアップデートによりSiri AIを強化し、さらに便利に",
-      "brand": "",
-      "publishedAt": "2026-12-15",
-      "summary": "本日提供を開始する27.3のソフトウェアアップデートにより、Siri AIがさらに有能になり、Appleの複数のアプリでより複雑なタスクを手助けできるようになるほか、さらに多くの言語に対応します。",
-      "url": "https://www.apple.com/jp/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "official"
-    },
     {
       "title": "難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由",
       "brand": "",
       "publishedAt": "2026-12-21",
       "summary": "2026年に発売され、注目を集めたスマホといえば、多くの人はAppleの「iPhone Duo」を思い起こすのではないだろうか。iPhone Duoは同社初となる、ディスプレイを折り曲げて畳むことができる「折りたたみスマホ」ということもあって、さまざまな面で注目を集めたことは確かだ。",
       "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "第11世代Core i7搭載の13.5型ノートPC「Surface Laptop 4」が57,800円！中古Cランク品のクリスマスセール",
+      "brand": "",
+      "publishedAt": "2026-12-21",
+      "summary": "Core i7-1185G7（4コア/8スレッド）搭載の13.5インチノートPC「Surface Laptop 4（LEB-00003）」の中古品が、イオシス各店でセール中。セール期間は25日（金）まで。",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2166251.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "第10世代CoreやDVDドライブを搭載した15.6型ノートPCが36,980円、パソコン工房で中古品が販売中",
+      "brand": "",
+      "publishedAt": "2026-12-21",
+      "summary": "Core i3-10110U(2コア/4スレッド)を搭載した15.6型ノートPC「LIFEBOOK A5510/EX」の中古品が、パソコン工房の通販サイトで販売中。",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2166273.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "画質も速さも妥協なし。いまゲーミングモニター選ぶなら「Tandem WOLED」が最強でしょ！[Sponsored]",
+      "brand": "",
+      "publishedAt": "2026-12-21",
+      "summary": "グラフィックが持つ高精細なディテールまで描き出せる高画質と、ミリ秒(ms)単位の高速応答性の両立が求められるゲーミングモニター。これまで両立が難しかった2つの要素を高次元で実現するのが、LGディスプレイのTandem WOLED(タンデムWOLED)だ。",
+      "url": "https://av.watch.impress.co.jp/docs/topic/special/2164362.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
