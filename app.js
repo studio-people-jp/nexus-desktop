@@ -17,7 +17,7 @@ function updateClock() {
   clockEl.textContent = `${part("hour")}:${part("minute")}`;
   const clockPanel = clockEl.closest(".clock-panel");
   if (clockPanel) {
-    clockPanel.style.setProperty("--second-progress", `${(now.getSeconds() / 60) * 100}%`);
+    clockPanel.style.setProperty("--second-angle", `${(now.getSeconds() / 60) * 360}deg`);
   }
 
   dateEl.textContent = new Intl.DateTimeFormat("ja-JP", {
