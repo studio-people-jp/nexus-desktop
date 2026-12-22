@@ -315,6 +315,7 @@ function renderHololiveSchedule(payload) {
   function createStreamRow(stream) {
     const row = document.createElement("article");
     row.className = "hololive-stream" + (stream.live ? " is-live" : "");
+    if (stream.availability === "unknown") row.classList.add("is-status-unknown");
 
     const time = document.createElement("div");
     time.className = "hololive-stream-time";
@@ -342,6 +343,12 @@ function renderHololiveSchedule(payload) {
     talent.className = "hololive-stream-talent";
     talent.textContent = stream.talent || "配信者未設定";
     body.append(title, talent);
+    if (stream.availability === "unknown") {
+      const status = document.createElement("span");
+      status.className = "hololive-stream-status";
+      status.textContent = "配信状態を確認中";
+      body.append(status);
+    }
 
     row.append(time, body);
     if (stream.url) {
