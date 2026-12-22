@@ -1009,3 +1009,49 @@ body{
 @media(max-width:390px){
   .mini-header-meta{display:none}
 }
+
+
+/* Keep the mini header in the left column; the hololive column stays top-aligned. */
+@media(min-width:651px){
+  .workspace{
+    grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+    grid-template-rows:max-content minmax(0,1fr) max-content max-content max-content;
+    grid-template-areas:
+      "mini holo"
+      "spacer holo"
+      "clock holo"
+      "news holo"
+      "quick holo";
+    align-items:stretch;
+  }
+  .mini-header{
+    grid-area:mini;
+    align-self:start;
+    width:100%;
+    margin:0;
+  }
+  .left-column-spacer{
+    grid-area:spacer;
+    min-height:0;
+    pointer-events:none;
+  }
+  .clock-panel{grid-area:clock}
+  .feed-panel{grid-area:news}
+  .quick-access-panel{grid-area:quick}
+  .hololive-column{
+    grid-area:holo;
+    grid-row:1 / -1;
+    align-self:stretch;
+    min-height:0;
+    height:100%;
+  }
+}
+@media(max-width:650px){
+  .mini-header{
+    grid-area:auto;
+    width:100%;
+    margin:0 0 10px;
+  }
+  .left-column-spacer{display:none}
+  .workspace{grid-template-areas:none}
+}
