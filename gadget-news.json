@@ -65,17 +65,17 @@
       "brand": "Insta360",
       "publishedAt": "2026-12-16",
       "summary": "公式ブログでToastを紹介。3.7インチ6色E-inkディスプレイ、写真の遠隔送信、最大195日間のバッテリー駆動をうたう。日本価格13,400円（税込）、発売日は12月1日。",
-      "url": "https://www.insta360.com/blog-jp/",
+      "url": "https://www.insta360.com/blog-jp/toast-launch-html",
       "category": "デジタルフォトディスプレイ",
       "price": "13,400円（税込）",
       "releaseDate": "2026年12月1日",
       "sourceType": "official",
       "productName": "Insta360 Toast",
       "manufacturer": "Insta360",
-      "productImageUrl": "",
+      "productImageUrl": "https://wassets.insta360.com/common/4de88a2b571d429cad811249378300dc/25-10.png",
       "productPrice": "13,400円（税込）",
       "productReleaseDate": "2026年12月1日",
-      "productUrl": "https://store.insta360.com/product/toast"
+      "productUrl": "https://www.insta360.com/product/insta360-toast?from=nav"
     }
   ]
 }
