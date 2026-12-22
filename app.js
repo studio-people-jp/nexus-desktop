@@ -439,3 +439,22 @@ if (hololiveViewport && hololiveList && hololiveUpdated) {
   setInterval(loadHololiveSchedule, 60 * 1000);
   window.addEventListener("resize", startHololiveAutoScroll);
 }
+
+// NEXUS periodic full-page refresh (kiosk / always-on display)
+(() => {
+  const REFRESH_INTERVAL_MS = 15 * 60 * 1000;
+  const OFFLINE_RETRY_MS = 60 * 1000;
+
+  function schedulePageRefresh(delay = REFRESH_INTERVAL_MS) {
+    window.setTimeout(() => {
+      // Keep the current dashboard visible if the network is temporarily unavailable.
+      if (navigator.onLine) {
+        window.location.reload();
+        return;
+      }
+      schedulePageRefresh(OFFLINE_RETRY_MS);
+    }, delay);
+  }
+
+  schedulePageRefresh();
+})();
