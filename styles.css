@@ -92,6 +92,8 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:Manrope,"Noto Sans J
 .hololive-stream-title{font-size:12px;line-height:1.55;font-weight:600;color:#edf3ff;overflow-wrap:anywhere}
 .hololive-stream-talent{font-size:10px;color:#8292af}
 .hololive-stream.is-live{background:linear-gradient(90deg,rgba(225,78,111,.11),transparent 85%);border-left:2px solid #f06c89}
+.hololive-stream.is-status-unknown{border-left-color:#d5a45b;background:linear-gradient(90deg,rgba(213,164,91,.09),transparent 85%)}
+.hololive-stream-status{font:9px "DM Mono",sans-serif;color:#d5a45b;letter-spacing:.03em}
 .hololive-live-badge{font:9px "DM Mono",monospace;color:#ff91a7;letter-spacing:.08em}
 .hololive-empty{padding:36px 14px;text-align:center;color:#8493ae;font-size:11px;line-height:2}
 .hololive-caption{margin:9px 2px 0;color:#7786a1;font-size:9px;line-height:1.6}
