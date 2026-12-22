@@ -1074,17 +1074,15 @@ body{
 }
 
 
-/* Improve mini-header contrast while retaining the shared glass-panel treatment. */
+/* Match the light glass panels used throughout the current NEXUS theme. */
 .mini-header{
-  border-color:rgba(205,221,255,.16);
-  background:linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.018)),rgba(18,27,49,.58);
-  box-shadow:0 12px 34px rgba(0,0,0,.16),inset 0 1px rgba(255,255,255,.09);
-  color:#a8b8d6;
+  border-color:rgba(139,169,198,.22);
+  background:linear-gradient(145deg,rgba(255,255,255,.92),rgba(255,255,255,.68));
+  box-shadow:0 8px 24px rgba(70,105,140,.045),inset 0 1px rgba(255,255,255,.98);
+  color:#526b84;
 }
-.mini-header-brand{color:#edf3ff}
-.mini-header-meta{color:#a8b8d6}
-.mini-header-dot{background:#8cb8ff;opacity:1}
-.mini-header-mark{
-  border-color:rgba(139,184,255,.42);
-}
-.mini-header-mark i{background:#9fc4ff}
+.mini-header-brand{color:#172b45}
+.mini-header-meta{color:#6f849b}
+.mini-header-dot{background:#4b91d1;opacity:1}
+.mini-header-mark{border-color:rgba(75,145,209,.38)}
+.mini-header-mark i{background:#4b91d1}
