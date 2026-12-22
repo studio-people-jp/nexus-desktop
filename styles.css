@@ -1072,3 +1072,19 @@ body{
 @media(max-width:650px){
   .mini-header{min-height:48px;margin:0 0 10px}
 }
+
+
+/* Improve mini-header contrast while retaining the shared glass-panel treatment. */
+.mini-header{
+  border-color:rgba(205,221,255,.16);
+  background:linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.018)),rgba(18,27,49,.58);
+  box-shadow:0 12px 34px rgba(0,0,0,.16),inset 0 1px rgba(255,255,255,.09);
+  color:#a8b8d6;
+}
+.mini-header-brand{color:#edf3ff}
+.mini-header-meta{color:#a8b8d6}
+.mini-header-dot{background:#8cb8ff;opacity:1}
+.mini-header-mark{
+  border-color:rgba(139,184,255,.42);
+}
+.mini-header-mark i{background:#9fc4ff}
