@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-23T01:38:35+09:00",
-  "checkedAt": "2026-12-23T01:38:35+09:00",
+  "updatedAt": "2026-12-23T06:41:48+09:00",
+  "checkedAt": "2026-12-23T06:41:48+09:00",
   "items": [
+    {
+      "title": "あなたが買ったPC、本当にメーカーから届いてますか？デルなら安心の理由 ～頭を悩ませるIT担当者にDell Proシリーズの高セキュリティと対策を解説[Sponsored]",
+      "brand": "",
+      "publishedAt": "2026-12-23",
+      "summary": "企業を狙ったサイバー攻撃は連日のように報じられている。大手企業のシステムが停止し、その影響が取引先や一般消費者にまで及ぶケースも少なくない。そして、AIを活用して効率化を図っているのは、企業だけではない。企業の情報を狙う攻撃者もまた、AIを大いに活用しているのだ。",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/special/2164485.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "【PC短評】5.5型タッチ液晶&バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」",
+      "brand": "",
+      "publishedAt": "2026-12-23",
+      "summary": "天空が12月4日に発表した「TENKU PICO 5」は、5.5型フルHDタッチ液晶と4,000mAhバッテリを内蔵したタブレットタイプの超小型Windows PCだ。CPUには、Eコアのみで8コア/8スレッドを構成するAlder Lake-Nの「Core i3-N300」を搭載する。",
+      "url": "https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "[本日の一品]スマホ充電もできる電動空気入れ、車載しておくと何かと便利",
       "brand": "",
@@ -14,59 +36,11 @@
       "sourceType": "industry_media"
     },
     {
-      "title": "Samsung、CES 2027でBespoke AI家電の新モデルを披露へ",
-      "brand": "Samsung",
-      "publishedAt": "2026-12-22",
-      "summary": "702L容量のBespoke AI Refrigerator SpaceMax、2027 Bespoke AI Laundry Combo、24インチBespoke AI Built-in OvenをCES 2027で展示予定。現時点では発売時期・価格は未発表で、国・地域ごとの仕様差もあり得ると案内。",
-      "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
-      "category": "スマートホーム・家電",
-      "price": "",
-      "releaseDate": "2027年1月5日～7日（CES展示予定）",
-      "sourceType": "official",
-      "products": [
-        {
-          "productName": "Bespoke AI Refrigerator SpaceMax",
-          "manufacturer": "Samsung",
-          "productImageUrl": "",
-          "productPrice": "",
-          "productReleaseDate": "未発表",
-          "productUrl": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027"
-        },
-        {
-          "productName": "2027 Bespoke AI Laundry Combo",
-          "manufacturer": "Samsung",
-          "productImageUrl": "",
-          "productPrice": "",
-          "productReleaseDate": "未発表",
-          "productUrl": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027"
-        },
-        {
-          "productName": "Bespoke AI Built-in Oven 24-inch",
-          "manufacturer": "Samsung",
-          "productImageUrl": "",
-          "productPrice": "",
-          "productReleaseDate": "未発表",
-          "productUrl": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027"
-        }
-      ]
-    },
-    {
-      "title": "電源タップの充電器、全部抜く。合計160Wで5ポートありゃ十分でしょう！",
+      "title": "NURO 光、「ゲーミングルーター」オプション提供、ラグとマッチングエラーを低減",
       "brand": "",
-      "publishedAt": "2026-12-22",
-      "summary": "UGREENの「Nexode Pro 160W 5ポート充電器」は単ポート最大140W、合計160Wの出力に対応し、5台の機器を同時に充電可能。バラバラの充電器を、これ1台に集約！",
-      "url": "https://www.gizmodo.jp/article/2612-ugreen-nexode-pro-160w-charger/",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "重量約30g、iPhone Duo／iPhone 18専用のホワイトアラミド繊維ケース発売",
-      "brand": "",
-      "publishedAt": "2026-12-22",
-      "summary": "AULUMU Technologyは、iPhone DuoとiPhone 18専用「銀翼ドット柄 ホワイトアラミド繊維 スマホケース」を発売。均一に編み込まれた1000Dアラミドファイバーを採用し、厚さは約1.4mm、重量は約30gとなる。",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/22/news091.html",
+      "publishedAt": "2026-12-23",
+      "summary": "ソニーネットワークコミュニケーションズ株式会社は12月22日、光回線サービス「NURO 光」において、オンラインゲームや配信などの通信環境を最適化する新たなオプションサービス「ゲーミングルーター」と「ゲーミングルーター 10ギガ」の提供を開始した。",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166993.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
