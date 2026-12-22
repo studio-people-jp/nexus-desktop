@@ -442,7 +442,7 @@ if (hololiveViewport && hololiveList && hololiveUpdated) {
 
 // NEXUS periodic full-page refresh (kiosk / always-on display)
 (() => {
-  const REFRESH_INTERVAL_MS = 15 * 60 * 1000;
+  const REFRESH_INTERVAL_MS = 5 * 60 * 1000;
   const OFFLINE_RETRY_MS = 60 * 1000;
 
   function schedulePageRefresh(delay = REFRESH_INTERVAL_MS) {
