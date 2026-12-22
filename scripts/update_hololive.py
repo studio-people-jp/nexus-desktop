@@ -320,7 +320,13 @@ def main() -> None:
         live = not confirmed_ended and (
             youtube_live or holodule_live or api_record_missing or end_uncertain
         )
-        availability = "unknown" if api_record_missing or end_uncertain else ("live" if live else "offline")
+        availability = (
+            "end_pending" if end_uncertain
+            else "unknown" if api_record_missing
+            else "live" if live
+            else "upcoming" if starts_at > now
+            else "offline"
+        )
         if starts_at <= now and not live:
             skipped_past += 1
             continue
@@ -332,6 +338,7 @@ def main() -> None:
             'talent': talent,
             "live": live,
             "availability": availability,
+            "status": availability,
             "broadcastState": snippet.get("liveBroadcastContent", ""),
             "actualEndTime": live_details.get("actualEndTime"),
             "checkedAt": datetime.now(JST).isoformat(),
