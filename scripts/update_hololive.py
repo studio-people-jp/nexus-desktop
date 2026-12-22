@@ -7,6 +7,7 @@ import json
 import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime
+import time
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import quote, urlencode, urlparse
@@ -171,16 +172,23 @@ def resolve_schedule_date(month_day: tuple[int, int], today: date) -> date:
 
 def main() -> None:
     previous = {}
+    previous_live_urls = set()
     if OUTPUT.exists():
         try:
             old = json.loads(OUTPUT.read_text(encoding="utf-8"))
+            old_streams = old.get("streams", [])
             previous = {
                 item.get("url"): item.get("title")
-                for item in old.get("streams", [])
+                for item in old_streams
                 if item.get("url") and item.get("title") and item.get("title") != "配信予定"
+            }
+            previous_live_urls = {
+                item.get("url") for item in old_streams
+                if item.get("url") and item.get("live")
             }
         except (OSError, json.JSONDecodeError, AttributeError):
             previous = {}
+            previous_live_urls = set()
 
     html = fetch(SOURCE_URL)
     parser = ScheduleParser()
@@ -194,6 +202,64 @@ def main() -> None:
     skipped_past = 0
     video_ids = [extract_video_id(item['url']) for item in parser.items]
     youtube_details = get_youtube_video_details([value for value in video_ids if value])
+
+    # A previously-live broadcast that now reports "none" is only an end
+    # candidate. Confirm it with a second API read after 60 seconds. If the
+    # follow-up read fails or omits the video, retain the last known live row
+    # as uncertain rather than incorrectly marking it offline.
+    end_candidate_ids = set()
+    for item in parser.items:
+        url = item["url"]
+        video_id = extract_video_id(url)
+        video = youtube_details.get(video_id, {}) if video_id else {}
+        snippet = video.get("snippet", {})
+        live_details = video.get("liveStreamingDetails", {})
+        class_text = item.get("classes", "").lower()
+        attributes = item.get("attributes", [])
+        status_values = [
+            str(a.get("stream-status", "")).strip().lower()
+            for a in attributes
+        ] + [
+            str(a.get("data-status", "")).strip().lower()
+            for a in attributes
+        ]
+        holodule_live = (
+            any(value == "live" for value in status_values)
+            or any(token in class_text for token in ("live", "on-air", "onair"))
+        )
+        if (
+            url in previous_live_urls
+            and video_id
+            and video_id in youtube_details
+            and snippet.get("liveBroadcastContent") == "none"
+            and not live_details.get("actualEndTime")
+            and not holodule_live
+        ):
+            end_candidate_ids.add(video_id)
+
+    followup_details = {}
+    if end_candidate_ids:
+        print(f"Confirming {len(end_candidate_ids)} possible stream endings after 60 seconds.")
+        time.sleep(60)
+        try:
+            followup_details = get_youtube_video_details(sorted(end_candidate_ids))
+        except Exception as error:
+            print(f"End confirmation unavailable; retaining previous live state: {type(error).__name__}")
+        youtube_details.update(followup_details)
+
+    confirmed_end_ids = {
+        video_id
+        for video_id, video in followup_details.items()
+        if video.get("liveStreamingDetails", {}).get("actualEndTime")
+        or video.get("snippet", {}).get("liveBroadcastContent") == "none"
+    }
+    uncertain_end_ids = end_candidate_ids - confirmed_end_ids
+    # A follow-up that reports live again cancels the end candidate.
+    uncertain_end_ids = {
+        video_id for video_id in uncertain_end_ids
+        if video_id not in followup_details
+        or followup_details[video_id].get("snippet", {}).get("liveBroadcastContent") != "live"
+    }
 
     for item in parser.items:
         text = " ".join(" ".join(item["text"]).split())
@@ -233,10 +299,28 @@ def main() -> None:
         class_text = item.get('classes', '').lower()
         status_values = [str(a.get('stream-status', '')).strip().lower() for a in item.get('attributes', [])]
         status_values.extend(str(a.get('data-status', '')).strip().lower() for a in item.get('attributes', []))
-        youtube_live = snippet.get('liveBroadcastContent') == 'live'
-        if live_details.get('actualStartTime') and not live_details.get('actualEndTime'):
+        youtube_live = snippet.get("liveBroadcastContent") == "live"
+        if live_details.get("actualStartTime") and not live_details.get("actualEndTime"):
             youtube_live = True
-        live = youtube_live or any(value == 'live' for value in status_values) or any(token in class_text for token in ('live', 'on-air', 'onair'))
+
+        holodule_live = (
+            any(value == "live" for value in status_values)
+            or any(token in class_text for token in ("live", "on-air", "onair"))
+        )
+        api_record_missing = bool(
+            video_id and url in previous_live_urls and video_id not in youtube_details
+        )
+        end_uncertain = bool(video_id and video_id in uncertain_end_ids)
+        # actualEndTime and a repeated "none" response are authoritative end
+        # signals. API failures/missing records preserve the last live state.
+        confirmed_ended = bool(
+            live_details.get("actualEndTime")
+            or (video_id and video_id in confirmed_end_ids)
+        )
+        live = not confirmed_ended and (
+            youtube_live or holodule_live or api_record_missing or end_uncertain
+        )
+        availability = "unknown" if api_record_missing or end_uncertain else ("live" if live else "offline")
         if starts_at <= now and not live:
             skipped_past += 1
             continue
@@ -246,10 +330,13 @@ def main() -> None:
             'startsAt': live_details.get('actualStartTime') or starts_at.isoformat(),
             'title': snippet.get('title') or item.get('title_hint') or previous.get(url) or '',
             'talent': talent,
-            'live': live,
-            'broadcastState': snippet.get('liveBroadcastContent', ''),
-            'channelId': snippet.get('channelId', ''),
-            'url': url,
+            "live": live,
+            "availability": availability,
+            "broadcastState": snippet.get("liveBroadcastContent", ""),
+            "actualEndTime": live_details.get("actualEndTime"),
+            "checkedAt": datetime.now(JST).isoformat(),
+            "channelId": snippet.get("channelId", ""),
+            "url": url,
         })
 
     # Avoid publishing an empty schedule if the source markup unexpectedly changes.
@@ -281,6 +368,7 @@ def main() -> None:
     streams.sort(key=lambda item: item["startsAt"])
     payload = {
         "updatedAt": datetime.now(JST).isoformat(),
+        "checkedAt": datetime.now(JST).isoformat(),
         "source": SOURCE_URL,
         "streams": streams,
     }
