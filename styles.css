@@ -993,7 +993,6 @@ body{
     padding:0 0 4px;
     overflow:hidden;
   }
-  .left-column-spacer{grid-area:spacer;min-height:0;pointer-events:none}
   .clock-panel{grid-area:clock}
   .feed-panel{grid-area:news}
   .quick-access-panel{grid-area:quick}
@@ -1003,7 +1002,6 @@ body{
   .desktop-shell{padding-top:14px;padding-bottom:14px}
   .mini-header{margin-bottom:10px}
   .mini-header-meta{font-size:6px;letter-spacing:.1em}
-  .left-column-spacer{display:none}
   .workspace{height:auto;max-height:none}
 }
 @media(max-width:390px){
@@ -1011,49 +1009,40 @@ body{
 }
 
 
-/* Keep the mini header in the left column; the hololive column stays top-aligned. */
+/* Four explicit left-column rows; no spacer track. Keep hololive fixed on the right. */
 @media(min-width:651px){
   .workspace{
     grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
-    grid-template-rows:max-content 0 max-content max-content max-content;
+    grid-template-rows:max-content max-content max-content max-content;
     grid-template-areas:
       "mini holo"
-      "spacer holo"
       "clock holo"
       "news holo"
       "quick holo";
-    align-items:stretch;
-  }
-  .mini-header{
-    grid-area:mini;
-    align-self:start;
-    width:100%;
-    margin:0;
-  }
-  .left-column-spacer{
-    grid-area:spacer;
-    height:0;
+    align-items:start;
+    align-content:start;
+    flex:1 1 auto;
     min-height:0;
-    pointer-events:none;
+    height:auto;
+    max-height:none;
+    gap:12px 18px;
+    padding:0 0 4px;
+    overflow:visible;
   }
-  .clock-panel{grid-area:clock}
-  .feed-panel{grid-area:news}
-  .quick-access-panel{grid-area:quick}
+  .mini-header{grid-area:mini;align-self:start;width:100%;margin:0}
+  .clock-panel{grid-area:clock;align-self:start}
+  .feed-panel{grid-area:news;align-self:start;min-width:0}
+  .quick-access-panel{grid-area:quick;align-self:start;height:auto}
   .hololive-column{
     grid-area:holo;
-    grid-row:1 / -1;
+    grid-row:1 / span 4;
     align-self:stretch;
     min-height:0;
     height:100%;
   }
 }
 @media(max-width:650px){
-  .mini-header{
-    grid-area:auto;
-    width:100%;
-    margin:0 0 10px;
-  }
-  .left-column-spacer{display:none}
+  .mini-header{grid-area:auto;width:100%;margin:0 0 10px}
   .workspace{grid-template-areas:none}
 }
 
