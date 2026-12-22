@@ -458,3 +458,18 @@ if (hololiveViewport && hololiveList && hololiveUpdated) {
 
   schedulePageRefresh();
 })();
+
+
+// NEXUS appearance follows the current operating-system/browser theme without a reload.
+(() => {
+  const preference = window.matchMedia("(prefers-color-scheme: dark)");
+  const applyTheme = () => {
+    const theme = preference.matches ? "dark" : "light";
+    document.documentElement.dataset.theme = theme;
+    const themeColor = document.querySelector('meta[name="theme-color"]');
+    if (themeColor) themeColor.setAttribute("content", theme === "dark" ? "#080d19" : "#edf2f7");
+  };
+  applyTheme();
+  if (preference.addEventListener) preference.addEventListener("change", applyTheme);
+  else preference.addListener(applyTheme);
+})();
