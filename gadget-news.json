@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-22T22:15:00+09:00",
-  "checkedAt": "2026-12-22T22:15:00+09:00",
+  "updatedAt": "2026-12-23T01:38:35+09:00",
+  "checkedAt": "2026-12-23T01:38:35+09:00",
   "items": [
+    {
+      "title": "[本日の一品]スマホ充電もできる電動空気入れ、車載しておくと何かと便利",
+      "brand": "",
+      "publishedAt": "2026-12-23",
+      "summary": "電動空気入れと言えば、かつてはクルマのシガーソケットを電源にして、クルマのタイヤに空気を入れるという自家発電タイプが主流だったように思います。",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2167078.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "Samsung、CES 2027でBespoke AI家電の新モデルを披露へ",
       "brand": "Samsung",
@@ -40,42 +51,26 @@
       ]
     },
     {
-      "title": "Apple Home Collectionのスマートホームアクセサリーが販売開始",
-      "brand": "Apple / LG Electronics / Schneider Electric",
-      "publishedAt": "2026-12-16",
-      "summary": "ビデオドアベル、屋内・屋外カメラ、フラッドライトカメラ、スマートデッドボルト、スマートサーモスタット、温度センサーの一部が対象地域で販売開始。日本での販売は発表文で確認できず。米国価格は公式ページに記載。",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "category": "スマートホーム",
-      "price": "米国価格：LG Indoor Cam Plug-In $199.95～、ほか製品別",
-      "releaseDate": "2026年12月16日（対象地域で一部販売開始）",
-      "sourceType": "official",
-      "products": [
-        {
-          "productName": "Apple Home Collection（LG製スマートホームアクセサリー各種）",
-          "manufacturer": "LG Electronics / Schneider Electric",
-          "productImageUrl": "",
-          "productPrice": "米国価格 $39.95～",
-          "productReleaseDate": "2026年12月16日（対象地域で一部販売開始）",
-          "productUrl": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/"
-        }
-      ]
+      "title": "電源タップの充電器、全部抜く。合計160Wで5ポートありゃ十分でしょう！",
+      "brand": "",
+      "publishedAt": "2026-12-22",
+      "summary": "UGREENの「Nexode Pro 160W 5ポート充電器」は単ポート最大140W、合計160Wの出力に対応し、5台の機器を同時に充電可能。バラバラの充電器を、これ1台に集約！",
+      "url": "https://www.gizmodo.jp/article/2612-ugreen-nexode-pro-160w-charger/",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
     },
     {
-      "title": "Insta360 Toast、持ち運べるE-inkデジタルフォトカードとして紹介",
-      "brand": "Insta360",
-      "publishedAt": "2026-12-16",
-      "summary": "公式ブログでToastを紹介。3.7インチ6色E-inkディスプレイ、写真の遠隔送信、最大195日間のバッテリー駆動をうたう。日本価格13,400円（税込）、発売日は12月1日。",
-      "url": "https://www.insta360.com/blog-jp/toast-launch-html",
-      "category": "デジタルフォトディスプレイ",
-      "price": "13,400円（税込）",
-      "releaseDate": "2026年12月1日",
-      "sourceType": "official",
-      "productName": "Insta360 Toast",
-      "manufacturer": "Insta360",
-      "productImageUrl": "https://wassets.insta360.com/common/4de88a2b571d429cad811249378300dc/25-10.png",
-      "productPrice": "13,400円（税込）",
-      "productReleaseDate": "2026年12月1日",
-      "productUrl": "https://www.insta360.com/product/insta360-toast?from=nav"
+      "title": "重量約30g、iPhone Duo／iPhone 18専用のホワイトアラミド繊維ケース発売",
+      "brand": "",
+      "publishedAt": "2026-12-22",
+      "summary": "AULUMU Technologyは、iPhone DuoとiPhone 18専用「銀翼ドット柄 ホワイトアラミド繊維 スマホケース」を発売。均一に編み込まれた1000Dアラミドファイバーを採用し、厚さは約1.4mm、重量は約30gとなる。",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/22/news091.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
     }
   ]
 }
