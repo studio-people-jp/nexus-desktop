@@ -1,50 +1,81 @@
 {
-  "updatedAt": "2026-12-22T17:53:16+09:00",
-  "checkedAt": "2026-12-22T17:53:16+09:00",
+  "updatedAt": "2026-12-22T22:15:00+09:00",
+  "checkedAt": "2026-12-22T22:15:00+09:00",
   "items": [
     {
-      "title": "週刊アスキー特別編集 週アス2027January - ASCII.jp",
-      "brand": "",
+      "title": "Samsung、CES 2027でBespoke AI家電の新モデルを披露へ",
+      "brand": "Samsung",
       "publishedAt": "2026-12-22",
-      "summary": "週刊アスキー特別編集 週アス2027January ASCII.jp",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GOWUyQ2hvU0FYTUpZSzF2eUxaUldaUnM3RXhLQTVyUjVlYW85SXRBWC15M0tZd2plckJfcVE5ZUdCcUJpX3dBdC1OWDgwZWNfWi04cA?oc=5",
-      "category": "ガジェット",
+      "summary": "702L容量のBespoke AI Refrigerator SpaceMax、2027 Bespoke AI Laundry Combo、24インチBespoke AI Built-in OvenをCES 2027で展示予定。現時点では発売時期・価格は未発表で、国・地域ごとの仕様差もあり得ると案内。",
+      "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+      "category": "スマートホーム・家電",
       "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "releaseDate": "2027年1月5日～7日（CES展示予定）",
+      "sourceType": "official",
+      "products": [
+        {
+          "productName": "Bespoke AI Refrigerator SpaceMax",
+          "manufacturer": "Samsung",
+          "productImageUrl": "",
+          "productPrice": "",
+          "productReleaseDate": "未発表",
+          "productUrl": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027"
+        },
+        {
+          "productName": "2027 Bespoke AI Laundry Combo",
+          "manufacturer": "Samsung",
+          "productImageUrl": "",
+          "productPrice": "",
+          "productReleaseDate": "未発表",
+          "productUrl": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027"
+        },
+        {
+          "productName": "Bespoke AI Built-in Oven 24-inch",
+          "manufacturer": "Samsung",
+          "productImageUrl": "",
+          "productPrice": "",
+          "productReleaseDate": "未発表",
+          "productUrl": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027"
+        }
+      ]
     },
     {
-      "title": "複数の銀行が古いバージョンのiOSや不正プログラムに注意喚起、アプリ・OSの最新版へのアップデートを",
-      "brand": "",
-      "publishedAt": "2026-12-22",
-      "summary": "複数の銀行が、不正なプログラムに対する注意喚起や、古いスマートフォンのOS（特にiOS）に対するサポート終了のアナウンスを行っている。また、原因について確定的な情報はないが、銀行アプリを通じてのものと疑われる不正出金被害が報道されている。利用者は、スマートフォンのOSおよび銀行アプリを、最新版にアップデートしておきたい。",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2166766.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "title": "Apple Home Collectionのスマートホームアクセサリーが販売開始",
+      "brand": "Apple / LG Electronics / Schneider Electric",
+      "publishedAt": "2026-12-16",
+      "summary": "ビデオドアベル、屋内・屋外カメラ、フラッドライトカメラ、スマートデッドボルト、スマートサーモスタット、温度センサーの一部が対象地域で販売開始。日本での販売は発表文で確認できず。米国価格は公式ページに記載。",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "category": "スマートホーム",
+      "price": "米国価格：LG Indoor Cam Plug-In $199.95～、ほか製品別",
+      "releaseDate": "2026年12月16日（対象地域で一部販売開始）",
+      "sourceType": "official",
+      "products": [
+        {
+          "productName": "Apple Home Collection（LG製スマートホームアクセサリー各種）",
+          "manufacturer": "LG Electronics / Schneider Electric",
+          "productImageUrl": "",
+          "productPrice": "米国価格 $39.95～",
+          "productReleaseDate": "2026年12月16日（対象地域で一部販売開始）",
+          "productUrl": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/"
+        }
+      ]
     },
     {
-      "title": "経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表",
-      "brand": "",
-      "publishedAt": "2026-12-22",
-      "summary": "経済産業省と独立行政法人情報処理推進機構（IPA）は12月22日、2027年以降の情報処理技術者試験および情報処理安全確保支援士試験の制度について発表した。",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2166911.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "米国3大キャリアが楽天出資の衛星会社と提携、市販スマホで使える衛星通信を2027年開始へ",
-      "brand": "",
-      "publishedAt": "2026-12-22",
-      "summary": "米国の携帯大手3社（AT&T、T-Mobile、Verizon）が設立した合弁会社は21日、低軌道衛星通信を手がける米AST SpaceMobile（AST）を初の戦略的パートナーに選定することで基本合意したと発表した。",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2166827.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "title": "Insta360 Toast、持ち運べるE-inkデジタルフォトカードとして紹介",
+      "brand": "Insta360",
+      "publishedAt": "2026-12-16",
+      "summary": "公式ブログでToastを紹介。3.7インチ6色E-inkディスプレイ、写真の遠隔送信、最大195日間のバッテリー駆動をうたう。日本価格13,400円（税込）、発売日は12月1日。",
+      "url": "https://www.insta360.com/blog-jp/",
+      "category": "デジタルフォトディスプレイ",
+      "price": "13,400円（税込）",
+      "releaseDate": "2026年12月1日",
+      "sourceType": "official",
+      "productName": "Insta360 Toast",
+      "manufacturer": "Insta360",
+      "productImageUrl": "",
+      "productPrice": "13,400円（税込）",
+      "productReleaseDate": "2026年12月1日",
+      "productUrl": "https://store.insta360.com/product/toast"
     }
   ]
 }
