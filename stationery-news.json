@@ -1,50 +1,118 @@
 {
-  "updatedAt": "2026-12-22T17:53:09+09:00",
-  "checkedAt": "2026-12-22T17:53:09+09:00",
+  "updatedAt": "2026-12-22T22:15:00+09:00",
+  "checkedAt": "2026-12-22T22:15:00+09:00",
   "items": [
     {
-      "title": "先生も保護者も欲しくなる！ 7万点が集まる「文具女子博2026」で見つけたアイデア文具 - こどもとIT",
-      "brand": "",
+      "title": "レイメイ藤井、ワークスタイルグッズシリーズを2027年2月上旬に発売",
+      "brand": "レイメイ藤井",
       "publishedAt": "2026-12-22",
-      "summary": "先生も保護者も欲しくなる！ 7万点が集まる「文具女子博2026」で見つけたアイデア文具 こどもとIT",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sLWZsTk1TYUx4RzVUVDZobURaa3pQMWJRYmJ0aEd5dW1aVzA5MlU4YnYtM3VzZDhqMzNtM3EzZlI1V2dlcXN3RmN1S05tYm9neVFyOTNfSjQtakRTLUFjdXFJVndrb2c?oc=5",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "summary": "オフィスやリモートワークで使う道具を整理・携帯できるバッグ＆ポーチ全5アイテムを発表。価格は税込1,320円～9,900円。",
+      "url": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html",
+      "category": "文具収納・バッグ・ポーチ",
+      "price": "税込1,320円～9,900円",
+      "releaseDate": "2027年2月上旬",
+      "sourceType": "official",
+      "products": [
+        {
+          "productName": "ファスナー付きデスクトートバッグ QB1605",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "9,900円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
+        },
+        {
+          "productName": "A4オープンデスクバッグ QB1606",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "5,060円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
+        },
+        {
+          "productName": "2WAYワークポーチ QB1607",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "3,520円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
+        },
+        {
+          "productName": "デスクポーチ QB1608",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "2,640円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
+        },
+        {
+          "productName": "ループミニポーチ QB1609",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "1,320円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
+        }
+      ]
     },
     {
-      "title": "【新製品】ドラえもんのアクションボールペンが新登場！",
-      "brand": "",
+      "title": "くらはしれい文具シリーズ第10弾、2027年1月20日発売",
+      "brand": "学研ステイフル",
+      "publishedAt": "2026-12-21",
+      "summary": "猫とハートをモチーフにしたリングノート、缶入りメモ、付箋、レターセット、ぽち袋などを発表。全国のロフトで先行販売予定。",
+      "url": "https://www.gakkensf.co.jp/info/kr_10dan/",
+      "category": "ノート・メモ・付箋・レター用品",
+      "price": "",
+      "releaseDate": "2027年1月20日",
+      "sourceType": "official",
+      "products": [
+        {
+          "productName": "くらはしれい 文具シリーズ第10弾",
+          "manufacturer": "学研ステイフル",
+          "productImageUrl": "",
+          "productPrice": "",
+          "productReleaseDate": "2027年1月20日",
+          "productUrl": "https://www.gakkensf.co.jp/info/kr_10dan/"
+        }
+      ]
+    },
+    {
+      "title": "KAYOU＋、パワーパフ ガールズのステーショナリーを数量限定発売",
+      "brand": "KAYOU＋",
+      "publishedAt": "2026-12-21",
+      "summary": "ボールペン、リングノート、フレークシール、ダイカットステッカーを12月21日発売。価格は税込385円～1,320円。",
+      "url": "https://kayouplus.com/news/%E3%83%91%E3%83%AF%E3%83%BC%E3%83%91%E3%83%95-%E3%82%AC%E3%83%BC%E3%83%AB%E3%82%BA%E9%99%90%E5%AE%9A%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AA%E3%83%BC%EF%BD%9Ckayou%EF%BC%8B/",
+      "category": "筆記具・ノート・シール",
+      "price": "税込385円～1,320円",
+      "releaseDate": "2026年12月21日",
+      "sourceType": "official",
+      "products": [
+        {
+          "productName": "PPG tinteボールペン 0.5mm",
+          "manufacturer": "KAYOU＋",
+          "productImageUrl": "",
+          "productPrice": "880円（税込）",
+          "productReleaseDate": "2026年12月21日",
+          "productUrl": "https://kayouplus.com/news/%E3%83%91%E3%83%AF%E3%83%BC%E3%83%91%E3%83%95-%E3%82%AC%E3%83%BC%E3%83%AB%E3%82%BA%E9%99%90%E5%AE%9A%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AA%E3%83%BC%EF%BD%9Ckayou%EF%BC%8B/"
+        }
+      ]
+    },
+    {
+      "title": "ショウワノート「ドラえもん アクションボールペン」が登場",
+      "brand": "ショウワノート",
       "publishedAt": "2026-12-22",
-      "summary": "ショウワノートは、「ドラえもん アクションボールペン」を発売した。価格は税込1,650円。 『ドラえもん アクションボールペン』を楽天でチェック",
+      "summary": "文具のとびらが新製品として紹介。製品の詳細仕様・メーカー公式価格は今回確認できた一次情報では未確認。",
       "url": "https://www.buntobi.com/articles/entry/news/023049/",
-      "category": "文房具",
+      "category": "ボールペン",
       "price": "",
       "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "【新製品】「コジコジ」の全6柄！油性マーカー「おなまえ上手 COJI-COJI」",
-      "brand": "",
-      "publishedAt": "2026-12-22",
-      "summary": "パイロットコーポレーションは、油性マーカー「おなまえ上手（じょうず）」と、さくらももこさん原作の人気作品「COJI-COJI（コジコジ）」とのコラボレーション商品として「おなまえ上手 COJI-COJI」（税込275円）を2026年12月17日から数量限定で発売した。 『おなまえ上手 COJI-COJI』を楽天でチェック 『おなまえ上手 COJI-COJI』をAmazonでチェック",
-      "url": "https://www.buntobi.com/articles/entry/news/023047/",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "「第10回 文具女子アワード 」NOLTY アイコンスタンプ「テチョコ」大賞 受賞 - オフィスマガジン",
-      "brand": "",
-      "publishedAt": "2026-12-22",
-      "summary": "「第10回 文具女子アワード 」NOLTY アイコンスタンプ「テチョコ」大賞 受賞 オフィスマガジン",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iZS1pUFE2MU9Tcm9McGswc1N1WG1WYmVOenZzME1BTG1nNkJCTWhZaTlac3M4QlFQZVVBLWFoUnlrdkJMSFhRdUcxYXBidURhanllNA?oc=5",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "sourceType": "industry_media",
+      "productName": "ドラえもん アクションボールペン",
+      "manufacturer": "ショウワノート",
+      "productImageUrl": "",
+      "productPrice": "",
+      "productReleaseDate": "",
+      "productUrl": ""
     }
   ]
 }
