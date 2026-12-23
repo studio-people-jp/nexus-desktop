@@ -3,6 +3,7 @@ name: NEXUS News Collector
 on:
   # Run once when this workflow definition changes, so configuration changes are testable.
   push:
+    branches: [main]
     paths:
       - ".github/workflows/nexus-news-collector.yml"
       - "scripts/collect_news.py"
