@@ -255,7 +255,7 @@ setInterval(loadAllNewsFeeds, 5 * 60 * 1000);
 const hololiveViewport = document.getElementById("hololive-viewport");
 const hololiveList = document.getElementById("hololive-stream-list");
 const hololiveUpdated = document.getElementById("hololive-updated");
-let scrollTimer = null;
+
 
 function getStreamStartTime(stream) {
   if (stream.startsAt) {
@@ -291,6 +291,8 @@ function isJapaneseHololiveTalent(stream) {
   return talent === "AZKi" || /[ぁ-んァ-ヶ一-龯]/u.test(talent);
 }
 
+let lastHololiveRenderSignature = null;
+
 function renderHololiveSchedule(payload) {
   const now = Date.now();
   const japaneseStreams = (Array.isArray(payload.streams) ? payload.streams : [])
@@ -303,7 +305,17 @@ function renderHololiveSchedule(payload) {
       return startTime !== null && startTime > now;
     })
     .sort((a, b) => getStreamStartTime(a) - getStreamStartTime(b));
-  const streams = [...liveStreams, ...upcomingStreams];
+
+  // Preserve the current scroll position when polling returns the same visible
+  // schedule. Rebuild only when its displayed contents actually change.
+  if (payload.updatedAt) {
+    hololiveUpdated.textContent = "UPDATED " + new Date(payload.updatedAt).toLocaleTimeString("ja-JP", {hour:"2-digit",minute:"2-digit",timeZone:"Asia/Tokyo"});
+  } else {
+    hololiveUpdated.textContent = "SCHEDULE";
+  }
+  const renderSignature = JSON.stringify([...liveStreams, ...upcomingStreams]);
+  if (renderSignature === lastHololiveRenderSignature) return;
+  lastHololiveRenderSignature = renderSignature;
 
   hololiveList.replaceChildren();
 
@@ -313,7 +325,7 @@ function renderHololiveSchedule(payload) {
   hololiveList.append(liveHeading);
 
   function createStreamRow(stream) {
-    const row = document.createElement("article");
+    const row = document.createElement(stream.url ? "a" : "article");
     row.className = "hololive-stream" + (stream.live ? " is-live" : "");
     if (stream.availability === "unknown" || stream.availability === "end_pending") row.classList.add("is-status-unknown");
 
@@ -352,10 +364,10 @@ function renderHololiveSchedule(payload) {
 
     row.append(time, body);
     if (stream.url) {
-      row.dataset.url = stream.url;
-      row.tabIndex = 0;
-      row.setAttribute("role", "link");
-      row.addEventListener("click", () => window.open(stream.url, "_blank", "noopener,noreferrer"));
+      row.href = stream.url;
+      row.target = "_blank";
+      row.rel = "noopener noreferrer";
+      row.setAttribute("aria-label", `${stream.talent || "配信者未設定"}：${stream.title || "配信タイトル未設定"}（YouTubeで開く）`);
     }
     return row;
   }
@@ -377,55 +389,68 @@ function renderHololiveSchedule(payload) {
     upcomingStreams.forEach((stream) => hololiveList.append(createStreamRow(stream)));
   }
 
-  if (payload.updatedAt) {
-    hololiveUpdated.textContent = "UPDATED " + new Date(payload.updatedAt).toLocaleTimeString("ja-JP", {hour:"2-digit",minute:"2-digit",timeZone:"Asia/Tokyo"});
-  } else {
-    hololiveUpdated.textContent = "SCHEDULE";
-  }
-
   const originalRows = Array.from(hololiveList.children);
   hololiveList.dataset.loop = "false";
   requestAnimationFrame(() => {
     const originalHeight = hololiveList.scrollHeight;
     if (originalHeight > hololiveViewport.clientHeight + 2) {
       originalRows.forEach((row) => {
-        const clone = row.cloneNode(true);
-        if (clone.dataset.url) {
-          clone.addEventListener("click", () => window.open(clone.dataset.url, "_blank", "noopener,noreferrer"));
-        }
-        hololiveList.append(clone);
+        hololiveList.append(row.cloneNode(true));
       });
       hololiveList.dataset.loop = "true";
     }
     startHololiveAutoScroll();
   });
 }
-function startHololiveAutoScroll() {
-  if (scrollTimer) cancelAnimationFrame(scrollTimer);
-  hololiveList.style.transform = "translate3d(0, 0, 0)";
+let scrollFrameId = null;
+let scrollStartFrameId = null;
+let scrollGeneration = 0;
+let scrollOffset = 0;
 
-  requestAnimationFrame(() => {
-    if (hololiveList.dataset.loop !== "true") return;
+function startHololiveAutoScroll() {
+  // Cancel pending starts and active frames. The generation guard also makes
+  // callbacks already queued by rapid resize events harmless.
+  scrollGeneration += 1;
+  const generation = scrollGeneration;
+  if (scrollFrameId !== null) cancelAnimationFrame(scrollFrameId);
+  if (scrollStartFrameId !== null) cancelAnimationFrame(scrollStartFrameId);
+  scrollFrameId = null;
+  scrollStartFrameId = null;
+
+  scrollStartFrameId = requestAnimationFrame(() => {
+    scrollStartFrameId = null;
+    if (generation !== scrollGeneration) return;
+    if (hololiveList.dataset.loop !== "true") {
+      scrollOffset = 0;
+      hololiveList.style.transform = "translate3d(0, 0, 0)";
+      return;
+    }
+
     // The second half is a copy of the first, allowing a seamless upward loop.
     const cycleHeight = hololiveList.scrollHeight / 2;
-    if (cycleHeight <= hololiveViewport.clientHeight + 2) return;
+    if (cycleHeight <= hololiveViewport.clientHeight + 2) {
+      scrollOffset = 0;
+      hololiveList.style.transform = "translate3d(0, 0, 0)";
+      return;
+    }
 
-    let offset = 0;
+    scrollOffset %= cycleHeight;
+    hololiveList.style.transform = `translate3d(0, ${-scrollOffset}px, 0)`;
     let previousTime = 0;
     const speed = 34;
 
     const tick = (now) => {
+      if (generation !== scrollGeneration) return;
       if (!previousTime) previousTime = now;
       const elapsed = Math.min((now - previousTime) / 1000, 0.05);
       previousTime = now;
 
-      offset += speed * elapsed;
-      if (offset >= cycleHeight) offset -= cycleHeight;
-      hololiveList.style.transform = `translate3d(0, ${-offset}px, 0)`;
-      scrollTimer = requestAnimationFrame(tick);
+      scrollOffset = (scrollOffset + speed * elapsed) % cycleHeight;
+      hololiveList.style.transform = `translate3d(0, ${-scrollOffset}px, 0)`;
+      scrollFrameId = requestAnimationFrame(tick);
     };
 
-    scrollTimer = requestAnimationFrame(tick);
+    scrollFrameId = requestAnimationFrame(tick);
   });
 }
 
