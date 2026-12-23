@@ -476,19 +476,58 @@ if (hololiveViewport && hololiveList && hololiveUpdated) {
 (() => {
   const REFRESH_INTERVAL_MS = 5 * 60 * 1000;
   const OFFLINE_RETRY_MS = 60 * 1000;
+  const countdownEl = document.getElementById("page-refresh-time");
+  const countdownPanel = document.getElementById("page-refresh-countdown");
+  let refreshDeadline = Date.now() + REFRESH_INTERVAL_MS;
+  let retryTimer = null;
+  let refreshRequested = false;
 
-  function schedulePageRefresh(delay = REFRESH_INTERVAL_MS) {
-    window.setTimeout(() => {
-      // Keep the current dashboard visible if the network is temporarily unavailable.
-      if (navigator.onLine) {
-        window.location.reload();
-        return;
-      }
-      schedulePageRefresh(OFFLINE_RETRY_MS);
-    }, delay);
+  function formatRemaining(milliseconds) {
+    const totalSeconds = Math.max(0, Math.ceil(milliseconds / 1000));
+    const minutes = Math.floor(totalSeconds / 60);
+    const seconds = totalSeconds % 60;
+    return String(minutes).padStart(2, "0") + ":" + String(seconds).padStart(2, "0");
   }
 
-  schedulePageRefresh();
+  function requestRefresh() {
+    if (refreshRequested) return;
+    refreshRequested = true;
+    window.location.reload();
+  }
+
+  function updateCountdown() {
+    const remaining = refreshDeadline - Date.now();
+    if (remaining > 0) {
+      if (countdownEl) countdownEl.textContent = formatRemaining(remaining);
+      return;
+    }
+
+    // Keep the dashboard visible until a connection is available.
+    if (navigator.onLine) {
+      requestRefresh();
+      return;
+    }
+
+    if (countdownPanel) {
+      countdownPanel.classList.add("is-waiting");
+      countdownPanel.setAttribute("aria-label", "ネットワーク接続待ち");
+    }
+    if (countdownEl) countdownEl.textContent = "待機中";
+    if (retryTimer === null) {
+      retryTimer = window.setTimeout(() => {
+        retryTimer = null;
+        if (navigator.onLine) requestRefresh();
+        else updateCountdown();
+      }, OFFLINE_RETRY_MS);
+    }
+  }
+
+  updateCountdown();
+  window.setInterval(updateCountdown, 250);
+
+  window.addEventListener("online", () => {
+    if (Date.now() >= refreshDeadline) requestRefresh();
+  });
 })();
 
 
