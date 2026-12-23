@@ -480,6 +480,7 @@ if (hololiveViewport && hololiveList && hololiveUpdated) {
   const countdownPanel = document.getElementById("page-refresh-countdown");
   let refreshDeadline = Date.now() + REFRESH_INTERVAL_MS;
   let retryTimer = null;
+  let refreshRequested = false;
 
   function formatRemaining(milliseconds) {
     const totalSeconds = Math.max(0, Math.ceil(milliseconds / 1000));
@@ -488,27 +489,36 @@ if (hololiveViewport && hololiveList && hololiveUpdated) {
     return String(minutes).padStart(2, "0") + ":" + String(seconds).padStart(2, "0");
   }
 
+  function requestRefresh() {
+    if (refreshRequested) return;
+    refreshRequested = true;
+    window.location.reload();
+  }
+
   function updateCountdown() {
     const remaining = refreshDeadline - Date.now();
-    if (countdownEl) countdownEl.textContent = formatRemaining(remaining);
-    if (remaining <= 0) {
-      if (navigator.onLine) {
-        window.location.reload();
-      } else {
-        if (countdownPanel) {
-          countdownPanel.classList.add("is-waiting");
-          countdownPanel.setAttribute("aria-label", "ネットワーク接続待ち");
-        }
-        if (countdownEl) countdownEl.textContent = "待機中";
-        if (retryTimer === null) {
-          retryTimer = window.setTimeout(() => {
-            retryTimer = null;
-            if (navigator.onLine) window.location.reload();
-            else updateCountdown();
-          }, OFFLINE_RETRY_MS);
-        }
-      }
+    if (remaining > 0) {
+      if (countdownEl) countdownEl.textContent = formatRemaining(remaining);
       return;
+    }
+
+    // Keep the dashboard visible until a connection is available.
+    if (navigator.onLine) {
+      requestRefresh();
+      return;
+    }
+
+    if (countdownPanel) {
+      countdownPanel.classList.add("is-waiting");
+      countdownPanel.setAttribute("aria-label", "ネットワーク接続待ち");
+    }
+    if (countdownEl) countdownEl.textContent = "待機中";
+    if (retryTimer === null) {
+      retryTimer = window.setTimeout(() => {
+        retryTimer = null;
+        if (navigator.onLine) requestRefresh();
+        else updateCountdown();
+      }, OFFLINE_RETRY_MS);
     }
   }
 
@@ -516,7 +526,7 @@ if (hololiveViewport && hololiveList && hololiveUpdated) {
   window.setInterval(updateCountdown, 250);
 
   window.addEventListener("online", () => {
-    if (Date.now() >= refreshDeadline) window.location.reload();
+    if (Date.now() >= refreshDeadline) requestRefresh();
   });
 })();
 
