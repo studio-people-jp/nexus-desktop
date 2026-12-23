@@ -118,7 +118,7 @@ class PanasonicPanelParser(HTMLParser):
             for index in range(len(self.frames) - 1, -1, -1):
                 if self.frames[index]["tag"] == tag:
                     frame = self.frames.pop(index)
-                    text_value = re.sub(r"\\s+", " ", " ".join(frame["parts"])).strip()
+                    text_value = re.sub(r"\s+", " ", " ".join(frame["parts"])).strip()
                     if text_value:
                         self.items.append((text_value, frame["links"]))
                     break
@@ -141,7 +141,7 @@ def fetch_panasonic_products():
     parser.feed(page)
     results = []
     for card_text, links in parser.items:
-        date_match = re.search(r"(20\\d{2})年\\s*(\\d{1,2})月\\s*(\\d{1,2})日", card_text)
+        date_match = re.search(r"(20\d{2})年\s*(\d{1,2})月\s*(\d{1,2})日", card_text)
         if not date_match or not links:
             continue
         try:
@@ -155,8 +155,8 @@ def fetch_panasonic_products():
                      if href and not href.startswith("#")), "")
         if not link or not is_official_url("gadget", link):
             continue
-        title = re.sub(r"20\\d{2}年\\s*\\d{1,2}月\\s*\\d{1,2}日", "", card_text)
-        title = re.sub(r"\\s+", " ", title).strip()
+        title = re.sub(r"20\d{2}年\s*\d{1,2}月\s*\d{1,2}日", "", card_text)
+        title = re.sub(r"\s+", " ", title).strip()
         if not title or not GADGET_TERMS.search(title):
             continue
         results.append({
