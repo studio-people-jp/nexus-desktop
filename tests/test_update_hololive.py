@@ -60,7 +60,7 @@ class IncrementalRefreshTests(unittest.TestCase):
         video = {
             "id": "FFFFFFFFFFF",
             "snippet": {"liveBroadcastContent": "none"},
-            "liveStreamingDetails": {},
+            "liveStreamingDetails": {"actualStartTime": "2026-12-24T02:00:00Z"},
         }
 
         result = merge_stream_status(
@@ -83,7 +83,7 @@ class IncrementalRefreshTests(unittest.TestCase):
         video = {
             "id": "GGGGGGGGGGG",
             "snippet": {"liveBroadcastContent": "none"},
-            "liveStreamingDetails": {},
+            "liveStreamingDetails": {"actualStartTime": "2026-12-24T02:00:00Z"},
         }
 
         result = merge_stream_status(
