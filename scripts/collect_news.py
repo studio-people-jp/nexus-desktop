@@ -34,7 +34,7 @@ OFFICIAL_DOMAINS = {
     "gadget": {
         "apple.com", "samsung.com", "google.com", "microsoft.com",
         "sony.com", "sony.jp", "fujifilm.com", "canon.jp", "canon-europe.com",
-        "nikon.com", "panasonic.com", "sharp.co.jp", "dynabook.com",
+        "nikon.com", "panasonic.com", "panasonic.jp", "sharp.co.jp", "dynabook.com",
         "lenovo.com", "hp.com", "dell.com", "asus.com", "acer.com",
         "intel.com", "amd.com", "nvidia.com", "qualcomm.com",
     },
