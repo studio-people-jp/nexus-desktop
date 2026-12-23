@@ -1,88 +1,46 @@
 {
-  "updatedAt": "2026-12-23T10:49:16+09:00",
-  "checkedAt": "2026-12-23T10:49:16+09:00",
+  "updatedAt": "2026-12-23T16:57:40+09:00",
+  "checkedAt": "2026-12-23T16:57:40+09:00",
   "items": [
+    {
+      "title": "猫たちの世界をアートのように楽しめるステーショナリー！「gyunyuya（ぎゅうにゅうや）」のおしゃれな新作文具を発売開始！ - ニコニコニュース",
+      "brand": "",
+      "publishedAt": "2026-12-23",
+      "summary": "猫たちの世界をアートのように楽しめるステーショナリー！「gyunyuya（ぎゅうにゅうや）」のおしゃれな新作文具を発売開始！ ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtT3VkVXc1LU55MzFaWlNuaWNSTEVJSmE1dlJFbUM4eG9xUkQzNjc1UDFHOUtCTVhLOEk5WTFHdFMwaW5HRDlab19fbGZJQnA1Z19FeVl1Zy0yWGFiRm5iUDdfSmpGSGxnWTVGZW1EWUluZ1pQUFpGeDE0VQ?oc=5",
+      "category": "文房具",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "業界目線で文具を“語れる”メディア - 文マガ",
+      "brand": "",
+      "publishedAt": "2026-12-23",
+      "summary": "業界目線で文具を“語れる”メディア 文マガ",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1M1Q2dmREOUs2X0lCMEFtMEV1QndwUDBFc3hlbU5pVUNzVHhkTHZ0T3hLZ1c2N1pVVDh0Ml9ER1hpRG9palZadTVRVm0?oc=5",
+      "category": "文房具",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "ノベルティ・ギフトモールにぺんてるの名入れ筆記具を新規追加 新年度・新入社員向けの記念品に - Infoseek",
+      "brand": "",
+      "publishedAt": "2026-12-23",
+      "summary": "ノベルティ・ギフトモールにぺんてるの名入れ筆記具を新規追加 新年度・新入社員向けの記念品に Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUMlNVOEZ5NjJwMzN5N1VlSUE3UUVoMU1IM1BMcS1FYWprUjJwakgwUVhGel9ydDhnSjM4UFdPY2tla2k3ME9pM2Z2WUZvVW9LaC1BYVVKYlZHb0NhN05IS0dkeHB4Z1F0cENWaHJnTFdQQQ?oc=5",
+      "category": "文房具",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "【新製品】「セロテープ 小巻カッターつき＜まっすぐ切れるタイプ＞」に新色",
       "brand": "",
       "publishedAt": "2026-12-23",
       "summary": "ニチバンは2026年12月中旬、定番の「セロテープ 小巻カッターつき＜まっすぐ切れるタイプ＞」について、焼却処分時のCO2排出量を削減する環境配慮素材「グリーンナノ」をカッター本体に配合した新色を含む5アイテムを発売した。税込価格は、ブルー・イエロー・スカイブルー・レッドの4色が各220円、半透明が250円。テープサイズは、ブルーが12mm×8m、それ以外は15mm×8m。",
       "url": "https://www.buntobi.com/articles/entry/news/023055/",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "【新製品】「しおりノート」に新色ボルドーレッド！クリスマス限定ラッピングも",
-      "brand": "",
-      "publishedAt": "2026-12-23",
-      "summary": "伊藤手帳は、定番人気商品「しおりノート」の新色「ボルドーレッド」を2026年11月25日に発売した。 『しおりノート』を楽天でチェック 『しおりノート』をAmazonでチェック",
-      "url": "https://www.buntobi.com/articles/entry/news/023051/",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "レイメイ藤井、ワークスタイルグッズシリーズを2027年2月上旬に発売",
-      "brand": "レイメイ藤井",
-      "publishedAt": "2026-12-22",
-      "summary": "オフィスやリモートワークで使う道具を整理・携帯できるバッグ＆ポーチ全5アイテムを発表。価格は税込1,320円～9,900円。",
-      "url": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html",
-      "category": "文具収納・バッグ・ポーチ",
-      "price": "税込1,320円～9,900円",
-      "releaseDate": "2027年2月上旬",
-      "sourceType": "official",
-      "products": [
-        {
-          "productName": "ファスナー付きデスクトートバッグ QB1605",
-          "manufacturer": "レイメイ藤井",
-          "productImageUrl": "",
-          "productPrice": "9,900円（税込）",
-          "productReleaseDate": "2027年2月上旬",
-          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
-        },
-        {
-          "productName": "A4オープンデスクバッグ QB1606",
-          "manufacturer": "レイメイ藤井",
-          "productImageUrl": "",
-          "productPrice": "5,060円（税込）",
-          "productReleaseDate": "2027年2月上旬",
-          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
-        },
-        {
-          "productName": "2WAYワークポーチ QB1607",
-          "manufacturer": "レイメイ藤井",
-          "productImageUrl": "",
-          "productPrice": "3,520円（税込）",
-          "productReleaseDate": "2027年2月上旬",
-          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
-        },
-        {
-          "productName": "デスクポーチ QB1608",
-          "manufacturer": "レイメイ藤井",
-          "productImageUrl": "",
-          "productPrice": "2,640円（税込）",
-          "productReleaseDate": "2027年2月上旬",
-          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
-        },
-        {
-          "productName": "ループミニポーチ QB1609",
-          "manufacturer": "レイメイ藤井",
-          "productImageUrl": "",
-          "productPrice": "1,320円（税込）",
-          "productReleaseDate": "2027年2月上旬",
-          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
-        }
-      ]
-    },
-    {
-      "title": "先生も保護者も欲しくなる！ 7万点が集まる「文具女子博2026」で見つけたアイデア文具 - こどもとIT",
-      "brand": "",
-      "publishedAt": "2026-12-22",
-      "summary": "先生も保護者も欲しくなる！ 7万点が集まる「文具女子博2026」で見つけたアイデア文具 こどもとIT",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sLWZsTk1TYUx4RzVUVDZobURaa3pQMWJRYmJ0aEd5dW1aVzA5MlU4YnYtM3VzZDhqMzNtM3EzZlI1V2dlcXN3RmN1S05tYm9neVFyOTNfSjQtakRTLUFjdXFJVndrb2c?oc=5",
       "category": "文房具",
       "price": "",
       "releaseDate": "",
