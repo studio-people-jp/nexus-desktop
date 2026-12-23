@@ -83,94 +83,6 @@ FEEDS = {
 }
 
 
-PANASONIC_PRODUCT_PAGE = "https://panasonic.jp/#carousel-c84e455038-item-2faa96c75c-tabpanel"
-PANASONIC_PANEL_ID = "carousel-c84e455038-item-2faa96c75c-tabpanel"
-
-class PanasonicPanelParser(HTMLParser):
-    """Extract dated release cards from the official Panasonic product carousel."""
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.in_panel = False
-        self.panel_depth = 0
-        self.frames = []
-        self.items = []
-
-    def handle_starttag(self, tag, attrs):
-        attrs = dict(attrs)
-        void_tags = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
-        if attrs.get("id") == PANASONIC_PANEL_ID:
-            self.in_panel = True
-            self.panel_depth = 1
-        elif self.in_panel and tag not in void_tags:
-            self.panel_depth += 1
-
-        if self.in_panel and tag in {"li", "article"}:
-            self.frames.append({"tag": tag, "parts": [], "links": []})
-        elif self.in_panel and tag == "a" and attrs.get("href"):
-            for frame in self.frames:
-                frame["links"].append(attrs["href"])
-
-    def handle_data(self, data):
-        if self.in_panel:
-            for frame in self.frames:
-                frame["parts"].append(data)
-
-    def handle_endtag(self, tag):
-        if self.in_panel and tag in {"li", "article"}:
-            for index in range(len(self.frames) - 1, -1, -1):
-                if self.frames[index]["tag"] == tag:
-                    frame = self.frames.pop(index)
-                    text_value = re.sub(r"\s+", " ", " ".join(frame["parts"])).strip()
-                    if text_value:
-                        self.items.append((text_value, frame["links"]))
-                    break
-        if self.in_panel and tag not in {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}:
-            self.panel_depth -= 1
-            if self.panel_depth <= 0:
-                self.in_panel = False
-                self.panel_depth = 0
-
-def fetch_panasonic_products():
-    # URL fragments are browser-side anchors and are not sent in HTTP requests.
-    request = urllib.request.Request(
-        "https://panasonic.jp/",
-        headers={"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml"},
-    )
-    with urllib.request.urlopen(request, timeout=25) as response:
-        page = response.read(4_000_000).decode("utf-8", errors="replace")
-
-    parser = PanasonicPanelParser()
-    parser.feed(page)
-    results = []
-    for card_text, links in parser.items:
-        date_match = re.search(r"(20\d{2})年\s*(\d{1,2})月\s*(\d{1,2})日", card_text)
-        if not date_match or not links:
-            continue
-        try:
-            published = datetime(
-                int(date_match.group(1)), int(date_match.group(2)), int(date_match.group(3)),
-                tzinfo=JST,
-            )
-        except ValueError:
-            continue
-        link = next((urljoin("https://panasonic.jp/", href) for href in links
-                     if href and not href.startswith("#")), "")
-        if not link or not is_official_url("gadget", link):
-            continue
-        title = re.sub(r"20\d{2}年\s*\d{1,2}月\s*\d{1,2}日", "", card_text)
-        title = re.sub(r"\s+", " ", title).strip()
-        if not title or not GADGET_TERMS.search(title):
-            continue
-        results.append({
-            "title": title[:180],
-            "url": normalize_url(link),
-            "published_dt": published,
-            "publishedAt": published.date().isoformat(),
-            "summary": title[:260],
-            "source": "Panasonic 商品情報（公式）",
-        })
-    return results
-
 STATIONERY_TERMS = re.compile(r"文具|文房具|筆記具|シャープペン|シャープペンシル|ボールペン|万年筆|ノート|手帳|インク|消しゴム|のり|はさみ|マーカー|ペンケース|新製品|新商品|発売|限定")
 GADGET_TERMS = re.compile(r"スマホ|スマートフォン|タブレット|ノートPC|ノートパソコン|パソコン|PC|Mac|iPhone|iPad|Android|Windows|イヤホン|ヘッドホン|カメラ|レンズ|モニター|ディスプレイ|キーボード|マウス|充電器|モバイルバッテリー|SSD|メモリ|CPU|GPU|Wi-Fi|ルーター|テレビ|オーディオ|DAC|XR|AR|VR|ガジェット|新製品|新商品|発売|発表|予約|アップデート", re.I)
 
@@ -312,25 +224,13 @@ def collect(category: str):
             by_url[url] = item
 
     sources = list(FEEDS[category])
-    panasonic_entries = None
-    if category == "gadget":
-        try:
-            panasonic_entries = fetch_panasonic_products()
-            print(f"[{category}] Panasonic 商品情報（公式）: {len(panasonic_entries)} entries")
-            sources.append(("__PANASONIC_ALREADY_FETCHED__", ""))
-        except Exception as exc:
-            print(f"[{category}] page error Panasonic 商品情報（公式）: {exc}", file=sys.stderr)
-
     for source, url in sources:
-        if source == "__PANASONIC_ALREADY_FETCHED__":
-            entries = panasonic_entries or []
-        else:
-            try:
-                entries = fetch_feed(source, url)
-                print(f"[{category}] {source}: {len(entries)} entries")
-            except Exception as exc:
-                print(f"[{category}] feed error {source}: {exc}", file=sys.stderr)
-                continue
+        try:
+            entries = fetch_feed(source, url)
+            print(f"[{category}] {source}: {len(entries)} entries")
+        except Exception as exc:
+            print(f"[{category}] feed error {source}: {exc}", file=sys.stderr)
+            continue
 
         for entry in entries:
             if entry["published_dt"] < cutoff or entry["published_dt"] > now + timedelta(days=1):
