@@ -25,7 +25,7 @@ In repository Settings → Pages, choose **Deploy from a branch**, then select `
 
 - `index.html` — page structure
 - `styles.css` — visual design and responsive rules
-- `app.js` — live Tokyo clock
+- `app.js` — live Tokyo clock, news rotation, and Hololive schedule rendering
 
 ## YouTube live-status integration
 
