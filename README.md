@@ -6,11 +6,12 @@ A glass-inspired personal dashboard with a live Japan-time clock and a home for 
 
 - Live clock and date in the `Asia/Tokyo` time zone
 - Personal dashboard layout
-- Planned sections for stationery news, gadget news, and hololive streams
+- Live stationery and gadget news feeds, refreshed automatically
+- Hololive Japan stream schedule with live-status checks and continuous scrolling
 
 ## Schedule integrations
 
-The schedule panels are currently visual placeholders. They do not yet receive data from existing scheduled tasks or external services. Each source needs a separate data connection before live updates can appear.
+The news and schedule panels are populated by GitHub Actions workflows and refreshed in the browser while the dashboard is open.
 
 ## Run locally
 
@@ -24,7 +25,7 @@ In repository Settings → Pages, choose **Deploy from a branch**, then select `
 
 - `index.html` — page structure
 - `styles.css` — visual design and responsive rules
-- `app.js` — live Tokyo clock
+- `app.js` — live Tokyo clock, news rotation, and Hololive schedule rendering
 
 ## YouTube live-status integration
 

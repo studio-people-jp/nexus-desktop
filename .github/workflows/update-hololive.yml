@@ -6,6 +6,7 @@ on:
       timezone: "Asia/Tokyo"
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - ".github/workflows/update-hololive.yml"
       - "scripts/update_hololive.py"

@@ -150,7 +150,7 @@ def get_video_title(video_url: str) -> str | None:
             match = re.search(pattern, html, flags=re.IGNORECASE | re.DOTALL)
             if match:
                 title = match.group(1).strip()
-                title = re.sub(r"\\s*-\\s*YouTube$", "", title)
+                title = re.sub(r"\s*-\s*YouTube$", "", title)
                 title = title.replace("\\u0026", "&")
                 if title:
                     return title
