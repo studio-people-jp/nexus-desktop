@@ -53,6 +53,8 @@ FEEDS = {
         ("note・花桜", "https://note.com/alive_loris7553/rss"),
     ],
     "gadget": [
+        ("Panasonic Newsroom・個人向け商品（公式）", "https://news.panasonic.com/jp/rss/category/products-solutions/electronics.xml"),
+        ("Panasonic Newsroom・新製品サービス（公式）", "https://news.panasonic.com/jp/rss/category/products-solutions/iprojects.xml"),
         ("PC Watch", "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf"),
         ("AV Watch", "https://av.watch.impress.co.jp/data/rss/1.0/avw/feed.rdf"),
         ("ケータイ Watch", "https://k-tai.watch.impress.co.jp/data/rss/1.0/ktw/feed.rdf"),
