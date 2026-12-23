@@ -316,7 +316,9 @@ def merge_stream_status(
     if actual_end_time:
         return None
 
-    youtube_live = broadcast_state == "live" or bool(live_details.get("actualStartTime"))
+    youtube_live = broadcast_state == "live" or (
+        bool(live_details.get("actualStartTime")) and broadcast_state != "none"
+    )
     if was_end_pending:
         if youtube_live:
             live = True
