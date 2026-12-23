@@ -1,22 +1,50 @@
 {
-  "updatedAt": "2026-12-23T22:44:55+09:00",
+  "updatedAt": "2026-12-24T00:44:28+09:00",
+  "checkedAt": "2026-12-24T00:44:28+09:00",
   "items": [
     {
-      "title": "Samsung、2027年サウンドバー新ラインアップを発表。旗艦モデルはHW-Q1000J",
-      "brand": "Samsung",
-      "publishedAt": "2026-12-22",
-      "summary": "Samsung公式発表。CES 2027に先立ち2027年サウンドバーラインアップを公開。旗艦HW-Q1000Jは13.2.4ch構成で、下方向の専用チャンネルとデュアルサブウーファーを搭載。対応Wi-Fiスピーカーやサブウーファーを接続するモジュラーオーディオにも対応。価格・発売日は発表時点で未公表。",
-      "url": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j",
-      "category": "サウンドバー・ホームオーディオ",
+      "title": "富士フイルムが「お正月を写そう♪2027」新CMを発表 ＝「instax mini Evo 2」を豪華キャストがPR",
+      "brand": "",
+      "publishedAt": "2026-12-24",
+      "summary": "CM本編映像とメイキング映像、インタビューが公開となりました",
+      "url": "https://ascii.jp/elem/000/004/388/4388937/?rss",
+      "category": "ガジェット",
       "price": "",
       "releaseDate": "",
-      "sourceType": "official",
-      "productName": "HW-Q1000J",
-      "manufacturer": "Samsung",
-      "productImageUrl": "",
-      "productPrice": "",
-      "productReleaseDate": "",
-      "productUrl": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j"
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "[石野純也の「スマホとお金」]iPhoneで「Rakuten Link」がデフォルト通話に、月1100円のかけ放題は必要？ 着信・SMSの注意点",
+      "brand": "",
+      "publishedAt": "2026-12-24",
+      "summary": "楽天モバイルの「Rakuten Link」は、同社のサービスをポータル的に束ねたアプリ。データ容量の使用状況や契約の管理が可能な「my楽天モバイル」にアクセスできるほか、楽天市場などの各種キャンペーン情報も参照できます。",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/value/2167090.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "[本日の一品]1万4660円の平成レトロ音楽プレイヤー「Snowsky ECHO NANO」、スマホ外部アンプとしても活躍",
+      "brand": "",
+      "publishedAt": "2026-12-24",
+      "summary": "\"平成レトロ\"が広まる中、カセットテープやCDなど、スマートフォン以外の古い媒体で音楽を聴くスタイルが流行っています。",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162997.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "Acerが14型1.2kgで22時間駆動のモバイルノートPC「TravelMate」新モデルを発表 - ASCII.jp",
+      "brand": "",
+      "publishedAt": "2026-12-24",
+      "summary": "Acerが14型1.2kgで22時間駆動のモバイルノートPC「TravelMate」新モデルを発表 ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uZU5tVF9fSmkyWm1BeXl1SklKLWxraWo5NzlGSV9nSnJ4NzVSZU1vU0lkYXFRZnVkX0RRTEN6MHJKa3Y4T0doeDZZX1gxZ3J1elFnUA?oc=5",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
     }
   ]
 }
