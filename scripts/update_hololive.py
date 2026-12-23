@@ -378,6 +378,7 @@ def merge_stream_status(
 def main() -> None:
     old_payload = {}
     previous_by_url: dict[str, dict] = {}
+    previous_ended_urls: set[str] = set()
     if OUTPUT.exists():
         try:
             old_payload = json.loads(OUTPUT.read_text(encoding="utf-8"))
@@ -386,6 +387,10 @@ def main() -> None:
                 for item in old_payload.get("streams", [])
                 if isinstance(item, dict) and item.get("url")
             }
+            previous_ended_urls = {
+                str(url) for url in old_payload.get("endedUrls", [])
+                if isinstance(url, str) and url
+            }
         except (OSError, json.JSONDecodeError, AttributeError, TypeError):
             old_payload = {}
             previous_by_url = {}
@@ -393,6 +398,16 @@ def main() -> None:
     html = fetch(SOURCE_URL)
     parser = ScheduleParser()
     parser.feed(html)
+
+    source_urls = {item["url"] for item in parser.items if item.get("url")}
+    # Keep an ended marker while Holodule continues to list that card. If the
+    # source temporarily yields no cards, retain the markers rather than
+    # accidentally reviving a finished broadcast on the next successful run.
+    ended_urls = (
+        previous_ended_urls & source_urls
+        if parser.items
+        else set(previous_ended_urls)
+    )
 
     now = datetime.now(JST)
     today = now.date()
@@ -421,11 +436,12 @@ def main() -> None:
             continue
 
         url = item["url"]
-        if url in candidates_by_url:
+        if url in candidates_by_url or url in ended_urls:
             continue
         previous = previous_by_url.get(url)
-        # Once confirmed ended, never re-add the same card while Holodule still lists it.
+        # Legacy rows may still carry an authoritative end timestamp.
         if previous and previous.get("actualEndTime"):
+            ended_urls.add(url)
             continue
 
         starts_at = datetime(
@@ -513,6 +529,16 @@ def main() -> None:
         merged = merge_stream_status(candidate, previous, video, now, checked_at)
         if merged is not None:
             streams.append(merged)
+        elif url in source_urls and video is not None:
+            snippet = video.get("snippet", {})
+            live_details = video.get("liveStreamingDetails", {})
+            confirmed_by_second_check = (
+                previous
+                and previous.get("availability") == "end_pending"
+                and snippet.get("liveBroadcastContent") == "none"
+            )
+            if live_details.get("actualEndTime") or confirmed_by_second_check:
+                ended_urls.add(url)
 
     # Enrich newly seen entries without titles. Existing titles are retained.
     pending = [stream for stream in streams if not stream.get("title")]
@@ -538,6 +564,7 @@ def main() -> None:
         "updatedAt": datetime.now(JST).isoformat(),
         "checkedAt": datetime.now(JST).isoformat(),
         "source": SOURCE_URL,
+        "endedUrls": sorted(ended_urls),
         "streams": streams,
     }
     OUTPUT.write_text(
