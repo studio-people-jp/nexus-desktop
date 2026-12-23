@@ -1,13 +1,24 @@
 #!/usr/bin/env python3
-"""Refresh NEXUS hololive schedule data from the official Holodule page."""
+"""Refresh NEXUS hololive schedule data from the official Holodule page.
+
+YouTube checks are deliberately incremental:
+- Previously live / end-pending streams are checked every run.
+- Streams scheduled from 30 minutes ago through 60 minutes ahead are checked
+  every run.
+- Exactly one remaining upcoming stream is checked per 5-minute time slot,
+  selected deterministically so failed or delayed runs do not need a cursor file.
+
+A possible stream ending is held as end_pending and checked again on the next
+workflow run. Confirmed endings are omitted from schedule.json.
+"""
 
 from __future__ import annotations
 
 import json
+import os
 import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date, datetime
-import time
+from datetime import date, datetime, time as datetime_time, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import quote, urlencode, urlparse
@@ -19,30 +30,60 @@ OUTPUT = ROOT / "schedule.json"
 SOURCE_URL = "https://schedule.hololive.tv/"
 JST = ZoneInfo("Asia/Tokyo")
 TIME_RE = re.compile(r"(?<!\d)([0-2]?\d):([0-5]\d)(?!\d)")
-VIDEO_ID_RE = re.compile(r'(?:v=|youtu\.be/)([A-Za-z0-9_-]{11})')
+VIDEO_ID_RE = re.compile(r"(?:v=|youtu\.be/)([A-Za-z0-9_-]{11})")
+PRIORITY_BEFORE_MINUTES = 30
+PRIORITY_AFTER_MINUTES = 60
+ROTATION_SECONDS = 5 * 60
+
 
 def extract_video_id(url: str) -> str | None:
     match = VIDEO_ID_RE.search(url)
     return match.group(1) if match else None
 
+
+def fetch(url: str, timeout: int = 25) -> str:
+    request = Request(
+        url,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; NEXUS-Desktop/1.0)"},
+    )
+    with urlopen(request, timeout=timeout) as response:
+        return response.read().decode("utf-8", errors="replace")
+
+
 def get_youtube_video_details(video_ids: list[str]) -> dict[str, dict]:
-    import os
-    api_key = os.environ.get('YOUTUBE_API_KEY', '').strip()
+    """Fetch selected videos in batches; retain successful batches on API errors."""
+    api_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
     if not api_key:
-        print('YOUTUBE_API_KEY is not configured; using Holodule-only status.')
+        print("YOUTUBE_API_KEY is not configured; using cached / Holodule status.")
         return {}
+
     details: dict[str, dict] = {}
     unique_ids = list(dict.fromkeys(video_ids))
     for offset in range(0, len(unique_ids), 50):
         batch = unique_ids[offset:offset + 50]
-        params = {'part': 'snippet,liveStreamingDetails', 'id': ','.join(batch), 'key': api_key, 'fields': 'items(id,snippet(title,channelTitle,channelId,liveBroadcastContent),liveStreamingDetails(actualStartTime,scheduledStartTime,actualEndTime))'}
-        endpoint = 'https://www.googleapis.com/youtube/v3/videos?' + urlencode(params)
-        payload = json.loads(fetch(endpoint, timeout=20))
-        for video in payload.get('items', []):
-            details[video['id']] = video
-    print(f'YouTube Data API: checked {len(unique_ids)} videos; received {len(details)} records.')
-    return details
+        params = {
+            "part": "snippet,liveStreamingDetails",
+            "id": ",".join(batch),
+            "key": api_key,
+            "fields": (
+                "items(id,snippet(title,channelTitle,channelId,liveBroadcastContent),"
+                "liveStreamingDetails(actualStartTime,scheduledStartTime,actualEndTime))"
+            ),
+        }
+        endpoint = "https://www.googleapis.com/youtube/v3/videos?" + urlencode(params)
+        try:
+            payload = json.loads(fetch(endpoint, timeout=20))
+        except Exception as error:
+            print(
+                f"YouTube Data API batch {offset // 50 + 1} failed; "
+                f"preserving cached status: {type(error).__name__}"
+            )
+            continue
+        for video in payload.get("items", []):
+            details[video["id"]] = video
 
+    print(f"YouTube Data API: requested {len(unique_ids)} videos; received {len(details)} records.")
+    return details
 
 
 class ScheduleParser(HTMLParser):
@@ -54,8 +95,6 @@ class ScheduleParser(HTMLParser):
         self.date_capture_depth = None
         self.date_buffer = []
         self.current_month_day = None
-        # Keep ancestor classes as well as the anchor's own class. Holodule
-        # marks live cards on a surrounding element, not necessarily the link.
         self.tag_stack = []
 
     def handle_starttag(self, tag, attrs):
@@ -110,25 +149,13 @@ class ScheduleParser(HTMLParser):
                 self.date_buffer = []
             self.div_depth = max(0, self.div_depth - 1)
 
-        # HTMLParser does not build a DOM; unwind through the matching tag
-        # so nested card/list wrappers cannot leave stale classes behind.
         for index in range(len(self.tag_stack) - 1, -1, -1):
             if self.tag_stack[index][0] == tag_name:
                 del self.tag_stack[index:]
                 break
 
 
-def fetch(url: str, timeout: int = 25) -> str:
-    request = Request(
-        url,
-        headers={"User-Agent": "Mozilla/5.0 (compatible; NEXUS-Desktop/1.0)"},
-    )
-    with urlopen(request, timeout=timeout) as response:
-        return response.read().decode("utf-8", errors="replace")
-
-
 def get_video_title(video_url: str) -> str | None:
-    # Prefer YouTube oEmbed, then fall back to the watch page metadata.
     endpoint = "https://www.youtube.com/oembed?format=json&url=" + quote(video_url, safe="")
     try:
         data = json.loads(fetch(endpoint, timeout=12))
@@ -162,7 +189,6 @@ def get_video_title(video_url: str) -> str | None:
 def resolve_schedule_date(month_day: tuple[int, int], today: date) -> date:
     month, day = month_day
     year = today.year
-    # Holodule shows the current and following dates, including year boundaries.
     if month < today.month and today.month - month > 6:
         year += 1
     elif month > today.month and month - today.month > 6:
@@ -170,25 +196,199 @@ def resolve_schedule_date(month_day: tuple[int, int], today: date) -> date:
     return date(year, month, day)
 
 
+def parse_scheduled_start(stream: dict) -> datetime | None:
+    """Return the Holodule scheduled start, not YouTube's actual start time."""
+    try:
+        scheduled_date = date.fromisoformat(str(stream["date"]))
+        scheduled_time = datetime_time.fromisoformat(str(stream["start"]))
+        return datetime.combine(scheduled_date, scheduled_time, tzinfo=JST)
+    except (KeyError, TypeError, ValueError):
+        value = stream.get("startsAt")
+        if not value:
+            return None
+        try:
+            parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+            return parsed.astimezone(JST) if parsed.tzinfo else parsed.replace(tzinfo=JST)
+        except ValueError:
+            return None
+
+
+def is_priority_stream(stream: dict, now: datetime) -> bool:
+    if stream.get("live") or stream.get("availability") == "end_pending":
+        return True
+    if stream.get("_holodule_live"):
+        return True
+    scheduled_start = parse_scheduled_start(stream)
+    if scheduled_start is None:
+        return False
+    return (
+        now - timedelta(minutes=PRIORITY_BEFORE_MINUTES)
+        <= scheduled_start
+        <= now + timedelta(minutes=PRIORITY_AFTER_MINUTES)
+    )
+
+
+def select_video_urls(streams: list[dict], now: datetime) -> set[str]:
+    """Select every priority stream plus one deterministic low-priority stream."""
+    priority = [stream for stream in streams if is_priority_stream(stream, now)]
+    low_priority = [
+        stream for stream in streams
+        if not is_priority_stream(stream, now)
+    ]
+    selected = {stream["url"] for stream in priority if stream.get("url")}
+
+    low_priority.sort(
+        key=lambda stream: (
+            parse_scheduled_start(stream) or datetime.max.replace(tzinfo=JST),
+            stream.get("url", ""),
+        )
+    )
+    if low_priority:
+        slot = int(now.timestamp() // ROTATION_SECONDS)
+        selected_stream = low_priority[slot % len(low_priority)]
+        if selected_stream.get("url"):
+            selected.add(selected_stream["url"])
+    return selected
+
+
+def indicates_holodule_live(item: dict) -> bool:
+    class_text = str(item.get("classes", "")).lower()
+    attributes = item.get("attributes", [])
+    status_values = [
+        str(attribute.get(key, "")).strip().lower()
+        for attribute in attributes
+        for key in ("stream-status", "data-status")
+    ]
+    return (
+        any(value == "live" for value in status_values)
+        or any(token in class_text for token in ("live", "on-air", "onair"))
+    )
+
+
+def merge_stream_status(
+    candidate: dict,
+    previous: dict | None,
+    video: dict | None,
+    now: datetime,
+    checked_at: str,
+) -> dict | None:
+    """Merge one candidate with API data; return None only for confirmed endings."""
+    if previous and previous.get("actualEndTime"):
+        return None
+
+    stream = dict(previous or {})
+    stream.update({
+        key: value for key, value in candidate.items()
+        if not key.startswith("_")
+    })
+    was_live = bool(previous and previous.get("live"))
+    was_end_pending = bool(
+        previous and previous.get("availability") == "end_pending"
+    )
+    holodule_live = bool(candidate.get("_holodule_live"))
+    scheduled_start = parse_scheduled_start(candidate)
+
+    if video is None:
+        # A missing record or failed request is not evidence that a stream ended.
+        if was_live or was_end_pending:
+            stream["live"] = True
+            stream["availability"] = "end_pending" if was_end_pending else "live"
+            stream["status"] = stream["availability"]
+        elif holodule_live:
+            stream["live"] = True
+            stream["availability"] = "live"
+            stream["status"] = "live"
+        else:
+            stream["live"] = False
+            stream["availability"] = "upcoming"
+            stream["status"] = "upcoming"
+        stream.setdefault("broadcastState", "")
+        stream.setdefault("actualEndTime", None)
+        stream.setdefault("checkedAt", None)
+        return stream
+
+    snippet = video.get("snippet", {})
+    live_details = video.get("liveStreamingDetails", {})
+    broadcast_state = snippet.get("liveBroadcastContent", "")
+    actual_end_time = live_details.get("actualEndTime")
+
+    # An authoritative end timestamp removes the stream immediately.
+    if actual_end_time:
+        return None
+
+    youtube_live = broadcast_state == "live" or bool(live_details.get("actualStartTime"))
+    if was_end_pending:
+        if youtube_live:
+            live = True
+            availability = "live"
+        elif broadcast_state == "none":
+            # A second consecutive "none" result on a later workflow run confirms the end.
+            return None
+        else:
+            # An ambiguous or incomplete response cannot confirm the ending.
+            live = True
+            availability = "end_pending"
+    elif was_live:
+        if youtube_live:
+            live = True
+            availability = "live"
+        elif broadcast_state == "none":
+            # First negative result: retain it and confirm on the next scheduled run.
+            live = True
+            availability = "end_pending"
+        else:
+            # Do not turn a known live stream off on an unexpected API state.
+            live = True
+            availability = "live"
+    else:
+        live = youtube_live or holodule_live
+        if live:
+            availability = "live"
+        elif scheduled_start is None or scheduled_start > now:
+            availability = "upcoming"
+        else:
+            # A checked, non-live stream whose scheduled time has passed is stale.
+            return None
+
+    stream["live"] = live
+    stream["availability"] = availability
+    stream["status"] = availability
+    stream["broadcastState"] = broadcast_state or stream.get("broadcastState", "")
+    stream["actualEndTime"] = None
+    stream["checkedAt"] = checked_at
+
+    title = str(snippet.get("title") or "").strip()
+    if title:
+        stream["title"] = title
+    elif not stream.get("title"):
+        stream["title"] = "配信予定"
+    channel_id = snippet.get("channelId")
+    if channel_id:
+        stream["channelId"] = channel_id
+
+    actual_start = live_details.get("actualStartTime")
+    if actual_start:
+        stream["startsAt"] = actual_start
+    elif live_details.get("scheduledStartTime") and not stream.get("startsAt"):
+        stream["startsAt"] = live_details["scheduledStartTime"]
+
+    return stream
+
+
 def main() -> None:
-    previous = {}
-    previous_live_urls = set()
+    old_payload = {}
+    previous_by_url: dict[str, dict] = {}
     if OUTPUT.exists():
         try:
-            old = json.loads(OUTPUT.read_text(encoding="utf-8"))
-            old_streams = old.get("streams", [])
-            previous = {
-                item.get("url"): item.get("title")
-                for item in old_streams
-                if item.get("url") and item.get("title") and item.get("title") != "配信予定"
+            old_payload = json.loads(OUTPUT.read_text(encoding="utf-8"))
+            previous_by_url = {
+                item["url"]: item
+                for item in old_payload.get("streams", [])
+                if isinstance(item, dict) and item.get("url")
             }
-            previous_live_urls = {
-                item.get("url") for item in old_streams
-                if item.get("url") and item.get("live")
-            }
-        except (OSError, json.JSONDecodeError, AttributeError):
-            previous = {}
-            previous_live_urls = set()
+        except (OSError, json.JSONDecodeError, AttributeError, TypeError):
+            old_payload = {}
+            previous_by_url = {}
 
     html = fetch(SOURCE_URL)
     parser = ScheduleParser()
@@ -196,70 +396,8 @@ def main() -> None:
 
     now = datetime.now(JST)
     today = now.date()
-    streams = []
-    seen = set()
+    candidates_by_url: dict[str, dict] = {}
     parsed_count = 0
-    skipped_past = 0
-    video_ids = [extract_video_id(item['url']) for item in parser.items]
-    youtube_details = get_youtube_video_details([value for value in video_ids if value])
-
-    # A previously-live broadcast that now reports "none" is only an end
-    # candidate. Confirm it with a second API read after 60 seconds. If the
-    # follow-up read fails or omits the video, retain the last known live row
-    # as uncertain rather than incorrectly marking it offline.
-    end_candidate_ids = set()
-    for item in parser.items:
-        url = item["url"]
-        video_id = extract_video_id(url)
-        video = youtube_details.get(video_id, {}) if video_id else {}
-        snippet = video.get("snippet", {})
-        live_details = video.get("liveStreamingDetails", {})
-        class_text = item.get("classes", "").lower()
-        attributes = item.get("attributes", [])
-        status_values = [
-            str(a.get("stream-status", "")).strip().lower()
-            for a in attributes
-        ] + [
-            str(a.get("data-status", "")).strip().lower()
-            for a in attributes
-        ]
-        holodule_live = (
-            any(value == "live" for value in status_values)
-            or any(token in class_text for token in ("live", "on-air", "onair"))
-        )
-        if (
-            url in previous_live_urls
-            and video_id
-            and video_id in youtube_details
-            and snippet.get("liveBroadcastContent") == "none"
-            and not live_details.get("actualEndTime")
-            and not holodule_live
-        ):
-            end_candidate_ids.add(video_id)
-
-    followup_details = {}
-    if end_candidate_ids:
-        print(f"Confirming {len(end_candidate_ids)} possible stream endings after 60 seconds.")
-        time.sleep(60)
-        try:
-            followup_details = get_youtube_video_details(sorted(end_candidate_ids))
-        except Exception as error:
-            print(f"End confirmation unavailable; retaining previous live state: {type(error).__name__}")
-        youtube_details.update(followup_details)
-
-    confirmed_end_ids = {
-        video_id
-        for video_id, video in followup_details.items()
-        if video.get("liveStreamingDetails", {}).get("actualEndTime")
-        or video.get("snippet", {}).get("liveBroadcastContent") == "none"
-    }
-    uncertain_end_ids = end_candidate_ids - confirmed_end_ids
-    # A follow-up that reports live again cancels the end candidate.
-    uncertain_end_ids = {
-        video_id for video_id in uncertain_end_ids
-        if video_id not in followup_details
-        or followup_details[video_id].get("snippet", {}).get("liveBroadcastContent") != "live"
-    }
 
     for item in parser.items:
         text = " ".join(" ".join(item["text"]).split())
@@ -271,108 +409,131 @@ def main() -> None:
         if hour > 23:
             continue
         parsed_count += 1
+
         month_day = item.get("month_day")
         if month_day is None:
             raise RuntimeError(
                 "A YouTube schedule entry had no Holodule date heading; refusing to guess its date."
             )
         stream_date = resolve_schedule_date(month_day, today)
-
         talent = (text[:match.start()] + text[match.end():]).strip(" -–—|")
         if not talent:
             continue
+
         url = item["url"]
-        if url in seen:
+        if url in candidates_by_url:
             continue
-        seen.add(url)
+        previous = previous_by_url.get(url)
+        # Once confirmed ended, never re-add the same card while Holodule still lists it.
+        if previous and previous.get("actualEndTime"):
+            continue
 
         starts_at = datetime(
             stream_date.year, stream_date.month, stream_date.day,
-            hour, minute, tzinfo=JST
+            hour, minute, tzinfo=JST,
         )
-
-        # YouTube Data API is authoritative for live state; Holodule supplies schedule entries.
-        video_id = extract_video_id(url)
-        video = youtube_details.get(video_id, {}) if video_id else {}
-        snippet = video.get('snippet', {})
-        live_details = video.get('liveStreamingDetails', {})
-        class_text = item.get('classes', '').lower()
-        status_values = [str(a.get('stream-status', '')).strip().lower() for a in item.get('attributes', [])]
-        status_values.extend(str(a.get('data-status', '')).strip().lower() for a in item.get('attributes', []))
-        youtube_live = snippet.get("liveBroadcastContent") == "live"
-        if live_details.get("actualStartTime") and not live_details.get("actualEndTime"):
-            youtube_live = True
-
-        holodule_live = (
-            any(value == "live" for value in status_values)
-            or any(token in class_text for token in ("live", "on-air", "onair"))
-        )
-        api_record_missing = bool(
-            video_id and url in previous_live_urls and video_id not in youtube_details
-        )
-        end_uncertain = bool(video_id and video_id in uncertain_end_ids)
-        # actualEndTime and a repeated "none" response are authoritative end
-        # signals. API failures/missing records preserve the last live state.
-        confirmed_ended = bool(
-            live_details.get("actualEndTime")
-            or (video_id and video_id in confirmed_end_ids)
-        )
-        live = not confirmed_ended and (
-            youtube_live or holodule_live or api_record_missing or end_uncertain
-        )
-        availability = (
-            "end_pending" if end_uncertain
-            else "unknown" if api_record_missing
-            else "live" if live
-            else "upcoming" if starts_at > now
-            else "offline"
-        )
-        if starts_at <= now and not live:
-            skipped_past += 1
-            continue
-        streams.append({
-            'start': f'{hour:02d}:{minute:02d}',
-            'date': stream_date.isoformat(),
-            'startsAt': live_details.get('actualStartTime') or starts_at.isoformat(),
-            'title': snippet.get('title') or item.get('title_hint') or previous.get(url) or '',
-            'talent': talent,
-            "live": live,
-            "availability": availability,
-            "status": availability,
-            "broadcastState": snippet.get("liveBroadcastContent", ""),
-            "actualEndTime": live_details.get("actualEndTime"),
-            "checkedAt": datetime.now(JST).isoformat(),
-            "channelId": snippet.get("channelId", ""),
+        holodule_live = indicates_holodule_live(item)
+        candidate = {
+            "start": f"{hour:02d}:{minute:02d}",
+            "date": stream_date.isoformat(),
+            "startsAt": (
+                previous.get("startsAt")
+                if previous and previous.get("live") and previous.get("startsAt")
+                else starts_at.isoformat()
+            ),
+            "title": (
+                previous.get("title")
+                if previous and previous.get("title") and previous.get("title") != "配信予定"
+                else item.get("title_hint") or ""
+            ),
+            "talent": talent,
+            "live": bool(previous and previous.get("live")),
+            "availability": (
+                previous.get("availability")
+                if previous else ("live" if holodule_live else "upcoming")
+            ),
+            "status": (
+                previous.get("status")
+                if previous else ("live" if holodule_live else "upcoming")
+            ),
+            "broadcastState": previous.get("broadcastState", "") if previous else "",
+            "actualEndTime": None,
+            "checkedAt": previous.get("checkedAt") if previous else None,
+            "channelId": previous.get("channelId", "") if previous else "",
             "url": url,
-        })
+            "_holodule_live": holodule_live,
+        }
 
-    # Avoid publishing an empty schedule if the source markup unexpectedly changes.
-    if parser.items and parsed_count == 0:
-        raise RuntimeError(
-            f"Found {len(parser.items)} YouTube links but could not parse any schedule times."
+        # Retain the existing 30-minute grace period for a delayed broadcast;
+        # older non-live cards are no longer useful in the dashboard list.
+        if (
+            not candidate["live"]
+            and candidate["availability"] != "end_pending"
+            and starts_at < now - timedelta(minutes=PRIORITY_BEFORE_MINUTES)
+            and not holodule_live
+        ):
+            continue
+        candidates_by_url[url] = candidate
+
+    # Continue checking active streams even if a Holodule refresh temporarily
+    # removes their cards. This prevents a vanished card from leaving a stale
+    # live indicator on the dashboard forever.
+    for url, previous in previous_by_url.items():
+        if url in candidates_by_url or previous.get("actualEndTime"):
+            continue
+        if previous.get("live") or previous.get("availability") == "end_pending":
+            candidate = dict(previous)
+            candidate["_holodule_live"] = False
+            candidates_by_url[url] = candidate
+
+    streams_to_check = list(candidates_by_url.values())
+    selected_urls = select_video_urls(streams_to_check, now)
+    selected_video_ids = [
+        video_id
+        for url in selected_urls
+        if (video_id := extract_video_id(url))
+    ]
+    try:
+        youtube_details = get_youtube_video_details(selected_video_ids)
+    except Exception as error:
+        # Keep the previous status intact if the API client itself fails unexpectedly.
+        print(f"YouTube Data API unavailable; preserving cached status: {type(error).__name__}")
+        youtube_details = {}
+
+    checked_at = datetime.now(JST).isoformat()
+    streams = []
+    for url, candidate in candidates_by_url.items():
+        previous = previous_by_url.get(url)
+        video_id = extract_video_id(url)
+        video = (
+            youtube_details.get(video_id)
+            if url in selected_urls and video_id
+            else None
         )
-    if parser.items and parser.current_month_day is None and not any(
-        item.get("month_day") for item in parser.items
-    ):
-        raise RuntimeError("Could not find any Holodule date headings; refusing to publish guessed dates.")
+        merged = merge_stream_status(candidate, previous, video, now, checked_at)
+        if merged is not None:
+            streams.append(merged)
 
-    # Enrich only upcoming videos; titles are retained between refreshes.
-    pending = [s for s in streams if not s["title"]]
+    # Enrich newly seen entries without titles. Existing titles are retained.
+    pending = [stream for stream in streams if not stream.get("title")]
     title_success = 0
     with ThreadPoolExecutor(max_workers=8) as pool:
-        futures = {pool.submit(get_video_title, s["url"]): s for s in pending}
+        futures = {pool.submit(get_video_title, stream["url"]): stream for stream in pending}
         for future in as_completed(futures):
-            title = future.result()
+            try:
+                title = future.result()
+            except Exception as error:
+                print(f"Title lookup failed: {type(error).__name__}")
+                title = None
             if title:
                 futures[future]["title"] = title
                 title_success += 1
-    print(f"Retrieved {title_success}/{len(pending)} YouTube titles.")
 
     for stream in streams:
-        if not stream["title"]:
+        if not stream.get("title"):
             stream["title"] = "配信予定"
 
-    streams.sort(key=lambda item: item["startsAt"])
+    streams.sort(key=lambda item: item.get("startsAt", ""))
     payload = {
         "updatedAt": datetime.now(JST).isoformat(),
         "checkedAt": datetime.now(JST).isoformat(),
@@ -383,10 +544,19 @@ def main() -> None:
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+
+    priority_count = sum(
+        1 for stream in streams_to_check if is_priority_stream(stream, now)
+    )
+    rotated_count = len(selected_urls - {
+        stream["url"] for stream in streams_to_check if is_priority_stream(stream, now)
+    })
     print(
         f"Found {len(parser.items)} YouTube links; parsed {parsed_count} times; "
-        f"excluded {skipped_past} past streams; saved {len(streams)} upcoming/live streams; "
-        f"kept {sum(1 for stream in streams if stream['live'])} live streams."
+        f"checked {len(selected_urls)} videos ({priority_count} priority + "
+        f"{rotated_count} rotating); saved {len(streams)} upcoming/live streams; "
+        f"kept {sum(1 for stream in streams if stream.get('live'))} live streams; "
+        f"retrieved {title_success}/{len(pending)} missing titles."
     )
 
 
