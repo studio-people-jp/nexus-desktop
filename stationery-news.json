@@ -1,50 +1,109 @@
 {
-  "updatedAt": "2026-12-23T16:57:40+09:00",
-  "checkedAt": "2026-12-23T19:21:24+09:00",
+  "updatedAt": "2026-12-23T22:44:55+09:00",
   "items": [
     {
-      "title": "猫たちの世界をアートのように楽しめるステーショナリー！「gyunyuya（ぎゅうにゅうや）」のおしゃれな新作文具を発売開始！ - ニコニコニュース",
-      "brand": "",
+      "title": "ステッドラー「ヘキサゴナル シャープペンシル」に新色ディープネイビー",
+      "brand": "ステッドラー",
       "publishedAt": "2026-12-23",
-      "summary": "猫たちの世界をアートのように楽しめるステーショナリー！「gyunyuya（ぎゅうにゅうや）」のおしゃれな新作文具を発売開始！ ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtT3VkVXc1LU55MzFaWlNuaWNSTEVJSmE1dlJFbUM4eG9xUkQzNjc1UDFHOUtCTVhLOEk5WTFHdFMwaW5HRDlab19fbGZJQnA1Z19FeVl1Zy0yWGFiRm5iUDdfSmpGSGxnWTVGZW1EWUluZ1pQUFpGeDE0VQ?oc=5",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "summary": "文マガが12月23日に紹介。既存のヘキサゴナル シャープペンシルにシリーズ初の新色ディープネイビー（0.5mm）が追加されたと報道。価格は税込3,498円、2026年12月発売とされる。今回確認できた一次情報は専門業界メディア記事で、メーカー公式発表は未確認。",
+      "url": "https://www.nichima.co.jp/product-47611/",
+      "category": "シャープペンシル",
+      "price": "3,498円（税込・業界メディア掲載値／公式未確認）",
+      "releaseDate": "2026年12月（業界メディア掲載値／公式未確認）",
+      "sourceType": "industry_media",
+      "productName": "ヘキサゴナル シャープペンシル ディープネイビー",
+      "manufacturer": "ステッドラー",
+      "productImageUrl": "",
+      "productPrice": "3,498円（税込・業界メディア掲載値／公式未確認）",
+      "productReleaseDate": "2026年12月（業界メディア掲載値／公式未確認）",
+      "productUrl": ""
     },
     {
-      "title": "業界目線で文具を“語れる”メディア - 文マガ",
-      "brand": "",
-      "publishedAt": "2026-12-23",
-      "summary": "業界目線で文具を“語れる”メディア 文マガ",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1M1Q2dmREOUs2X0lCMEFtMEV1QndwUDBFc3hlbU5pVUNzVHhkTHZ0T3hLZ1c2N1pVVDh0Ml9ER1hpRG9palZadTVRVm0?oc=5",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "title": "レイメイ藤井「ワークスタイルグッズ」シリーズを2027年2月上旬発売",
+      "brand": "レイメイ藤井",
+      "publishedAt": "2026-12-22",
+      "summary": "公式発表。仕事道具を整理して持ち運べるバッグ＆ポーチ全5アイテムを2027年2月上旬発売。価格は税込1,320～9,900円。ループミニポーチ以外の4アイテムは裏生地に100％リサイクルポリエステルを使用。",
+      "url": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html",
+      "category": "文具収納・バッグ・ポーチ",
+      "price": "税込1,320～9,900円",
+      "releaseDate": "2027年2月上旬",
+      "sourceType": "official",
+      "products": [
+        {
+          "productName": "ファスナー付きデスクトートバッグ",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "9,900円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": ""
+        },
+        {
+          "productName": "A4オープンデスクバッグ",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "5,060円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": ""
+        },
+        {
+          "productName": "2WAYワークポーチ",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "3,520円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": ""
+        },
+        {
+          "productName": "デスクポーチ",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "2,640円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": ""
+        },
+        {
+          "productName": "ループミニポーチ",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "1,320円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": ""
+        }
+      ]
     },
     {
-      "title": "ノベルティ・ギフトモールにぺんてるの名入れ筆記具を新規追加 新年度・新入社員向けの記念品に - Infoseek",
-      "brand": "",
-      "publishedAt": "2026-12-23",
-      "summary": "ノベルティ・ギフトモールにぺんてるの名入れ筆記具を新規追加 新年度・新入社員向けの記念品に Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUMlNVOEZ5NjJwMzN5N1VlSUE3UUVoMU1IM1BMcS1FYWprUjJwakgwUVhGel9ydDhnSjM4UFdPY2tla2k3ME9pM2Z2WUZvVW9LaC1BYVVKYlZHb0NhN05IS0dkeHB4Z1F0cENWaHJnTFdQQQ?oc=5",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "title": "レイメイ藤井「パタミーペンケース アクティブカラー」を2027年1月下旬発売",
+      "brand": "レイメイ藤井",
+      "publishedAt": "2026-12-18",
+      "summary": "公式発表。マグネットでフラップを固定するとトレー型に変化するペンケース。チャコールグレー、スモーキーブルー、セージグリーン、ラベンダー、テラコッタの5色。税込1,870円。",
+      "url": "https://www.raymay.co.jp/bungu/contents/release/2026/33_FY1579/main.html",
+      "category": "ペンケース",
+      "price": "1,870円（税込）",
+      "releaseDate": "2027年1月下旬",
+      "sourceType": "official",
+      "productName": "パタミーペンケース アクティブカラー",
+      "manufacturer": "レイメイ藤井",
+      "productImageUrl": "",
+      "productPrice": "1,870円（税込）",
+      "productReleaseDate": "2027年1月下旬",
+      "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/33_FY1579/main.html"
     },
     {
-      "title": "【新製品】「セロテープ 小巻カッターつき＜まっすぐ切れるタイプ＞」に新色",
-      "brand": "",
-      "publishedAt": "2026-12-23",
-      "summary": "ニチバンは2026年12月中旬、定番の「セロテープ 小巻カッターつき＜まっすぐ切れるタイプ＞」について、焼却処分時のCO2排出量を削減する環境配慮素材「グリーンナノ」をカッター本体に配合した新色を含む5アイテムを発売した。税込価格は、ブルー・イエロー・スカイブルー・レッドの4色が各220円、半透明が250円。テープサイズは、ブルーが12mm×8m、それ以外は15mm×8m。",
-      "url": "https://www.buntobi.com/articles/entry/news/023055/",
-      "category": "文房具",
-      "price": "",
+      "title": "LIHIT LAB.「Quip（クイップ）」を発売",
+      "brand": "LIHIT LAB.",
+      "publishedAt": "2026-12-17",
+      "summary": "公式サイトのお知らせ。用紙に穴をあけず、2か所のレバーで複数枚を挟んでまとめられる新しいとじ具。品番F-200、5本入り330円（税抜300円）、最大収容枚数はコピー用紙10枚。",
+      "url": "https://www.lihit-lab.com/info/2026/12/quip.html",
+      "category": "ファイリング用品",
+      "price": "330円（税抜300円・5本入り）",
       "releaseDate": "",
-      "sourceType": "industry_media"
+      "sourceType": "official",
+      "productName": "Quip（クイップ）",
+      "manufacturer": "LIHIT LAB.",
+      "productImageUrl": "",
+      "productPrice": "330円（税抜300円・5本入り）",
+      "productReleaseDate": "",
+      "productUrl": "https://www.lihit-lab.com/info/2026/12/quip.html"
     }
   ]
 }
