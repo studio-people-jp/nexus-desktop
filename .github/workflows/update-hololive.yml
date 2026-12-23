@@ -48,3 +48,5 @@ jobs:
             git rebase origin/main
             git push
           fi
+
+# Diagnostic retrigger: keep the scheduled refresh configuration unchanged.
