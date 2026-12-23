@@ -31,10 +31,14 @@ jobs:
         with:
           python-version: "3.12"
       - name: Check Python syntax
-        run: python -m py_compile scripts/collect_news.py
+        run: python -m py_compile scripts/collect_news.py scripts/update_hololive.py
+
+      - name: Check JavaScript syntax
+        run: node --check app.js
       - name: Collect RSS feeds
         run: python scripts/collect_news.py
       - name: Commit updated news feeds
+        if: github.ref == 'refs/heads/main'
         run: |
           if git diff --quiet -- stationery-news.json gadget-news.json; then
             echo "No news changes."
