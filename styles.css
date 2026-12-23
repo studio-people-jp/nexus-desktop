@@ -1194,3 +1194,37 @@ body{
 @media(prefers-reduced-motion:no-preference){
   body,.glass-panel,.dashboard-column,.mini-header{transition:background-color .25s ease,border-color .25s ease,color .25s ease,box-shadow .25s ease}
 }
+
+
+/* Five-minute full-page refresh countdown in the clock card. */
+.page-refresh-countdown{
+  position:absolute;
+  top:15px;
+  right:18px;
+  z-index:2;
+  display:flex;
+  align-items:center;
+  gap:7px;
+  padding:6px 9px;
+  border:1px solid var(--nx-line, rgba(110,140,170,.22));
+  border-radius:9px;
+  background:var(--nx-card, rgba(255,255,255,.42));
+  color:var(--nx-muted, #71839a);
+  font-size:9px;
+  line-height:1;
+  font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+}
+.page-refresh-label{letter-spacing:.02em}
+.page-refresh-time{
+  color:var(--nx-text-strong, #263b50);
+  font-family:"DM Mono",monospace;
+  font-size:11px;
+  font-weight:500;
+  letter-spacing:.02em;
+}
+.page-refresh-countdown.is-waiting .page-refresh-time{color:#c88736}
+@media(max-width:650px){
+  .page-refresh-countdown{top:10px;right:11px;padding:5px 7px;font-size:8px}
+  .page-refresh-time{font-size:10px}
+}
