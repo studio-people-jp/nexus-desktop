@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T09:16:44.721041+09:00",
-  "checkedAt": "2026-12-24T09:16:44.721046+09:00",
+  "updatedAt": "2026-12-24T09:20:28.611406+09:00",
+  "checkedAt": "2026-12-24T09:20:28.611411+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=JYYvL8_0H4g"
@@ -17,7 +17,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:16:44.720539+09:00",
+      "checkedAt": "2026-12-24T09:20:28.610792+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=WEwKS7_ttKk"
     },
@@ -32,7 +32,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:16:44.720539+09:00",
+      "checkedAt": "2026-12-24T09:20:28.610792+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=hdm1Kc1kuWs"
     },
@@ -47,7 +47,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:16:44.720539+09:00",
+      "checkedAt": "2026-12-24T09:20:28.610792+09:00",
       "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
       "url": "https://www.youtube.com/watch?v=LTBeDR61IQI"
     },
@@ -62,7 +62,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:16:44.720539+09:00",
+      "checkedAt": "2026-12-24T09:20:28.610792+09:00",
       "channelId": "UCyxtGMdWlURZ30WSnEjDOQw",
       "url": "https://www.youtube.com/watch?v=jI_Dvjj9YRc"
     },
@@ -77,7 +77,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:16:44.720539+09:00",
+      "checkedAt": "2026-12-24T09:20:28.610792+09:00",
       "channelId": "UCMwGHR0BTZuLsmjY_NT5Pwg",
       "url": "https://www.youtube.com/watch?v=Ih6RAX_TftY"
     },
@@ -92,7 +92,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:16:44.720539+09:00",
+      "checkedAt": "2026-12-24T09:20:28.610792+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=mXPvUijVo1Y"
     },
@@ -107,7 +107,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:16:44.720539+09:00",
+      "checkedAt": "2026-12-24T09:20:28.610792+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=GH2xKznLNzk"
     },
@@ -122,7 +122,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:16:44.720539+09:00",
+      "checkedAt": "2026-12-24T09:20:28.610792+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=a69cS4Y2I5Q"
     },
@@ -610,14 +610,14 @@
       "start": "21:00",
       "date": "2026-12-24",
       "startsAt": "2026-12-24T21:00:00+09:00",
-      "title": "#ホロクリスマス歌枠リレー【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "title": "【#ホロクリスマス歌枠リレー】メリークリスマスイブ～🎄【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
       "talent": "綺々羅々ヴィヴィ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T07:07:34.435200+09:00",
+      "checkedAt": "2026-12-24T09:20:28.610792+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=9_SG-4u8Tzo"
     },
