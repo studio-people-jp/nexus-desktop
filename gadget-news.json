@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T00:12:29+09:00",
-  "checkedAt": "2026-12-25T00:20:50+09:00",
+  "updatedAt": "2026-12-25T00:21:54+09:00",
+  "checkedAt": "2026-12-25T00:21:54+09:00",
   "items": [
     {
       "title": "本日発売!! 専用アプリでノートPCのバッテリー寿命を延ばすUSB急速充電器「Anker Laptop Charger Pro」を試してみた!!",
@@ -8,6 +8,17 @@
       "publishedAt": "2026-12-25",
       "summary": "Windows PCとMacBook用のアプリでコントロールできる充電器です",
       "url": "https://ascii.jp/elem/000/004/463/4463862/?rss",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "容量1,600WのATX電源「MEG Ai1600T PCIE5 DRACO EPIC EDITION」が登場、MSI創立40周年記念モデル",
+      "brand": "",
+      "publishedAt": "2026-12-25",
+      "summary": "MSIの創立40周年を記念したATX電源「MEG Ai1600T PCIE5 DRACO EPIC EDITION」が発売された。",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2167745.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-25",
       "summary": "2026年11月に発表・発売された5Gスマートフォンは14機種。内訳はファーウェイ3機種、シャオミ3機種、OPPO 4機種（OnePlus含む）、HONOR 3機種、vivo 1機種。",
       "url": "https://k-tai.watch.impress.co.jp/docs/column/china/2167318.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "Ryzen 7 9700Xと1TB SSDがセットに！お得な「MSI×AMD Special TAG 2026 【Ver.4】」が入荷",
-      "brand": "",
-      "publishedAt": "2026-12-25",
-      "summary": "AMD Ryzen CPUとMSI製SSDのセットパッケージ「MSI×AMD Special TAG 2026 【Ver.4】」が発売された。",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2167863.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
