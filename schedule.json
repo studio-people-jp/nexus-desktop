@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T12:59:16.322310+09:00",
-  "checkedAt": "2026-12-24T12:59:16.322314+09:00",
+  "updatedAt": "2026-12-24T13:00:46.848262+09:00",
+  "checkedAt": "2026-12-24T13:00:46.848267+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=C5E3kxfmNjA",
@@ -23,7 +23,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=hdm1Kc1kuWs"
     },
@@ -38,7 +38,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UCMwGHR0BTZuLsmjY_NT5Pwg",
       "url": "https://www.youtube.com/watch?v=Ih6RAX_TftY"
     },
@@ -53,7 +53,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
       "url": "https://www.youtube.com/watch?v=T4IMxW1CbSo"
     },
@@ -68,7 +68,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=lHlXQz9Paqw"
     },
@@ -83,7 +83,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=nYfz50_ApI0"
     },
@@ -98,7 +98,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=j_D6TDZBEvA"
     },
@@ -113,7 +113,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=BW0Nejl4P7E"
     },
@@ -128,7 +128,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=LGJAKa06YyI"
     },
@@ -143,7 +143,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=5mSZTwW2gxk"
     },
@@ -158,12 +158,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UC2hx0xVkMoHGWijwr_lA01w",
       "url": "https://www.youtube.com/watch?v=69WjMTq17co"
     },
     {
-      "start": "13:00",
+      "start": "12:58",
       "date": "2026-12-24",
       "startsAt": "2026-12-24T03:58:59Z",
       "title": "【歌枠】🌟オタクギャルのボカロ歌枠🌟【 #UNIT_B / #宵凪ネオン】",
@@ -173,24 +173,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=-i0iL-x0Xug"
-    },
-    {
-      "start": "13:00",
-      "date": "2026-12-24",
-      "startsAt": "2026-12-24T13:00:00+09:00",
-      "title": "【3Dオフコラボ】#あずいろ クリスマス会🎄リアル凸待ちあり！？【ホロライブ / AZKi / 風真いろは】",
-      "talent": "AZKi",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-24T12:59:16.321833+09:00",
-      "channelId": "UC0TXe_LYZ4scaW2XMyi5_kw",
-      "url": "https://www.youtube.com/watch?v=y05CSNAF8qY"
     },
     {
       "start": "15:00",
@@ -563,7 +548,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T07:07:34.435112+09:00",
+      "checkedAt": "2026-12-24T13:00:46.847516+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=jhyRisaI0aI"
     },
