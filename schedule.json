@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T03:31:17.884350+09:00",
-  "checkedAt": "2026-12-25T03:31:17.884354+09:00",
+  "updatedAt": "2026-12-25T03:32:17.226099+09:00",
+  "checkedAt": "2026-12-25T03:32:17.226101+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -118,7 +118,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T03:31:17.883935+09:00",
+      "checkedAt": "2026-12-25T03:32:17.225854+09:00",
       "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
       "url": "https://www.youtube.com/watch?v=fcTnavmZluU"
     },
@@ -133,7 +133,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T03:31:17.883935+09:00",
+      "checkedAt": "2026-12-25T03:32:17.225854+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=IYXV3SZx-7s"
     },
@@ -613,7 +613,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T03:31:17.883935+09:00",
+      "checkedAt": "2026-12-25T03:32:17.225854+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=HsKKloLJi5k"
     },
