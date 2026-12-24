@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T16:04:18.780284+09:00",
-  "checkedAt": "2026-12-24T16:04:18.780287+09:00",
+  "updatedAt": "2026-12-24T16:05:41.117108+09:00",
+  "checkedAt": "2026-12-24T16:05:41.117131+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -32,7 +32,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:04:18.779850+09:00",
+      "checkedAt": "2026-12-24T16:05:40.560516+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=lHlXQz9Paqw"
     },
@@ -47,7 +47,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:04:18.779850+09:00",
+      "checkedAt": "2026-12-24T16:05:40.560516+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=nYfz50_ApI0"
     },
@@ -62,7 +62,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:04:18.779850+09:00",
+      "checkedAt": "2026-12-24T16:05:40.560516+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=BW0Nejl4P7E"
     },
@@ -77,7 +77,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:04:18.779850+09:00",
+      "checkedAt": "2026-12-24T16:05:40.560516+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=LGJAKa06YyI"
     },
@@ -92,12 +92,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:04:18.779850+09:00",
+      "checkedAt": "2026-12-24T16:05:40.560516+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=MBwX3N7U1eA"
     },
     {
-      "start": "16:00",
+      "start": "16:01",
       "date": "2026-12-24",
       "startsAt": "2026-12-24T07:01:06Z",
       "title": "【#ホロクリスマス歌枠リレー】めりーくりすます！🎄【ホロライブ/さくらみこ】",
@@ -107,7 +107,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:04:18.779850+09:00",
+      "checkedAt": "2026-12-24T16:05:40.560516+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=ScuH1AXGn88"
     },
@@ -122,7 +122,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:04:18.779850+09:00",
+      "checkedAt": "2026-12-24T16:05:40.560516+09:00",
       "channelId": "UCDqI2jOz0weumE8s7paEk6g",
       "url": "https://www.youtube.com/watch?v=8lMFKsrNBqU"
     },
@@ -137,7 +137,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:04:18.779850+09:00",
+      "checkedAt": "2026-12-24T16:05:40.560516+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=zbfNNc9uP44"
     },
@@ -152,7 +152,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:04:18.779850+09:00",
+      "checkedAt": "2026-12-24T16:05:40.560516+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=L5O0ga9I7OY"
     },
@@ -167,7 +167,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:04:18.779850+09:00",
+      "checkedAt": "2026-12-24T16:05:40.560516+09:00",
       "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
       "url": "https://www.youtube.com/watch?v=uvDbq6opDdA"
     },
@@ -325,21 +325,6 @@
       "start": "19:00",
       "date": "2026-12-24",
       "startsAt": "2026-12-24T19:00:00+09:00",
-      "title": "【オフコラボ】船長の2026年のベストバイをみんなに布教！！！【ホロライブ/宝鐘マリン・さくらみこ・白銀ノエル】",
-      "talent": "宝鐘マリン",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-24T15:24:29.729239+09:00",
-      "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
-      "url": "https://www.youtube.com/watch?v=rkNI893vDgA"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-24",
-      "startsAt": "2026-12-24T19:00:00+09:00",
       "title": "【ポルカの伝説】プレゼント交換会しよ！！！！！",
       "talent": "尾丸ポルカ",
       "live": false,
@@ -350,6 +335,36 @@
       "checkedAt": "2026-12-24T15:14:19.349842+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=I5rh10nkqpA"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-24",
+      "startsAt": "2026-12-24T19:00:00+09:00",
+      "title": "配信予定",
+      "talent": "星街すいせい",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=VdxshLZqajU"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-24",
+      "startsAt": "2026-12-24T19:00:00+09:00",
+      "title": "【オフコラボ】船長の2026年のベストバイをみんなに布教！！！【ホロライブ/宝鐘マリン・さくらみこ・白銀ノエル】",
+      "talent": "宝鐘マリン",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-24T15:24:29.729239+09:00",
+      "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
+      "url": "https://www.youtube.com/watch?v=rkNI893vDgA"
     },
     {
       "start": "19:20",
@@ -932,7 +947,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T07:07:34.435519+09:00",
+      "checkedAt": "2026-12-24T16:05:40.560516+09:00",
       "channelId": "UCt9H_RpQzhxzlyBxFqrdHqA",
       "url": "https://www.youtube.com/watch?v=kcbNIMsPgRc"
     },
