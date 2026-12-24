@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T07:04:17.700453+09:00",
-  "checkedAt": "2026-12-25T07:04:17.700455+09:00",
+  "updatedAt": "2026-12-25T07:05:25.034188+09:00",
+  "checkedAt": "2026-12-25T07:05:25.034191+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -119,7 +119,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T07:04:17.700136+09:00",
+      "checkedAt": "2026-12-25T07:05:25.033755+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=IYXV3SZx-7s"
     },
@@ -134,7 +134,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T07:04:17.700136+09:00",
+      "checkedAt": "2026-12-25T07:05:25.033755+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=T0NRSMP6nuw"
     },
@@ -149,12 +149,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T07:04:17.700136+09:00",
+      "checkedAt": "2026-12-25T07:05:25.033755+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=HB3jWlo_3Sg"
     },
     {
-      "start": "07:00",
+      "start": "07:01",
       "date": "2026-12-25",
       "startsAt": "2026-12-24T22:01:32Z",
       "title": "【朝活雑談】メリクリおはよう🎅今日も1日元気に過ごすぞ～　#墨汐さやな ＃さやな時間 #ACHRORA",
@@ -164,12 +164,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T07:04:17.700136+09:00",
+      "checkedAt": "2026-12-25T07:05:25.033755+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=swMQNCkSmyM"
     },
     {
-      "start": "07:00",
+      "start": "07:02",
       "date": "2026-12-25",
       "startsAt": "2026-12-24T22:02:49Z",
       "title": "【UNARCHIVED】IT'S CHRISTMAS EVE!!",
@@ -179,7 +179,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T07:04:17.700136+09:00",
+      "checkedAt": "2026-12-25T07:05:25.033755+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=mJBrQVh7dwE"
     },
@@ -194,7 +194,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T07:04:17.700136+09:00",
+      "checkedAt": "2026-12-25T07:05:25.033755+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=w2Zn_2YW5Cc"
     },
@@ -382,21 +382,6 @@
       "start": "14:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T14:00:00+09:00",
-      "title": "ケーキデコバトル❤️‍🔥＆わくわくクリパ🎄🌟【 #UNIT_B 】",
-      "talent": "UNIT B",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T03:59:17.952274+09:00",
-      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
-      "url": "https://www.youtube.com/watch?v=JX0zxBKNwMA"
-    },
-    {
-      "start": "14:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T14:00:00+09:00",
       "title": "【パドルパドルパドル】ちはとクリスマス会場まで漕ぐ！！！【響咲リオナ/ホロライブ】",
       "talent": "響咲リオナ",
       "live": false,
@@ -407,6 +392,21 @@
       "checkedAt": "2026-12-25T03:14:20.060656+09:00",
       "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
       "url": "https://www.youtube.com/watch?v=MlrT1Yl76vM"
+    },
+    {
+      "start": "14:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T14:00:00+09:00",
+      "title": "ケーキデコバトル❤️‍🔥＆わくわくクリパ🎄🌟【 #UNIT_B 】",
+      "talent": "UNIT B",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T03:59:17.952274+09:00",
+      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
+      "url": "https://www.youtube.com/watch?v=JX0zxBKNwMA"
     },
     {
       "start": "15:00",
@@ -577,16 +577,16 @@
       "start": "20:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T20:00:00+09:00",
-      "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
-      "talent": "ホロライブ",
+      "title": "？？？",
+      "talent": "熱千めら",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T06:44:16.644876+09:00",
-      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
-      "url": "https://www.youtube.com/watch?v=OhhdgYVVJ-A"
+      "checkedAt": "2026-12-25T06:49:21.599492+09:00",
+      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
+      "url": "https://www.youtube.com/watch?v=oH10Bd3oK7I"
     },
     {
       "start": "20:00",
@@ -622,16 +622,16 @@
       "start": "20:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T20:00:00+09:00",
-      "title": "？？？",
-      "talent": "熱千めら",
+      "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
+      "talent": "ホロライブ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T06:49:21.599492+09:00",
-      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
-      "url": "https://www.youtube.com/watch?v=oH10Bd3oK7I"
+      "checkedAt": "2026-12-25T06:44:16.644876+09:00",
+      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
+      "url": "https://www.youtube.com/watch?v=OhhdgYVVJ-A"
     },
     {
       "start": "21:00",
@@ -667,21 +667,6 @@
       "start": "21:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T21:00:00+09:00",
-      "title": "【】ホロライブ2期生クリスマスパーティ【ホロライブ/大空スバル】",
-      "talent": "大空スバル",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T05:14:18.594105+09:00",
-      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
-      "url": "https://www.youtube.com/watch?v=lcLfZ5JaCK8"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T21:00:00+09:00",
       "title": "【MemberOnly/甘々雑談】今年もクリスマスは一緒に過ごそうね💗🎄【不知火フレア/ホロライブ】",
       "talent": "不知火フレア",
       "live": false,
@@ -692,6 +677,21 @@
       "checkedAt": "2026-12-25T06:59:16.676605+09:00",
       "channelId": "UCvInZx9h3jC2JzsIzoOebWg",
       "url": "https://www.youtube.com/watch?v=KZtLIUffR1Y"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T21:00:00+09:00",
+      "title": "【】ホロライブ2期生クリスマスパーティ【ホロライブ/大空スバル】",
+      "talent": "大空スバル",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T07:05:25.033755+09:00",
+      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
+      "url": "https://www.youtube.com/watch?v=lcLfZ5JaCK8"
     },
     {
       "start": "21:00",
