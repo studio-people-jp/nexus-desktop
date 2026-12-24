@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T03:54:17.410615+09:00",
-  "checkedAt": "2026-12-25T03:54:17.410619+09:00",
+  "updatedAt": "2026-12-25T03:55:24.869545+09:00",
+  "checkedAt": "2026-12-25T03:55:24.869562+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -118,7 +118,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T03:54:17.410205+09:00",
+      "checkedAt": "2026-12-25T03:55:24.310792+09:00",
       "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
       "url": "https://www.youtube.com/watch?v=fcTnavmZluU"
     },
@@ -133,7 +133,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T03:54:17.410205+09:00",
+      "checkedAt": "2026-12-25T03:55:24.310792+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=IYXV3SZx-7s"
     },
@@ -363,6 +363,21 @@
       "url": "https://www.youtube.com/watch?v=kcbNIMsPgRc"
     },
     {
+      "start": "12:30",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T12:30:00+09:00",
+      "title": "【Check Please!】solo cozy game is suitable for Christmas 🎄",
+      "talent": "Kaela",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=o2Flxl_HaH4"
+    },
+    {
       "start": "13:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T13:00:00+09:00",
@@ -403,7 +418,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T03:09:17.050293+09:00",
+      "checkedAt": "2026-12-25T03:55:24.310792+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=JX0zxBKNwMA"
     },
@@ -456,21 +471,6 @@
       "start": "18:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T18:00:00+09:00",
-      "title": "サンタを目指せ！プレゼント運びやアドリブ演技に挑戦！【#ReGLOSSサンタ試験】",
-      "talent": "ReGLOSS",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-24T23:34:19.132703+09:00",
-      "channelId": "UC10wVt6hoQiwySRhz7RdOUA",
-      "url": "https://www.youtube.com/watch?v=GShwkr2vex4"
-    },
-    {
-      "start": "18:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T18:00:00+09:00",
       "title": "【 告知歌枠 】超嬉しい告知あり！乞うご期待！【虎金妃笑虎】",
       "talent": "虎金妃笑虎",
       "live": false,
@@ -483,19 +483,19 @@
       "url": "https://www.youtube.com/watch?v=w8KPaCpLWQc"
     },
     {
-      "start": "19:00",
+      "start": "18:00",
       "date": "2026-12-25",
-      "startsAt": "2026-12-25T19:00:00+09:00",
-      "title": "【お知らせあり】アソビ★まわり隊！初のオフコラボだ～！！クリスマスパーティ一緒にやるよーー！！ 【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
-      "talent": "百灯キョーコ",
+      "startsAt": "2026-12-25T18:00:00+09:00",
+      "title": "サンタを目指せ！プレゼント運びやアドリブ演技に挑戦！【#ReGLOSSサンタ試験】",
+      "talent": "ReGLOSS",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T00:34:18.735481+09:00",
-      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
-      "url": "https://www.youtube.com/watch?v=WzIIgU45u-M"
+      "checkedAt": "2026-12-24T23:34:19.132703+09:00",
+      "channelId": "UC10wVt6hoQiwySRhz7RdOUA",
+      "url": "https://www.youtube.com/watch?v=GShwkr2vex4"
     },
     {
       "start": "19:00",
@@ -526,6 +526,21 @@
       "checkedAt": null,
       "channelId": "",
       "url": "https://www.youtube.com/watch?v=YDzxxwDF55k"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T19:00:00+09:00",
+      "title": "【お知らせあり】アソビ★まわり隊！初のオフコラボだ～！！クリスマスパーティ一緒にやるよーー！！ 【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
+      "talent": "百灯キョーコ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T00:34:18.735481+09:00",
+      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
+      "url": "https://www.youtube.com/watch?v=WzIIgU45u-M"
     },
     {
       "start": "20:00",
@@ -681,21 +696,6 @@
       "start": "23:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T23:00:00+09:00",
-      "title": "【クリスマス雑談】今日は一緒にお酒でも・・・🥰　#墨汐さやな ＃さやな時間 #ACHRORA",
-      "talent": "ACHRORA",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-24T23:49:16.875728+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=4-6ADLjq-PE"
-    },
-    {
-      "start": "23:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T23:00:00+09:00",
       "title": "【メンバー限定】メリークリスマス🎄一緒にすごそ～～～！",
       "talent": "一条莉々華",
       "live": false,
@@ -706,6 +706,21 @@
       "checkedAt": null,
       "channelId": "",
       "url": "https://www.youtube.com/watch?v=_9Ijv4OrFg8"
+    },
+    {
+      "start": "23:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T23:00:00+09:00",
+      "title": "【クリスマス雑談】今日は一緒にお酒でも・・・🥰　#墨汐さやな ＃さやな時間 #ACHRORA",
+      "talent": "ACHRORA",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-24T23:49:16.875728+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=4-6ADLjq-PE"
     },
     {
       "start": "23:20",
