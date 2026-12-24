@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T04:29:17.831757+09:00",
-  "checkedAt": "2026-12-25T04:29:17.831761+09:00",
+  "updatedAt": "2026-12-25T04:30:39.073777+09:00",
+  "checkedAt": "2026-12-25T04:30:39.073797+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -118,7 +118,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T04:29:17.831296+09:00",
+      "checkedAt": "2026-12-25T04:30:38.367834+09:00",
       "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
       "url": "https://www.youtube.com/watch?v=fcTnavmZluU"
     },
@@ -133,7 +133,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T04:29:17.831296+09:00",
+      "checkedAt": "2026-12-25T04:30:38.367834+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=IYXV3SZx-7s"
     },
@@ -148,7 +148,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T04:29:17.831296+09:00",
+      "checkedAt": "2026-12-25T04:30:38.367834+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=T0NRSMP6nuw"
     },
@@ -246,6 +246,21 @@
       "start": "11:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T11:00:00+09:00",
+      "title": "【HANDCAM】IT'S TIME TO WRAP PRESENTS FOR MY HAKKITOS 🎁✨",
+      "talent": "Hakka",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T02:24:18.591512+09:00",
+      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
+      "url": "https://www.youtube.com/watch?v=9YedgvxHR0A"
+    },
+    {
+      "start": "11:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T11:00:00+09:00",
       "title": "【RAKU】i forgot about the holidays so we're doing a little karaoke",
       "talent": "Shinri",
       "live": false,
@@ -271,21 +286,6 @@
       "checkedAt": "2026-12-25T02:34:19.319909+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=qkUr0B8rvos"
-    },
-    {
-      "start": "11:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T11:00:00+09:00",
-      "title": "【HANDCAM】IT'S TIME TO WRAP PRESENTS FOR MY HAKKITOS 🎁✨",
-      "talent": "Hakka",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T02:24:18.591512+09:00",
-      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
-      "url": "https://www.youtube.com/watch?v=9YedgvxHR0A"
     },
     {
       "start": "12:00",
@@ -321,21 +321,6 @@
       "start": "12:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T12:00:00+09:00",
-      "title": "【メリクリ】ニュースの後はパーティ！昼ホロ・クリスマス特別版！【#昼ホロ/#holoAN】",
-      "talent": "holoAN room",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T02:44:16.242348+09:00",
-      "channelId": "UCozx5csNhCx1wsVq3SZVkBQ",
-      "url": "https://www.youtube.com/watch?v=HmnnkBKASaw"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T12:00:00+09:00",
       "title": "【EN&JP】Japanese-style Christmas Party!! 一緒にクリスマスを楽しもう！ 【Hyakuto Kyoko/Hololive】",
       "talent": "百灯キョーコ",
       "live": false,
@@ -361,6 +346,21 @@
       "checkedAt": "2026-12-25T02:49:17.979582+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=cEK2_i_YDgw"
+    },
+    {
+      "start": "12:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T12:00:00+09:00",
+      "title": "【メリクリ】ニュースの後はパーティ！昼ホロ・クリスマス特別版！【#昼ホロ/#holoAN】",
+      "talent": "holoAN room",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T02:44:16.242348+09:00",
+      "channelId": "UCozx5csNhCx1wsVq3SZVkBQ",
+      "url": "https://www.youtube.com/watch?v=HmnnkBKASaw"
     },
     {
       "start": "12:30",
@@ -513,6 +513,36 @@
       "url": "https://www.youtube.com/watch?v=GShwkr2vex4"
     },
     {
+      "start": "18:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T18:00:00+09:00",
+      "title": "【３Dリアル凸待ち 】クリスマス一緒に過ごしてくれる人～？🎄【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "talent": "綺々羅々ヴィヴィ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=MD0wBdZfdQo"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T19:00:00+09:00",
+      "title": "【お知らせあり】アソビ★まわり隊！初のオフコラボだ～！！クリスマスパーティ一緒にやるよーー！！ 【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
+      "talent": "百灯キョーコ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T00:34:18.735481+09:00",
+      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
+      "url": "https://www.youtube.com/watch?v=WzIIgU45u-M"
+    },
+    {
       "start": "19:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T19:00:00+09:00",
@@ -536,26 +566,11 @@
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "",
-      "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=YDzxxwDF55k"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T19:00:00+09:00",
-      "title": "【お知らせあり】アソビ★まわり隊！初のオフコラボだ～！！クリスマスパーティ一緒にやるよーー！！ 【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
-      "talent": "百灯キョーコ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T00:34:18.735481+09:00",
-      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
-      "url": "https://www.youtube.com/watch?v=WzIIgU45u-M"
+      "checkedAt": "2026-12-25T04:30:38.367834+09:00",
+      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
+      "url": "https://www.youtube.com/watch?v=YDzxxwDF55k"
     },
     {
       "start": "20:00",
@@ -571,21 +586,6 @@
       "checkedAt": "2026-12-25T00:39:18.548796+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=8dkLboeb6ls"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T20:00:00+09:00",
-      "title": "【 🎅メン限配信 】メリクリ🎄✦ チェキサイン書き💜🤍【 ホロライブ/猫又おかゆ 】",
-      "talent": "猫又おかゆ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "",
-      "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=H1MW2w4e8UU"
     },
     {
       "start": "20:00",
@@ -618,34 +618,19 @@
       "url": "https://www.youtube.com/watch?v=oH10Bd3oK7I"
     },
     {
-      "start": "21:00",
+      "start": "20:00",
       "date": "2026-12-25",
-      "startsAt": "2026-12-25T21:00:00+09:00",
-      "title": "【MemberOnly/甘々雑談】今年もクリスマスは一緒に過ごそうね💗🎄【不知火フレア/ホロライブ】",
-      "talent": "不知火フレア",
+      "startsAt": "2026-12-25T20:00:00+09:00",
+      "title": "【 🎅メン限配信 】メリクリ🎄✦ チェキサイン書き💜🤍【 ホロライブ/猫又おかゆ 】",
+      "talent": "猫又おかゆ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "upcoming",
+      "broadcastState": "",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T03:39:16.674914+09:00",
-      "channelId": "UCvInZx9h3jC2JzsIzoOebWg",
-      "url": "https://www.youtube.com/watch?v=KZtLIUffR1Y"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T21:00:00+09:00",
-      "title": "【】ホロライブ2期生クリスマスパーティ【ホロライブ/大空スバル】",
-      "talent": "大空スバル",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T03:49:16.245291+09:00",
-      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
-      "url": "https://www.youtube.com/watch?v=lcLfZ5JaCK8"
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=H1MW2w4e8UU"
     },
     {
       "start": "21:00",
@@ -678,19 +663,34 @@
       "url": "https://www.youtube.com/watch?v=h1egCu2Zq4M"
     },
     {
-      "start": "22:00",
+      "start": "21:00",
       "date": "2026-12-25",
-      "startsAt": "2026-12-25T22:00:00+09:00",
-      "title": "【Silver Palace】New Adventure!【 iofi / hololive】",
-      "talent": "Iofi",
+      "startsAt": "2026-12-25T21:00:00+09:00",
+      "title": "【MemberOnly/甘々雑談】今年もクリスマスは一緒に過ごそうね💗🎄【不知火フレア/ホロライブ】",
+      "talent": "不知火フレア",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "",
+      "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=L6XouiI7fw8"
+      "checkedAt": "2026-12-25T03:39:16.674914+09:00",
+      "channelId": "UCvInZx9h3jC2JzsIzoOebWg",
+      "url": "https://www.youtube.com/watch?v=KZtLIUffR1Y"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T21:00:00+09:00",
+      "title": "【】ホロライブ2期生クリスマスパーティ【ホロライブ/大空スバル】",
+      "talent": "大空スバル",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T03:49:16.245291+09:00",
+      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
+      "url": "https://www.youtube.com/watch?v=lcLfZ5JaCK8"
     },
     {
       "start": "22:00",
@@ -706,6 +706,36 @@
       "checkedAt": "2026-12-25T03:54:17.410205+09:00",
       "channelId": "UCFKOVgVbGmX65RxO3EtH3iw",
       "url": "https://www.youtube.com/watch?v=XD8VETbFn6g"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T22:00:00+09:00",
+      "title": "【Silver Palace】New Adventure!【 iofi / hololive】",
+      "talent": "Iofi",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=L6XouiI7fw8"
+    },
+    {
+      "start": "23:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T23:00:00+09:00",
+      "title": "【メンバー限定】メリークリスマス🎄一緒にすごそ～～～！",
+      "talent": "一条莉々華",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=_9Ijv4OrFg8"
     },
     {
       "start": "23:00",
@@ -736,21 +766,6 @@
       "checkedAt": "2026-12-24T23:54:19.720782+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=dBdmQxEJU6Y"
-    },
-    {
-      "start": "23:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T23:00:00+09:00",
-      "title": "【メンバー限定】メリークリスマス🎄一緒にすごそ～～～！",
-      "talent": "一条莉々華",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "",
-      "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=_9Ijv4OrFg8"
     },
     {
       "start": "23:20",
