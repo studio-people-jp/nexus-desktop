@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-25T06:23:35+09:00",
-  "checkedAt": "2026-12-25T06:32:51+09:00",
+  "updatedAt": "2026-12-25T06:33:49+09:00",
+  "checkedAt": "2026-12-25T06:33:49+09:00",
   "items": [
+    {
+      "title": "画像を描かせながらAIに原稿相談、VRAM 32GBのRadeon AI PRO R9700ならできます [Sponsored]",
+      "brand": "",
+      "publishedAt": "2026-12-25",
+      "summary": "大きなAIモデルを手元で動かしたいとき、GPUコアの性能以上に重要になるのがビデオメモリ(VRAM)の容量だ。たとえば、大規模言語モデル(LLM)「Qwen3-32B」は、データ量を減らす量子化を施したQ5_K_M版でも、ファイルだけで23.21GBある。長い資料を読ませるなら、文章の情報を保持するキャッシュの分も見込んでおきたいので30GB程度のVRAMが必要となる。",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/special/2165357.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "本日発売!! 専用アプリでノートPCのバッテリー寿命を延ばすUSB急速充電器「Anker Laptop Charger Pro」を試してみた!!",
       "brand": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-25",
       "summary": "Nous Researchは12月23日、AIエージェント「Hermes Agent」v1.1.0を公開した。セルフホスト版はMITライセンスで無料公開されているほか、有料プランも用意されている。",
       "url": "https://pc.watch.impress.co.jp/docs/news/2167880.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "冬のモバイルバッテリー火災に要注意、事故の91.1％が出火――暖房・結露や大掃除の廃棄で",
-      "brand": "",
-      "publishedAt": "2026-12-25",
-      "summary": "製品評価技術基盤機構（NITE）は24日、冬場のリチウムイオン電池搭載製品による火災事故を防ぐための注意喚起を公表した。2021年～2025年の5年間にNITEへ通知された冬の事故（12月～2月）は359件にのぼり、その91.1％にあたる327件が火災に至っている。",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167793.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
