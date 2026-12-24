@@ -1,9 +1,10 @@
 {
-  "updatedAt": "2026-12-24T09:57:16.864560+09:00",
-  "checkedAt": "2026-12-24T09:57:16.864564+09:00",
+  "updatedAt": "2026-12-24T09:58:17.325795+09:00",
+  "checkedAt": "2026-12-24T09:58:17.325798+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
-    "https://www.youtube.com/watch?v=JYYvL8_0H4g"
+    "https://www.youtube.com/watch?v=JYYvL8_0H4g",
+    "https://www.youtube.com/watch?v=LTBeDR61IQI"
   ],
   "streams": [
     {
@@ -17,7 +18,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:57:16.864040+09:00",
+      "checkedAt": "2026-12-24T09:58:17.325327+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=WEwKS7_ttKk"
     },
@@ -32,24 +33,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:57:16.864040+09:00",
+      "checkedAt": "2026-12-24T09:58:17.325327+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=hdm1Kc1kuWs"
-    },
-    {
-      "start": "07:02",
-      "date": "2026-12-24",
-      "startsAt": "2026-12-23T22:02:44Z",
-      "title": "[MARVEL RIVALS] WE DRINK YOUR BLOOD WHEN THE MIDNIGHT SKY IS RED",
-      "talent": "Bettel",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:57:16.864040+09:00",
-      "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
-      "url": "https://www.youtube.com/watch?v=LTBeDR61IQI"
     },
     {
       "start": "09:00",
@@ -62,7 +48,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:57:16.864040+09:00",
+      "checkedAt": "2026-12-24T09:58:17.325327+09:00",
       "channelId": "UCyxtGMdWlURZ30WSnEjDOQw",
       "url": "https://www.youtube.com/watch?v=jI_Dvjj9YRc"
     },
@@ -77,7 +63,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:57:16.864040+09:00",
+      "checkedAt": "2026-12-24T09:58:17.325327+09:00",
       "channelId": "UCMwGHR0BTZuLsmjY_NT5Pwg",
       "url": "https://www.youtube.com/watch?v=Ih6RAX_TftY"
     },
@@ -92,7 +78,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:57:16.864040+09:00",
+      "checkedAt": "2026-12-24T09:58:17.325327+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=mXPvUijVo1Y"
     },
@@ -107,7 +93,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:57:16.864040+09:00",
+      "checkedAt": "2026-12-24T09:58:17.325327+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=a69cS4Y2I5Q"
     },
@@ -122,7 +108,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:57:16.864040+09:00",
+      "checkedAt": "2026-12-24T09:58:17.325327+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=GH2xKznLNzk"
     },
@@ -752,7 +738,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:57:16.864040+09:00",
+      "checkedAt": "2026-12-24T09:58:17.325327+09:00",
       "channelId": "UCENwRMx5Yh42zWpzURebzTw",
       "url": "https://www.youtube.com/watch?v=Wy41tK24DIM"
     },
