@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T16:34:30.727213+09:00",
-  "checkedAt": "2026-12-24T16:34:30.727216+09:00",
+  "updatedAt": "2026-12-24T16:35:25.341094+09:00",
+  "checkedAt": "2026-12-24T16:35:25.341099+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -34,7 +34,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:34:30.726811+09:00",
+      "checkedAt": "2026-12-24T16:35:25.340473+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=lHlXQz9Paqw"
     },
@@ -49,7 +49,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:34:30.726811+09:00",
+      "checkedAt": "2026-12-24T16:35:25.340473+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=nYfz50_ApI0"
     },
@@ -64,7 +64,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:34:30.726811+09:00",
+      "checkedAt": "2026-12-24T16:35:25.340473+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=BW0Nejl4P7E"
     },
@@ -79,7 +79,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:34:30.726811+09:00",
+      "checkedAt": "2026-12-24T16:35:25.340473+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=LGJAKa06YyI"
     },
@@ -94,7 +94,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:34:30.726811+09:00",
+      "checkedAt": "2026-12-24T16:35:25.340473+09:00",
       "channelId": "UCDqI2jOz0weumE8s7paEk6g",
       "url": "https://www.youtube.com/watch?v=8lMFKsrNBqU"
     },
@@ -109,7 +109,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:34:30.726811+09:00",
+      "checkedAt": "2026-12-24T16:35:25.340473+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=zbfNNc9uP44"
     },
@@ -124,7 +124,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:34:30.726811+09:00",
+      "checkedAt": "2026-12-24T16:35:25.340473+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=L5O0ga9I7OY"
     },
@@ -139,7 +139,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:34:30.726811+09:00",
+      "checkedAt": "2026-12-24T16:35:25.340473+09:00",
       "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
       "url": "https://www.youtube.com/watch?v=uvDbq6opDdA"
     },
@@ -154,7 +154,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T16:34:30.726811+09:00",
+      "checkedAt": "2026-12-24T16:35:25.340473+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=6ygunCcVtdw"
     },
@@ -657,21 +657,6 @@
       "start": "23:00",
       "date": "2026-12-24",
       "startsAt": "2026-12-24T23:00:00+09:00",
-      "title": "【Membership Only】聖夜のASMRorTALK🎄💗（マイクが生きてたらASMR）【博衣こより/ホロライブ】",
-      "talent": "博衣こより",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-24T15:59:19.991225+09:00",
-      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
-      "url": "https://www.youtube.com/watch?v=rg3KZctJ36U"
-    },
-    {
-      "start": "23:00",
-      "date": "2026-12-24",
-      "startsAt": "2026-12-24T23:00:00+09:00",
       "title": "【Memberships only】スクイーズASMR（自己満でごめん）とか内緒話こしょこしょ👂クリスマスカウントダウンも兼ねて…🎄✨",
       "talent": "戌神ころね",
       "live": false,
@@ -682,6 +667,21 @@
       "checkedAt": "2026-12-24T15:49:33.681386+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=TIsMYHsFCFc"
+    },
+    {
+      "start": "23:00",
+      "date": "2026-12-24",
+      "startsAt": "2026-12-24T23:00:00+09:00",
+      "title": "【Membership Only】聖夜のASMRorTALK🎄💗（マイクが生きてたらASMR）【博衣こより/ホロライブ】",
+      "talent": "博衣こより",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-24T15:59:19.991225+09:00",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "url": "https://www.youtube.com/watch?v=rg3KZctJ36U"
     },
     {
       "start": "23:00",
@@ -1042,6 +1042,21 @@
       "checkedAt": "2026-12-24T11:19:18.589466+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=OhhdgYVVJ-A"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T20:00:00+09:00",
+      "title": "？？？",
+      "talent": "熱千めら",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-24T16:35:25.340473+09:00",
+      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
+      "url": "https://www.youtube.com/watch?v=oH10Bd3oK7I"
     },
     {
       "start": "21:00",
