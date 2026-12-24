@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T05:14:18.594630+09:00",
-  "checkedAt": "2026-12-25T05:14:18.594636+09:00",
+  "updatedAt": "2026-12-25T05:15:30.291200+09:00",
+  "checkedAt": "2026-12-25T05:15:30.291221+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -118,7 +118,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T05:14:18.594105+09:00",
+      "checkedAt": "2026-12-25T05:15:29.618957+09:00",
       "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
       "url": "https://www.youtube.com/watch?v=fcTnavmZluU"
     },
@@ -133,7 +133,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T05:14:18.594105+09:00",
+      "checkedAt": "2026-12-25T05:15:29.618957+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=IYXV3SZx-7s"
     },
@@ -231,21 +231,6 @@
       "start": "11:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T11:00:00+09:00",
-      "title": "【HANDCAM】IT'S TIME TO WRAP PRESENTS FOR MY HAKKITOS 🎁✨",
-      "talent": "Hakka",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T02:24:18.591512+09:00",
-      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
-      "url": "https://www.youtube.com/watch?v=9YedgvxHR0A"
-    },
-    {
-      "start": "11:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T11:00:00+09:00",
       "title": "【RAKU】i forgot about the holidays so we're doing a little karaoke",
       "talent": "Shinri",
       "live": false,
@@ -273,6 +258,21 @@
       "url": "https://www.youtube.com/watch?v=qkUr0B8rvos"
     },
     {
+      "start": "11:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T11:00:00+09:00",
+      "title": "【HANDCAM】IT'S TIME TO WRAP PRESENTS FOR MY HAKKITOS 🎁✨",
+      "talent": "Hakka",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T02:24:18.591512+09:00",
+      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
+      "url": "https://www.youtube.com/watch?v=9YedgvxHR0A"
+    },
+    {
       "start": "12:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T12:00:00+09:00",
@@ -286,6 +286,21 @@
       "checkedAt": "2026-12-25T02:54:25.088443+09:00",
       "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
       "url": "https://www.youtube.com/watch?v=ePwcrMOqlKI"
+    },
+    {
+      "start": "12:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T12:00:00+09:00",
+      "title": "【メリクリ】ニュースの後はパーティ！昼ホロ・クリスマス特別版！【#昼ホロ/#holoAN】",
+      "talent": "holoAN room",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T02:44:16.242348+09:00",
+      "channelId": "UCozx5csNhCx1wsVq3SZVkBQ",
+      "url": "https://www.youtube.com/watch?v=HmnnkBKASaw"
     },
     {
       "start": "12:00",
@@ -331,21 +346,6 @@
       "checkedAt": "2026-12-25T02:49:17.979582+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=cEK2_i_YDgw"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T12:00:00+09:00",
-      "title": "【メリクリ】ニュースの後はパーティ！昼ホロ・クリスマス特別版！【#昼ホロ/#holoAN】",
-      "talent": "holoAN room",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T02:44:16.242348+09:00",
-      "channelId": "UCozx5csNhCx1wsVq3SZVkBQ",
-      "url": "https://www.youtube.com/watch?v=HmnnkBKASaw"
     },
     {
       "start": "12:30",
@@ -486,6 +486,21 @@
       "start": "18:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T18:00:00+09:00",
+      "title": "#さくらみこ - STATION LIVE",
+      "talent": "さくらみこ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T18:00:00+09:00",
       "title": "サンタを目指せ！プレゼント運びやアドリブ演技に挑戦！【#ReGLOSSサンタ試験】",
       "talent": "ReGLOSS",
       "live": false,
@@ -516,16 +531,16 @@
       "start": "19:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T19:00:00+09:00",
-      "title": "【お知らせあり】アソビ★まわり隊！初のオフコラボだ～！！クリスマスパーティ一緒にやるよーー！！ 【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
-      "talent": "百灯キョーコ",
+      "title": "【オフコラボ】ReGLOSSとクリパしよ～～～～！！！🎄【カメラ有】",
+      "talent": "一条莉々華",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T00:34:18.735481+09:00",
-      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
-      "url": "https://www.youtube.com/watch?v=WzIIgU45u-M"
+      "checkedAt": "2026-12-25T04:34:18.137349+09:00",
+      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
+      "url": "https://www.youtube.com/watch?v=YDzxxwDF55k"
     },
     {
       "start": "19:00",
@@ -546,16 +561,16 @@
       "start": "19:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T19:00:00+09:00",
-      "title": "【オフコラボ】ReGLOSSとクリパしよ～～～～！！！🎄【カメラ有】",
-      "talent": "一条莉々華",
+      "title": "【お知らせあり】アソビ★まわり隊！初のオフコラボだ～！！クリスマスパーティ一緒にやるよーー！！ 【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
+      "talent": "百灯キョーコ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T04:34:18.137349+09:00",
-      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
-      "url": "https://www.youtube.com/watch?v=YDzxxwDF55k"
+      "checkedAt": "2026-12-25T00:34:18.735481+09:00",
+      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
+      "url": "https://www.youtube.com/watch?v=WzIIgU45u-M"
     },
     {
       "start": "20:00",
@@ -583,7 +598,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T04:49:17.543310+09:00",
+      "checkedAt": "2026-12-25T05:15:29.618957+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=OhhdgYVVJ-A"
     },
