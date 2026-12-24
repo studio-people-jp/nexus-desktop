@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T00:01:51+09:00",
-  "checkedAt": "2026-12-25T00:01:51+09:00",
+  "updatedAt": "2026-12-25T00:02:53+09:00",
+  "checkedAt": "2026-12-25T00:02:53+09:00",
   "items": [
     {
       "title": "本日発売!! 専用アプリでノートPCのバッテリー寿命を延ばすUSB急速充電器「Anker Laptop Charger Pro」を試してみた!!",
@@ -8,6 +8,17 @@
       "publishedAt": "2026-12-25",
       "summary": "Windows PCとMacBook用のアプリでコントロールできる充電器です",
       "url": "https://ascii.jp/elem/000/004/463/4463862/?rss",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "冬のモバイルバッテリー火災に要注意、事故の91.1％が出火――暖房・結露や大掃除の廃棄で",
+      "brand": "",
+      "publishedAt": "2026-12-25",
+      "summary": "製品評価技術基盤機構（NITE）は24日、冬場のリチウムイオン電池搭載製品による火災事故を防ぐための注意喚起を公表した。2021年～2025年の5年間にNITEへ通知された冬の事故（12月～2月）は359件にのぼり、その91.1％にあたる327件が火災に至っている。",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167793.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-24",
       "summary": "フランスに拠点を置くAI開発企業のH CompanyがMac自動操作ツール「Hover」を発表しました。 続きを読む...",
       "url": "https://gigazine.net/news/20261224-hover-holo-4-pc-using/",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "音の移動がよりスムーズ！音質もコスパも抜群なデノン「AVR-X3900H」のチャンネルエキスパンダーを試す[Sponsored]",
-      "brand": "",
-      "publishedAt": "2026-12-24",
-      "summary": "2026年に発売されたAVアンプで、実際に音を聴いて強い感銘を受け、そのコストパフォーマンスの高さに感心させられた製品がある。デノン「AVR-X3900H」(279,400円)だ。",
-      "url": "https://av.watch.impress.co.jp/docs/topic/special/2166384.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
