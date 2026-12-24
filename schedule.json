@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T09:54:30.010226+09:00",
-  "checkedAt": "2026-12-24T09:54:30.010232+09:00",
+  "updatedAt": "2026-12-24T09:55:23.533453+09:00",
+  "checkedAt": "2026-12-24T09:55:23.533459+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=JYYvL8_0H4g"
@@ -17,7 +17,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:54:30.009696+09:00",
+      "checkedAt": "2026-12-24T09:55:23.532801+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=WEwKS7_ttKk"
     },
@@ -32,7 +32,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:54:30.009696+09:00",
+      "checkedAt": "2026-12-24T09:55:23.532801+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=hdm1Kc1kuWs"
     },
@@ -47,7 +47,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:54:30.009696+09:00",
+      "checkedAt": "2026-12-24T09:55:23.532801+09:00",
       "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
       "url": "https://www.youtube.com/watch?v=LTBeDR61IQI"
     },
@@ -62,7 +62,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:54:30.009696+09:00",
+      "checkedAt": "2026-12-24T09:55:23.532801+09:00",
       "channelId": "UCyxtGMdWlURZ30WSnEjDOQw",
       "url": "https://www.youtube.com/watch?v=jI_Dvjj9YRc"
     },
@@ -77,7 +77,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:54:30.009696+09:00",
+      "checkedAt": "2026-12-24T09:55:23.532801+09:00",
       "channelId": "UCMwGHR0BTZuLsmjY_NT5Pwg",
       "url": "https://www.youtube.com/watch?v=Ih6RAX_TftY"
     },
@@ -92,9 +92,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:54:30.009696+09:00",
+      "checkedAt": "2026-12-24T09:55:23.532801+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=mXPvUijVo1Y"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-24",
+      "startsAt": "2026-12-24T00:55:11Z",
+      "title": "PUBLIC DOMAIN CHRISTMAS CAROLING | ARCHIVED KARAOKE",
+      "talent": "Nerissa",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-24T09:55:23.532801+09:00",
+      "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
+      "url": "https://www.youtube.com/watch?v=a69cS4Y2I5Q"
     },
     {
       "start": "10:00",
@@ -107,24 +122,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:54:30.009696+09:00",
+      "checkedAt": "2026-12-24T09:55:23.532801+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=GH2xKznLNzk"
-    },
-    {
-      "start": "10:00",
-      "date": "2026-12-24",
-      "startsAt": "2026-12-24T10:00:00+09:00",
-      "title": "PUBLIC DOMAIN CHRISTMAS CAROLING | ARCHIVED KARAOKE",
-      "talent": "Nerissa",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-24T09:54:30.009696+09:00",
-      "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
-      "url": "https://www.youtube.com/watch?v=a69cS4Y2I5Q"
     },
     {
       "start": "11:00",
@@ -752,7 +752,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-24T07:07:34.435305+09:00",
+      "checkedAt": "2026-12-24T09:55:23.532801+09:00",
       "channelId": "UCENwRMx5Yh42zWpzURebzTw",
       "url": "https://www.youtube.com/watch?v=Wy41tK24DIM"
     },
