@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T04:04:16.997256+09:00",
-  "checkedAt": "2026-12-26T04:04:16.997259+09:00",
+  "updatedAt": "2026-12-26T04:05:25.617512+09:00",
+  "checkedAt": "2026-12-26T04:05:25.617521+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-StMgoLFcaY",
@@ -127,7 +127,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T04:04:16.996941+09:00",
+      "checkedAt": "2026-12-26T04:05:25.617000+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -142,7 +142,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T04:04:16.996941+09:00",
+      "checkedAt": "2026-12-26T04:05:25.617000+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -157,7 +157,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T04:04:16.996941+09:00",
+      "checkedAt": "2026-12-26T04:05:25.617000+09:00",
       "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
       "url": "https://www.youtube.com/watch?v=H1MW2w4e8UU"
     },
@@ -172,12 +172,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T04:04:16.996941+09:00",
+      "checkedAt": "2026-12-26T04:05:25.617000+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=2XPSqD1xvGg"
     },
     {
-      "start": "04:00",
+      "start": "04:02",
       "date": "2026-12-26",
       "startsAt": "2026-12-25T19:02:06Z",
       "title": "【KARAOKE】unarchived 3d christmas karaokeeeehhh #kfp #キアライブ",
@@ -187,7 +187,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T04:04:16.996941+09:00",
+      "checkedAt": "2026-12-26T04:05:25.617000+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=n8FX_NPEk-o"
     },
@@ -532,7 +532,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T23:14:19.747236+09:00",
+      "checkedAt": "2026-12-26T04:05:25.617000+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VQicJgk2zJg"
     },
