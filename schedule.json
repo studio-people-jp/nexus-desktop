@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T08:56:20.249771+09:00",
-  "checkedAt": "2026-12-26T08:56:20.249777+09:00",
+  "updatedAt": "2026-12-26T08:57:15.226828+09:00",
+  "checkedAt": "2026-12-26T08:57:15.226830+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-StMgoLFcaY",
@@ -126,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:56:20.249359+09:00",
+      "checkedAt": "2026-12-26T08:57:15.226539+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -141,7 +141,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:56:20.249359+09:00",
+      "checkedAt": "2026-12-26T08:57:15.226539+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -156,9 +156,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:56:20.249359+09:00",
+      "checkedAt": "2026-12-26T08:57:15.226539+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=2XPSqD1xvGg"
+    },
+    {
+      "start": "09:00",
+      "date": "2026-12-26",
+      "startsAt": "2026-12-25T23:56:59Z",
+      "title": "【MEMBER'S STREAM】MERRY CHRIMMAS LET'S HANG OUT",
+      "talent": "Bijou",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-26T08:57:15.226539+09:00",
+      "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
+      "url": "https://www.youtube.com/watch?v=H6UCdX7sfNE"
     },
     {
       "start": "09:00",
@@ -171,24 +186,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:56:20.249359+09:00",
+      "checkedAt": "2026-12-26T08:57:15.226539+09:00",
       "channelId": "UCyxtGMdWlURZ30WSnEjDOQw",
       "url": "https://www.youtube.com/watch?v=sannFqJCjSQ"
-    },
-    {
-      "start": "09:00",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T09:00:00+09:00",
-      "title": "【MEMBER'S STREAM】MERRY CHRIMMAS LET'S HANG OUT",
-      "talent": "Bijou",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:56:20.249359+09:00",
-      "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
-      "url": "https://www.youtube.com/watch?v=H6UCdX7sfNE"
     },
     {
       "start": "09:00",
@@ -201,7 +201,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:56:20.249359+09:00",
+      "checkedAt": "2026-12-26T08:57:15.226539+09:00",
       "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
       "url": "https://www.youtube.com/watch?v=fazvmuyUG10"
     },
@@ -216,7 +216,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:56:20.249359+09:00",
+      "checkedAt": "2026-12-26T08:57:15.226539+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=U-WQ7xHVVtE"
     },
@@ -576,7 +576,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:56:20.249359+09:00",
+      "checkedAt": "2026-12-26T08:57:15.226539+09:00",
       "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
       "url": "https://www.youtube.com/watch?v=5dFnUA2uhzo"
     },
