@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T17:04:18.536552+09:00",
-  "checkedAt": "2026-12-25T17:04:18.536554+09:00",
+  "updatedAt": "2026-12-25T17:05:24.521729+09:00",
+  "checkedAt": "2026-12-25T17:05:24.521734+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -133,7 +133,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=T0NRSMP6nuw"
     },
@@ -148,7 +148,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=thiu1y2iKsk"
     },
@@ -163,7 +163,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=cEK2_i_YDgw"
     },
@@ -193,7 +193,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=hXEwLfPGbFg"
     },
@@ -208,7 +208,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UC2hx0xVkMoHGWijwr_lA01w",
       "url": "https://www.youtube.com/watch?v=Ytbx1y8rw78"
     },
@@ -223,7 +223,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=9opMiRHxlyk"
     },
@@ -238,7 +238,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=xkLvUrxBiHs"
     },
@@ -253,12 +253,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=R1dCB_jsCCo"
     },
     {
-      "start": "17:00",
+      "start": "17:01",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T08:01:26Z",
       "title": "チキン冷やし会場2026【ホロライブ/兎田ぺこら】",
@@ -268,39 +268,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
       "url": "https://www.youtube.com/watch?v=BMPyLDBk-q0"
-    },
-    {
-      "start": "18:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T18:00:00+09:00",
-      "title": "サンタを目指せ！プレゼント運びやアドリブ演技に挑戦！【#ReGLOSSサンタ試験】",
-      "talent": "ReGLOSS",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
-      "channelId": "UC10wVt6hoQiwySRhz7RdOUA",
-      "url": "https://www.youtube.com/watch?v=GShwkr2vex4"
-    },
-    {
-      "start": "18:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T18:00:00+09:00",
-      "title": "さくらみこ |  Station Live",
-      "talent": "さくらみこ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
-      "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
-      "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
     {
       "start": "18:00",
@@ -313,7 +283,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=GwPsmwn1UJk"
     },
@@ -328,9 +298,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=MD0wBdZfdQo"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T18:00:00+09:00",
+      "title": "さくらみこ |  Station Live",
+      "talent": "さくらみこ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
+      "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
+      "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
     {
       "start": "18:00",
@@ -343,39 +328,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
       "url": "https://www.youtube.com/watch?v=w8KPaCpLWQc"
     },
     {
-      "start": "19:00",
+      "start": "18:00",
       "date": "2026-12-25",
-      "startsAt": "2026-12-25T19:00:00+09:00",
-      "title": "【3Dオフコラボ】ReGLOSSとクリパしよ～～～～！！！🎄【カメラ有】",
-      "talent": "一条莉々華",
+      "startsAt": "2026-12-25T18:00:00+09:00",
+      "title": "サンタを目指せ！プレゼント運びやアドリブ演技に挑戦！【#ReGLOSSサンタ試験】",
+      "talent": "ReGLOSS",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
-      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
-      "url": "https://www.youtube.com/watch?v=YDzxxwDF55k"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T19:00:00+09:00",
-      "title": "【オフコラボ】フカヒレママと一緒にホラゲーやるぞ！！！！！🎄【戌神ころね/フカヒレ】",
-      "talent": "戌神ころね",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T16:49:18.632580+09:00",
-      "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
-      "url": "https://www.youtube.com/watch?v=-StMgoLFcaY"
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
+      "channelId": "UC10wVt6hoQiwySRhz7RdOUA",
+      "url": "https://www.youtube.com/watch?v=GShwkr2vex4"
     },
     {
       "start": "19:00",
@@ -396,6 +366,21 @@
       "start": "19:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T19:00:00+09:00",
+      "title": "【オフコラボ】フカヒレママと一緒にホラゲーやるぞ！！！！！🎄【戌神ころね/フカヒレ】",
+      "talent": "戌神ころね",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T16:49:18.632580+09:00",
+      "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
+      "url": "https://www.youtube.com/watch?v=-StMgoLFcaY"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T19:00:00+09:00",
       "title": "【お知らせあり】アソビ★まわり隊！初のオフコラボだ～！！クリスマスパーティ一緒にやるよーー！！ 【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
       "talent": "百灯キョーコ",
       "live": false,
@@ -408,6 +393,21 @@
       "url": "https://www.youtube.com/watch?v=WzIIgU45u-M"
     },
     {
+      "start": "19:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T19:00:00+09:00",
+      "title": "【3Dオフコラボ】ReGLOSSとクリパしよ～～～～！！！🎄【カメラ有】",
+      "talent": "一条莉々華",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T17:04:18.536216+09:00",
+      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
+      "url": "https://www.youtube.com/watch?v=YDzxxwDF55k"
+    },
+    {
       "start": "20:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T20:00:00+09:00",
@@ -418,24 +418,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T08:39:18.350784+09:00",
+      "checkedAt": "2026-12-25T17:05:24.521231+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=8dkLboeb6ls"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T20:00:00+09:00",
-      "title": "？？？",
-      "talent": "熱千めら",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T13:59:17.684741+09:00",
-      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
-      "url": "https://www.youtube.com/watch?v=oH10Bd3oK7I"
     },
     {
       "start": "20:00",
@@ -451,6 +436,21 @@
       "checkedAt": "2026-12-25T13:54:30.355380+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=OhhdgYVVJ-A"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T20:00:00+09:00",
+      "title": "？？？",
+      "talent": "熱千めら",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T13:59:17.684741+09:00",
+      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
+      "url": "https://www.youtube.com/watch?v=oH10Bd3oK7I"
     },
     {
       "start": "20:00",
@@ -561,8 +561,8 @@
       "start": "22:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T22:00:00+09:00",
-      "title": "【メン限晩酌】ケーキだ！お酒だ！クリスマス会だー！！！【儒烏風亭らでん #ReGLOSS 】",
-      "talent": "儒烏風亭らでん",
+      "title": "【優勝】#ラプこよ クリスマスパーティー🎄させて貰えるんですか⁉️ 【ラプラス・ダークネス/博衣こより/ホロライブ】",
+      "talent": "ラプラス",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
@@ -570,22 +570,7 @@
       "actualEndTime": null,
       "checkedAt": null,
       "channelId": "",
-      "url": "https://www.youtube.com/watch?v=MnOvsbGa7wU"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T22:00:00+09:00",
-      "title": "【メンバー限定配信】メリークリスマス....................💛【角巻わため/ホロライブ４期生】",
-      "talent": "角巻わため",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T10:49:18.173968+09:00",
-      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
-      "url": "https://www.youtube.com/watch?v=_92Xr_F7mYc"
+      "url": "https://www.youtube.com/watch?v=1gsSfdTPUro"
     },
     {
       "start": "22:00",
@@ -606,23 +591,23 @@
       "start": "22:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T22:00:00+09:00",
-      "title": "【Silver Palace】New Adventure!【 iofi / hololive】",
-      "talent": "Iofi",
+      "title": "【メンバー限定配信】メリークリスマス....................💛【角巻わため/ホロライブ４期生】",
+      "talent": "角巻わため",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T10:39:20.409803+09:00",
-      "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
-      "url": "https://www.youtube.com/watch?v=L6XouiI7fw8"
+      "checkedAt": "2026-12-25T10:49:18.173968+09:00",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "url": "https://www.youtube.com/watch?v=_92Xr_F7mYc"
     },
     {
       "start": "22:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T22:00:00+09:00",
-      "title": "【優勝】#ラプこよ クリスマスパーティー🎄させて貰えるんですか⁉️ 【ラプラス・ダークネス/博衣こより/ホロライブ】",
-      "talent": "ラプラス",
+      "title": "【メン限晩酌】ケーキだ！お酒だ！クリスマス会だー！！！【儒烏風亭らでん #ReGLOSS 】",
+      "talent": "儒烏風亭らでん",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
@@ -630,7 +615,7 @@
       "actualEndTime": null,
       "checkedAt": null,
       "channelId": "",
-      "url": "https://www.youtube.com/watch?v=1gsSfdTPUro"
+      "url": "https://www.youtube.com/watch?v=MnOvsbGa7wU"
     },
     {
       "start": "22:00",
@@ -646,6 +631,21 @@
       "checkedAt": null,
       "channelId": "",
       "url": "https://www.youtube.com/watch?v=2XPSqD1xvGg"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T22:00:00+09:00",
+      "title": "【Silver Palace】New Adventure!【 iofi / hololive】",
+      "talent": "Iofi",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T10:39:20.409803+09:00",
+      "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
+      "url": "https://www.youtube.com/watch?v=L6XouiI7fw8"
     },
     {
       "start": "23:00",
