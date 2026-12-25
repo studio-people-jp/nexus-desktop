@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T14:44:18.840448+09:00",
-  "checkedAt": "2026-12-25T14:44:18.840452+09:00",
+  "updatedAt": "2026-12-25T14:45:30.086640+09:00",
+  "checkedAt": "2026-12-25T14:45:30.086655+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -125,7 +125,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=T0NRSMP6nuw"
     },
@@ -140,7 +140,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=thiu1y2iKsk"
     },
@@ -155,7 +155,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=9YedgvxHR0A"
     },
@@ -170,7 +170,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=cEK2_i_YDgw"
     },
@@ -185,7 +185,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=E3JaTRgl1v8"
     },
@@ -200,7 +200,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=o2Flxl_HaH4"
     },
@@ -230,7 +230,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=GLVYVynvF-A"
     },
@@ -245,7 +245,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=fTE9Q2uRFSQ"
     },
@@ -260,7 +260,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
       "url": "https://www.youtube.com/watch?v=MlrT1Yl76vM"
     },
@@ -275,7 +275,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UC2hx0xVkMoHGWijwr_lA01w",
       "url": "https://www.youtube.com/watch?v=pRpnd2Q4jPU"
     },
@@ -290,7 +290,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=hXEwLfPGbFg"
     },
@@ -305,7 +305,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:44:18.839862+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=JX0zxBKNwMA"
     },
@@ -358,16 +358,16 @@
       "start": "18:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T18:00:00+09:00",
-      "title": "【３Dリアル凸待ち 】クリスマス一緒に過ごしてくれる人～？🎄【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
-      "talent": "綺々羅々ヴィヴィ",
+      "title": "【Honor of Kings】New Season, saatnya ugal-ugalan【 iofi / hololive】",
+      "talent": "Iofi",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:14:18.979897+09:00",
-      "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
-      "url": "https://www.youtube.com/watch?v=MD0wBdZfdQo"
+      "checkedAt": "2026-12-25T14:09:16.926464+09:00",
+      "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
+      "url": "https://www.youtube.com/watch?v=GwPsmwn1UJk"
     },
     {
       "start": "18:00",
@@ -388,16 +388,16 @@
       "start": "18:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T18:00:00+09:00",
-      "title": "【Honor of Kings】New Season, saatnya ugal-ugalan【 iofi / hololive】",
-      "talent": "Iofi",
+      "title": "【３Dリアル凸待ち 】クリスマス一緒に過ごしてくれる人～？🎄【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "talent": "綺々羅々ヴィヴィ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:09:16.926464+09:00",
-      "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
-      "url": "https://www.youtube.com/watch?v=GwPsmwn1UJk"
+      "checkedAt": "2026-12-25T14:14:18.979897+09:00",
+      "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+      "url": "https://www.youtube.com/watch?v=MD0wBdZfdQo"
     },
     {
       "start": "18:00",
@@ -493,6 +493,21 @@
       "start": "20:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T20:00:00+09:00",
+      "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
+      "talent": "ホロライブ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T13:54:30.355380+09:00",
+      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
+      "url": "https://www.youtube.com/watch?v=OhhdgYVVJ-A"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T20:00:00+09:00",
       "title": "【 メンバー限定 | カメラ 】ルーナイト達と楽しいクリスマスパーティするのら！！！🎄🎅🎁🍰 🍗✨【姫森ルーナ/ホロライブ】",
       "talent": "姫森ルーナ",
       "live": false,
@@ -503,6 +518,21 @@
       "checkedAt": "2026-12-25T08:39:18.350784+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=8dkLboeb6ls"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T20:00:00+09:00",
+      "title": "【Drunken Goddess Reflux】Merry Christmas in Hell メリークリスマスin地獄【hololive holoro | Anya Melfissa】",
+      "talent": "Anya",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=dt2JXIdiszA"
     },
     {
       "start": "20:00",
@@ -533,21 +563,6 @@
       "checkedAt": "2026-12-25T13:59:17.684741+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=oH10Bd3oK7I"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T20:00:00+09:00",
-      "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
-      "talent": "ホロライブ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T13:54:30.355380+09:00",
-      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
-      "url": "https://www.youtube.com/watch?v=OhhdgYVVJ-A"
     },
     {
       "start": "21:00",
@@ -583,21 +598,6 @@
       "start": "21:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T21:00:00+09:00",
-      "title": "【Members】Karaoke! ♪【Unarchived】",
-      "talent": "Zeta",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T11:54:20.941511+09:00",
-      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
-      "url": "https://www.youtube.com/watch?v=HsKKloLJi5k"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T21:00:00+09:00",
       "title": "【】ホロライブ2期生クリスマスパーティ【ホロライブ/大空スバル】",
       "talent": "大空スバル",
       "live": false,
@@ -608,6 +608,21 @@
       "checkedAt": "2026-12-25T14:44:18.839862+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=lcLfZ5JaCK8"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T21:00:00+09:00",
+      "title": "【Members】Karaoke! ♪【Unarchived】",
+      "talent": "Zeta",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T11:54:20.941511+09:00",
+      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
+      "url": "https://www.youtube.com/watch?v=HsKKloLJi5k"
     },
     {
       "start": "21:00",
@@ -688,6 +703,21 @@
       "start": "23:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T23:00:00+09:00",
+      "title": "【メン限】ASMR🤍クリスマス最後まで一緒に過ごそ？🎄【水宮枢／ホロライブDEV_IS】",
+      "talent": "水宮枢",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T09:44:17.090754+09:00",
+      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+      "url": "https://www.youtube.com/watch?v=dBdmQxEJU6Y"
+    },
+    {
+      "start": "23:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T23:00:00+09:00",
       "title": "【クリスマス雑談】今日は一緒にお酒でも・・・🥰　#墨汐さやな ＃さやな時間 #ACHRORA",
       "talent": "ACHRORA",
       "live": false,
@@ -695,7 +725,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T13:04:18.892473+09:00",
+      "checkedAt": "2026-12-25T14:45:29.515858+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=4-6ADLjq-PE"
     },
@@ -713,21 +743,6 @@
       "checkedAt": "2026-12-25T10:59:17.210445+09:00",
       "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
       "url": "https://www.youtube.com/watch?v=_9Ijv4OrFg8"
-    },
-    {
-      "start": "23:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T23:00:00+09:00",
-      "title": "【メン限】ASMR🤍クリスマス最後まで一緒に過ごそ？🎄【水宮枢／ホロライブDEV_IS】",
-      "talent": "水宮枢",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:44:17.090754+09:00",
-      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
-      "url": "https://www.youtube.com/watch?v=dBdmQxEJU6Y"
     },
     {
       "start": "23:20",
