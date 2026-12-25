@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T07:29:16.919236+09:00",
-  "checkedAt": "2026-12-26T07:29:16.919244+09:00",
+  "updatedAt": "2026-12-26T07:30:36.166482+09:00",
+  "checkedAt": "2026-12-26T07:30:36.166484+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-StMgoLFcaY",
@@ -126,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:29:16.918639+09:00",
+      "checkedAt": "2026-12-26T07:30:36.166259+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -141,7 +141,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:29:16.918639+09:00",
+      "checkedAt": "2026-12-26T07:30:36.166259+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -156,7 +156,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:29:16.918639+09:00",
+      "checkedAt": "2026-12-26T07:30:36.166259+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=2XPSqD1xvGg"
     },
@@ -171,7 +171,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:29:16.918639+09:00",
+      "checkedAt": "2026-12-26T07:30:36.166259+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=98SD-9eknWk"
     },
@@ -239,21 +239,6 @@
       "start": "10:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T10:00:00+09:00",
-      "title": "Holiday Roon Magma Board + Singing?【DRAWING】",
-      "talent": "Flayon",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T06:24:20.711602+09:00",
-      "channelId": "UC060r4zABV18vcahAWR1n7w",
-      "url": "https://www.youtube.com/watch?v=Zn1ZN06X_4M"
-    },
-    {
-      "start": "10:00",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T10:00:00+09:00",
       "title": "≪MEMBERS ONLY≫ Die Hard is a Xmas Movie",
       "talent": "Baelz",
       "live": false,
@@ -279,6 +264,21 @@
       "checkedAt": "2026-12-26T06:29:17.321253+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=h9MNORaXG4A"
+    },
+    {
+      "start": "11:00",
+      "date": "2026-12-26",
+      "startsAt": "2026-12-26T11:00:00+09:00",
+      "title": "【Membership】It's the holiday season, is it cheating?",
+      "talent": "Shinri",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-26T07:04:18.072777+09:00",
+      "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
+      "url": "https://www.youtube.com/watch?v=iKylFrA7xEk"
     },
     {
       "start": "11:00",
@@ -314,16 +314,16 @@
       "start": "11:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T11:00:00+09:00",
-      "title": "【Membership】It's the holiday season, is it cheating?",
-      "talent": "Shinri",
+      "title": "Holiday Roon Magma Board + Singing?【DRAWING】",
+      "talent": "Flayon",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:04:18.072777+09:00",
-      "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
-      "url": "https://www.youtube.com/watch?v=iKylFrA7xEk"
+      "checkedAt": "2026-12-26T06:24:20.711602+09:00",
+      "channelId": "UC060r4zABV18vcahAWR1n7w",
+      "url": "https://www.youtube.com/watch?v=Zn1ZN06X_4M"
     },
     {
       "start": "11:05",
@@ -344,16 +344,16 @@
       "start": "12:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T12:00:00+09:00",
-      "title": "【#ホロドリ】はじまったな・・・イベント✌新モードも遊ぶぞ!!【風真いろは/ホロライブ】",
-      "talent": "風真いろは",
+      "title": "【#5】SFC版！！ ドラゴンクエストⅡやるしゅばああああああ！！：Dragon Quest II: Luminaries of the Legendary Line【ネタバレあり】",
+      "talent": "大空スバル",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:19:21.502439+09:00",
-      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
-      "url": "https://www.youtube.com/watch?v=PVa2R0IMV8E"
+      "checkedAt": "2026-12-26T07:14:18.052319+09:00",
+      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
+      "url": "https://www.youtube.com/watch?v=GC0l3kEsQ-o"
     },
     {
       "start": "12:00",
@@ -374,16 +374,16 @@
       "start": "12:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T12:00:00+09:00",
-      "title": "【#5】SFC版！！ ドラゴンクエストⅡやるしゅばああああああ！！：Dragon Quest II: Luminaries of the Legendary Line【ネタバレあり】",
-      "talent": "大空スバル",
+      "title": "【#ホロドリ】はじまったな・・・イベント✌新モードも遊ぶぞ!!【風真いろは/ホロライブ】",
+      "talent": "風真いろは",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:14:18.052319+09:00",
-      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
-      "url": "https://www.youtube.com/watch?v=GC0l3kEsQ-o"
+      "checkedAt": "2026-12-26T07:19:21.502439+09:00",
+      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "url": "https://www.youtube.com/watch?v=PVa2R0IMV8E"
     },
     {
       "start": "13:00",
@@ -396,7 +396,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T03:39:18.077801+09:00",
+      "checkedAt": "2026-12-26T07:30:36.166259+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=ytmDWJifK1w"
     },
