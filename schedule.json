@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T09:18:29.108733+09:00",
-  "checkedAt": "2026-12-25T09:18:29.108735+09:00",
+  "updatedAt": "2026-12-25T09:19:17.209822+09:00",
+  "checkedAt": "2026-12-25T09:19:17.209829+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -75,6 +75,7 @@
     "https://www.youtube.com/watch?v=jb3byptTok8",
     "https://www.youtube.com/watch?v=jhyRisaI0aI",
     "https://www.youtube.com/watch?v=lHlXQz9Paqw",
+    "https://www.youtube.com/watch?v=mJBrQVh7dwE",
     "https://www.youtube.com/watch?v=mXPvUijVo1Y",
     "https://www.youtube.com/watch?v=nifz9WhmamE",
     "https://www.youtube.com/watch?v=nlXS123lrAQ",
@@ -122,7 +123,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:18:29.108404+09:00",
+      "checkedAt": "2026-12-25T09:19:17.209242+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=IYXV3SZx-7s"
     },
@@ -137,24 +138,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:18:29.108404+09:00",
+      "checkedAt": "2026-12-25T09:19:17.209242+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=T0NRSMP6nuw"
-    },
-    {
-      "start": "07:02",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-24T22:02:49Z",
-      "title": "【UNARCHIVED】IT'S CHRISTMAS EVE!!",
-      "talent": "Gigi",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:18:29.108404+09:00",
-      "channelId": "UCDHABijvPBnJm7F-KlNME3w",
-      "url": "https://www.youtube.com/watch?v=mJBrQVh7dwE"
     },
     {
       "start": "10:00",
@@ -167,7 +153,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:18:29.108404+09:00",
+      "checkedAt": "2026-12-25T09:19:17.209242+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=thiu1y2iKsk"
     },
@@ -182,7 +168,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:18:29.108404+09:00",
+      "checkedAt": "2026-12-25T09:19:17.209242+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=ZpuLvqePwng"
     },
@@ -707,7 +693,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:18:29.108404+09:00",
+      "checkedAt": "2026-12-25T09:19:17.209242+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=L6XouiI7fw8"
     },
