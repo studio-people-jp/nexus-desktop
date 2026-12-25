@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T14:29:16.948806+09:00",
-  "checkedAt": "2026-12-25T14:29:16.948810+09:00",
+  "updatedAt": "2026-12-25T14:30:38.027147+09:00",
+  "checkedAt": "2026-12-25T14:30:38.027152+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -125,7 +125,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=T0NRSMP6nuw"
     },
@@ -140,7 +140,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=thiu1y2iKsk"
     },
@@ -155,7 +155,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=9YedgvxHR0A"
     },
@@ -170,7 +170,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=cEK2_i_YDgw"
     },
@@ -185,7 +185,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=E3JaTRgl1v8"
     },
@@ -200,7 +200,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=o2Flxl_HaH4"
     },
@@ -230,7 +230,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=GLVYVynvF-A"
     },
@@ -245,7 +245,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=fTE9Q2uRFSQ"
     },
@@ -260,7 +260,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
       "url": "https://www.youtube.com/watch?v=MlrT1Yl76vM"
     },
@@ -275,7 +275,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UC2hx0xVkMoHGWijwr_lA01w",
       "url": "https://www.youtube.com/watch?v=pRpnd2Q4jPU"
     },
@@ -290,7 +290,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=hXEwLfPGbFg"
     },
@@ -305,7 +305,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=JX0zxBKNwMA"
     },
@@ -373,21 +373,6 @@
       "start": "18:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T18:00:00+09:00",
-      "title": "【Honor of Kings】New Season, saatnya ugal-ugalan【 iofi / hololive】",
-      "talent": "Iofi",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:09:16.926464+09:00",
-      "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
-      "url": "https://www.youtube.com/watch?v=GwPsmwn1UJk"
-    },
-    {
-      "start": "18:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T18:00:00+09:00",
       "title": "サンタを目指せ！プレゼント運びやアドリブ演技に挑戦！【#ReGLOSSサンタ試験】",
       "talent": "ReGLOSS",
       "live": false,
@@ -398,6 +383,21 @@
       "checkedAt": "2026-12-25T14:04:17.996107+09:00",
       "channelId": "UC10wVt6hoQiwySRhz7RdOUA",
       "url": "https://www.youtube.com/watch?v=GShwkr2vex4"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T18:00:00+09:00",
+      "title": "【Honor of Kings】New Season, saatnya ugal-ugalan【 iofi / hololive】",
+      "talent": "Iofi",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T14:09:16.926464+09:00",
+      "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
+      "url": "https://www.youtube.com/watch?v=GwPsmwn1UJk"
     },
     {
       "start": "18:00",
@@ -553,36 +553,6 @@
       "start": "21:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T21:00:00+09:00",
-      "title": "【Members】Karaoke! ♪【Unarchived】",
-      "talent": "Zeta",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T11:54:20.941511+09:00",
-      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
-      "url": "https://www.youtube.com/watch?v=HsKKloLJi5k"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T21:00:00+09:00",
-      "title": "【㊗️2周年】メンバー限定スタンプ増量＆ASMRボイス同時視聴！【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
-      "talent": "綺々羅々ヴィヴィ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T10:24:19.473860+09:00",
-      "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
-      "url": "https://www.youtube.com/watch?v=USOPbei7o3o"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T21:00:00+09:00",
       "title": "【#メリクリホロパーティ2026】今年もホロメンとクリスマス３Dパーティ開催！！！【ホロライブ/白上フブキ】",
       "talent": "白上フブキ",
       "live": false,
@@ -598,16 +568,31 @@
       "start": "21:00",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T21:00:00+09:00",
-      "title": "【MemberOnly/甘々雑談】今年もクリスマスは一緒に過ごそうね💗🎄【不知火フレア/ホロライブ】",
-      "talent": "不知火フレア",
+      "title": "【㊗️2周年】メンバー限定スタンプ増量＆ASMRボイス同時視聴！【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "talent": "綺々羅々ヴィヴィ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
-      "channelId": "UCvInZx9h3jC2JzsIzoOebWg",
-      "url": "https://www.youtube.com/watch?v=KZtLIUffR1Y"
+      "checkedAt": "2026-12-25T14:30:38.026645+09:00",
+      "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+      "url": "https://www.youtube.com/watch?v=USOPbei7o3o"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T21:00:00+09:00",
+      "title": "【Members】Karaoke! ♪【Unarchived】",
+      "talent": "Zeta",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T11:54:20.941511+09:00",
+      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
+      "url": "https://www.youtube.com/watch?v=HsKKloLJi5k"
     },
     {
       "start": "21:00",
@@ -623,6 +608,21 @@
       "checkedAt": "2026-12-25T10:34:19.307919+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=lcLfZ5JaCK8"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T21:00:00+09:00",
+      "title": "【MemberOnly/甘々雑談】今年もクリスマスは一緒に過ごそうね💗🎄【不知火フレア/ホロライブ】",
+      "talent": "不知火フレア",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T14:29:16.948404+09:00",
+      "channelId": "UCvInZx9h3jC2JzsIzoOebWg",
+      "url": "https://www.youtube.com/watch?v=KZtLIUffR1Y"
     },
     {
       "start": "22:00",
