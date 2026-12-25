@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T14:59:17.658509+09:00",
-  "checkedAt": "2026-12-25T14:59:17.658513+09:00",
+  "updatedAt": "2026-12-25T15:00:46.019126+09:00",
+  "checkedAt": "2026-12-25T15:00:46.019136+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -24,6 +24,7 @@
     "https://www.youtube.com/watch?v=C5E3kxfmNjA",
     "https://www.youtube.com/watch?v=FdUv7dBdNIs",
     "https://www.youtube.com/watch?v=GH2xKznLNzk",
+    "https://www.youtube.com/watch?v=GLVYVynvF-A",
     "https://www.youtube.com/watch?v=HB3jWlo_3Sg",
     "https://www.youtube.com/watch?v=HhGUTPhGRm8",
     "https://www.youtube.com/watch?v=HmnnkBKASaw",
@@ -125,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=T0NRSMP6nuw"
     },
@@ -140,7 +141,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=thiu1y2iKsk"
     },
@@ -155,7 +156,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=9YedgvxHR0A"
     },
@@ -170,7 +171,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=cEK2_i_YDgw"
     },
@@ -185,7 +186,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=E3JaTRgl1v8"
     },
@@ -200,7 +201,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=o2Flxl_HaH4"
     },
@@ -220,21 +221,6 @@
       "url": "https://www.youtube.com/watch?v=ePwcrMOqlKI"
     },
     {
-      "start": "13:02",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T04:02:12Z",
-      "title": "【Minecraft】クリスマス開幕！🎅3人で夢のツリーを作っちゃおう🎄【#アクロラマイクラ】#ACHRORA #アクロラクリスマス",
-      "talent": "ACHRORA",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=GLVYVynvF-A"
-    },
-    {
       "start": "13:59",
       "date": "2026-12-25",
       "startsAt": "2026-12-25T04:59:45Z",
@@ -245,7 +231,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=fTE9Q2uRFSQ"
     },
@@ -260,7 +246,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
       "url": "https://www.youtube.com/watch?v=MlrT1Yl76vM"
     },
@@ -275,39 +261,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UC2hx0xVkMoHGWijwr_lA01w",
       "url": "https://www.youtube.com/watch?v=pRpnd2Q4jPU"
-    },
-    {
-      "start": "15:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T15:00:00+09:00",
-      "title": "【#マリオカート8デラックス】初視聴者参加型！あくろらのドライブテクをご覧あれ😉　#アクロラコラボ #ACHRORA #アクロラクリスマス",
-      "talent": "ACHRORA",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=hXEwLfPGbFg"
-    },
-    {
-      "start": "15:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T15:00:00+09:00",
-      "title": "ケーキデコバトル❤️‍🔥＆わくわくクリパ🎄🌟【 #UNIT_B 】",
-      "talent": "UNIT B",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T14:59:17.658042+09:00",
-      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
-      "url": "https://www.youtube.com/watch?v=JX0zxBKNwMA"
     },
     {
       "start": "16:00",
@@ -320,7 +276,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T04:14:21.296710+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=xkLvUrxBiHs"
     },
@@ -335,7 +291,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T04:09:18.251006+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=9opMiRHxlyk"
     },
@@ -620,7 +576,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T11:54:20.941511+09:00",
+      "checkedAt": "2026-12-25T15:00:46.018441+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=HsKKloLJi5k"
     },
