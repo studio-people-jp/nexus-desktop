@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T09:55:22.806417+09:00",
-  "checkedAt": "2026-12-25T09:55:22.806420+09:00",
+  "updatedAt": "2026-12-25T09:56:29.616104+09:00",
+  "checkedAt": "2026-12-25T09:56:29.616108+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-i0iL-x0Xug",
@@ -122,7 +122,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:55:22.806027+09:00",
+      "checkedAt": "2026-12-25T09:56:29.615768+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=IYXV3SZx-7s"
     },
@@ -137,9 +137,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:55:22.806027+09:00",
+      "checkedAt": "2026-12-25T09:56:29.615768+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=T0NRSMP6nuw"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-25",
+      "startsAt": "2026-12-25T00:55:49Z",
+      "title": "SantaRissa making a list of 1.05 million Jailbirds, were you naughty or nice this year?*",
+      "talent": "Nerissa",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-25T09:56:29.615768+09:00",
+      "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
+      "url": "https://www.youtube.com/watch?v=ZpuLvqePwng"
     },
     {
       "start": "10:00",
@@ -152,24 +167,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:55:22.806027+09:00",
+      "checkedAt": "2026-12-25T09:56:29.615768+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=thiu1y2iKsk"
-    },
-    {
-      "start": "10:00",
-      "date": "2026-12-25",
-      "startsAt": "2026-12-25T10:00:00+09:00",
-      "title": "SantaRissa making a list of 1.05 million Jailbirds, were you naughty or nice this year?*",
-      "talent": "Nerissa",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:55:22.806027+09:00",
-      "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
-      "url": "https://www.youtube.com/watch?v=ZpuLvqePwng"
     },
     {
       "start": "11:00",
@@ -782,7 +782,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-25T09:55:22.806027+09:00",
+      "checkedAt": "2026-12-25T09:56:29.615768+09:00",
       "channelId": "UCl69AEx4MdqMZH7Jtsm7Tig",
       "url": "https://www.youtube.com/watch?v=4yT1hgXXckI"
     },
