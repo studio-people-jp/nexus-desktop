@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T08:23:17.202701+09:00",
-  "checkedAt": "2026-12-26T08:23:17.202710+09:00",
+  "updatedAt": "2026-12-26T08:24:30.079953+09:00",
+  "checkedAt": "2026-12-26T08:24:30.079959+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-StMgoLFcaY",
@@ -53,7 +53,6 @@
     "https://www.youtube.com/watch?v=_92Xr_F7mYc",
     "https://www.youtube.com/watch?v=_9Ijv4OrFg8",
     "https://www.youtube.com/watch?v=a0ERhF40KPc",
-    "https://www.youtube.com/watch?v=cEK2_i_YDgw",
     "https://www.youtube.com/watch?v=cT8JsDHa4lU",
     "https://www.youtube.com/watch?v=dBdmQxEJU6Y",
     "https://www.youtube.com/watch?v=dt2JXIdiszA",
@@ -127,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:23:17.202131+09:00",
+      "checkedAt": "2026-12-26T08:24:30.079478+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -142,7 +141,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:23:17.202131+09:00",
+      "checkedAt": "2026-12-26T08:24:30.079478+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -157,9 +156,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:23:17.202131+09:00",
+      "checkedAt": "2026-12-26T08:24:30.079478+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=2XPSqD1xvGg"
+    },
+    {
+      "start": "09:00",
+      "date": "2026-12-26",
+      "startsAt": "2026-12-26T09:00:00+09:00",
+      "title": "☃️ Happy Holidays! Singing Christmas/Seasonal Songs~! 💙 | 3D Unarchived Karaoke in RAKU",
+      "talent": "Altare",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-26T08:24:30.079478+09:00",
+      "channelId": "UCyxtGMdWlURZ30WSnEjDOQw",
+      "url": "https://www.youtube.com/watch?v=sannFqJCjSQ"
     },
     {
       "start": "09:00",
@@ -172,7 +186,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:23:17.202131+09:00",
+      "checkedAt": "2026-12-26T08:24:30.079478+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=H6UCdX7sfNE"
     },
@@ -187,24 +201,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:23:17.202131+09:00",
+      "checkedAt": "2026-12-26T08:24:30.079478+09:00",
       "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
       "url": "https://www.youtube.com/watch?v=fazvmuyUG10"
-    },
-    {
-      "start": "09:00",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T09:00:00+09:00",
-      "title": "☃️ Happy Holidays! Singing Christmas/Seasonal Songs~! 💙 | 3D Unarchived Karaoke in RAKU",
-      "talent": "Altare",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:23:17.202131+09:00",
-      "channelId": "UCyxtGMdWlURZ30WSnEjDOQw",
-      "url": "https://www.youtube.com/watch?v=sannFqJCjSQ"
     },
     {
       "start": "09:15",
@@ -217,7 +216,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:23:17.202131+09:00",
+      "checkedAt": "2026-12-26T08:24:30.079478+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=U-WQ7xHVVtE"
     },
@@ -330,6 +329,21 @@
       "start": "12:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T12:00:00+09:00",
+      "title": "【#ホロドリ】はじまったな・・・イベント✌新モードも遊ぶぞ!!【風真いろは/ホロライブ】",
+      "talent": "風真いろは",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-26T07:19:21.502439+09:00",
+      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "url": "https://www.youtube.com/watch?v=PVa2R0IMV8E"
+    },
+    {
+      "start": "12:00",
+      "date": "2026-12-26",
+      "startsAt": "2026-12-26T12:00:00+09:00",
       "title": "【#5】SFC版！！ ドラゴンクエストⅡやるしゅばああああああ！！：Dragon Quest II: Luminaries of the Legendary Line【ネタバレあり】",
       "talent": "大空スバル",
       "live": false,
@@ -355,21 +369,6 @@
       "checkedAt": "2026-12-26T07:24:19.903724+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=Vikvi-bDS4w"
-    },
-    {
-      "start": "12:00",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T12:00:00+09:00",
-      "title": "【#ホロドリ】はじまったな・・・イベント✌新モードも遊ぶぞ!!【風真いろは/ホロライブ】",
-      "talent": "風真いろは",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:19:21.502439+09:00",
-      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
-      "url": "https://www.youtube.com/watch?v=PVa2R0IMV8E"
     },
     {
       "start": "13:00",
@@ -472,7 +471,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T08:23:17.202131+09:00",
+      "checkedAt": "2026-12-26T08:24:30.079478+09:00",
       "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
       "url": "https://www.youtube.com/watch?v=V21gyEuwdzQ"
     },
