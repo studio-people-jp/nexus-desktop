@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T07:48:18.127165+09:00",
-  "checkedAt": "2026-12-26T07:48:18.127169+09:00",
+  "updatedAt": "2026-12-26T07:49:26.712584+09:00",
+  "checkedAt": "2026-12-26T07:49:26.712587+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-StMgoLFcaY",
@@ -11,6 +11,7 @@
     "https://www.youtube.com/watch?v=5CVbOsRo6HQ",
     "https://www.youtube.com/watch?v=8_5PMqGRjOk",
     "https://www.youtube.com/watch?v=8dkLboeb6ls",
+    "https://www.youtube.com/watch?v=98SD-9eknWk",
     "https://www.youtube.com/watch?v=9YedgvxHR0A",
     "https://www.youtube.com/watch?v=9opMiRHxlyk",
     "https://www.youtube.com/watch?v=BMPyLDBk-q0",
@@ -126,7 +127,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:48:18.126758+09:00",
+      "checkedAt": "2026-12-26T07:49:26.712295+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -141,7 +142,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:48:18.126758+09:00",
+      "checkedAt": "2026-12-26T07:49:26.712295+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -156,24 +157,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:48:18.126758+09:00",
+      "checkedAt": "2026-12-26T07:49:26.712295+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=2XPSqD1xvGg"
-    },
-    {
-      "start": "06:01",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-25T21:01:49Z",
-      "title": "【HEAVY RAIN】maybe the origami killer was amongus all along",
-      "talent": "Gigi",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:48:18.126758+09:00",
-      "channelId": "UCDHABijvPBnJm7F-KlNME3w",
-      "url": "https://www.youtube.com/watch?v=98SD-9eknWk"
     },
     {
       "start": "09:00",
@@ -456,7 +442,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T07:48:18.126758+09:00",
+      "checkedAt": "2026-12-26T07:49:26.712295+09:00",
       "channelId": "UCAHwWUotyS3l2qBetFDsjgQ",
       "url": "https://www.youtube.com/watch?v=WXR794kWomg"
     },
