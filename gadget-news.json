@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-25T08:01:49+09:00",
-  "checkedAt": "2026-12-25T10:00:29+09:00",
+  "updatedAt": "2026-12-25T10:01:40+09:00",
+  "checkedAt": "2026-12-25T10:01:40+09:00",
   "items": [
+    {
+      "title": "ミラーレスカメラ「Z70」を発売",
+      "brand": "",
+      "publishedAt": "2026-12-25",
+      "summary": "11 表示する 掲載日時:2026/12/25 10:00",
+      "url": "http://nij.nikon.com/products/lineup/mirrorless/z70/",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "official"
+    },
     {
       "title": "約975gの超軽量ボディーに有機ELを搭載！ レノボの高性能ノートPCが20万円以下",
       "brand": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-25",
       "summary": "大きなAIモデルを手元で動かしたいとき、GPUコアの性能以上に重要になるのがビデオメモリ(VRAM)の容量だ。たとえば、大規模言語モデル(LLM)「Qwen3-32B」は、データ量を減らす量子化を施したQ5_K_M版でも、ファイルだけで23.21GBある。長い資料を読ませるなら、文章の情報を保持するキャッシュの分も見込んでおきたいので30GB程度のVRAMが必要となる。",
       "url": "https://pc.watch.impress.co.jp/docs/topic/special/2165357.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "本日発売：12月25日（金）発売の新製品｜4,102万画素のニコンDX機「Z70」が登場",
-      "brand": "",
-      "publishedAt": "2026-12-25",
-      "summary": "デジカメ Watchの記事で紹介した新製品のうち、本日（12月25日）発売のものをピックアップしました。",
-      "url": "https://dc.watch.impress.co.jp/docs/news/release/2167815.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
