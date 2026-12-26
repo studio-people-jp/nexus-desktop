@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261227-25">
+  <link rel="stylesheet" href="styles.css?v=20261227-26">
   <script src="app.js?v=20261227-25" defer></script>
 </head>
 <body>
@@ -17,8 +17,8 @@
   <div class="ambient ambient-two"></div>
   <main class="desktop-shell">
 
-    <div class="app-pages" id="app-pages" aria-label="アプリページ">
-    <section class="workspace app-page" aria-label="Dashboard">
+    <section class="workspace" aria-label="NEXUSアプリ">
+
     <header class="mini-header" aria-label="NEXUS">
       <a class="mini-header-brand" href="./" aria-label="NEXUSホーム">
         <span class="mini-header-mark" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -26,6 +26,8 @@
       </a>
       <div class="mini-header-meta"><span class="mini-header-dot"></span><span>PERSONAL DESKTOP</span></div>
     </header>
+    <div class="app-pages" id="app-pages" aria-label="アプリページ">
+      <div class="app-page app-page-main" aria-label="1ページ目">
 <aside class="clock-panel glass-panel">
         <div class="page-refresh-countdown" id="page-refresh-countdown" role="timer" aria-live="off" aria-label="ページ再読み込みまで5分"><span class="page-refresh-label">再読み込みまで</span><span class="page-refresh-time" id="page-refresh-time">05:00</span></div>
         <div class="clock-content">
@@ -127,7 +129,7 @@
           </div>
         </div>
       </section>
-    </section>
+      </div>
     <section class="app-page app-page-secondary" aria-label="2ページ目">
       <div class="app-launcher-grid">
         <a class="app-launcher-item translate-launcher" href="https://translate.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Google翻訳を開く">
@@ -149,6 +151,7 @@
       <button class="page-dot is-active" type="button" data-page="0" aria-label="1ページ目" aria-current="page"></button>
       <button class="page-dot" type="button" data-page="1" aria-label="2ページ目"></button>
     </nav>
+  </section>
   </main>
 </body>
 </html>
