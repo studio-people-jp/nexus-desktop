@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T16:34:20.405180+09:00",
-  "checkedAt": "2026-12-26T16:34:20.405186+09:00",
+  "updatedAt": "2026-12-26T16:35:23.981767+09:00",
+  "checkedAt": "2026-12-26T16:35:23.981783+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-StMgoLFcaY",
@@ -139,7 +139,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:34:20.404751+09:00",
+      "checkedAt": "2026-12-26T16:35:23.308166+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -154,7 +154,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:34:20.404751+09:00",
+      "checkedAt": "2026-12-26T16:35:23.308166+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -184,7 +184,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:34:20.404751+09:00",
+      "checkedAt": "2026-12-26T16:35:23.308166+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=Q_cN-oKoWSk"
     },
@@ -199,7 +199,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:34:20.404751+09:00",
+      "checkedAt": "2026-12-26T16:35:23.308166+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=Vikvi-bDS4w"
     },
@@ -214,7 +214,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:34:20.404751+09:00",
+      "checkedAt": "2026-12-26T16:35:23.308166+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=ytmDWJifK1w"
     },
@@ -229,7 +229,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:34:20.404751+09:00",
+      "checkedAt": "2026-12-26T16:35:23.308166+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=T7KWOYG49i8"
     },
@@ -244,7 +244,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:34:20.404751+09:00",
+      "checkedAt": "2026-12-26T16:35:23.308166+09:00",
       "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
       "url": "https://www.youtube.com/watch?v=ChPZ9qn3mys"
     },
@@ -259,7 +259,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:34:20.404751+09:00",
+      "checkedAt": "2026-12-26T16:35:23.308166+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=4osAcFQei9g"
     },
@@ -462,6 +462,21 @@
       "start": "21:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T21:00:00+09:00",
+      "title": "【Seasons of Books and Keys】New Story began！【 iofi / hololive】",
+      "talent": "Iofi",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-26T13:29:16.118859+09:00",
+      "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
+      "url": "https://www.youtube.com/watch?v=bnZU6CSwVi4"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-26",
+      "startsAt": "2026-12-26T21:00:00+09:00",
       "title": "【ホロじゃん情報局】もういくつ寝ると“おホロじゃん”【 #ホロじゃん 】",
       "talent": "ホロじゃん",
       "live": false,
@@ -489,21 +504,6 @@
       "url": "https://www.youtube.com/watch?v=0RuooR9XvHk"
     },
     {
-      "start": "21:00",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T21:00:00+09:00",
-      "title": "【Seasons of Books and Keys】New Story began！【 iofi / hololive】",
-      "talent": "Iofi",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T13:29:16.118859+09:00",
-      "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
-      "url": "https://www.youtube.com/watch?v=bnZU6CSwVi4"
-    },
-    {
       "start": "22:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T22:00:00+09:00",
@@ -517,6 +517,21 @@
       "checkedAt": "2026-12-26T15:49:16.838888+09:00",
       "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
       "url": "https://www.youtube.com/watch?v=5dFnUA2uhzo"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-26",
+      "startsAt": "2026-12-26T22:00:00+09:00",
+      "title": "～クリスマス終了のお知らせ～",
+      "talent": "戌神ころね",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=wqFjnPBRFRk"
     },
     {
       "start": "23:00",
@@ -664,7 +679,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T14:24:17.671901+09:00",
+      "checkedAt": "2026-12-26T16:35:23.308166+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=4PqevUCKY1k"
     },
