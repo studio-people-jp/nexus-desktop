@@ -1228,3 +1228,28 @@ body{
   .page-refresh-countdown{top:10px;right:11px;padding:5px 7px;font-size:8px}
   .page-refresh-time{font-size:10px}
 }
+
+
+/* YouTube service popover */
+.youtube-launcher{position:relative;display:flex;justify-content:center;min-width:0}
+.youtube-launcher>.youtube-link{width:100%;border:0;background:transparent;cursor:pointer;font:inherit}
+.youtube-launcher>.youtube-link:focus-visible{outline:2px solid #6ca8d5;outline-offset:3px}
+.quick-access-popover{
+  position:absolute;z-index:30;left:50%;bottom:calc(100% + 12px);transform:translateX(-50%);
+  width:min(248px,calc(100vw - 40px));padding:8px;border:1px solid rgba(139,169,198,.24);
+  border-radius:17px;background:rgba(255,255,255,.96);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  box-shadow:0 14px 38px rgba(42,69,96,.16),inset 0 1px rgba(255,255,255,.95);
+  animation:youtube-popover-in .16s ease-out;
+}
+.quick-access-popover[hidden]{display:none}
+.quick-access-popover-item{display:flex;align-items:center;gap:11px;padding:10px;border-radius:11px;color:#38536d;text-decoration:none;transition:background .15s ease}
+.quick-access-popover-item:hover,.quick-access-popover-item:focus-visible{background:rgba(87,153,204,.10);outline:none}
+.popover-service-icon{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border-radius:10px;font-size:17px}
+.youtube-service-icon{background:#fff0ef;color:#e62117}
+.studio-service-icon{background:#edf4fb;color:#426791}
+.popover-service-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.popover-service-copy strong{font-size:12px;font-weight:650;color:#304b65}
+.popover-service-copy small{font-size:10px;color:#8295a8}
+.popover-external{font-size:15px;color:#9aabba}
+@keyframes youtube-popover-in{from{opacity:0;translate:0 5px}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:reduce){.quick-access-popover{animation:none}}
