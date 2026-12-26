@@ -9,15 +9,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261227-24">
-  <script src="app.js?v=20261226-20" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261227-25">
+  <script src="app.js?v=20261227-25" defer></script>
 </head>
 <body>
   <div class="ambient ambient-one"></div>
   <div class="ambient ambient-two"></div>
   <main class="desktop-shell">
 
-    <section class="workspace" aria-label="Dashboard">
+    <div class="app-pages" id="app-pages" aria-label="アプリページ">
+    <section class="workspace app-page" aria-label="Dashboard">
     <header class="mini-header" aria-label="NEXUS">
       <a class="mini-header-brand" href="./" aria-label="NEXUSホーム">
         <span class="mini-header-mark" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -127,6 +128,27 @@
         </div>
       </section>
     </section>
+    <section class="app-page app-page-secondary" aria-label="2ページ目">
+      <div class="app-launcher-grid">
+        <a class="app-launcher-item translate-launcher" href="https://translate.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Google翻訳を開く">
+          <span class="app-launcher-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64">
+              <path d="M9 10h29a4 4 0 0 1 4 4v31H13a4 4 0 0 1-4-4V10Z" fill="#4285F4"/>
+              <path d="M26 10h25a4 4 0 0 1 4 4v36H30a4 4 0 0 1-4-4V10Z" fill="#34A853"/>
+              <path d="M38 20h17v30a4 4 0 0 1-4 4H26V32h12V20Z" fill="#FBBC04"/>
+              <path d="M13 17h23v5H13zm0 10h18v4H13zm0 8h14v4H13z" fill="#fff"/>
+              <path d="M35 27h14v4H35zm0 8h14v4H35z" fill="#fff"/>
+            </svg>
+          </span>
+          <span>Google翻訳</span>
+        </a>
+      </div>
+    </section>
+    </div>
+    <nav class="page-indicator" aria-label="ページ切り替え">
+      <button class="page-dot is-active" type="button" data-page="0" aria-label="1ページ目" aria-current="page"></button>
+      <button class="page-dot" type="button" data-page="1" aria-label="2ページ目"></button>
+    </nav>
   </main>
 </body>
 </html>
