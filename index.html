@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261227-26">
-  <script src="app.js?v=20261227-25" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261227-27">
+  <script src="app.js?v=20261227-26" defer></script>
 </head>
 <body>
   <div class="ambient ambient-one"></div>
@@ -26,9 +26,7 @@
       </a>
       <div class="mini-header-meta"><span class="mini-header-dot"></span><span>PERSONAL DESKTOP</span></div>
     </header>
-    <div class="app-pages" id="app-pages" aria-label="アプリページ">
-      <div class="app-page app-page-main" aria-label="1ページ目">
-<aside class="clock-panel glass-panel">
+    <aside class="clock-panel glass-panel">
         <div class="page-refresh-countdown" id="page-refresh-countdown" role="timer" aria-live="off" aria-label="ページ再読み込みまで5分"><span class="page-refresh-label">再読み込みまで</span><span class="page-refresh-time" id="page-refresh-time">05:00</span></div>
         <div class="clock-content">
           <div class="clock" id="clock" aria-live="off">--:--<span>:--</span></div>
@@ -64,7 +62,9 @@
 
 
       <nav class="quick-access-panel" aria-label="よく使うWebサイト">
-        <div class="quick-access-grid">
+        <div class="app-pages" id="app-pages" aria-label="アプリ一覧ページ">
+          <div class="app-page app-page-main" aria-label="1ページ目">
+            <div class="quick-access-grid">
           <div class="youtube-launcher">
             <button class="quick-access-link youtube-link" type="button" aria-label="YouTubeのメニューを開く" aria-expanded="false" aria-controls="youtube-menu">
               <span class="quick-access-icon youtube-mark" aria-hidden="true"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAASFBMVEX///////7+/////v7//f3+/v7//Pz98PP5tsT4TnD4H0n9BTX+AzT+ATP7AjP+ATD/ADL+ADP+ADL8ADL/AC78AC3+ACf8ACVz7/HmAAADxUlEQVR42u1a2XLrIAylGOMFsF2H5f//9Ep4Sdq0jXBhOneG85bEWCcgCaEDYxUVFRUVFRUVFRUVFRUV/xWaDQIhHyA27D9nNnlaEuQ3P475DR14jbh/4gjZHeg/4fxBxgc/vuUSi2gcLeLrh4gxQiGmm3vE7Tbht9sD4/b0RksiGSHTp14w3vVoc3IB4SOcBczzui4AcwI+rMs6z/Cjsw4fjGOcU8im7zhLnQQw3w8KzFq7GK3x3+mIw+T6hJMNPqa2EWaxFriooees5Un2u8H7ReM7vrCVAGSvFx+Gjokk+2MA22smAIswJjBoRDd6tWaF8mNH9gPJh5DZPjAIA3UKJOu9XrNDu57RolHwwav8BJQfuCB6oJrz21/NrDrW0FYgFFgBWINAWwPJCrjg4YYUAg24QJkZoDlBA0nImRIEjB0lwQnQB5e1DAFFyYbgg2UmABhAJhCZgsDoS05ACQMk8DII3mfYKi+EAY3A6yg0fhyc17pIHAKBl4kYA6ofgk3csIEAl4QoeJ0GgICEkmkMNilpwzDCDFC2IpwBqFm7XoUUbyRlooa1I2UGeNPAn+nQFQydwMgJiVCOlkQAnsV1AFdQRAqakgoxE1tDIxDrfXQFYkhCLu4yE4CggQGD8iRXoBJQKQQwbqmuEDeDhlIPJRFg7RGSr4bFmkhQNsM0AugKXBJcoRwBiIe36Aov1mGhEZjSCURXwJD0Pw5dJgqBflrWCwS2rPBzBC1TT5qB9TqBwZlfz8BFAns0ZlgCQkn4TEC2hHxkllJRsC1/mFWmMExPRIy0J5EIXEjFnHe0Ao2UihM3o0ZgXTLSStQCu+G+Hdus23FSQcJSalNiQUItybbInxKqcyzJ3rIcjveiVNKLoYTjcWJZnnIyoJXllJPRdjBxXiUeTLIRwKOZKnc0I7WIvC13OCURUBd6CJpKwBVpEa3vhtSqjDVZmQbJTGrRkHLx1SYVqVNZtE1H6pTyP25U/nmrllSYX8FCbFYz0RZxAk1t15daA+oKbG2iIpINp6pWoikjWjVtimznVcZl0GC/TxAOuYRiKzittDG/TYpRubQoXCbpx7HgcVG5vQu334m2j+ZO8XYftczWBzf2LUvUr2G6JGrX6uZO6ToK14dqrT9h17CjgG39oV+7SaF6DcVwy1IhN/X+FO8P6X667cp9eIDfVfzp0PDvAr7kWzPtwuWJh/sLeCehlV9fXXi+xiA/XGEQUl6/RnHe4BBpFwDOSxwi45WSr++vPN1lyX6NpaKioqKioqKioqKioqKiMP4Be1Z1VhclwgUAAAAASUVORK5CYII=" alt=""></span>
@@ -112,7 +112,30 @@
             <span class="quick-access-icon gemini-mark" aria-hidden="true"><img src="data:image/webp;base64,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" alt=""></span>
             <span>Gemini</span>
           </a>
+            </div>
+          </div>
+    <section class="app-page app-page-secondary" aria-label="2ページ目">
+      <div class="app-launcher-grid">
+        <a class="app-launcher-item translate-launcher" href="https://translate.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Google翻訳を開く">
+          <span class="app-launcher-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64">
+              <path d="M9 10h29a4 4 0 0 1 4 4v31H13a4 4 0 0 1-4-4V10Z" fill="#4285F4"/>
+              <path d="M26 10h25a4 4 0 0 1 4 4v36H30a4 4 0 0 1-4-4V10Z" fill="#34A853"/>
+              <path d="M38 20h17v30a4 4 0 0 1-4 4H26V32h12V20Z" fill="#FBBC04"/>
+              <path d="M13 17h23v5H13zm0 10h18v4H13zm0 8h14v4H13z" fill="#fff"/>
+              <path d="M35 27h14v4H35zm0 8h14v4H35z" fill="#fff"/>
+            </svg>
+          </span>
+          <span>Google翻訳</span>
+        </a>
+      </div>
+    </sect
+          </div>
         </div>
+<nav class="page-indicator" aria-label="ページ切り替え">
+      <button class="page-dot is-active" type="button" data-page="0" aria-label="1ページ目" aria-current="page"></button>
+      <button class="page-dot" type="button" data-page="1" aria-label="2ページ目"></button>
+    </nav>
       </nav>
 
       <section class="dashboard-column hololive-column" aria-label="hololive 配信予定">
@@ -130,24 +153,7 @@
         </div>
       </section>
       </div>
-    <section class="app-page app-page-secondary" aria-label="2ページ目">
-      <div class="app-launcher-grid">
-        <a class="app-launcher-item translate-launcher" href="https://translate.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Google翻訳を開く">
-          <span class="app-launcher-icon" aria-hidden="true">
-            <svg viewBox="0 0 64 64">
-              <path d="M9 10h29a4 4 0 0 1 4 4v31H13a4 4 0 0 1-4-4V10Z" fill="#4285F4"/>
-              <path d="M26 10h25a4 4 0 0 1 4 4v36H30a4 4 0 0 1-4-4V10Z" fill="#34A853"/>
-              <path d="M38 20h17v30a4 4 0 0 1-4 4H26V32h12V20Z" fill="#FBBC04"/>
-              <path d="M13 17h23v5H13zm0 10h18v4H13zm0 8h14v4H13z" fill="#fff"/>
-              <path d="M35 27h14v4H35zm0 8h14v4H35z" fill="#fff"/>
-            </svg>
-          </span>
-          <span>Google翻訳</span>
-        </a>
-      </div>
-    </section>
-    </div>
-    <nav class="page-indicator" aria-label="ページ切り替え">
+
       <button class="page-dot is-active" type="button" data-page="0" aria-label="1ページ目" aria-current="page"></button>
       <button class="page-dot" type="button" data-page="1" aria-label="2ページ目"></button>
     </nav>
