@@ -1,8 +1,9 @@
 {
-  "updatedAt": "2026-12-27T03:00:44.499899+09:00",
-  "checkedAt": "2026-12-27T03:00:44.499903+09:00",
+  "updatedAt": "2026-12-27T03:01:17.957576+09:00",
+  "checkedAt": "2026-12-27T03:01:17.957583+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
+    "https://www.youtube.com/watch?v=-0oogkQwqpE",
     "https://www.youtube.com/watch?v=0RuooR9XvHk",
     "https://www.youtube.com/watch?v=3vziKFBIIEg",
     "https://www.youtube.com/watch?v=4osAcFQei9g",
@@ -104,7 +105,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T03:00:44.499453+09:00",
+      "checkedAt": "2026-12-27T03:01:17.956990+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -119,7 +120,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T03:00:44.499453+09:00",
+      "checkedAt": "2026-12-27T03:01:17.956990+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -149,7 +150,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T03:00:44.499453+09:00",
+      "checkedAt": "2026-12-27T03:01:17.956990+09:00",
       "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "url": "https://www.youtube.com/watch?v=MOGg7E0TTFk"
     },
@@ -164,24 +165,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T03:00:44.499453+09:00",
+      "checkedAt": "2026-12-27T03:01:17.956990+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=KLPj5HFRkg4"
-    },
-    {
-      "start": "22:30",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T13:30:31Z",
-      "title": "【VCR STORY】今日もめかにっく日和　10日目【夕刻ロベル/ホロスターズ】",
-      "talent": "夕刻ロベル",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T03:00:44.499453+09:00",
-      "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
-      "url": "https://www.youtube.com/watch?v=-0oogkQwqpE"
     },
     {
       "start": "23:01",
@@ -209,7 +195,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T03:00:44.499453+09:00",
+      "checkedAt": "2026-12-27T03:01:17.956990+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=w6-zTzeFaNQ"
     },
@@ -764,7 +750,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T03:00:44.499453+09:00",
+      "checkedAt": "2026-12-27T03:01:17.956990+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=RRzunGKx9a0"
     },
