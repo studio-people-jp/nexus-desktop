@@ -544,3 +544,33 @@ if (hololiveViewport && hololiveList && hololiveUpdated) {
   if (preference.addEventListener) preference.addEventListener("change", applyTheme);
   else preference.addListener(applyTheme);
 })();
+
+
+// YouTube quick-access popover
+(() => {
+  const launcher = document.querySelector(".youtube-launcher");
+  const trigger = launcher?.querySelector(".youtube-link");
+  const menu = launcher?.querySelector("#youtube-menu");
+  if (!launcher || !trigger || !menu) return;
+
+  const closeMenu = () => {
+    menu.hidden = true;
+    trigger.setAttribute("aria-expanded", "false");
+  };
+
+  trigger.addEventListener("click", (event) => {
+    event.stopPropagation();
+    const shouldOpen = menu.hidden;
+    menu.hidden = !shouldOpen;
+    trigger.setAttribute("aria-expanded", String(shouldOpen));
+  });
+
+  menu.addEventListener("click", (event) => event.stopPropagation());
+  document.addEventListener("click", closeMenu);
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeMenu();
+      trigger.focus();
+    }
+  });
+})();
