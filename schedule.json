@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T20:24:18.368204+09:00",
-  "checkedAt": "2026-12-26T20:24:18.368208+09:00",
+  "updatedAt": "2026-12-26T20:25:24.911791+09:00",
+  "checkedAt": "2026-12-26T20:25:24.911808+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-StMgoLFcaY",
@@ -59,6 +59,7 @@
     "https://www.youtube.com/watch?v=V21gyEuwdzQ",
     "https://www.youtube.com/watch?v=Vikvi-bDS4w",
     "https://www.youtube.com/watch?v=VjxrwzW5FQg",
+    "https://www.youtube.com/watch?v=WH6UBObC3Rg",
     "https://www.youtube.com/watch?v=WXR794kWomg",
     "https://www.youtube.com/watch?v=WzIIgU45u-M",
     "https://www.youtube.com/watch?v=XD8VETbFn6g",
@@ -151,7 +152,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -166,7 +167,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -196,7 +197,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=gt2gJ-XIP5A"
     },
@@ -211,7 +212,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "url": "https://www.youtube.com/watch?v=MOGg7E0TTFk"
     },
@@ -226,7 +227,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
       "url": "https://www.youtube.com/watch?v=WqxIA9EpONo"
     },
@@ -241,7 +242,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
       "url": "https://www.youtube.com/watch?v=t4_JP-OCNd0"
     },
@@ -256,7 +257,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VQicJgk2zJg"
     },
@@ -271,24 +272,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=SegBnBqdAQ4"
-    },
-    {
-      "start": "19:01",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T10:01:30Z",
-      "title": "【#生スバル】メンバーシップ配信：membership only stream【ホロライブ/大空スバル】",
-      "talent": "大空スバル",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
-      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
-      "url": "https://www.youtube.com/watch?v=WH6UBObC3Rg"
     },
     {
       "start": "19:11",
@@ -301,7 +287,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=KLPj5HFRkg4"
     },
@@ -316,7 +302,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=TPq7KHTK0vI"
     },
@@ -331,7 +317,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=Kbu_37ARtZk"
     },
@@ -346,7 +332,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
       "url": "https://www.youtube.com/watch?v=5KabKfdmbdY"
     },
@@ -361,7 +347,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
       "url": "https://www.youtube.com/watch?v=3vziKFBIIEg"
     },
@@ -376,7 +362,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=BEd3OIidgsM"
     },
@@ -391,7 +377,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=yQz5wmk2EB4"
     },
@@ -406,7 +392,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=vG2iF1JdqiA"
     },
@@ -421,7 +407,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCIvJ2ws0x3ulxR5EZ8ZzA2A",
       "url": "https://www.youtube.com/watch?v=ZQat5ewW920"
     },
@@ -436,7 +422,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=bnZU6CSwVi4"
     },
@@ -451,9 +437,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T20:24:18.367805+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UC1iA6_NT4mtAcIII6ygrvCw",
       "url": "https://www.youtube.com/watch?v=0RuooR9XvHk"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-26",
+      "startsAt": "2026-12-26T22:00:00+09:00",
+      "title": "【Drunken Goddess Reflux】 Cute Girl Drinks With Me!!! ...No Soda? (SPOILERS)【Pavolia Reine/hololive】",
+      "talent": "Reine",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-26T18:04:17.897574+09:00",
+      "channelId": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+      "url": "https://www.youtube.com/watch?v=ZJUuxaBdDXk"
     },
     {
       "start": "22:00",
@@ -474,21 +475,6 @@
       "start": "22:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T22:00:00+09:00",
-      "title": "【 メン限 】メンシプ２周年記念！ASMR配信❤KU１００【虎金妃笑虎】",
-      "talent": "虎金妃笑虎",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T15:49:16.838888+09:00",
-      "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
-      "url": "https://www.youtube.com/watch?v=5dFnUA2uhzo"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T22:00:00+09:00",
       "title": "～クリスマス終了のお知らせ～",
       "talent": "戌神ころね",
       "live": false,
@@ -504,16 +490,31 @@
       "start": "22:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T22:00:00+09:00",
-      "title": "【Drunken Goddess Reflux】 Cute Girl Drinks With Me!!! ...No Soda? (SPOILERS)【Pavolia Reine/hololive】",
-      "talent": "Reine",
+      "title": "【 メン限 】メンシプ２周年記念！ASMR配信❤KU１００【虎金妃笑虎】",
+      "talent": "虎金妃笑虎",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T18:04:17.897574+09:00",
-      "channelId": "UChgTyjG-pdNvxxhdsXfHQ5Q",
-      "url": "https://www.youtube.com/watch?v=ZJUuxaBdDXk"
+      "checkedAt": "2026-12-26T15:49:16.838888+09:00",
+      "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
+      "url": "https://www.youtube.com/watch?v=5dFnUA2uhzo"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-26",
+      "startsAt": "2026-12-26T22:00:00+09:00",
+      "title": "【 ゼルダの伝説 時のオカリナ 】#07 完全初見！次はどこへ？迷子のラミィ【​雪花ラミィ /ホロライブ】",
+      "talent": "雪花ラミィ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=XFI6rKvCCDg"
     },
     {
       "start": "23:00",
@@ -579,16 +580,16 @@
       "start": "10:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T10:00:00+09:00",
-      "title": "VRCBoxing Testing !!!【MEMBERSHIP】",
-      "talent": "Flayon",
+      "title": "There's a cabin in the woods and things happen to cabins in the woods 【The Cabin Game】",
+      "talent": "Shiori",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T19:04:18.538376+09:00",
-      "channelId": "UC060r4zABV18vcahAWR1n7w",
-      "url": "https://www.youtube.com/watch?v=YobP8tTIgPc"
+      "checkedAt": "2026-12-26T17:14:20.072690+09:00",
+      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
+      "url": "https://www.youtube.com/watch?v=XFoXr7U1lm4"
     },
     {
       "start": "10:00",
@@ -609,6 +610,21 @@
       "start": "10:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T10:00:00+09:00",
+      "title": "VRCBoxing Testing !!!【MEMBERSHIP】",
+      "talent": "Flayon",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-26T19:04:18.538376+09:00",
+      "channelId": "UC060r4zABV18vcahAWR1n7w",
+      "url": "https://www.youtube.com/watch?v=YobP8tTIgPc"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T10:00:00+09:00",
       "title": "≪Yakuza 7: Like a Dragon≫ THE LEGEND IS BACK...First Playthrough #15【SPOILER WARNING】",
       "talent": "Baelz",
       "live": false,
@@ -619,21 +635,6 @@
       "checkedAt": "2026-12-26T17:09:16.695875+09:00",
       "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
       "url": "https://www.youtube.com/watch?v=PEHtM4MzJyA"
-    },
-    {
-      "start": "10:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T10:00:00+09:00",
-      "title": "There's a cabin in the woods and things happen to cabins in the woods 【The Cabin Game】",
-      "talent": "Shiori",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T17:14:20.072690+09:00",
-      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
-      "url": "https://www.youtube.com/watch?v=XFoXr7U1lm4"
     },
     {
       "start": "11:00",
@@ -766,7 +767,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T19:49:17.627069+09:00",
+      "checkedAt": "2026-12-26T20:25:24.323634+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=4t92Z3RKD4A"
     },
