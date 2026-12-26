@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-26T07:31:34+09:00",
-  "checkedAt": "2026-12-26T08:59:43+09:00",
+  "updatedAt": "2026-12-26T09:01:22+09:00",
+  "checkedAt": "2026-12-26T09:01:22+09:00",
   "items": [
+    {
+      "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+      "brand": "",
+      "publishedAt": "2026-12-26",
+      "summary": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。 続きを読む...",
+      "url": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "第11世代Core搭載の「Surface Pro 7+」が34,800円！中古PCセール",
       "brand": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-26",
       "summary": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1.1.0よりBatteryHubへと改名されました。 続きを読む...",
       "url": "https://gigazine.net/news/20261226-batteryhub/",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "今まで気づかんかった...iPhoneの天気予報アプリ、じつは無許可予報だった（現在は許可あり）",
-      "brand": "",
-      "publishedAt": "2026-12-26",
-      "summary": "AppleとMicrosoftの天気予報サービスが気象庁の許可を得ていなかったとして、共同通信が気象業務法違反の疑いを報じた。海外企業による無許可での予報業務は増加傾向にあり、今年5月に施行された改正気象業務法により無許可企業の公表など監視が強化されている。",
-      "url": "https://www.gizmodo.jp/article/2612-apple-weather-app-unauthorized-forecast/",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
