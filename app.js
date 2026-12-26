@@ -574,3 +574,34 @@ if (hololiveViewport && hololiveList && hololiveUpdated) {
     }
   });
 })();
+
+
+// Horizontal page navigation: touch swipes use native scrolling and snap.
+(() => {
+  const pages = document.getElementById("app-pages");
+  const dots = Array.from(document.querySelectorAll(".page-dot"));
+  if (!pages || !dots.length) return;
+  const setActivePage = () => {
+    const pageIndex = Math.round(pages.scrollLeft / Math.max(1, pages.clientWidth));
+    dots.forEach((dot, index) => {
+      const active = index === pageIndex;
+      dot.classList.toggle("is-active", active);
+      if (active) dot.setAttribute("aria-current", "page");
+      else dot.removeAttribute("aria-current");
+    });
+  };
+  dots.forEach((dot) => dot.addEventListener("click", () => {
+    const index = Number(dot.dataset.page);
+    pages.scrollTo({ left: index * pages.clientWidth, behavior: "smooth" });
+  }));
+  pages.addEventListener("scroll", setActivePage, { passive: true });
+  window.addEventListener("resize", setActivePage);
+  document.addEventListener("keydown", (event) => {
+    if (event.altKey || event.ctrlKey || event.metaKey) return;
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    if (event.target instanceof HTMLElement && /INPUT|TEXTAREA|SELECT/.test(event.target.tagName)) return;
+    const current = Math.round(pages.scrollLeft / Math.max(1, pages.clientWidth));
+    const next = Math.max(0, Math.min(dots.length - 1, current + (event.key === "ArrowRight" ? 1 : -1)));
+    pages.scrollTo({ left: next * pages.clientWidth, behavior: "smooth" });
+  });
+})();
