@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T12:49:19.339287+09:00",
-  "checkedAt": "2026-12-26T12:49:19.339293+09:00",
+  "updatedAt": "2026-12-26T12:50:28.542172+09:00",
+  "checkedAt": "2026-12-26T12:50:28.542190+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-StMgoLFcaY",
@@ -34,6 +34,7 @@
     "https://www.youtube.com/watch?v=KZtLIUffR1Y",
     "https://www.youtube.com/watch?v=L6XouiI7fw8",
     "https://www.youtube.com/watch?v=LGrDIwA77_c",
+    "https://www.youtube.com/watch?v=LeaRWKy--xo",
     "https://www.youtube.com/watch?v=M2aw-gbleBY",
     "https://www.youtube.com/watch?v=MD0wBdZfdQo",
     "https://www.youtube.com/watch?v=MlrT1Yl76vM",
@@ -131,7 +132,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -146,7 +147,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -176,24 +177,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
       "url": "https://www.youtube.com/watch?v=iKylFrA7xEk"
-    },
-    {
-      "start": "11:01",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T02:01:17Z",
-      "title": "【Unarchived X-Mas Karaoke】THE SAME OLD SONGS AND THE SAME OLD DAY",
-      "talent": "Kronii",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
-      "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
-      "url": "https://www.youtube.com/watch?v=LeaRWKy--xo"
     },
     {
       "start": "11:03",
@@ -206,7 +192,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=Zn1ZN06X_4M"
     },
@@ -221,7 +207,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=Q_cN-oKoWSk"
     },
@@ -236,7 +222,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=ySx7L5W30xU"
     },
@@ -251,7 +237,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
       "url": "https://www.youtube.com/watch?v=rLKvXL_CznQ"
     },
@@ -266,7 +252,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=Vikvi-bDS4w"
     },
@@ -281,7 +267,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=GC0l3kEsQ-o"
     },
@@ -296,7 +282,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=PVa2R0IMV8E"
     },
@@ -311,7 +297,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=ytmDWJifK1w"
     },
@@ -326,7 +312,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T12:49:19.338717+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
       "url": "https://www.youtube.com/watch?v=YMHRx1rJ4Sw"
     },
@@ -416,7 +402,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T11:09:16.516877+09:00",
+      "checkedAt": "2026-12-26T12:50:27.690705+09:00",
       "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
       "url": "https://www.youtube.com/watch?v=V21gyEuwdzQ"
     },
@@ -719,6 +705,21 @@
       "checkedAt": "2026-12-26T12:34:17.850490+09:00",
       "channelId": "UCu2n3qHuOuQIygREMnWeQWg",
       "url": "https://www.youtube.com/watch?v=forjBPOk6LI"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T19:00:00+09:00",
+      "title": "【NieR:Automata】あいつら絶対ぶっ飛ばす、、、！！！！ ※ネタバレあり【 #UNIT_B / #清澄ライラ】",
+      "talent": "UNIT B",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=zIVM52jwdhc"
     },
     {
       "start": "22:30",
