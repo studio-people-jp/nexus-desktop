@@ -1232,7 +1232,7 @@ body{
 
 /* YouTube service popover: compact horizontal icon launcher */
 .youtube-launcher{position:relative;display:flex;justify-content:center;min-width:0}
-.youtube-launcher>.youtube-link{width:100%;border:0;background:transparent;cursor:pointer;font:inherit}
+.youtube-launcher>.youtube-link{width:100%;border:0;background:transparent;cursor:pointer;font:inherit;font-size:10px;font-weight:600;letter-spacing:.01em;color:#526b84}
 .youtube-launcher>.youtube-link:focus-visible{outline:2px solid #6ca8d5;outline-offset:3px}
 .quick-access-popover{
   position:absolute;z-index:30;left:50%;bottom:calc(100% + 12px);transform:translateX(-50%);
