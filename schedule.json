@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T16:04:21.089470+09:00",
-  "checkedAt": "2026-12-26T16:04:21.089475+09:00",
+  "updatedAt": "2026-12-26T16:05:24.956827+09:00",
+  "checkedAt": "2026-12-26T16:05:24.956830+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-StMgoLFcaY",
@@ -136,7 +136,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:04:21.089002+09:00",
+      "checkedAt": "2026-12-26T16:05:24.956473+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -151,7 +151,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:04:21.089002+09:00",
+      "checkedAt": "2026-12-26T16:05:24.956473+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -181,7 +181,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:04:21.089002+09:00",
+      "checkedAt": "2026-12-26T16:05:24.956473+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=Zn1ZN06X_4M"
     },
@@ -196,7 +196,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:04:21.089002+09:00",
+      "checkedAt": "2026-12-26T16:05:24.956473+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=Q_cN-oKoWSk"
     },
@@ -211,7 +211,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:04:21.089002+09:00",
+      "checkedAt": "2026-12-26T16:05:24.956473+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=Vikvi-bDS4w"
     },
@@ -226,7 +226,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:04:21.089002+09:00",
+      "checkedAt": "2026-12-26T16:05:24.956473+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=ytmDWJifK1w"
     },
@@ -241,7 +241,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:04:21.089002+09:00",
+      "checkedAt": "2026-12-26T16:05:24.956473+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=U-WQ7xHVVtE"
     },
@@ -256,12 +256,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:04:21.089002+09:00",
+      "checkedAt": "2026-12-26T16:05:24.956473+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=bpGghcuWkPs"
     },
     {
-      "start": "16:00",
+      "start": "15:59",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T06:59:48Z",
       "title": "【逆転裁判2】天才ギャルの逆転開幕！！！！！！⚠️ネタバレ有【 #UNIT_B / #宵凪ネオン】",
@@ -271,9 +271,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:04:21.089002+09:00",
+      "checkedAt": "2026-12-26T16:05:24.956473+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=T7KWOYG49i8"
+    },
+    {
+      "start": "16:10",
+      "date": "2026-12-26",
+      "startsAt": "2026-12-26T16:10:00+09:00",
+      "title": "【歌枠】冬っぺー歌をうたいたい気分【ホロライブ/大神ミオ】",
+      "talent": "大神ミオ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-26T16:05:24.956473+09:00",
+      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
+      "url": "https://www.youtube.com/watch?v=ChPZ9qn3mys"
     },
     {
       "start": "17:15",
@@ -294,16 +309,16 @@
       "start": "18:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T18:00:00+09:00",
-      "title": "【 #ねねサンタのお部屋訪問 】サンタじゃなくてメイドが訪問しますｗ告知あり！【 桃鈴ねね / hololive 】",
-      "talent": "桃鈴ねね",
+      "title": "- VCRSTORY の世界へ 。１１日目 -",
+      "talent": "羽継烏有",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "",
+      "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=N2CYm1qJZ28"
+      "checkedAt": "2026-12-26T15:45:30.468511+09:00",
+      "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
+      "url": "https://www.youtube.com/watch?v=t4_JP-OCNd0"
     },
     {
       "start": "18:00",
@@ -324,16 +339,16 @@
       "start": "18:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T18:00:00+09:00",
-      "title": "- VCRSTORY の世界へ 。１１日目 -",
-      "talent": "羽継烏有",
+      "title": "【 #ねねサンタのお部屋訪問 】サンタじゃなくてメイドが訪問しますｗ告知あり！【 桃鈴ねね / hololive 】",
+      "talent": "桃鈴ねね",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "upcoming",
+      "broadcastState": "",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T15:45:30.468511+09:00",
-      "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
-      "url": "https://www.youtube.com/watch?v=t4_JP-OCNd0"
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=N2CYm1qJZ28"
     },
     {
       "start": "18:30",
@@ -384,21 +399,6 @@
       "start": "19:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T19:00:00+09:00",
-      "title": "【 #こんこよアワード 】2026年ベストバイ・ゲーム・アニメ・映画紹介！みんなが選ぶベスト配信＆博衣こよりの出来事10選も！🆕【博衣こより/ホロライブ】",
-      "talent": "博衣こより",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T15:09:19.784301+09:00",
-      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
-      "url": "https://www.youtube.com/watch?v=SegBnBqdAQ4"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T19:00:00+09:00",
       "title": "【新衣装お披露目】活動半年記念💐✨新しい姿を見てほしい！❄【#あくろらハニバ】#ACHRORA",
       "talent": "ACHRORA",
       "live": false,
@@ -426,6 +426,21 @@
       "url": "https://www.youtube.com/watch?v=V21gyEuwdzQ"
     },
     {
+      "start": "19:00",
+      "date": "2026-12-26",
+      "startsAt": "2026-12-26T19:00:00+09:00",
+      "title": "【 #こんこよアワード 】2026年ベストバイ・ゲーム・アニメ・映画紹介！みんなが選ぶベスト配信＆博衣こよりの出来事10選も！🆕【博衣こより/ホロライブ】",
+      "talent": "博衣こより",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-26T15:09:19.784301+09:00",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "url": "https://www.youtube.com/watch?v=SegBnBqdAQ4"
+    },
+    {
       "start": "20:00",
       "date": "2026-12-26",
       "startsAt": "2026-12-26T20:00:00+09:00",
@@ -439,6 +454,21 @@
       "checkedAt": "2026-12-26T13:19:16.405782+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=TPq7KHTK0vI"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-26",
+      "startsAt": "2026-12-26T20:00:00+09:00",
+      "title": "VCRSTORY #12｜ママ活院長を救急隊の皆で支える - 夜十神封魔",
+      "talent": "夜十神封魔",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-26T13:14:30.196973+09:00",
+      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
+      "url": "https://www.youtube.com/watch?v=KLPj5HFRkg4"
     },
     {
       "start": "20:00",
@@ -471,19 +501,19 @@
       "url": "https://www.youtube.com/watch?v=BEd3OIidgsM"
     },
     {
-      "start": "20:00",
+      "start": "21:00",
       "date": "2026-12-26",
-      "startsAt": "2026-12-26T20:00:00+09:00",
-      "title": "VCRSTORY #12｜ママ活院長を救急隊の皆で支える - 夜十神封魔",
-      "talent": "夜十神封魔",
+      "startsAt": "2026-12-26T21:00:00+09:00",
+      "title": "【ホロじゃん情報局】もういくつ寝ると“おホロじゃん”【 #ホロじゃん 】",
+      "talent": "ホロじゃん",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T13:14:30.196973+09:00",
-      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
-      "url": "https://www.youtube.com/watch?v=KLPj5HFRkg4"
+      "checkedAt": "2026-12-26T15:40:27.849578+09:00",
+      "channelId": "UCIvJ2ws0x3ulxR5EZ8ZzA2A",
+      "url": "https://www.youtube.com/watch?v=ZQat5ewW920"
     },
     {
       "start": "21:00",
@@ -514,21 +544,6 @@
       "checkedAt": "2026-12-26T13:29:16.118859+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=bnZU6CSwVi4"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T21:00:00+09:00",
-      "title": "【ホロじゃん情報局】もういくつ寝ると“おホロじゃん”【 #ホロじゃん 】",
-      "talent": "ホロじゃん",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T15:40:27.849578+09:00",
-      "channelId": "UCIvJ2ws0x3ulxR5EZ8ZzA2A",
-      "url": "https://www.youtube.com/watch?v=ZQat5ewW920"
     },
     {
       "start": "22:00",
@@ -601,7 +616,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T13:54:16.638176+09:00",
+      "checkedAt": "2026-12-26T16:05:24.956473+09:00",
       "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
       "url": "https://www.youtube.com/watch?v=PEHtM4MzJyA"
     },
@@ -699,6 +714,21 @@
       "start": "19:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T19:00:00+09:00",
+      "title": "風のアンセム(feat. suis from ヨルシカ) / 虎金妃笑虎 × 輪堂千速(cover)【Eve /歌ってみた】",
+      "talent": "FLOW GLOW",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-26T14:29:16.960524+09:00",
+      "channelId": "UCu2n3qHuOuQIygREMnWeQWg",
+      "url": "https://www.youtube.com/watch?v=forjBPOk6LI"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T19:00:00+09:00",
       "title": "【NieR:Automata】あいつら絶対ぶっ飛ばす、、、！！！！ ※ネタバレあり【 #UNIT_B / #清澄ライラ】",
       "talent": "UNIT B",
       "live": false,
@@ -724,21 +754,6 @@
       "checkedAt": "2026-12-26T14:34:21.786587+09:00",
       "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
       "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T19:00:00+09:00",
-      "title": "風のアンセム(feat. suis from ヨルシカ) / 虎金妃笑虎 × 輪堂千速(cover)【Eve /歌ってみた】",
-      "talent": "FLOW GLOW",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T14:29:16.960524+09:00",
-      "channelId": "UCu2n3qHuOuQIygREMnWeQWg",
-      "url": "https://www.youtube.com/watch?v=forjBPOk6LI"
     },
     {
       "start": "22:30",
