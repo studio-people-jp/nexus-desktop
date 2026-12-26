@@ -1263,21 +1263,20 @@ body{
 .popover-service-icon img{display:block;width:100%;height:100%;object-fit:contain}
 
 
-/* Horizontal app pages stay inside the NEXUS workspace frame */
-.workspace{grid-template-rows:auto minmax(0,1fr) auto}
-.mini-header{grid-column:1/-1}
-.app-pages{grid-column:1/-1;display:flex;min-height:0;height:100%;width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;scrollbar-width:none;-ms-overflow-style:none}
+/* Horizontal paging is confined to the quick-access app panel. */
+.quick-access-panel{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.app-pages{display:flex;flex:1 1 auto;min-height:0;width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;scrollbar-width:none;-ms-overflow-style:none}
 .app-pages::-webkit-scrollbar{display:none}
-.app-page{flex:0 0 100%;width:100%;height:100%;min-width:0;min-height:0;scroll-snap-align:start;scroll-snap-stop:always}
-.app-page-main{display:grid;grid-template-columns:minmax(330px,.88fr) minmax(480px,1.32fr);gap:22px;padding:0;}
-.app-page-secondary{display:grid;place-items:center;padding:0 0 8px;overflow:auto}
-.page-indicator{grid-column:1/-1}
-.app-launcher-grid{display:grid;grid-template-columns:repeat(4,minmax(90px,120px));gap:28px;justify-content:center;align-content:center;width:100%;min-height:100%}
-.app-launcher-item{display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px 10px;color:#eaf1ff;text-decoration:none;font-size:12px;font-weight:600;border-radius:20px;transition:background .2s,transform .2s}
-.app-launcher-item:hover{background:rgba(255,255,255,.07);transform:translateY(-3px)}
-.app-launcher-icon{width:68px;height:68px;display:grid;place-items:center;border-radius:19px;background:rgba(255,255,255,.96);box-shadow:0 10px 30px rgba(0,0,0,.2);overflow:hidden}
-.app-launcher-icon svg{width:52px;height:52px;display:block}
-.page-indicator{display:flex;justify-content:center;align-items:center;gap:9px;padding:0 0 8px}
-.page-dot{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:rgba(170,190,225,.35);cursor:pointer;transition:width .2s,background .2s}
+.app-page{flex:0 0 100%;width:100%;min-width:0;min-height:0;scroll-snap-align:start;scroll-snap-stop:always}
+.app-page-main{display:flex;align-items:center}
+.app-page-main .quick-access-grid{width:100%}
+.app-page-secondary{display:grid;place-items:center;padding:8px;overflow:auto}
+.app-launcher-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;justify-content:center;align-content:center;width:100%;height:100%;min-height:0}
+.app-launcher-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:12px 6px;color:var(--nx-text-strong);text-decoration:none;font-size:10px;font-weight:600;border-radius:16px;transition:background .2s,transform .2s}
+.app-launcher-item:hover{background:rgba(255,255,255,.35);transform:translateY(-2px)}
+.app-launcher-icon{width:58px;height:58px;display:grid;place-items:center;border-radius:16px;background:rgba(255,255,255,.96);box-shadow:0 8px 22px rgba(50,80,110,.12);overflow:hidden}
+.app-launcher-icon svg{width:44px;height:44px;display:block}
+.page-indicator{display:flex;flex:0 0 auto;justify-content:center;align-items:center;gap:9px;padding:7px 0 0}
+.page-dot{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:rgba(170,190,225,.5);cursor:pointer;transition:width .2s,background .2s}
 .page-dot.is-active{width:20px;border-radius:8px;background:#8cb8ff}
-@media(max-width:560px){.app-page-secondary{min-height:0;padding:22px 0}.app-launcher-grid{grid-template-columns:repeat(3,minmax(80px,100px));gap:14px}.app-launcher-icon{width:62px;height:62px}.app-launcher-item{font-size:11px}.page-indicator{padding-bottom:5px}}
+@media(max-width:560px){.app-page-secondary{padding:10px 4px}.app-launcher-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.app-launcher-icon{width:54px;height:54px}.app-launcher-item{font-size:10px}.page-indicator{padding-top:6px}}
