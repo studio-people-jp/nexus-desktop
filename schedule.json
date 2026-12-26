@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T07:36:18.606744+09:00",
-  "checkedAt": "2026-12-27T07:36:18.606748+09:00",
+  "updatedAt": "2026-12-27T07:38:18.882217+09:00",
+  "checkedAt": "2026-12-27T07:38:18.882223+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-0oogkQwqpE",
@@ -60,6 +60,7 @@
     "https://www.youtube.com/watch?v=suEd1OIDg1s",
     "https://www.youtube.com/watch?v=t4_JP-OCNd0",
     "https://www.youtube.com/watch?v=vG2iF1JdqiA",
+    "https://www.youtube.com/watch?v=w6-zTzeFaNQ",
     "https://www.youtube.com/watch?v=wqFjnPBRFRk",
     "https://www.youtube.com/watch?v=yQz5wmk2EB4",
     "https://www.youtube.com/watch?v=ySx7L5W30xU",
@@ -107,7 +108,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T07:36:18.606330+09:00",
+      "checkedAt": "2026-12-27T07:38:18.881714+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -122,7 +123,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T07:36:18.606330+09:00",
+      "checkedAt": "2026-12-27T07:38:18.881714+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -157,21 +158,6 @@
       "url": "https://www.youtube.com/watch?v=CHsp7NSC5e8"
     },
     {
-      "start": "04:59",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-26T19:59:34Z",
-      "title": "superchat reading!!!!!!!!!!!!",
-      "talent": "Kiara",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T07:36:18.606330+09:00",
-      "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
-      "url": "https://www.youtube.com/watch?v=w6-zTzeFaNQ"
-    },
-    {
       "start": "05:25",
       "date": "2026-12-27",
       "startsAt": "2026-12-26T20:25:21Z",
@@ -182,7 +168,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T07:36:18.606330+09:00",
+      "checkedAt": "2026-12-27T07:38:18.881714+09:00",
       "channelId": "UCvN5h1ShZtc7nly3pezRayg",
       "url": "https://www.youtube.com/watch?v=Opj1jsu5sbA"
     },
@@ -197,7 +183,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T07:36:18.606330+09:00",
+      "checkedAt": "2026-12-27T07:38:18.881714+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=_sfxeRcT6yo"
     },
@@ -212,7 +198,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T07:36:18.606330+09:00",
+      "checkedAt": "2026-12-27T07:38:18.881714+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=PA35ipq-J_I"
     },
@@ -377,7 +363,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T07:36:18.606330+09:00",
+      "checkedAt": "2026-12-27T07:38:18.881714+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=BHKN64ggr-k"
     },
