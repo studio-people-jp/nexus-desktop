@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T16:51:36.356945+09:00",
-  "checkedAt": "2026-12-26T16:51:36.356950+09:00",
+  "updatedAt": "2026-12-26T16:52:32.457321+09:00",
+  "checkedAt": "2026-12-26T16:52:32.457323+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-StMgoLFcaY",
@@ -95,6 +95,7 @@
     "https://www.youtube.com/watch?v=xkLvUrxBiHs",
     "https://www.youtube.com/watch?v=yBFAcxRHx2Y",
     "https://www.youtube.com/watch?v=ySx7L5W30xU",
+    "https://www.youtube.com/watch?v=ytmDWJifK1w",
     "https://www.youtube.com/watch?v=zkOD44jjmpE"
   ],
   "streams": [
@@ -139,7 +140,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:51:36.356576+09:00",
+      "checkedAt": "2026-12-26T16:52:32.457062+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -154,7 +155,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:51:36.356576+09:00",
+      "checkedAt": "2026-12-26T16:52:32.457062+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=OvyHOzTbpDw"
     },
@@ -184,7 +185,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:51:36.356576+09:00",
+      "checkedAt": "2026-12-26T16:52:32.457062+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=Q_cN-oKoWSk"
     },
@@ -199,24 +200,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:51:36.356576+09:00",
+      "checkedAt": "2026-12-26T16:52:32.457062+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=Vikvi-bDS4w"
-    },
-    {
-      "start": "13:00",
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T04:00:11Z",
-      "title": "【ドラゴンクエストモンスターズ４】ついに物語は最終局面へ⁉️聖鳥エルロを目覚めさせる‼️🕊️枯れ木の国のビアンカ・フローラ #8【#琉海垣りらら #りららだいびんぐ#ACHRORA】※ネタバレあり",
-      "talent": "ACHRORA",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:51:36.356576+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=ytmDWJifK1w"
     },
     {
       "start": "15:59",
@@ -229,7 +215,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:51:36.356576+09:00",
+      "checkedAt": "2026-12-26T16:52:32.457062+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=T7KWOYG49i8"
     },
@@ -244,7 +230,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:51:36.356576+09:00",
+      "checkedAt": "2026-12-26T16:52:32.457062+09:00",
       "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
       "url": "https://www.youtube.com/watch?v=ChPZ9qn3mys"
     },
@@ -259,7 +245,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:51:36.356576+09:00",
+      "checkedAt": "2026-12-26T16:52:32.457062+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=4osAcFQei9g"
     },
@@ -709,7 +695,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-26T16:51:36.356576+09:00",
+      "checkedAt": "2026-12-26T16:52:32.457062+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=zIVM52jwdhc"
     },
