@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T13:54:17.695232+09:00",
-  "checkedAt": "2026-12-27T13:54:17.695234+09:00",
+  "updatedAt": "2026-12-27T13:55:24.683969+09:00",
+  "checkedAt": "2026-12-27T13:55:24.683987+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-0oogkQwqpE",
@@ -120,7 +120,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -165,7 +165,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
       "channelId": "UCdyqAaZDKHXg4Ahi7VENThQ",
       "url": "https://www.youtube.com/watch?v=Fm3fjqU5zjY"
     },
@@ -180,7 +180,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
       "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
       "url": "https://www.youtube.com/watch?v=QtG7nUJPZiY"
     },
@@ -195,7 +195,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=CduqUDH-Hks"
     },
@@ -210,7 +210,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=BHKN64ggr-k"
     },
@@ -225,7 +225,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=NQDd5D2dVIo"
     },
@@ -240,24 +240,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=PiTquChowZM"
-    },
-    {
-      "start": "14:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T14:00:00+09:00",
-      "title": "【有馬記念】2026年有馬記念で大勝する！！！！！！！！！！！！！！ぺこ！【ホロライブ/兎田ぺこら】",
-      "talent": "兎田ぺこら",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
-      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
-      "url": "https://www.youtube.com/watch?v=7K9EyUs3_KU"
     },
     {
       "start": "14:00",
@@ -270,9 +255,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=vI7QaYvJ84E"
+    },
+    {
+      "start": "14:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T14:00:00+09:00",
+      "title": "【有馬記念】2026年有馬記念で大勝する！！！！！！！！！！！！！！ぺこ！【ホロライブ/兎田ぺこら】",
+      "talent": "兎田ぺこら",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
+      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
+      "url": "https://www.youtube.com/watch?v=7K9EyUs3_KU"
     },
     {
       "start": "14:00",
@@ -285,24 +285,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=O94uWJqkeII"
-    },
-    {
-      "start": "14:30",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T14:30:00+09:00",
-      "title": "【有馬記念】夢に始まり、夢で締めくくる。【尾丸ポルカ/ホロライブ】",
-      "talent": "尾丸ポルカ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
-      "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
-      "url": "https://www.youtube.com/watch?v=PWUsSmafuTY"
     },
     {
       "start": "14:30",
@@ -315,9 +300,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:54:17.694965+09:00",
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=5ZWKQl7Wh9E"
+    },
+    {
+      "start": "14:30",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T14:30:00+09:00",
+      "title": "【有馬記念】夢に始まり、夢で締めくくる。【尾丸ポルカ/ホロライブ】",
+      "talent": "尾丸ポルカ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
+      "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
+      "url": "https://www.youtube.com/watch?v=PWUsSmafuTY"
     },
     {
       "start": "15:00",
@@ -398,6 +398,21 @@
       "start": "19:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T19:00:00+09:00",
+      "title": "【Minecraft】告知あり❣久々に鉄を1000個ほる🔥目標は1時間半とする。【風真いろは/ホロライブ】",
+      "talent": "風真いろは",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T12:39:17.775717+09:00",
+      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "url": "https://www.youtube.com/watch?v=zcecwk85RbQ"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T19:00:00+09:00",
       "title": "風のアンセム(feat. suis from ヨルシカ) / 虎金妃笑虎 × 輪堂千速(cover)【Eve /歌ってみた】",
       "talent": "FLOW GLOW",
       "live": false,
@@ -408,21 +423,6 @@
       "checkedAt": "2026-12-27T10:19:17.773259+09:00",
       "channelId": "UCu2n3qHuOuQIygREMnWeQWg",
       "url": "https://www.youtube.com/watch?v=forjBPOk6LI"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T19:00:00+09:00",
-      "title": "【ガンダムF91アニメ映像付き！】アーカイブなし！「機動戦士ガンダムF91」同時視聴会【ホロライブ/宝鐘マリン】",
-      "talent": "宝鐘マリン",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T10:24:17.967316+09:00",
-      "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
-      "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
     },
     {
       "start": "19:00",
@@ -443,31 +443,16 @@
       "start": "19:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T19:00:00+09:00",
-      "title": "【Minecraft】告知あり❣久々に鉄を1000個ほる🔥目標は1時間半とする。【風真いろは/ホロライブ】",
-      "talent": "風真いろは",
+      "title": "【ガンダムF91アニメ映像付き！】アーカイブなし！「機動戦士ガンダムF91」同時視聴会【ホロライブ/宝鐘マリン】",
+      "talent": "宝鐘マリン",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T12:39:17.775717+09:00",
-      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
-      "url": "https://www.youtube.com/watch?v=zcecwk85RbQ"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T20:00:00+09:00",
-      "title": "【Book Nook】chill & comfy",
-      "talent": "Zeta",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T12:49:17.414713+09:00",
-      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
-      "url": "https://www.youtube.com/watch?v=4t92Z3RKD4A"
+      "checkedAt": "2026-12-27T10:24:17.967316+09:00",
+      "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
+      "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
     },
     {
       "start": "20:00",
@@ -483,6 +468,21 @@
       "checkedAt": "2026-12-27T12:59:32.781869+09:00",
       "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
       "url": "https://www.youtube.com/watch?v=tX2WEh_IlNk"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T20:00:00+09:00",
+      "title": "【Book Nook】chill & comfy",
+      "talent": "Zeta",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T12:49:17.414713+09:00",
+      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
+      "url": "https://www.youtube.com/watch?v=4t92Z3RKD4A"
     },
     {
       "start": "20:00",
@@ -518,21 +518,6 @@
       "start": "21:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T21:00:00+09:00",
-      "title": "僕らは今のなかで / 戌神ころね × 天音かなた(cover)",
-      "talent": "戌神ころね",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T12:04:18.425434+09:00",
-      "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
-      "url": "https://www.youtube.com/watch?v=nJm5yr_f5Qs"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T21:00:00+09:00",
       "title": "【コラボ】つづり先生おしえて～～！！はじめてのVALORANTで一緒にアンレート！！  | VALORANT【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
       "talent": "百灯キョーコ",
       "live": false,
@@ -543,6 +528,21 @@
       "checkedAt": "2026-12-27T12:09:16.365562+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=piJ-MpY7fDc"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T21:00:00+09:00",
+      "title": "僕らは今のなかで / 戌神ころね × 天音かなた(cover)",
+      "talent": "戌神ころね",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T12:04:18.425434+09:00",
+      "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
+      "url": "https://www.youtube.com/watch?v=nJm5yr_f5Qs"
     },
     {
       "start": "21:00",
@@ -615,7 +615,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T11:14:18.328913+09:00",
+      "checkedAt": "2026-12-27T13:55:23.961902+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=4YU9h5Oz7oY"
     },
@@ -753,6 +753,21 @@
       "checkedAt": "2026-12-27T13:04:19.743214+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=EvZOJQCFQLY"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T18:00:00+09:00",
+      "title": "【 #運試しポカジャン杯 】12/29開催！年末運試しポカジャン杯出場者発表＆トーナメント抽選だよ～！🏆【博衣こより/ホロライブ】",
+      "talent": "博衣こより",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=hCPKCZZEXbo"
     },
     {
       "start": "18:30",
