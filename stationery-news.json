@@ -7,7 +7,7 @@
       "brand": "KAYOU＋",
       "publishedAt": "2026-12-21",
       "summary": "公式発表。ボールペン、リングノート、クリアフレークシール、ダイカットステッカーを数量限定発売。リングノートは2027年発売予定のFlowmoryteを限定デザインで先行展開。価格は385〜1,320円（税込）。",
-      "url": "https://kayouplus.com/news/パワーパフ-ガールズ限定ステーショナリー｜kayou＋/",
+      "url": "https://kayouplus.com/news/%E3%83%91%E3%83%AF%E3%83%BC%E3%83%91%E3%83%95-%E3%82%AC%E3%83%BC%E3%83%AB%E3%82%BA%E9%99%90%E5%AE%9A%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AA%E3%83%BC%EF%BD%9Ckayou%EF%BC%8B/",
       "category": "筆記具・ノート・シール",
       "price": "385〜1,320円（税込）",
       "releaseDate": "2026-12-21",
@@ -16,7 +16,7 @@
         {
           "productName": "PPG tinteボールペン 0.5mm",
           "manufacturer": "KAYOU＋",
-          "productImageUrl": "",
+          "productImageUrl": "https://kayouplus.com/wp-content/uploads/2026/12/261106_00583-scaled.jpg",
           "productPrice": "880円（税込）",
           "productReleaseDate": "2026-12-21",
           "productUrl": "https://kayouplus.com/news/パワーパフ-ガールズ限定ステーショナリー｜kayou＋/"
@@ -32,7 +32,7 @@
         {
           "productName": "PPG クリアフレークシール",
           "manufacturer": "KAYOU＋",
-          "productImageUrl": "",
+          "productImageUrl": "https://kayouplus.com/wp-content/uploads/2026/12/261106_00603.jpg",
           "productPrice": "各770円（税込）",
           "productReleaseDate": "2026-12-21",
           "productUrl": "https://kayouplus.com/news/パワーパフ-ガールズ限定ステーショナリー｜kayou＋/"
@@ -40,7 +40,7 @@
         {
           "productName": "PPG ダイカットステッカー",
           "manufacturer": "KAYOU＋",
-          "productImageUrl": "",
+          "productImageUrl": "https://kayouplus.com/wp-content/uploads/2026/12/261106_00663-scaled.jpg",
           "productPrice": "各385円（税込）",
           "productReleaseDate": "2026-12-21",
           "productUrl": "https://kayouplus.com/news/パワーパフ-ガールズ限定ステーショナリー｜kayou＋/"
@@ -112,7 +112,7 @@
       "sourceType": "official",
       "productName": "プチポチシール",
       "manufacturer": "クツワ",
-      "productImageUrl": "",
+      "productImageUrl": "https://www.kutsuwa.co.jp/wp-content/uploads/1222topics-1024x576.jpg",
       "productPrice": "",
       "productReleaseDate": "",
       "productUrl": "https://www.kutsuwa.co.jp/products/product-195347134/"
@@ -131,7 +131,7 @@
         {
           "productName": "HLAロールフィルム ステッカー 光沢 SAP 38μm 320mm幅 100m巻（HART3810S）",
           "manufacturer": "ヒサゴ／FUJIPLA",
-          "productImageUrl": "",
+          "productImageUrl": "https://www.hisago.co.jp/images/news/img_news/h261224_01.jpg",
           "productPrice": "63,580円（税込）",
           "productReleaseDate": "2027-01-25",
           "productUrl": "https://www.hisago.co.jp/news/h261224/"
@@ -139,7 +139,7 @@
         {
           "productName": "HLAロールフィルム ステッカー マット SAP 38μm 320mm幅 100m巻（HARMT3810S）",
           "manufacturer": "ヒサゴ／FUJIPLA",
-          "productImageUrl": "",
+          "productImageUrl": "https://www.hisago.co.jp/images/news/img_news/h261224_01.jpg",
           "productPrice": "70,180円（税込）",
           "productReleaseDate": "2027-01-25",
           "productUrl": "https://www.hisago.co.jp/news/h261224/"
@@ -160,7 +160,7 @@
         {
           "productName": "sumafy すまいの書類ホルダー A4お便りサイズ SH-63S",
           "manufacturer": "ライオン事務器",
-          "productImageUrl": "",
+          "productImageUrl": "https://www.lion-jimuki.co.jp/ja/company/press/press26_0025/main/0/teaserItems1/01/binaryNodeName/1.jpg",
           "productPrice": "",
           "productReleaseDate": "2027-02-25",
           "productUrl": "https://www.lion-jimuki.co.jp/ja/product/stationery/file/sumafy_sh.html"
@@ -168,7 +168,7 @@
         {
           "productName": "sumafy すまいの書類ホルダー 長3封筒サイズ SH-61S",
           "manufacturer": "ライオン事務器",
-          "productImageUrl": "",
+          "productImageUrl": "https://www.lion-jimuki.co.jp/ja/company/press/press26_0025/main/0/teaserItems1/01/binaryNodeName/1.jpg",
           "productPrice": "",
           "productReleaseDate": "2027-02-25",
           "productUrl": "https://www.lion-jimuki.co.jp/ja/product/stationery/file/sumafy_sh.html"
