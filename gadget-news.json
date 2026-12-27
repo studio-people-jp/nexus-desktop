@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T06:12:34+09:00",
-  "checkedAt": "2026-12-28T06:29:54+09:00",
+  "updatedAt": "2026-12-28T06:31:38+09:00",
+  "checkedAt": "2026-12-28T06:31:38+09:00",
   "items": [
     {
       "title": "詐欺師が狙うスマホユーザーの“心の隙”、トレンドマイクロ「詐欺バスター」はAIの力でシニアも子供も守る！[Sponsored]",
@@ -8,6 +8,17 @@
       "publishedAt": "2026-12-28",
       "summary": "詐欺の脅威が高まっている。狙われるのはお金持ちだけではない。スマホを使っている人なら誰でも、電話で、SMSで、ウェブサイトで騙されてしまう可能性がある。シニアや子供たちはもちろん、IT熟練者であっても、だ。",
       "url": "https://internet.watch.impress.co.jp/docs/topic/special/2162289.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "フリービットグループ、「人の動きが止まった状態」を検知するワイヤレスセンシング技術「Wi-Fi AETHRA」を発表",
+      "brand": "",
+      "publishedAt": "2026-12-28",
+      "summary": "フリービット株式会社と株式会社ギガプライズは12月25日、共同開発したワイヤレスセンシング技術「Wi-Fi AETHRA」（エスラ）を搭載した新デバイスを、米国ラスベガスで開催される「CES 2027」にて初公開すると発表した。公開は、同デバイスのハードウェアの設計・供給を担当するアルプスアルパイン株式会社のブースで行われる。",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2168114.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-28",
       "summary": "NTT東日本と西日本が総務省の有識者会議で「四面楚歌」となっている。両社の提案に対して、KDDIやソフトバンク、楽天モバイルなどから猛反発を食らっているのだ。",
       "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2167998.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "[みんなのケータイ]他社スマホでも使えるリモートシャッターが欲しくて「Xiaomi Watch S5 46mm」を買った",
-      "brand": "",
-      "publishedAt": "2026-12-28",
-      "summary": "以前も本コーナーでチラッと触れましたが、iPhone Duoを購入したことにより、最近は取材時にノートPCを持ち出さず、iPhone Duoとキーボードという布陣でメモを取るようになりました。",
-      "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2168424.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
