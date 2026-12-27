@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T16:09:17.794197+09:00",
-  "checkedAt": "2026-12-27T16:09:17.794200+09:00",
+  "updatedAt": "2026-12-27T16:10:30.953451+09:00",
+  "checkedAt": "2026-12-27T16:10:30.953457+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-0oogkQwqpE",
@@ -125,7 +125,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T16:09:17.793737+09:00",
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -170,7 +170,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T16:09:17.793737+09:00",
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=BHKN64ggr-k"
     },
@@ -185,7 +185,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T16:09:17.793737+09:00",
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=PiTquChowZM"
     },
@@ -200,7 +200,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T16:09:17.793737+09:00",
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=vI7QaYvJ84E"
     },
@@ -215,7 +215,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T16:09:17.793737+09:00",
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=O94uWJqkeII"
     },
@@ -230,7 +230,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T16:09:17.793737+09:00",
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=5ZWKQl7Wh9E"
     },
@@ -245,7 +245,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T16:09:17.793737+09:00",
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
       "channelId": "UCp6993wxpyDPHUpavwDFqgg",
       "url": "https://www.youtube.com/watch?v=7ke0X90ji9M"
     },
@@ -260,7 +260,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T16:09:17.793737+09:00",
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=zWYNT0HIH48"
     },
@@ -275,9 +275,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T16:09:17.793737+09:00",
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=8hZHsOT2GHg"
+    },
+    {
+      "start": "16:15",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T16:15:00+09:00",
+      "title": "【UMAMUSUME PRETTY DERBY】GUESS WHO WON THE ARIMA KINEN TRIFECTA🤩🤩🤩",
+      "talent": "Syrios",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
+      "channelId": "UC2hx0xVkMoHGWijwr_lA01w",
+      "url": "https://www.youtube.com/watch?v=UHBYHxsEPTE"
     },
     {
       "start": "17:00",
@@ -290,7 +305,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T16:09:17.793737+09:00",
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=4PqevUCKY1k"
     },
@@ -388,21 +403,6 @@
       "start": "19:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T19:00:00+09:00",
-      "title": "【Minecraft】告知あり❣久々に鉄を1000個ほる🔥目標は1時間半とする。【風真いろは/ホロライブ】",
-      "talent": "風真いろは",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T15:49:32.173020+09:00",
-      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
-      "url": "https://www.youtube.com/watch?v=zcecwk85RbQ"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T19:00:00+09:00",
       "title": "【NieR:Automata】あいつら絶対ぶっ飛ばす、、、！！！！ ※ネタバレあり【 #UNIT_B / #清澄ライラ】",
       "talent": "UNIT B",
       "live": false,
@@ -413,6 +413,21 @@
       "checkedAt": "2026-12-27T15:44:20.445066+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=zIVM52jwdhc"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T19:00:00+09:00",
+      "title": "【Minecraft】告知あり❣久々に鉄を1000個ほる🔥目標は1時間半とする。【風真いろは/ホロライブ】",
+      "talent": "風真いろは",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T15:49:32.173020+09:00",
+      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "url": "https://www.youtube.com/watch?v=zcecwk85RbQ"
     },
     {
       "start": "19:00",
@@ -800,7 +815,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:19:26.699634+09:00",
+      "checkedAt": "2026-12-27T16:10:30.952775+09:00",
       "channelId": "UCdXAk5MpyLD8594lm_OvtGQ",
       "url": "https://www.youtube.com/watch?v=7BnSaEafcDE"
     },
