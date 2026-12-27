@@ -558,12 +558,29 @@ if (hololiveViewport && hololiveList && hololiveUpdated) {
     trigger.setAttribute("aria-expanded", "false");
   };
 
+  const positionMenu = () => {
+    const rect = trigger.getBoundingClientRect();
+    menu.style.position = "fixed";
+    menu.style.left = `${rect.left + rect.width / 2}px`;
+    menu.style.top = `${Math.max(8, rect.top - menu.offsetHeight - 12)}px`;
+    menu.style.bottom = "auto";
+    menu.style.transform = "translateX(-50%)";
+  };
+
   trigger.addEventListener("click", (event) => {
     event.stopPropagation();
     const shouldOpen = menu.hidden;
     menu.hidden = !shouldOpen;
     trigger.setAttribute("aria-expanded", String(shouldOpen));
+    if (shouldOpen) requestAnimationFrame(positionMenu);
   });
+
+  window.addEventListener("resize", () => {
+    if (!menu.hidden) positionMenu();
+  });
+  window.addEventListener("scroll", () => {
+    if (!menu.hidden) positionMenu();
+  }, true);
 
   menu.addEventListener("click", (event) => event.stopPropagation());
   document.addEventListener("click", closeMenu);
