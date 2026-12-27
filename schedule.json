@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T07:23:26.548655+09:00",
-  "checkedAt": "2026-12-28T07:23:26.548657+09:00",
+  "updatedAt": "2026-12-28T07:24:28.365383+09:00",
+  "checkedAt": "2026-12-28T07:24:28.365387+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -31,6 +31,7 @@
     "https://www.youtube.com/watch?v=I_3MH3aOsYk",
     "https://www.youtube.com/watch?v=JlfHAlvJrNY",
     "https://www.youtube.com/watch?v=KMcnItokIew",
+    "https://www.youtube.com/watch?v=KPt4WQdgTEs",
     "https://www.youtube.com/watch?v=Lx9ZpvBww80",
     "https://www.youtube.com/watch?v=NQDd5D2dVIo",
     "https://www.youtube.com/watch?v=O94uWJqkeII",
@@ -116,7 +117,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:23:26.548439+09:00",
+      "checkedAt": "2026-12-28T07:24:28.365076+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -176,24 +177,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:23:26.548439+09:00",
+      "checkedAt": "2026-12-28T07:24:28.365076+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=jV8VWcSg1BY"
-    },
-    {
-      "start": "05:04",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-27T20:04:21Z",
-      "title": "【CHRISTMAS WATCHALONG】I have never seen this movie! (Nightmare Before Christmas)",
-      "talent": "Cecilia",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:23:26.548439+09:00",
-      "channelId": "UCvN5h1ShZtc7nly3pezRayg",
-      "url": "https://www.youtube.com/watch?v=KPt4WQdgTEs"
     },
     {
       "start": "07:30",
@@ -206,7 +192,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:23:26.548439+09:00",
+      "checkedAt": "2026-12-28T07:24:28.365076+09:00",
       "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
       "url": "https://www.youtube.com/watch?v=e-I7zJh2sO8"
     },
@@ -221,7 +207,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:23:26.548439+09:00",
+      "checkedAt": "2026-12-28T07:24:28.365076+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=iCUj4YcFSgA"
     },
@@ -236,7 +222,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:23:26.548439+09:00",
+      "checkedAt": "2026-12-28T07:24:28.365076+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=FGEC-mIKYns"
     },
