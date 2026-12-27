@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T07:29:26.052081+09:00",
-  "checkedAt": "2026-12-28T07:29:26.052084+09:00",
+  "updatedAt": "2026-12-28T07:30:37.346333+09:00",
+  "checkedAt": "2026-12-28T07:30:37.346337+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -117,7 +117,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:29:26.051820+09:00",
+      "checkedAt": "2026-12-28T07:30:37.346037+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -177,22 +177,22 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:29:26.051820+09:00",
+      "checkedAt": "2026-12-28T07:30:37.346037+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=jV8VWcSg1BY"
     },
     {
       "start": "07:30",
       "date": "2026-12-28",
-      "startsAt": "2026-12-28T07:30:00+09:00",
+      "startsAt": "2026-12-27T22:30:12Z",
       "title": "【#朝ミオ 】年末だよ！月曜日だよ～～！おはみぉーん！",
       "talent": "大神ミオ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:29:26.051820+09:00",
+      "checkedAt": "2026-12-28T07:30:37.346037+09:00",
       "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
       "url": "https://www.youtube.com/watch?v=e-I7zJh2sO8"
     },
@@ -207,7 +207,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:29:26.051820+09:00",
+      "checkedAt": "2026-12-28T07:30:37.346037+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=iCUj4YcFSgA"
     },
@@ -252,7 +252,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T06:49:17.716743+09:00",
+      "checkedAt": "2026-12-28T07:30:37.346037+09:00",
       "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
       "url": "https://www.youtube.com/watch?v=4zbo6LErkJk"
     },
