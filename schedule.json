@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T05:10:40.481185+09:00",
-  "checkedAt": "2026-12-28T05:10:40.481208+09:00",
+  "updatedAt": "2026-12-28T05:11:23.427547+09:00",
+  "checkedAt": "2026-12-28T05:11:23.427564+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -115,7 +115,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:10:39.992308+09:00",
+      "checkedAt": "2026-12-28T05:11:22.790544+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -175,7 +175,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:10:39.992308+09:00",
+      "checkedAt": "2026-12-28T05:11:22.790544+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=jV8VWcSg1BY"
     },
@@ -190,7 +190,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:10:39.992308+09:00",
+      "checkedAt": "2026-12-28T05:11:22.790544+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=-Wryg0RfgeE"
     },
@@ -205,7 +205,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:10:39.992308+09:00",
+      "checkedAt": "2026-12-28T05:11:22.790544+09:00",
       "channelId": "UCvN5h1ShZtc7nly3pezRayg",
       "url": "https://www.youtube.com/watch?v=KPt4WQdgTEs"
     },
@@ -250,7 +250,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:10:39.992308+09:00",
+      "checkedAt": "2026-12-28T05:11:22.790544+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=FGEC-mIKYns"
     },
@@ -453,7 +453,7 @@
       "start": "21:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T21:00:00+09:00",
-      "title": "配信予定",
+      "title": "APEX｜第52回 #たかハルカスタム - 夜十神封魔 × 尾幌こま × MakaA",
       "talent": "夜十神封魔",
       "live": false,
       "availability": "upcoming",
