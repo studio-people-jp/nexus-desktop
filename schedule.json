@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T02:44:36.498601+09:00",
-  "checkedAt": "2026-12-28T02:44:36.498603+09:00",
+  "updatedAt": "2026-12-28T02:45:28.647873+09:00",
+  "checkedAt": "2026-12-28T02:45:28.647877+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -39,12 +39,14 @@
     "https://www.youtube.com/watch?v=QOmoGRln4S4",
     "https://www.youtube.com/watch?v=QtG7nUJPZiY",
     "https://www.youtube.com/watch?v=RwP9LRdaix8",
+    "https://www.youtube.com/watch?v=SpfKRo06oXo",
     "https://www.youtube.com/watch?v=UHBYHxsEPTE",
     "https://www.youtube.com/watch?v=UI3rbTFQGBQ",
     "https://www.youtube.com/watch?v=XFoXr7U1lm4",
     "https://www.youtube.com/watch?v=ZaLGI4HcmFI",
     "https://www.youtube.com/watch?v=_sfxeRcT6yo",
     "https://www.youtube.com/watch?v=aqIseuEoqQ4",
+    "https://www.youtube.com/watch?v=bYWbhzSDJ74",
     "https://www.youtube.com/watch?v=buEpKZWSC_M",
     "https://www.youtube.com/watch?v=dx-nGn2rGIM",
     "https://www.youtube.com/watch?v=eIj4rUsaNis",
@@ -108,7 +110,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T02:44:36.498330+09:00",
+      "checkedAt": "2026-12-28T02:45:28.647500+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -153,7 +155,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T02:44:36.498330+09:00",
+      "checkedAt": "2026-12-28T02:45:28.647500+09:00",
       "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
       "url": "https://www.youtube.com/watch?v=KMcnItokIew"
     },
@@ -173,21 +175,6 @@
       "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
     },
     {
-      "start": "19:38",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T10:38:27Z",
-      "title": "【VCR STORY GTA】おれのどーぱみんは止まらない / アステル",
-      "talent": "アステル・レダ",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T02:44:36.498330+09:00",
-      "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
-      "url": "https://www.youtube.com/watch?v=bYWbhzSDJ74"
-    },
-    {
       "start": "20:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T11:00:10Z",
@@ -198,7 +185,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T02:44:36.498330+09:00",
+      "checkedAt": "2026-12-28T02:45:28.647500+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=cGZJr6zv_sQ"
     },
@@ -213,24 +200,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T02:44:36.498330+09:00",
+      "checkedAt": "2026-12-28T02:45:28.647500+09:00",
       "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "url": "https://www.youtube.com/watch?v=EENXc1wJP_4"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T13:00:27Z",
-      "title": "【ZOMILY - FREETALK】 BYE BYE 2026!! LAST ZOMILY OF THIS YEAR!! 【Kureiji Ollie】",
-      "talent": "Ollie",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T02:44:36.498330+09:00",
-      "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
-      "url": "https://www.youtube.com/watch?v=SpfKRo06oXo"
     },
     {
       "start": "00:36",
@@ -243,7 +215,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T02:44:36.498330+09:00",
+      "checkedAt": "2026-12-28T02:45:28.647500+09:00",
       "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
       "url": "https://www.youtube.com/watch?v=29b6hm9-1F8"
     },
@@ -258,7 +230,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T02:44:36.498330+09:00",
+      "checkedAt": "2026-12-28T02:45:28.647500+09:00",
       "channelId": "UCjLEmnpCNeisMxy134KPwWw",
       "url": "https://www.youtube.com/watch?v=n_Yokk6d7Fw"
     },
@@ -273,7 +245,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T02:44:36.498330+09:00",
+      "checkedAt": "2026-12-28T02:45:28.647500+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=jV8VWcSg1BY"
     },
@@ -588,7 +560,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T01:49:17.661079+09:00",
+      "checkedAt": "2026-12-28T02:45:28.647500+09:00",
       "channelId": "UCFTLzh12_nrtzqBPsTCqenA",
       "url": "https://www.youtube.com/watch?v=VKx-NjpJdyU"
     },
