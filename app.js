@@ -277,6 +277,37 @@ async function loadSocialFollowerCounts() {
 loadSocialFollowerCounts();
 setInterval(loadSocialFollowerCounts, 5 * 60 * 1000);
 
+
+/* Public YouTube channel statistics are fetched by GitHub Actions and published as JSON. */
+async function loadYouTubeFollowerCount() {
+  const count = document.getElementById("youtube-followers");
+  const status = document.getElementById("youtube-followers-status");
+  if (!count || !status) return;
+  try {
+    const response = await fetch("youtube-followers.json?ts=" + Date.now(), {
+      cache: "no-store"
+    });
+    if (!response.ok) throw new Error("YouTube stats file unavailable");
+    const payload = await response.json();
+    const subscribers = payload?.subscriber_count;
+    if (
+      payload?.channel_id !== "UCkH47sautiumhqAx98VlOiQ" ||
+      !Number.isSafeInteger(subscribers) ||
+      subscribers < 0
+    ) {
+      throw new Error("YouTube subscriber count not configured");
+    }
+    count.textContent = new Intl.NumberFormat("ja-JP").format(subscribers);
+    status.textContent = "YouTube · PEOPLE STATIONERY";
+  } catch (error) {
+    count.textContent = "—";
+    status.textContent = "取得待ち";
+  }
+}
+loadYouTubeFollowerCount();
+setInterval(loadYouTubeFollowerCount, 5 * 60 * 1000);
+
+
 /* Instagram's official API is called by GitHub Actions, never from this public page.
    Only the public follower count is published in instagram-followers.json. */
 async function loadInstagramFollowerCount() {
