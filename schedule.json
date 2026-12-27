@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T01:57:17.813165+09:00",
-  "checkedAt": "2026-12-28T01:57:17.813172+09:00",
+  "updatedAt": "2026-12-28T01:58:19.153439+09:00",
+  "checkedAt": "2026-12-28T01:58:19.153443+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -27,6 +27,7 @@
     "https://www.youtube.com/watch?v=HvBduMeEw44",
     "https://www.youtube.com/watch?v=I_3MH3aOsYk",
     "https://www.youtube.com/watch?v=JlfHAlvJrNY",
+    "https://www.youtube.com/watch?v=Lx9ZpvBww80",
     "https://www.youtube.com/watch?v=NQDd5D2dVIo",
     "https://www.youtube.com/watch?v=O94uWJqkeII",
     "https://www.youtube.com/watch?v=Opj1jsu5sbA",
@@ -107,7 +108,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T01:57:17.812649+09:00",
+      "checkedAt": "2026-12-28T01:58:19.153109+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -152,7 +153,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T01:57:17.812649+09:00",
+      "checkedAt": "2026-12-28T01:58:19.153109+09:00",
       "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
       "url": "https://www.youtube.com/watch?v=KMcnItokIew"
     },
@@ -182,7 +183,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T01:57:17.812649+09:00",
+      "checkedAt": "2026-12-28T01:58:19.153109+09:00",
       "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
       "url": "https://www.youtube.com/watch?v=bYWbhzSDJ74"
     },
@@ -197,7 +198,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T01:57:17.812649+09:00",
+      "checkedAt": "2026-12-28T01:58:19.153109+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=cGZJr6zv_sQ"
     },
@@ -212,7 +213,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T01:57:17.812649+09:00",
+      "checkedAt": "2026-12-28T01:58:19.153109+09:00",
       "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "url": "https://www.youtube.com/watch?v=EENXc1wJP_4"
     },
@@ -227,24 +228,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T01:57:17.812649+09:00",
+      "checkedAt": "2026-12-28T01:58:19.153109+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=SpfKRo06oXo"
-    },
-    {
-      "start": "00:01",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-27T15:01:14Z",
-      "title": "【深夜焼肉】今年最後の年末ホラゲースペシャル③本目【ホロライブ/兎田ぺこら】",
-      "talent": "兎田ぺこら",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T01:57:17.812649+09:00",
-      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
-      "url": "https://www.youtube.com/watch?v=Lx9ZpvBww80"
     },
     {
       "start": "00:36",
@@ -257,7 +243,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T01:57:17.812649+09:00",
+      "checkedAt": "2026-12-28T01:58:19.153109+09:00",
       "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
       "url": "https://www.youtube.com/watch?v=29b6hm9-1F8"
     },
@@ -272,7 +258,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T01:57:17.812649+09:00",
+      "checkedAt": "2026-12-28T01:58:19.153109+09:00",
       "channelId": "UCjLEmnpCNeisMxy134KPwWw",
       "url": "https://www.youtube.com/watch?v=n_Yokk6d7Fw"
     },
@@ -632,7 +618,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T01:57:17.812649+09:00",
+      "checkedAt": "2026-12-28T01:58:19.153109+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=5I5jYuo5iOs"
     },
