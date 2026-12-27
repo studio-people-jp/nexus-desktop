@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T08:54:20.019455+09:00",
-  "checkedAt": "2026-12-28T08:54:20.019459+09:00",
+  "updatedAt": "2026-12-28T08:56:18.764720+09:00",
+  "checkedAt": "2026-12-28T08:56:18.764723+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -119,7 +119,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T08:54:20.019152+09:00",
+      "checkedAt": "2026-12-28T08:56:18.764457+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -179,9 +179,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T08:54:20.019152+09:00",
+      "checkedAt": "2026-12-28T08:56:18.764457+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=iCUj4YcFSgA"
+    },
+    {
+      "start": "08:40",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-27T23:54:56Z",
+      "title": "I Brought The TROUBLE and the SHOOT【PC TESTING】",
+      "talent": "Flayon",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T08:56:18.764457+09:00",
+      "channelId": "UC060r4zABV18vcahAWR1n7w",
+      "url": "https://www.youtube.com/watch?v=xYgDZtIYzGU"
     },
     {
       "start": "09:15",
@@ -194,7 +209,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T08:54:20.019152+09:00",
+      "checkedAt": "2026-12-28T08:56:18.764457+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=PTyk-rQVMPg"
     },
@@ -539,7 +554,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:19:15.794174+09:00",
+      "checkedAt": "2026-12-28T08:56:18.764457+09:00",
       "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
       "url": "https://www.youtube.com/watch?v=MMRkXBFCWDA"
     }
