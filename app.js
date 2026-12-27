@@ -251,6 +251,32 @@ function loadAllNewsFeeds() {
 loadAllNewsFeeds();
 setInterval(loadAllNewsFeeds, 5 * 60 * 1000);
 
+
+/* Public X profile metrics via FxTwitter's public profile endpoint. */
+async function loadSocialFollowerCounts() {
+  const count = document.getElementById("x-followers");
+  const status = document.getElementById("x-followers-status");
+  if (!count || !status) return;
+  try {
+    const response = await fetch("https://api.fxtwitter.com/2/profile/stardio_people", {
+      cache: "no-store"
+    });
+    if (!response.ok) throw new Error("FxTwitter request failed");
+    const payload = await response.json();
+    const followers = payload?.user?.followers;
+    if (payload?.code !== 200 || !Number.isFinite(followers)) {
+      throw new Error("Follower count unavailable");
+    }
+    count.textContent = new Intl.NumberFormat("ja-JP").format(followers);
+    status.textContent = "X · @stardio_people";
+  } catch (error) {
+    count.textContent = "—";
+    status.textContent = "取得できません";
+  }
+}
+loadSocialFollowerCounts();
+setInterval(loadSocialFollowerCounts, 5 * 60 * 1000);
+
 // NEXUS hololive schedule renderer
 const hololiveViewport = document.getElementById("hololive-viewport");
 const hololiveList = document.getElementById("hololive-stream-list");
