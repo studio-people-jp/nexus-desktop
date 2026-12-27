@@ -1325,3 +1325,7 @@ body{
   .app-page-secondary .app-launcher-grid{gap:3px 5px}
   .app-page-secondary .app-launcher-item{padding:5px 2px}
 }
+
+
+/* Let the YouTube menu escape the clipped horizontal app-page viewport. */
+.youtube-launcher>.quick-access-popover{position:fixed;left:0;top:0;bottom:auto;transform:translateX(-50%);z-index:9999}
