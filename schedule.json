@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T05:03:36.064196+09:00",
-  "checkedAt": "2026-12-28T05:03:36.064198+09:00",
+  "updatedAt": "2026-12-28T05:04:17.552759+09:00",
+  "checkedAt": "2026-12-28T05:04:17.552761+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -115,7 +115,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:03:36.063998+09:00",
+      "checkedAt": "2026-12-28T05:04:17.552516+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -175,7 +175,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:03:36.063998+09:00",
+      "checkedAt": "2026-12-28T05:04:17.552516+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=jV8VWcSg1BY"
     },
@@ -190,9 +190,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:03:36.063998+09:00",
+      "checkedAt": "2026-12-28T05:04:17.552516+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=-Wryg0RfgeE"
+    },
+    {
+      "start": "05:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-27T20:04:15Z",
+      "title": "【CHRISTMAS WATCHALONG】I have never seen this movie! (Nightmare Before Christmas)",
+      "talent": "Cecilia",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T05:04:17.552516+09:00",
+      "channelId": "UCvN5h1ShZtc7nly3pezRayg",
+      "url": "https://www.youtube.com/watch?v=KPt4WQdgTEs"
     },
     {
       "start": "07:30",
@@ -520,7 +535,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:03:36.063998+09:00",
+      "checkedAt": "2026-12-28T05:04:17.552516+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=tcAAy4qWsW4"
     },
