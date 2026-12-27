@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T08:49:19.281314+09:00",
-  "checkedAt": "2026-12-28T08:49:19.281319+09:00",
+  "updatedAt": "2026-12-28T08:50:28.943214+09:00",
+  "checkedAt": "2026-12-28T08:50:28.943217+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -119,7 +119,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T08:49:19.280959+09:00",
+      "checkedAt": "2026-12-28T08:50:28.942912+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -179,24 +179,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T08:49:19.280959+09:00",
+      "checkedAt": "2026-12-28T08:50:28.942912+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=iCUj4YcFSgA"
-    },
-    {
-      "start": "09:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T09:00:00+09:00",
-      "title": "The Story Calls But Nicole Calls MORE【ZENLESS ZONE ZERO】",
-      "talent": "Flayon",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T08:49:19.280959+09:00",
-      "channelId": "UC060r4zABV18vcahAWR1n7w",
-      "url": "https://www.youtube.com/watch?v=FGEC-mIKYns"
     },
     {
       "start": "09:15",
@@ -209,7 +194,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T08:49:19.280959+09:00",
+      "checkedAt": "2026-12-28T08:50:28.942912+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=PTyk-rQVMPg"
     },
@@ -337,6 +322,21 @@
       "start": "20:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T20:00:00+09:00",
+      "title": "【手描き切り抜き鑑賞会】年末だし振り返っていきましょうーっ♡【響咲リオナ/ホロライブ】",
+      "talent": "響咲リオナ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T04:29:15.212173+09:00",
+      "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
+      "url": "https://www.youtube.com/watch?v=kum0Q_NVf78"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T20:00:00+09:00",
       "title": "【 #煩悩マシュマロ2026 】今年は新人ちゃんをゲストに迎えて!!煩悩108個供養!!【 ホロライブ / 宝鐘マリン・猫又おかゆ・綺々羅々ヴィヴィ・百灯キョーコ 】",
       "talent": "猫又おかゆ",
       "live": false,
@@ -364,34 +364,19 @@
       "url": "https://www.youtube.com/watch?v=2iLmnI8vt44"
     },
     {
-      "start": "20:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T20:00:00+09:00",
-      "title": "【手描き切り抜き鑑賞会】年末だし振り返っていきましょうーっ♡【響咲リオナ/ホロライブ】",
-      "talent": "響咲リオナ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T04:29:15.212173+09:00",
-      "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
-      "url": "https://www.youtube.com/watch?v=kum0Q_NVf78"
-    },
-    {
       "start": "21:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T21:00:00+09:00",
-      "title": "【マイクラ】未知なる村に行って略奪してみたい😆🌳超初心者2時間チャレンジ‼️🔰【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
-      "talent": "ACHRORA",
+      "title": "【】大空警察2026：oozora police 2026【ホロライブ/大空スバル】",
+      "talent": "大空スバル",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T08:09:18.111156+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=osU53SA9Y2g"
+      "checkedAt": "2026-12-28T08:04:18.883911+09:00",
+      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
+      "url": "https://www.youtube.com/watch?v=Cw94Sr0El3M"
     },
     {
       "start": "21:00",
@@ -412,16 +397,16 @@
       "start": "21:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T21:00:00+09:00",
-      "title": "【】大空警察2026：oozora police 2026【ホロライブ/大空スバル】",
-      "talent": "大空スバル",
+      "title": "【マイクラ】未知なる村に行って略奪してみたい😆🌳超初心者2時間チャレンジ‼️🔰【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
+      "talent": "ACHRORA",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T08:04:18.883911+09:00",
-      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
-      "url": "https://www.youtube.com/watch?v=Cw94Sr0El3M"
+      "checkedAt": "2026-12-28T08:09:18.111156+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=osU53SA9Y2g"
     },
     {
       "start": "21:55",
@@ -539,7 +524,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:14:17.951143+09:00",
+      "checkedAt": "2026-12-28T08:50:28.942912+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=0N64CuLsU6g"
     },
