@@ -1336,3 +1336,44 @@ body{
 
 /* Render the supplied app logos edge-to-edge inside their launcher tiles. */
 .app-launcher-icon img{display:block;width:100%;height:100%;object-fit:contain;border-radius:inherit}
+
+
+/* Compact hololive schedule with social follower cards underneath. */
+@media (min-width:651px){
+  .hololive-column{display:flex;flex-direction:column;gap:12px;height:100%;min-height:0}
+  .hololive-column .hololive-live{flex:1 1 auto;min-height:0}
+  .hololive-column .hololive-stream-viewport{
+    height:clamp(250px,48vh,460px);
+    min-height:220px;
+    max-height:460px;
+    flex:1 1 auto;
+  }
+}
+.social-stats-panel{
+  flex:0 0 auto;
+  padding:12px 13px 13px;
+  border:1px solid rgba(139,169,198,.22);
+  border-radius:15px;
+  background:rgba(255,255,255,.76);
+  box-shadow:0 8px 24px rgba(70,105,140,.045);
+}
+.social-stats-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;color:#71859a;font:700 8px "DM Mono",monospace;letter-spacing:.12em}
+.social-stats-heading span{font-size:7px;font-weight:400;color:#9aa9b8}
+.social-stats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.social-stat-card{display:flex;flex-direction:column;gap:5px;min-width:0;padding:11px 10px;border:1px solid rgba(130,155,180,.18);border-radius:11px;background:rgba(255,255,255,.82)}
+.social-stat-platform{font-size:9px;font-weight:700;color:#64788c}
+.social-stat-count{font:600 clamp(17px,2vw,24px) "DM Mono",monospace;letter-spacing:-.06em;color:#24364a;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.social-stat-caption{font-size:7px;line-height:1.4;color:#91a0af;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.youtube-stat{border-top:2px solid #e45c5c}
+.instagram-stat{border-top:2px solid #b879a7}
+.x-stat{border-top:2px solid #3d5369}
+@media(max-width:650px){
+  .hololive-column{display:flex;flex-direction:column;gap:12px}
+  .hololive-column .hololive-live{flex:0 0 auto}
+  .hololive-column .hololive-stream-viewport{height:300px;min-height:260px;max-height:300px}
+  .social-stats-panel{width:100%}
+  .social-stats-grid{gap:6px}
+  .social-stat-card{padding:9px 7px}
+  .social-stat-count{font-size:17px}
+  .social-stat-caption{font-size:6px}
+}
