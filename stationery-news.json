@@ -1,50 +1,179 @@
 {
-  "updatedAt": "2026-12-27T11:06:59+09:00",
-  "checkedAt": "2026-12-27T21:11:57+09:00",
+  "updatedAt": "2026-12-27T21:11:00+09:00",
+  "checkedAt": "2026-12-27T21:11:00+09:00",
   "items": [
     {
-      "title": "【連載】月刊ブング・ジャム Vol.117 ブング・ジャムの2026年ベストバイ文具 その3",
-      "brand": "",
-      "publishedAt": "2026-12-27",
-      "summary": "本サイト編集長の文具王・高畑正幸さん、イロモノ文具コレクター・きだてたくさん、ブンボーグＡ・他故壁氏さんの３人による文具トークライブユニット「ブング・ジャム」が、気になる最新文房具を独自の視点から切り込んでいく「月刊ブング・ジャム」。今回は、ブング・ジャムのみなさんに2026年のベストバイ文具を紹介してもらいました。 第2回目はきだてさんのベストバイ文具「マルチテープカッター」を紹介します。（写真左からきだてさん、高畑編集長、他故さん）＊2026年11月7日撮影＊鼎談は2026年11月28日にリモートで行われました",
-      "url": "https://www.buntobi.com/articles/entry/series/023063/",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "title": "〖Limited〗KAYOU＋『パワーパフ ガールズ』ステーショナリー12/21数量限定発売！",
+      "brand": "KAYOU＋",
+      "publishedAt": "2026-12-21",
+      "summary": "公式発表。ボールペン、リングノート、クリアフレークシール、ダイカットステッカーを数量限定発売。リングノートは2027年発売予定のFlowmoryteを限定デザインで先行展開。価格は385〜1,320円（税込）。",
+      "url": "https://kayouplus.com/news/パワーパフ-ガールズ限定ステーショナリー｜kayou＋/",
+      "category": "筆記具・ノート・シール",
+      "price": "385〜1,320円（税込）",
+      "releaseDate": "2026-12-21",
+      "sourceType": "official",
+      "products": [
+        {
+          "productName": "PPG tinteボールペン 0.5mm",
+          "manufacturer": "KAYOU＋",
+          "productImageUrl": "",
+          "productPrice": "880円（税込）",
+          "productReleaseDate": "2026-12-21",
+          "productUrl": "https://kayouplus.com/news/パワーパフ-ガールズ限定ステーショナリー｜kayou＋/"
+        },
+        {
+          "productName": "PPG リングノート B6 方眼罫5mm",
+          "manufacturer": "KAYOU＋",
+          "productImageUrl": "",
+          "productPrice": "各1,320円（税込）",
+          "productReleaseDate": "2026-12-21",
+          "productUrl": "https://kayouplus.com/news/パワーパフ-ガールズ限定ステーショナリー｜kayou＋/"
+        },
+        {
+          "productName": "PPG クリアフレークシール",
+          "manufacturer": "KAYOU＋",
+          "productImageUrl": "",
+          "productPrice": "各770円（税込）",
+          "productReleaseDate": "2026-12-21",
+          "productUrl": "https://kayouplus.com/news/パワーパフ-ガールズ限定ステーショナリー｜kayou＋/"
+        },
+        {
+          "productName": "PPG ダイカットステッカー",
+          "manufacturer": "KAYOU＋",
+          "productImageUrl": "",
+          "productPrice": "各385円（税込）",
+          "productReleaseDate": "2026-12-21",
+          "productUrl": "https://kayouplus.com/news/パワーパフ-ガールズ限定ステーショナリー｜kayou＋/"
+        }
+      ]
     },
     {
-      "title": "【新製品】110周年記念第2弾！ハイカラインキとショートガラスペンの限定セット",
-      "brand": "",
-      "publishedAt": "2026-12-27",
-      "summary": "寺西化学工業は、創業110周年記念商品の第2弾として、ハイカラインキのミニボトルとガラスペンの限定セット「ギター大正浪漫 ハイカラインキ ガラスペンセット」（全4種、各税込3,850円）を2026年11月24日に発売した。 『ギター大正浪漫 ハイカラインキ ガラスペンセット』を楽天でチェック 『ギター大正浪漫 ハイカラインキ ガラスペンセット』をAmazonでチェック",
-      "url": "https://www.buntobi.com/articles/entry/news/023073/",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "title": "ニュースリリース「ワークスタイルグッズシリーズを2027年2月上旬に発売」",
+      "brand": "レイメイ藤井",
+      "publishedAt": "2026-12-22",
+      "summary": "公式発表。デスク作業やオフィス内移動などに合わせて道具を整理・携帯できるバッグ＆ポーチ全5アイテム。チャコールブラック／グリーン／ベージュなどを展開し、ループミニポーチ以外の4アイテムは裏生地に100％リサイクルポリエステルを使用。",
+      "url": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html",
+      "category": "文具収納・バッグ・ポーチ",
+      "price": "1,320〜9,900円（税込）",
+      "releaseDate": "2027年2月上旬",
+      "sourceType": "official",
+      "products": [
+        {
+          "productName": "ファスナー付きデスクトートバッグ QB1605",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "9,900円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
+        },
+        {
+          "productName": "A4オープンデスクバッグ QB1606",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "5,060円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
+        },
+        {
+          "productName": "2WAYワークポーチ QB1607",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "3,520円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
+        },
+        {
+          "productName": "デスクポーチ QB1608",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "2,640円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
+        },
+        {
+          "productName": "ループミニポーチ QB1609",
+          "manufacturer": "レイメイ藤井",
+          "productImageUrl": "",
+          "productPrice": "1,320円（税込）",
+          "productReleaseDate": "2027年2月上旬",
+          "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
+        }
+      ]
     },
     {
-      "title": "【連載】月刊ブング・ジャム Vol.117 ブング・ジャムの2026年ベストバイ文具 その2",
-      "brand": "",
-      "publishedAt": "2026-12-26",
-      "summary": "本サイト編集長の文具王・高畑正幸さん、イロモノ文具コレクター・きだてたくさん、ブンボーグＡ・他故壁氏さんの３人による文具トークライブユニット「ブング・ジャム」が、気になる最新文房具を独自の視点から切り込んでいく「月刊ブング・ジャム」。今回は、ブング・ジャムのみなさんに2026年のベストバイ文具を紹介してもらいました。 第2回目は高畑編集長が個性派つけペンをベストバイ文具として紹介します。（写真左からきだてさん、高畑編集長、他故さん）＊2026年11月7日撮影＊鼎談は2026年11月28日にリモートで行われました。",
-      "url": "https://www.buntobi.com/articles/entry/series/023061/",
-      "category": "文房具",
+      "title": "新商品「プチポチシール」発売のお知らせ",
+      "brand": "クツワ",
+      "publishedAt": "2026-12-23",
+      "summary": "公式発表。ハンコのようにポンポン押して貼れるシール。透明シートに3柄セット、全100枚入りで、手帳デコレーションや写真の貼り付けなどに使える。価格と具体的な発売日は公式お知らせで確認できず。",
+      "url": "https://www.kutsuwa.co.jp/topics/80038/",
+      "category": "シール",
       "price": "",
       "releaseDate": "",
-      "sourceType": "industry_media"
+      "sourceType": "official",
+      "productName": "プチポチシール",
+      "manufacturer": "クツワ",
+      "productImageUrl": "",
+      "productPrice": "",
+      "productReleaseDate": "",
+      "productUrl": "https://www.kutsuwa.co.jp/products/product-195347134/"
     },
     {
-      "title": "【新製品】指先でポンポン押せる！指サックにもなる2ウェイの確認スタンプ「ユビポン」",
-      "brand": "",
-      "publishedAt": "2026-12-26",
-      "summary": "ナカバヤシは、スタンプシリーズ「PETA STUDIO（ペタスタジオ）」から、指先にはめて使うスタンプ「ユビポン」（税込572円）を2026年12月中旬に発売。",
-      "url": "https://www.buntobi.com/articles/entry/news/023057/",
-      "category": "文房具",
+      "title": "HLA-2301専用ロールフィルムに「自己吸着タイプ」新登場",
+      "brand": "ヒサゴ／FUJIPLA",
+      "publishedAt": "2026-12-24",
+      "summary": "公式発表。HLA-2301専用の自己吸着式ロールフィルムを光沢・マットの2種類で2027年1月25日に発売。平滑面に貼り付けて、のり残りなくはがし、貼り直せる。320mm幅・100m巻、2本1セット。",
+      "url": "https://www.hisago.co.jp/news/h261224/",
+      "category": "ラミネートフィルム・印刷用品",
+      "price": "63,580円／70,180円（税込）",
+      "releaseDate": "2027-01-25",
+      "sourceType": "official",
+      "products": [
+        {
+          "productName": "HLAロールフィルム ステッカー 光沢 SAP 38μm 320mm幅 100m巻（HART3810S）",
+          "manufacturer": "ヒサゴ／FUJIPLA",
+          "productImageUrl": "",
+          "productPrice": "63,580円（税込）",
+          "productReleaseDate": "2027-01-25",
+          "productUrl": "https://www.hisago.co.jp/news/h261224/"
+        },
+        {
+          "productName": "HLAロールフィルム ステッカー マット SAP 38μm 320mm幅 100m巻（HARMT3810S）",
+          "manufacturer": "ヒサゴ／FUJIPLA",
+          "productImageUrl": "",
+          "productPrice": "70,180円（税込）",
+          "productReleaseDate": "2027-01-25",
+          "productUrl": "https://www.hisago.co.jp/news/h261224/"
+        }
+      ]
+    },
+    {
+      "title": "「sumafy（スマフィ）すまいの書類ホルダー」新発売",
+      "brand": "ライオン事務器",
+      "publishedAt": "2026-12-25",
+      "summary": "公式発表。学校のお便りや郵便物、請求書などを分類・収納する書類ホルダー。A4お便りサイズ（3ポケット）と長3封筒サイズ（2ポケット）の2種類、各3色。厚手の再生PPシートを採用し、2027年2月25日発売。色別価格の掲載表記は公式ページ上で明瞭に照合できず。",
+      "url": "https://www.lion-jimuki.co.jp/ja/company/press/press26_0025.html",
+      "category": "書類収納・ファイル",
       "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "releaseDate": "2027-02-25",
+      "sourceType": "official",
+      "products": [
+        {
+          "productName": "sumafy すまいの書類ホルダー A4お便りサイズ SH-63S",
+          "manufacturer": "ライオン事務器",
+          "productImageUrl": "",
+          "productPrice": "",
+          "productReleaseDate": "2027-02-25",
+          "productUrl": "https://www.lion-jimuki.co.jp/ja/product/stationery/file/sumafy_sh.html"
+        },
+        {
+          "productName": "sumafy すまいの書類ホルダー 長3封筒サイズ SH-61S",
+          "manufacturer": "ライオン事務器",
+          "productImageUrl": "",
+          "productPrice": "",
+          "productReleaseDate": "2027-02-25",
+          "productUrl": "https://www.lion-jimuki.co.jp/ja/product/stationery/file/sumafy_sh.html"
+        }
+      ]
     }
   ]
 }
