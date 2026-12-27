@@ -277,6 +277,32 @@ async function loadSocialFollowerCounts() {
 loadSocialFollowerCounts();
 setInterval(loadSocialFollowerCounts, 5 * 60 * 1000);
 
+/* Instagram's official API is called by GitHub Actions, never from this public page.
+   Only the public follower count is published in instagram-followers.json. */
+async function loadInstagramFollowerCount() {
+  const count = document.getElementById("instagram-followers");
+  const status = document.getElementById("instagram-followers-status");
+  if (!count || !status) return;
+  try {
+    const response = await fetch("instagram-followers.json?ts=" + Date.now(), {
+      cache: "no-store"
+    });
+    if (!response.ok) throw new Error("Instagram stats file unavailable");
+    const payload = await response.json();
+    const followers = payload?.followers_count;
+    if (payload?.username !== "people_statonery" || !Number.isFinite(followers)) {
+      throw new Error("Instagram follower count not configured");
+    }
+    count.textContent = new Intl.NumberFormat("ja-JP").format(followers);
+    status.textContent = "Meta API · @people_statonery";
+  } catch (error) {
+    count.textContent = "—";
+    status.textContent = "Meta API設定待ち";
+  }
+}
+loadInstagramFollowerCount();
+setInterval(loadInstagramFollowerCount, 5 * 60 * 1000);
+
 // NEXUS hololive schedule renderer
 const hololiveViewport = document.getElementById("hololive-viewport");
 const hololiveList = document.getElementById("hololive-stream-list");
