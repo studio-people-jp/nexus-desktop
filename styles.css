@@ -1305,7 +1305,7 @@ body{
   grid-template-areas:
     "translate claude manus"
     "stationery-label stationery-label stationery-label"
-    "pentel uni empty";
+    "pentel uni itoya";
   align-content:stretch;
   justify-items:stretch;
   align-items:center;
@@ -1317,6 +1317,7 @@ body{
 .launcher-section-label{grid-area:stationery-label;align-self:center;width:100%;margin:0}
 .pentel-launcher{grid-area:pentel}
 .uni-launcher{grid-area:uni}
+.itoya-launcher{grid-area:itoya}
 .app-page-secondary .app-launcher-item{
   min-width:0;
   min-height:0;
