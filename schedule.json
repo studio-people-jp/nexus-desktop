@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T03:01:17.298482+09:00",
-  "checkedAt": "2026-12-28T03:01:17.298486+09:00",
+  "updatedAt": "2026-12-28T03:02:18.615654+09:00",
+  "checkedAt": "2026-12-28T03:02:18.615657+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -27,6 +27,7 @@
     "https://www.youtube.com/watch?v=HvBduMeEw44",
     "https://www.youtube.com/watch?v=I_3MH3aOsYk",
     "https://www.youtube.com/watch?v=JlfHAlvJrNY",
+    "https://www.youtube.com/watch?v=KMcnItokIew",
     "https://www.youtube.com/watch?v=Lx9ZpvBww80",
     "https://www.youtube.com/watch?v=NQDd5D2dVIo",
     "https://www.youtube.com/watch?v=O94uWJqkeII",
@@ -110,7 +111,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T03:01:17.298150+09:00",
+      "checkedAt": "2026-12-28T03:02:18.615358+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -145,21 +146,6 @@
       "url": "https://www.youtube.com/watch?v=CHsp7NSC5e8"
     },
     {
-      "start": "18:08",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T09:08:26Z",
-      "title": "- VCRSTORY の世界へ 。１２日目 -",
-      "talent": "羽継烏有",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T03:01:17.298150+09:00",
-      "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
-      "url": "https://www.youtube.com/watch?v=KMcnItokIew"
-    },
-    {
       "start": "18:59",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T09:59:07Z",
@@ -185,7 +171,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T03:01:17.298150+09:00",
+      "checkedAt": "2026-12-28T03:02:18.615358+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=cGZJr6zv_sQ"
     },
@@ -200,7 +186,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T03:01:17.298150+09:00",
+      "checkedAt": "2026-12-28T03:02:18.615358+09:00",
       "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "url": "https://www.youtube.com/watch?v=EENXc1wJP_4"
     },
@@ -215,7 +201,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T03:01:17.298150+09:00",
+      "checkedAt": "2026-12-28T03:02:18.615358+09:00",
       "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
       "url": "https://www.youtube.com/watch?v=29b6hm9-1F8"
     },
@@ -230,7 +216,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T03:01:17.298150+09:00",
+      "checkedAt": "2026-12-28T03:02:18.615358+09:00",
       "channelId": "UCjLEmnpCNeisMxy134KPwWw",
       "url": "https://www.youtube.com/watch?v=n_Yokk6d7Fw"
     },
@@ -245,7 +231,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T03:01:17.298150+09:00",
+      "checkedAt": "2026-12-28T03:02:18.615358+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=jV8VWcSg1BY"
     },
@@ -260,7 +246,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T03:01:17.298150+09:00",
+      "checkedAt": "2026-12-28T03:02:18.615358+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=-Wryg0RfgeE"
     },
@@ -275,7 +261,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T03:01:17.298150+09:00",
+      "checkedAt": "2026-12-28T03:02:18.615358+09:00",
       "channelId": "UCvN5h1ShZtc7nly3pezRayg",
       "url": "https://www.youtube.com/watch?v=KPt4WQdgTEs"
     },
