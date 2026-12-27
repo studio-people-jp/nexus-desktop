@@ -15,25 +15,27 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Fetch Instagram follower count
+      - name: Fetch Instagram follower count via Meta Unified Login
         env:
-          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          META_SYSTEM_USER_ACCESS_TOKEN: ${{ secrets.META_SYSTEM_USER_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
         run: |
           set -euo pipefail
-          if [ -z "$INSTAGRAM_ACCESS_TOKEN" ]; then
-            echo "INSTAGRAM_ACCESS_TOKEN is not configured yet. No API request was made."
+          if [ -z "$META_SYSTEM_USER_ACCESS_TOKEN" ] || [ -z "$INSTAGRAM_USER_ID" ]; then
+            echo "Meta Unified Login credentials are not configured yet. No API request was made."
             exit 0
           fi
 
-          response="$(curl --fail --silent --show-error \
-            -H "Authorization: Bearer ${INSTAGRAM_ACCESS_TOKEN}" \
-            "https://graph.instagram.com/v27.0/me?fields=username,followers_count")"
+          response="$(curl --fail --silent --show-error --get \
+            -H "Authorization: Bearer ${META_SYSTEM_USER_ACCESS_TOKEN}" \
+            --data-urlencode "fields=username,followers_count" \
+            "https://graph.facebook.com/v27.0/${INSTAGRAM_USER_ID}")"
 
           username="$(printf '%s' "$response" | jq -r '.username // empty')"
           followers="$(printf '%s' "$response" | jq -r '.followers_count // empty')"
 
           if [ "$username" != "people_statonery" ] || ! [[ "$followers" =~ ^[0-9]+$ ]]; then
-            echo "Instagram API returned an unexpected account or follower count."
+            echo "Meta API returned an unexpected account or follower count."
             exit 1
           fi
 
