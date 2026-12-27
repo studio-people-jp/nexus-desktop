@@ -1,0 +1,58 @@
+name: Update Instagram follower count
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-instagram-followers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Fetch Instagram follower count
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "$INSTAGRAM_ACCESS_TOKEN" ]; then
+            echo "INSTAGRAM_ACCESS_TOKEN is not configured yet. No API request was made."
+            exit 0
+          fi
+
+          response="$(curl --fail --silent --show-error \
+            -H "Authorization: Bearer ${INSTAGRAM_ACCESS_TOKEN}" \
+            "https://graph.instagram.com/v27.0/me?fields=username,followers_count")"
+
+          username="$(printf '%s' "$response" | jq -r '.username // empty')"
+          followers="$(printf '%s' "$response" | jq -r '.followers_count // empty')"
+
+          if [ "$username" != "people_statonery" ] || ! [[ "$followers" =~ ^[0-9]+$ ]]; then
+            echo "Instagram API returned an unexpected account or follower count."
+            exit 1
+          fi
+
+          jq -n \
+            --arg username "$username" \
+            --argjson followers_count "$followers" \
+            --arg updated_at "$(date -u +'%Y-%m-%dT%H:%M:%SZ')" \
+            '{username: $username, followers_count: $followers_count, updated_at: $updated_at}' \
+            > instagram-followers.json
+
+      - name: Commit updated public count
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- instagram-followers.json; then
+            echo "Follower count has not changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add instagram-followers.json
+          git commit -m "Update Instagram follower count"
+          git push
