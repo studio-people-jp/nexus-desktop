@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T05:43:24.099058+09:00",
-  "checkedAt": "2026-12-28T05:43:24.099061+09:00",
+  "updatedAt": "2026-12-28T05:44:19.766303+09:00",
+  "checkedAt": "2026-12-28T05:44:19.766320+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -115,7 +115,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:43:24.098793+09:00",
+      "checkedAt": "2026-12-28T05:44:19.189472+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -175,7 +175,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:43:24.098793+09:00",
+      "checkedAt": "2026-12-28T05:44:19.189472+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=jV8VWcSg1BY"
     },
@@ -190,7 +190,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:43:24.098793+09:00",
+      "checkedAt": "2026-12-28T05:44:19.189472+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=-Wryg0RfgeE"
     },
@@ -205,7 +205,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:43:24.098793+09:00",
+      "checkedAt": "2026-12-28T05:44:19.189472+09:00",
       "channelId": "UCvN5h1ShZtc7nly3pezRayg",
       "url": "https://www.youtube.com/watch?v=KPt4WQdgTEs"
     },
@@ -438,21 +438,6 @@
       "start": "21:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T21:00:00+09:00",
-      "title": "【】大空警察2026：oozora police 2026【ホロライブ/大空スバル】",
-      "talent": "大空スバル",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T04:34:18.432863+09:00",
-      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
-      "url": "https://www.youtube.com/watch?v=Cw94Sr0El3M"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T21:00:00+09:00",
       "title": "APEX｜第52回 #たかハルカスタム - 夜十神封魔 × 尾幌こま × MakaA",
       "talent": "夜十神封魔",
       "live": false,
@@ -475,9 +460,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T04:39:27.715474+09:00",
+      "checkedAt": "2026-12-28T05:44:19.189472+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=osU53SA9Y2g"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T21:00:00+09:00",
+      "title": "【】大空警察2026：oozora police 2026【ホロライブ/大空スバル】",
+      "talent": "大空スバル",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T04:34:18.432863+09:00",
+      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
+      "url": "https://www.youtube.com/watch?v=Cw94Sr0El3M"
     },
     {
       "start": "21:55",
@@ -493,6 +493,21 @@
       "checkedAt": "2026-12-28T04:44:19.493821+09:00",
       "channelId": "UCdXAk5MpyLD8594lm_OvtGQ",
       "url": "https://www.youtube.com/watch?v=7BnSaEafcDE"
+    },
+    {
+      "start": "23:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T23:00:00+09:00",
+      "title": "【 7周年カウントダウン 】７周年を迎えて、８年目のスタートを一緒に切ろう🐑💨【角巻わため/ホロライブ４期生】",
+      "talent": "角巻わため",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=PVNOSNMX1qI"
     },
     {
       "start": "23:40",
