@@ -283,30 +283,31 @@ a.news-item-title:hover{color:#a9ccff;text-decoration:underline;text-underline-o
 }
 
 
-/* Keep the dashboard scrollable; constrain overflow only where a component needs it. */
+/* Keep the dashboard viewport fixed: no page-level vertical scrolling. */
 html, body {
   width:100%;
-  min-height:100%;
-  height:auto;
+  height:100%;
+  min-height:0;
   overflow-x:clip;
-  overflow-y:auto;
-  overscroll-behavior-y:auto;
+  overflow-y:clip;
+  overscroll-behavior:none;
 }
 body {
   position:relative;
-  min-height:100vh;
+  height:100vh;
+  height:100dvh;
 }
 .desktop-shell {
-  min-height:100vh;
-  min-height:100dvh;
-  height:auto;
+  height:100vh;
+  height:100dvh;
+  min-height:0;
   overflow:visible;
 }
 @media (min-width:651px) {
   .workspace {
-    min-height:calc(100vh - 22px);
-    min-height:calc(100dvh - 22px);
-    height:auto;
+    height:calc(100vh - 22px);
+    height:calc(100dvh - 22px);
+    min-height:0;
     max-height:none;
     overflow:visible;
   }
