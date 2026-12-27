@@ -1332,3 +1332,6 @@ body{
 
 /* Let the YouTube menu escape the clipped horizontal app-page viewport. */
 .youtube-launcher>.quick-access-popover{position:fixed;left:0;top:0;bottom:auto;transform:translateX(-50%);z-index:9999}
+
+/* Render the supplied app logos edge-to-edge inside their launcher tiles. */
+.app-launcher-icon img{display:block;width:100%;height:100%;object-fit:contain;border-radius:inherit}
