@@ -14,7 +14,7 @@
       "sourceType": "official",
       "productName": "Daruma AirTagケース",
       "manufacturer": "Native Union",
-      "productImageUrl": "",
+      "productImageUrl": "https://www.apple.com/newsroom/images/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/article/Apple-Japanese-New-Year-campaign-Daruma-AirTag-Case-family_inline.jpg.large.jpg",
       "productPrice": "3,800円（税込）",
       "productReleaseDate": "2027-01-02〜2027-01-15",
       "productUrl": "https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/"
@@ -101,7 +101,7 @@
         {
           "productName": "10.5インチモバイルモニター NU-MM10LFGN",
           "manufacturer": "Nextorage／N/U",
-          "productImageUrl": "",
+          "productImageUrl": "https://www.nextorage.net/wp-content/uploads/2026/12/monitor-1200x313.jpg",
           "productPrice": "12,800円（税込・市場想定価格）",
           "productReleaseDate": "2026-12-24",
           "productUrl": "https://www.nextorage.net/nu/monitor/nu-mm10lfgn/"
@@ -109,7 +109,7 @@
         {
           "productName": "デュアルコネクターUSBフラッシュメモリー NU-UFD55M 64GB／128GB",
           "manufacturer": "Nextorage／N/U",
-          "productImageUrl": "",
+          "productImageUrl": "https://www.nextorage.net/wp-content/uploads/2026/12/usb-1200x313.jpg",
           "productPrice": "64GB 2,980円／128GB 4,480円（税込・市場想定価格）",
           "productReleaseDate": "2026-12-24",
           "productUrl": "https://www.nextorage.net/nu/usb-memory/nu-ufd55m"
@@ -117,7 +117,7 @@
         {
           "productName": "ワイヤレス充電対応半固体電池モバイルバッテリー NU-MB10K2C 10000mAh",
           "manufacturer": "Nextorage／N/U",
-          "productImageUrl": "",
+          "productImageUrl": "https://www.nextorage.net/wp-content/uploads/2026/12/battery1-1200x313.jpg",
           "productPrice": "8,980円（税込・市場想定価格）",
           "productReleaseDate": "2027年1月予定",
           "productUrl": "https://www.nextorage.net/nu/battery/nu-mb10k2c/"
@@ -125,7 +125,7 @@
         {
           "productName": "ワイヤレス充電対応半固体電池モバイルバッテリー NU-MB05K1C 5000mAh",
           "manufacturer": "Nextorage／N/U",
-          "productImageUrl": "",
+          "productImageUrl": "https://www.nextorage.net/wp-content/uploads/2026/12/battery2-1200x313.jpg",
           "productPrice": "4,980円（税込・市場想定価格）",
           "productReleaseDate": "2027年1月予定",
           "productUrl": "https://www.nextorage.net/nu/battery/nu-mb05k1c"
@@ -133,7 +133,7 @@
         {
           "productName": "PD100W対応GaN急速充電器 NU-CH1003C10",
           "manufacturer": "Nextorage／N/U",
-          "productImageUrl": "",
+          "productImageUrl": "https://www.nextorage.net/wp-content/uploads/2026/12/charger-1200x313.jpg",
           "productPrice": "6,980円（税込・市場想定価格）",
           "productReleaseDate": "2027年1月予定",
           "productUrl": "https://www.nextorage.net/nu/charger/nu-ch1003c10/"
