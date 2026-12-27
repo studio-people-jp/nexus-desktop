@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T07:43:17.581235+09:00",
-  "checkedAt": "2026-12-28T07:43:17.581239+09:00",
+  "updatedAt": "2026-12-28T07:44:19.298603+09:00",
+  "checkedAt": "2026-12-28T07:44:19.298608+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -59,6 +59,7 @@
     "https://www.youtube.com/watch?v=fM8oeYN_Vyk",
     "https://www.youtube.com/watch?v=forjBPOk6LI",
     "https://www.youtube.com/watch?v=iAJR_2Gqr6o",
+    "https://www.youtube.com/watch?v=jV8VWcSg1BY",
     "https://www.youtube.com/watch?v=jZbrGqngR7c",
     "https://www.youtube.com/watch?v=jhF0NKYqJ1E",
     "https://www.youtube.com/watch?v=mMmM8iHb4wE",
@@ -117,7 +118,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:43:17.580865+09:00",
+      "checkedAt": "2026-12-28T07:44:19.298233+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -167,21 +168,6 @@
       "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
     },
     {
-      "start": "02:59",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-27T17:59:57Z",
-      "title": "【RAFT】i needed some alone time so i ended up here #kfp #キアライブ",
-      "talent": "Kiara",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:43:17.580865+09:00",
-      "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
-      "url": "https://www.youtube.com/watch?v=jV8VWcSg1BY"
-    },
-    {
       "start": "07:30",
       "date": "2026-12-28",
       "startsAt": "2026-12-27T22:30:12Z",
@@ -192,7 +178,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:43:17.580865+09:00",
+      "checkedAt": "2026-12-28T07:44:19.298233+09:00",
       "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
       "url": "https://www.youtube.com/watch?v=e-I7zJh2sO8"
     },
@@ -207,7 +193,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:43:17.580865+09:00",
+      "checkedAt": "2026-12-28T07:44:19.298233+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=iCUj4YcFSgA"
     },
@@ -282,7 +268,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:43:17.580865+09:00",
+      "checkedAt": "2026-12-28T07:44:19.298233+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VOCMaABHU3s"
     },
