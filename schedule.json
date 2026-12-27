@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T00:04:16.921278+09:00",
-  "checkedAt": "2026-12-28T00:04:16.921280+09:00",
+  "updatedAt": "2026-12-28T00:05:23.602078+09:00",
+  "checkedAt": "2026-12-28T00:05:23.602083+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=28_1WZjrdro",
@@ -101,7 +101,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -146,7 +146,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=UI3rbTFQGBQ"
     },
@@ -161,7 +161,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
       "url": "https://www.youtube.com/watch?v=KMcnItokIew"
     },
@@ -191,7 +191,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
       "url": "https://www.youtube.com/watch?v=bYWbhzSDJ74"
     },
@@ -206,7 +206,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=cGZJr6zv_sQ"
     },
@@ -221,7 +221,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "url": "https://www.youtube.com/watch?v=EENXc1wJP_4"
     },
@@ -236,7 +236,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=SpfKRo06oXo"
     },
@@ -251,7 +251,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
       "url": "https://www.youtube.com/watch?v=JlfHAlvJrNY"
     },
@@ -266,7 +266,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
       "url": "https://www.youtube.com/watch?v=CZrox883lC8"
     },
@@ -281,12 +281,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=4YU9h5Oz7oY"
     },
     {
-      "start": "00:00",
+      "start": "00:01",
       "date": "2026-12-28",
       "startsAt": "2026-12-27T15:01:14Z",
       "title": "【深夜焼肉】今年最後の年末ホラゲースペシャル③本目【ホロライブ/兎田ぺこら】",
@@ -296,12 +296,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
       "url": "https://www.youtube.com/watch?v=Lx9ZpvBww80"
     },
     {
-      "start": "00:00",
+      "start": "00:02",
       "date": "2026-12-28",
       "startsAt": "2026-12-27T15:02:30Z",
       "title": "【MEMBERS ONLY】Writing my wishes & goals for 2027 with you 🩷",
@@ -311,7 +311,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UCl69AEx4MdqMZH7Jtsm7Tig",
       "url": "https://www.youtube.com/watch?v=jhF0NKYqJ1E"
     },
@@ -326,7 +326,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=-SnalbMGYWA"
     },
@@ -341,7 +341,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T00:04:16.920946+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UCjLEmnpCNeisMxy134KPwWw",
       "url": "https://www.youtube.com/watch?v=n_Yokk6d7Fw"
     },
@@ -491,7 +491,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T23:29:15.313924+09:00",
+      "checkedAt": "2026-12-28T00:05:23.601713+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=EvZOJQCFQLY"
     },
@@ -559,21 +559,6 @@
       "start": "21:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T21:00:00+09:00",
-      "title": "【】大空警察2026：oozora police 2026【ホロライブ/大空スバル】",
-      "talent": "大空スバル",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T23:44:20.746778+09:00",
-      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
-      "url": "https://www.youtube.com/watch?v=Cw94Sr0El3M"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T21:00:00+09:00",
       "title": "【マイクラ】未知なる村に行って略奪してみたい😆🌳超初心者2時間チャレンジ‼️🔰【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
       "talent": "ACHRORA",
       "live": false,
@@ -584,6 +569,21 @@
       "checkedAt": "2026-12-27T23:59:18.648748+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=osU53SA9Y2g"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T21:00:00+09:00",
+      "title": "【】大空警察2026：oozora police 2026【ホロライブ/大空スバル】",
+      "talent": "大空スバル",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T23:44:20.746778+09:00",
+      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
+      "url": "https://www.youtube.com/watch?v=Cw94Sr0El3M"
     },
     {
       "start": "21:55",
