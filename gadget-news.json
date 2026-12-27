@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-28T04:44:01+09:00",
-  "checkedAt": "2026-12-28T06:01:33+09:00",
+  "updatedAt": "2026-12-28T06:02:55+09:00",
+  "checkedAt": "2026-12-28T06:02:55+09:00",
   "items": [
+    {
+      "title": "詐欺師が狙うスマホユーザーの“心の隙”、トレンドマイクロ「詐欺バスター」はAIの力でシニアも子供も守る！[Sponsored]",
+      "brand": "",
+      "publishedAt": "2026-12-28",
+      "summary": "詐欺の脅威が高まっている。狙われるのはお金持ちだけではない。スマホを使っている人なら誰でも、電話で、SMSで、ウェブサイトで騙されてしまう可能性がある。シニアや子供たちはもちろん、IT熟練者であっても、だ。",
+      "url": "https://internet.watch.impress.co.jp/docs/topic/special/2162289.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "[石川温の「スマホ業界 Watch」]携帯各社から「四面楚歌」のNTT東西、自動運転EVバス参入にKDDIらが猛反発する背景とグループ内の構図",
       "brand": "",
@@ -34,23 +45,6 @@
       "price": "",
       "releaseDate": "",
       "sourceType": "industry_media"
-    },
-    {
-      "title": "Appleが日本のお正月を祝う初売りを開催、店舗ではユニークな体験も",
-      "brand": "Apple",
-      "publishedAt": "2026-12-27",
-      "summary": "公式発表。日本の初売りは2027年1月2日〜5日。対象製品の購入で最大48,000円分のApple Gift Cardを提供し、対象iPhoneの先着115,000名には新しいDarumaデザインのAirTagを進呈。Native Union製Daruma AirTagケースも紹介。新製品発表ではなく期間限定キャンペーン情報。",
-      "url": "https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/",
-      "category": "キャンペーン・アクセサリー",
-      "price": "Daruma AirTagケース 3,800円（税込）",
-      "releaseDate": "初売り 2027年1月2日〜5日",
-      "sourceType": "official",
-      "productName": "Daruma AirTagケース",
-      "manufacturer": "Native Union",
-      "productImageUrl": "https://www.apple.com/newsroom/images/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/article/Apple-Japanese-New-Year-campaign-Daruma-AirTag-Case-family_inline.jpg.large.jpg",
-      "productPrice": "3,800円（税込）",
-      "productReleaseDate": "2027年1月2日〜15日",
-      "productUrl": "https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/"
     }
   ]
 }
