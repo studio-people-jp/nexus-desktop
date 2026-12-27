@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T05:14:17.620349+09:00",
-  "checkedAt": "2026-12-28T05:14:17.620352+09:00",
+  "updatedAt": "2026-12-28T05:15:28.551805+09:00",
+  "checkedAt": "2026-12-28T05:15:28.551829+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -115,7 +115,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:14:17.620071+09:00",
+      "checkedAt": "2026-12-28T05:15:27.709044+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -175,7 +175,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:14:17.620071+09:00",
+      "checkedAt": "2026-12-28T05:15:27.709044+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=jV8VWcSg1BY"
     },
@@ -190,7 +190,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:14:17.620071+09:00",
+      "checkedAt": "2026-12-28T05:15:27.709044+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=-Wryg0RfgeE"
     },
@@ -205,7 +205,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T05:14:17.620071+09:00",
+      "checkedAt": "2026-12-28T05:15:27.709044+09:00",
       "channelId": "UCvN5h1ShZtc7nly3pezRayg",
       "url": "https://www.youtube.com/watch?v=KPt4WQdgTEs"
     },
@@ -220,7 +220,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T03:09:17.132107+09:00",
+      "checkedAt": "2026-12-28T05:15:27.709044+09:00",
       "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
       "url": "https://www.youtube.com/watch?v=e-I7zJh2sO8"
     },
@@ -508,6 +508,21 @@
       "checkedAt": "2026-12-28T04:49:17.613622+09:00",
       "channelId": "UCFTLzh12_nrtzqBPsTCqenA",
       "url": "https://www.youtube.com/watch?v=VKx-NjpJdyU"
+    },
+    {
+      "start": "23:45",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T23:45:00+09:00",
+      "title": "VCRSTORY #14｜深夜勤務 - 夜十神封魔",
+      "talent": "夜十神封魔",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=oHghxcv7nSk"
     },
     {
       "start": "11:00",
