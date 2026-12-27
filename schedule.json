@@ -1,9 +1,10 @@
 {
-  "updatedAt": "2026-12-28T06:54:35.029081+09:00",
-  "checkedAt": "2026-12-28T06:54:35.029084+09:00",
+  "updatedAt": "2026-12-28T06:55:23.165356+09:00",
+  "checkedAt": "2026-12-28T06:55:23.165361+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
+    "https://www.youtube.com/watch?v=-Wryg0RfgeE",
     "https://www.youtube.com/watch?v=28_1WZjrdro",
     "https://www.youtube.com/watch?v=29b6hm9-1F8",
     "https://www.youtube.com/watch?v=3-FPCt07sME",
@@ -115,7 +116,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T06:54:35.028776+09:00",
+      "checkedAt": "2026-12-28T06:55:23.165013+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -175,24 +176,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T06:54:35.028776+09:00",
+      "checkedAt": "2026-12-28T06:55:23.165013+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=jV8VWcSg1BY"
-    },
-    {
-      "start": "03:59",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-27T18:59:52Z",
-      "title": "🔵LIVE |【MEMBERSHIP】 Kingdom Co-Working | 💄",
-      "talent": "Elizabeth",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T06:54:35.028776+09:00",
-      "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
-      "url": "https://www.youtube.com/watch?v=-Wryg0RfgeE"
     },
     {
       "start": "05:04",
@@ -205,7 +191,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T06:54:35.028776+09:00",
+      "checkedAt": "2026-12-28T06:55:23.165013+09:00",
       "channelId": "UCvN5h1ShZtc7nly3pezRayg",
       "url": "https://www.youtube.com/watch?v=KPt4WQdgTEs"
     },
@@ -220,7 +206,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T06:54:35.028776+09:00",
+      "checkedAt": "2026-12-28T06:55:23.165013+09:00",
       "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
       "url": "https://www.youtube.com/watch?v=e-I7zJh2sO8"
     },
@@ -310,7 +296,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T03:39:18.606380+09:00",
+      "checkedAt": "2026-12-28T06:55:23.165013+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VOCMaABHU3s"
     },
