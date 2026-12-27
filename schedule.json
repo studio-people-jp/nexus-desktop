@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T07:59:18.406442+09:00",
-  "checkedAt": "2026-12-28T07:59:18.406445+09:00",
+  "updatedAt": "2026-12-28T08:01:17.550093+09:00",
+  "checkedAt": "2026-12-28T08:01:17.550098+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -118,7 +118,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:59:18.406157+09:00",
+      "checkedAt": "2026-12-28T08:01:17.549750+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -178,22 +178,22 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:59:18.406157+09:00",
+      "checkedAt": "2026-12-28T08:01:17.549750+09:00",
       "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
       "url": "https://www.youtube.com/watch?v=e-I7zJh2sO8"
     },
     {
       "start": "08:00",
       "date": "2026-12-28",
-      "startsAt": "2026-12-28T08:00:00+09:00",
+      "startsAt": "2026-12-27T23:00:37Z",
       "title": "【メン限】メン限月曜日討伐朝活☀09【風真いろは/ホロライブ】",
       "talent": "風真いろは",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:59:18.406157+09:00",
+      "checkedAt": "2026-12-28T08:01:17.549750+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=iCUj4YcFSgA"
     },
@@ -208,7 +208,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T07:24:28.365076+09:00",
+      "checkedAt": "2026-12-28T08:01:17.549750+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=FGEC-mIKYns"
     },
@@ -433,7 +433,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T04:34:18.432863+09:00",
+      "checkedAt": "2026-12-28T08:01:17.549750+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=Cw94Sr0El3M"
     },
