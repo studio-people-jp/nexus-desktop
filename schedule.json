@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T18:09:16.794330+09:00",
-  "checkedAt": "2026-12-27T18:09:16.794334+09:00",
+  "updatedAt": "2026-12-27T18:10:28.674364+09:00",
+  "checkedAt": "2026-12-27T18:10:28.674367+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-0oogkQwqpE",
@@ -36,6 +36,7 @@
     "https://www.youtube.com/watch?v=MOGg7E0TTFk",
     "https://www.youtube.com/watch?v=N2CYm1qJZ28",
     "https://www.youtube.com/watch?v=NQDd5D2dVIo",
+    "https://www.youtube.com/watch?v=O94uWJqkeII",
     "https://www.youtube.com/watch?v=Opj1jsu5sbA",
     "https://www.youtube.com/watch?v=PA35ipq-J_I",
     "https://www.youtube.com/watch?v=PEHtM4MzJyA",
@@ -131,7 +132,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -166,21 +167,6 @@
       "url": "https://www.youtube.com/watch?v=CHsp7NSC5e8"
     },
     {
-      "start": "14:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T05:00:35Z",
-      "title": "【逆転裁判2】天才ギャルの逆転開幕！！！！！！⚠️ネタバレ有【 #UNIT_B / #宵凪ネオン】",
-      "talent": "UNIT B",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
-      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
-      "url": "https://www.youtube.com/watch?v=O94uWJqkeII"
-    },
-    {
       "start": "15:31",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T06:31:18Z",
@@ -191,7 +177,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=zWYNT0HIH48"
     },
@@ -206,7 +192,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=8hZHsOT2GHg"
     },
@@ -221,7 +207,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UC2hx0xVkMoHGWijwr_lA01w",
       "url": "https://www.youtube.com/watch?v=UHBYHxsEPTE"
     },
@@ -236,7 +222,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
       "url": "https://www.youtube.com/watch?v=fM8oeYN_Vyk"
     },
@@ -251,7 +237,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UC1iA6_NT4mtAcIII6ygrvCw",
       "url": "https://www.youtube.com/watch?v=RwP9LRdaix8"
     },
@@ -266,7 +252,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=oD_2qS_vmHg"
     },
@@ -281,7 +267,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UCFKOVgVbGmX65RxO3EtH3iw",
       "url": "https://www.youtube.com/watch?v=iAJR_2Gqr6o"
     },
@@ -296,12 +282,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=UI3rbTFQGBQ"
     },
     {
-      "start": "18:00",
+      "start": "18:08",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T09:08:26Z",
       "title": "- VCRSTORY の世界へ 。１２日目 -",
@@ -311,9 +297,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
       "url": "https://www.youtube.com/watch?v=KMcnItokIew"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T19:00:00+09:00",
+      "title": "【⁠#ホロドリ】にこりり大爆発！！！！！！【一条莉々華/hololive ReGLOSS】",
+      "talent": "一条莉々華",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
+      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
+      "url": "https://www.youtube.com/watch?v=ZaLGI4HcmFI"
     },
     {
       "start": "19:00",
@@ -326,7 +327,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UCu2n3qHuOuQIygREMnWeQWg",
       "url": "https://www.youtube.com/watch?v=forjBPOk6LI"
     },
@@ -341,7 +342,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
       "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
     },
@@ -356,7 +357,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=zIVM52jwdhc"
     },
@@ -371,24 +372,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=zcecwk85RbQ"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T19:00:00+09:00",
-      "title": "【⁠#ホロドリ】にこりり大爆発！！！！！！【一条莉々華/hololive ReGLOSS】",
-      "talent": "一条莉々華",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:09:16.793960+09:00",
-      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
-      "url": "https://www.youtube.com/watch?v=ZaLGI4HcmFI"
     },
     {
       "start": "20:00",
@@ -424,36 +410,6 @@
       "start": "20:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T20:00:00+09:00",
-      "title": "【Big Walk】みんなでお散歩謎解きっ！！【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
-      "talent": "宙科そぴあ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T18:04:19.460580+09:00",
-      "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
-      "url": "https://www.youtube.com/watch?v=3XoIGqQvtFo"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T20:00:00+09:00",
-      "title": "【Big Walk】 みんなでBigなWalkを楽しもう Finally Playing This Game!!!【Pavolia Reine/hololive】",
-      "talent": "Reine",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "",
-      "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=A1bAfOasShY"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T20:00:00+09:00",
       "title": "【Book Nook】chill & comfy",
       "talent": "Zeta",
       "live": false,
@@ -464,6 +420,36 @@
       "checkedAt": "2026-12-27T18:09:16.793960+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=4t92Z3RKD4A"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T20:00:00+09:00",
+      "title": "【Big Walk】 みんなでBigなWalkを楽しもう Finally Playing This Game!!!【Pavolia Reine/hololive】",
+      "talent": "Reine",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T18:10:28.673863+09:00",
+      "channelId": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+      "url": "https://www.youtube.com/watch?v=A1bAfOasShY"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T20:00:00+09:00",
+      "title": "【Big Walk】みんなでお散歩謎解きっ！！【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
+      "talent": "宙科そぴあ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T18:04:19.460580+09:00",
+      "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
+      "url": "https://www.youtube.com/watch?v=3XoIGqQvtFo"
     },
     {
       "start": "20:00",
@@ -589,21 +575,6 @@
       "start": "22:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T22:00:00+09:00",
-      "title": "【ZOMILY - FREETALK】 BYE BYE 2026!! LAST ZOMILY OF THIS YEAR!! 【Kureiji Ollie】",
-      "talent": "Ollie",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T16:39:31.578392+09:00",
-      "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
-      "url": "https://www.youtube.com/watch?v=SpfKRo06oXo"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T22:00:00+09:00",
       "title": "【 Moona Learning! 】Words Around Recording Booth!【 iofi / hololive】",
       "talent": "Iofi",
       "live": false,
@@ -614,6 +585,21 @@
       "checkedAt": "2026-12-27T16:44:18.472543+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=ylp_EXTOQZM"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T22:00:00+09:00",
+      "title": "【ZOMILY - FREETALK】 BYE BYE 2026!! LAST ZOMILY OF THIS YEAR!! 【Kureiji Ollie】",
+      "talent": "Ollie",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T16:39:31.578392+09:00",
+      "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
+      "url": "https://www.youtube.com/watch?v=SpfKRo06oXo"
     },
     {
       "start": "22:30",
