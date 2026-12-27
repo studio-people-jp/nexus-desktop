@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T14:09:19.355815+09:00",
-  "checkedAt": "2026-12-27T14:09:19.355820+09:00",
+  "updatedAt": "2026-12-27T14:10:44.613105+09:00",
+  "checkedAt": "2026-12-27T14:10:44.613135+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-0oogkQwqpE",
@@ -121,7 +121,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -166,7 +166,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
       "url": "https://www.youtube.com/watch?v=QtG7nUJPZiY"
     },
@@ -181,7 +181,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=CduqUDH-Hks"
     },
@@ -196,7 +196,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=BHKN64ggr-k"
     },
@@ -211,7 +211,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=NQDd5D2dVIo"
     },
@@ -226,7 +226,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=PiTquChowZM"
     },
@@ -241,7 +241,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=vI7QaYvJ84E"
     },
@@ -256,7 +256,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=O94uWJqkeII"
     },
@@ -271,24 +271,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
       "url": "https://www.youtube.com/watch?v=7K9EyUs3_KU"
-    },
-    {
-      "start": "14:30",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T14:30:00+09:00",
-      "title": "【有馬記念】初有馬記念！！！初競馬！！！何も詳しくないのでいろいろ教えてください🥺絶対勝つぞ😉　#墨汐さやな ＃さやな時間",
-      "talent": "ACHRORA",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=5ZWKQl7Wh9E"
     },
     {
       "start": "14:30",
@@ -301,9 +286,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=PWUsSmafuTY"
+    },
+    {
+      "start": "14:30",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T14:30:00+09:00",
+      "title": "【有馬記念】初有馬記念！！！初競馬！！！何も詳しくないのでいろいろ教えてください🥺絶対勝つぞ😉　#墨汐さやな ＃さやな時間",
+      "talent": "ACHRORA",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=5ZWKQl7Wh9E"
     },
     {
       "start": "15:00",
@@ -316,7 +316,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=zWYNT0HIH48"
     },
@@ -384,16 +384,16 @@
       "start": "19:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T19:00:00+09:00",
-      "title": "【Minecraft】告知あり❣久々に鉄を1000個ほる🔥目標は1時間半とする。【風真いろは/ホロライブ】",
-      "talent": "風真いろは",
+      "title": "【ガンダムF91アニメ映像付き！】アーカイブなし！「機動戦士ガンダムF91」同時視聴会【ホロライブ/宝鐘マリン】",
+      "talent": "宝鐘マリン",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T12:39:17.775717+09:00",
-      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
-      "url": "https://www.youtube.com/watch?v=zcecwk85RbQ"
+      "checkedAt": "2026-12-27T10:24:17.967316+09:00",
+      "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
+      "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
     },
     {
       "start": "19:00",
@@ -414,6 +414,36 @@
       "start": "19:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T19:00:00+09:00",
+      "title": "配信予定",
+      "talent": "一条莉々華",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=ZaLGI4HcmFI"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T19:00:00+09:00",
+      "title": "【Minecraft】告知あり❣久々に鉄を1000個ほる🔥目標は1時間半とする。【風真いろは/ホロライブ】",
+      "talent": "風真いろは",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T12:39:17.775717+09:00",
+      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "url": "https://www.youtube.com/watch?v=zcecwk85RbQ"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T19:00:00+09:00",
       "title": "【NieR:Automata】あいつら絶対ぶっ飛ばす、、、！！！！ ※ネタバレあり【 #UNIT_B / #清澄ライラ】",
       "talent": "UNIT B",
       "live": false,
@@ -426,34 +456,19 @@
       "url": "https://www.youtube.com/watch?v=zIVM52jwdhc"
     },
     {
-      "start": "19:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T19:00:00+09:00",
-      "title": "【ガンダムF91アニメ映像付き！】アーカイブなし！「機動戦士ガンダムF91」同時視聴会【ホロライブ/宝鐘マリン】",
-      "talent": "宝鐘マリン",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T10:24:17.967316+09:00",
-      "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
-      "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
-    },
-    {
       "start": "20:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T20:00:00+09:00",
-      "title": "【】なんかやる【猫又おかゆ/ホロライブ】",
-      "talent": "猫又おかゆ",
+      "title": "アーニャ先輩、レイネ先輩と寒色組ではじめましてのBIG WALKなのじゃ！【ホロライブ/熱千めら】",
+      "talent": "熱千めら",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T12:59:32.781869+09:00",
-      "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
-      "url": "https://www.youtube.com/watch?v=tX2WEh_IlNk"
+      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
+      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
+      "url": "https://www.youtube.com/watch?v=HvBduMeEw44"
     },
     {
       "start": "20:00",
@@ -474,6 +489,21 @@
       "start": "20:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T20:00:00+09:00",
+      "title": "【】なんかやる【猫又おかゆ/ホロライブ】",
+      "talent": "猫又おかゆ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T12:59:32.781869+09:00",
+      "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
+      "url": "https://www.youtube.com/watch?v=tX2WEh_IlNk"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T20:00:00+09:00",
       "title": "【Big Walk】みんなでお散歩謎解きっ！！【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
       "talent": "宙科そぴあ",
       "live": false,
@@ -484,36 +514,6 @@
       "checkedAt": "2026-12-27T12:44:19.819953+09:00",
       "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
       "url": "https://www.youtube.com/watch?v=3XoIGqQvtFo"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T20:00:00+09:00",
-      "title": "アーニャ先輩、レイネ先輩と寒色組ではじめましてのBIG WALKなのじゃ！【ホロライブ/熱千めら】",
-      "talent": "熱千めら",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T14:09:19.355389+09:00",
-      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
-      "url": "https://www.youtube.com/watch?v=HvBduMeEw44"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-27",
-      "startsAt": "2026-12-27T21:00:00+09:00",
-      "title": "【コラボ】つづり先生おしえて～～！！はじめてのVALORANTで一緒にアンレート！！  | VALORANT【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
-      "talent": "百灯キョーコ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-27T12:09:16.365562+09:00",
-      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
-      "url": "https://www.youtube.com/watch?v=piJ-MpY7fDc"
     },
     {
       "start": "21:00",
@@ -561,6 +561,21 @@
       "url": "https://www.youtube.com/watch?v=buEpKZWSC_M"
     },
     {
+      "start": "21:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T21:00:00+09:00",
+      "title": "【コラボ】つづり先生おしえて～～！！はじめてのVALORANTで一緒にアンレート！！  | VALORANT【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
+      "talent": "百灯キョーコ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-27T12:09:16.365562+09:00",
+      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
+      "url": "https://www.youtube.com/watch?v=piJ-MpY7fDc"
+    },
+    {
       "start": "22:00",
       "date": "2026-12-27",
       "startsAt": "2026-12-27T22:00:00+09:00",
@@ -589,6 +604,21 @@
       "checkedAt": "2026-12-27T11:09:17.925509+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=ylp_EXTOQZM"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T22:00:00+09:00",
+      "title": "【ZOMILY - FREETALK】 BYE BYE 2026!! LAST ZOMILY OF THIS YEAR!! 【Kureiji Ollie】",
+      "talent": "Ollie",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=SpfKRo06oXo"
     },
     {
       "start": "22:30",
@@ -691,7 +721,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-27T13:44:18.323637+09:00",
+      "checkedAt": "2026-12-27T14:10:44.186975+09:00",
       "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
       "url": "https://www.youtube.com/watch?v=4zbo6LErkJk"
     },
@@ -769,6 +799,21 @@
       "checkedAt": "2026-12-27T13:09:15.776160+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=NEBApr1VhYU"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T21:00:00+09:00",
+      "title": "配信予定",
+      "talent": "Ollie",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=-HW3Z1dfq6Y"
     },
     {
       "start": "21:00",
