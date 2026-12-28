@@ -1694,13 +1694,39 @@ body{
 }
 
 
-/* Ensure the second shortcut row and its app names remain fully visible. */
+/* Compact the clock and subscriber cards to return vertical space to news and shortcuts. */
 @media(min-width:901px){
   .workspace{
-    grid-template-rows:42px 260px max-content minmax(260px,1fr) !important;
+    grid-template-rows:42px 190px max-content minmax(220px,1fr) !important;
+  }
+  .clock-panel,
+  .youtube-subscriber-panel{
+    height:190px !important;
+    min-height:190px !important;
+    aspect-ratio:auto !important;
+    padding:16px !important;
+  }
+  .clock-content{
+    margin:auto 0 !important;
+    padding:0 !important;
+  }
+  .clock{
+    font-size:clamp(72px,6vw,96px) !important;
+    line-height:1 !important;
+  }
+  .youtube-subscriber-panel{
+    justify-content:space-between;
+    gap:8px;
+  }
+  .youtube-subscriber-content{
+    gap:3px;
+  }
+  .youtube-subscriber-count{
+    font-size:clamp(64px,5.5vw,88px) !important;
+    line-height:1 !important;
   }
   .quick-access-panel{
-    min-height:260px !important;
+    min-height:220px !important;
     padding-bottom:16px;
   }
   .app-pages{
