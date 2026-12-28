@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T18:58:21.499167+09:00",
-  "checkedAt": "2026-12-28T18:58:21.499171+09:00",
+  "updatedAt": "2026-12-28T18:59:20.299262+09:00",
+  "checkedAt": "2026-12-28T18:59:20.299265+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -131,7 +131,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -191,7 +191,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VOCMaABHU3s"
     },
@@ -206,7 +206,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=RRzunGKx9a0"
     },
@@ -221,7 +221,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=hCPKCZZEXbo"
     },
@@ -236,7 +236,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=IiyYCPqXkoY"
     },
@@ -251,7 +251,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UCozx5csNhCx1wsVq3SZVkBQ",
       "url": "https://www.youtube.com/watch?v=X4_LjD_GTtw"
     },
@@ -266,7 +266,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
       "url": "https://www.youtube.com/watch?v=BkCb51VDhCo"
     },
@@ -281,24 +281,39 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
       "url": "https://www.youtube.com/watch?v=-FBu6UgtLZI"
     },
     {
       "start": "19:00",
       "date": "2026-12-28",
-      "startsAt": "2026-12-28T19:00:00+09:00",
+      "startsAt": "2026-12-28T09:58:55Z",
       "title": "楽曲オタクの #ホロドリ【ホロライブ/アソビ★まわり隊！/熱千めら】",
       "talent": "熱千めら",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=MAcjU1CQT4o"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T09:59:09Z",
+      "title": "【 鳴潮 】新たな国「ネオユニオン」へ行くのら！！！第5章第1幕 Ver.4.0 ＃34【姫森ルーナ/ホロライブ】",
+      "talent": "姫森ルーナ",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
+      "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
+      "url": "https://www.youtube.com/watch?v=O495sD4JkU4"
     },
     {
       "start": "19:00",
@@ -311,24 +326,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
       "url": "https://www.youtube.com/watch?v=nDOwEzpcNMg"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T19:00:00+09:00",
-      "title": "【 鳴潮 】新たな国「ネオユニオン」へ行くのら！！！第5章第1幕 Ver.4.0 ＃34【姫森ルーナ/ホロライブ】",
-      "talent": "姫森ルーナ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
-      "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
-      "url": "https://www.youtube.com/watch?v=O495sD4JkU4"
     },
     {
       "start": "19:00",
@@ -341,7 +341,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=Uf11CVUwv_c"
     },
@@ -791,7 +791,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:58:21.498586+09:00",
+      "checkedAt": "2026-12-28T18:59:20.298779+09:00",
       "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
       "url": "https://www.youtube.com/watch?v=MMRkXBFCWDA"
     }
