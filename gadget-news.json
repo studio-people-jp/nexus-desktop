@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-29T01:03:43+09:00",
-  "checkedAt": "2026-12-29T06:01:28+09:00",
+  "updatedAt": "2026-12-29T06:02:47+09:00",
+  "checkedAt": "2026-12-29T06:02:47+09:00",
   "items": [
+    {
+      "title": "ソフトバンク、冬コミ「C109」での電波対策を強化――ミリ波Wi-Fiやスターリンクを活用",
+      "brand": "",
+      "publishedAt": "2026-12-29",
+      "summary": "ソフトバンクは、29日～31日に東京ビッグサイト（東京都江東区）で開催される「コミックマーケット109」（C109、冬コミ）に向け、コミケ会場で通信品質対策を実施する。会場周辺の立地特性に合わせ、東ホール側と西ホール側それぞれの待機列で異なる対策を講じるほか、1分間隔のデータ取得による5Gネットワークの高速自動最適化などを適用し、混雑時のつながりやすさを高める。",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167083.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "【注目記事】Wi-Fiより10倍速い!? 筆者の好きな「有線LAN」を移住先の10LDK住宅に構築しました",
+      "brand": "",
+      "publishedAt": "2026-12-29",
+      "summary": "「今すぐ読みたい注目記事」コーナーでは、過去に掲載した記事の中から、「今読んでほしい記事」を再紹介しています。記事内容は掲載当時のもので、最新の状況とは異なる場合もあります。",
+      "url": "https://internet.watch.impress.co.jp/docs/readitnow/2168278.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "iPhone 17がAppleの初売り2027で実質60,320円に。下取り＋乗り換えで月々2,161円から - ゴリミー",
       "brand": "",
@@ -14,33 +36,11 @@
       "sourceType": "industry_media"
     },
     {
-      "title": "Appleの初売り2027、1月2日より開催。30製品の還元額を早見表に、MacBook Proは最大4.8万円分 - ゴリミー",
+      "title": "[格安スマホ＆SIMトレンドチェック！] 「JALモバイル」担当者が語るイチオシポイントをチェック！ MVNOの中の人に聞く「ここがイチオシ！」2026→27",
       "brand": "",
       "publishedAt": "2026-12-29",
-      "summary": "Appleの初売り2027、1月2日より開催。30製品の還元額を早見表に、MacBook Proは最大4.8万円分 ゴリミー",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pME1QemRzeWlfTmlJV1dsamxGXzRheUxSV25COVdPTEpYOFJTSXpQY2huTXdQbkFCOTZjOFJub3h2QnlwT1BkeGdNem9OazY1?oc=5",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "銀座十字屋、オーストラリア発の撮影用品ブランド「Sakk Gear」の国内代理店に カメラを載せて安定させる「カメラサドル」など",
-      "brand": "",
-      "publishedAt": "2026-12-28",
-      "summary": "株式会社銀座十字屋ディリゲント事業部は、オーストラリア発の撮影用品ブランド「Sakk Gear（サックギア）」の国内代理店業務を12月25日（金）に開始したと発表した。",
-      "url": "https://dc.watch.impress.co.jp/docs/news/2168620.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "進化を続けるオーディオクエストのハイエンド・スピーカーケーブル。ウィリアム・ロウCEOインタビュー[Sponsored] - AV Watch",
-      "brand": "",
-      "publishedAt": "2026-12-28",
-      "summary": "進化を続けるオーディオクエストのハイエンド・スピーカーケーブル。ウィリアム・ロウCEOインタビュー[Sponsored] AV Watch",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GdDFFUE95cGJJbU9Gb2E5b21qWkpWcFZOMVMweFFPMUJqVlZkdk5BRlJWZW5MTnlaM0I1Rm1YZzlIbzJ2QTJ1WXBQeExoTHVlTC02ejhJZld4aXhPQW1zcmZqYjJydUdOb3MzbWhnOA?oc=5",
+      "summary": "年末年始恒例企画の「MVNOの中の人に聞く『ここがイチオシ！』」が今年も開催！",
+      "url": "https://k-tai.watch.impress.co.jp/docs/sim/2168611.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
