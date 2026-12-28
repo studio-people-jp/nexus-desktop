@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261227-30">
-  <script src="app.js?v=20261227-28" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261228-01">
+  <script src="app.js?v=20261228-01" defer></script>
 </head>
 <body>
   <div class="ambient ambient-one"></div>
@@ -33,6 +33,18 @@
           <div class="date-row"><span id="date">Loading date…</span></div>
         </div>
       </aside>
+
+      <section class="youtube-subscriber-panel glass-panel" aria-label="YouTubeチャンネル登録者数">
+        <div class="youtube-subscriber-heading">
+          <span class="youtube-subscriber-mark" aria-hidden="true">▶</span>
+          <span>YOUTUBE</span>
+        </div>
+        <div class="youtube-subscriber-content">
+          <strong class="youtube-subscriber-count" id="youtube-followers">—</strong>
+          <span class="youtube-subscriber-label">チャンネル登録者</span>
+        </div>
+        <div class="youtube-subscriber-status" id="youtube-followers-status">取得待ち</div>
+      </section>
 
       <section class="feed-panel glass-panel" aria-label="文房具・ガジェットニュース">
         <div class="dashboard-grid">
@@ -163,16 +175,7 @@
             </div>
           </div>
         </div>
-        <section class="social-stats-panel" aria-label="SNSフォロワー数">
-          <div class="social-stats-heading"><strong>SOCIAL FOLLOWERS</strong><span>PUBLIC ACCOUNTS</span></div>
-          <div class="social-stats-grid">
-            <article class="social-stat-card youtube-stat">
-              <span class="social-stat-platform">YouTube</span>
-              <strong class="social-stat-count" id="youtube-followers">設定待ち</strong>
-              <span class="social-stat-caption" id="youtube-followers-status">チャンネル情報未設定</span>
-            </article>
-          </div>
-        </section>
+
       </section>
       </div>
 
