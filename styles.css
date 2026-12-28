@@ -1741,3 +1741,32 @@ body{
 
 /* Keep the clock card focused on time only; hide the calendar date. */
 .date-row{display:none !important;}
+
+
+/* Keep the clock colon on the exact horizontal center, independent of digit widths. */
+.clock{
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  align-items:center;
+  width:100%;
+  left:0 !important;
+  letter-spacing:0;
+  font-variant-numeric:tabular-nums;
+}
+.clock .clock-hour,
+.clock .clock-minute{
+  font:inherit;
+  color:inherit;
+  letter-spacing:-.085em;
+  white-space:nowrap;
+}
+.clock .clock-hour{justify-self:end;text-align:right}
+.clock .clock-minute{justify-self:start;text-align:left}
+.clock .clock-colon{
+  display:block;
+  justify-self:center;
+  font:inherit;
+  color:inherit;
+  letter-spacing:-.085em;
+  text-align:center;
+}
