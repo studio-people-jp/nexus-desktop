@@ -1737,3 +1737,7 @@ body{
     line-height:1.35;
   }
 }
+
+
+/* Keep the clock card focused on time only; hide the calendar date. */
+.date-row{display:none !important;}
