@@ -1377,3 +1377,133 @@ body{
   .social-stat-count{font-size:17px}
   .social-stat-caption{font-size:6px}
 }
+
+
+/* NEXUS dashboard re-layout: square clock + YouTube count, news below, tall hololive rail. */
+@media (min-width: 901px){
+  .desktop-shell{height:100vh;min-height:720px;padding:16px 34px 16px}
+  .workspace{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(340px,1.12fr);
+    grid-template-rows:auto minmax(250px,0.92fr) minmax(0,1fr) auto;
+    grid-template-areas:
+      "header header header"
+      "clock youtube holo"
+      "news news holo"
+      "quick quick holo";
+    align-items:stretch;
+    gap:13px 15px;
+    min-height:0;
+    height:100%;
+    padding:0;
+  }
+  .mini-header{grid-area:header;margin:0;min-height:42px}
+  .clock-panel{
+    grid-area:clock;
+    width:100%;
+    min-height:0;
+    aspect-ratio:1 / 1;
+    justify-self:start;
+    padding:22px;
+    justify-content:flex-start;
+  }
+  .clock-content{margin:12px 0 auto;padding:0}
+  .clock{font-size:clamp(48px,5.2vw,76px)}
+  .date-row{margin-top:13px;font-size:12px}
+  .page-refresh-countdown{
+    top:auto;right:auto;left:18px;bottom:15px;
+    padding:5px 8px;gap:6px;font-size:8px;
+  }
+  .page-refresh-time{font-size:10px}
+  .youtube-subscriber-panel{
+    grid-area:youtube;
+    width:100%;
+    aspect-ratio:1 / 1;
+    min-height:0;
+    align-self:start;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    padding:22px;
+    border:1px solid var(--nx-panel-border);
+    border-radius:22px;
+    background:var(--nx-header-bg),var(--nx-panel);
+    box-shadow:var(--nx-shadow),inset 0 1px rgba(255,255,255,.10);
+    overflow:hidden;
+  }
+  .youtube-subscriber-heading{
+    display:flex;align-items:center;gap:9px;
+    color:var(--nx-muted);font:700 10px "DM Mono",monospace;letter-spacing:.13em;
+  }
+  .youtube-subscriber-mark{
+    display:grid;place-items:center;width:29px;height:29px;
+    border-radius:9px;background:rgba(232,75,75,.10);color:#e34f55;font-size:12px;
+  }
+  .youtube-subscriber-content{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .youtube-subscriber-count{
+    color:var(--nx-text-strong);font:600 clamp(30px,4vw,58px) "DM Mono",monospace;
+    letter-spacing:-.075em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;
+  }
+  .youtube-subscriber-label{color:var(--nx-muted);font-size:11px}
+  .youtube-subscriber-status{color:var(--nx-subtle);font-size:9px}
+  .feed-panel{grid-area:news;min-height:0;overflow:hidden}
+  .quick-access-panel{grid-area:quick;min-height:76px}
+  .hololive-column{grid-area:holo;min-height:0;height:100%;display:flex;flex-direction:column}
+  .hololive-column .hololive-live{display:flex;flex:1;min-height:0}
+  .hololive-column .hololive-stream-viewport{
+    flex:1 1 0;height:auto;min-height:0;max-height:none;
+  }
+}
+@media (min-width:651px) and (max-width:900px){
+  .desktop-shell{height:auto;min-height:100vh;padding:18px 22px}
+  .workspace{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    grid-template-areas:
+      "header header"
+      "clock youtube"
+      "news news"
+      "quick quick"
+      "holo holo";
+    grid-template-rows:auto auto auto auto auto;
+    gap:13px;
+    min-height:0;padding:0;
+  }
+  .mini-header{grid-area:header;margin:0}
+  .clock-panel{grid-area:clock;aspect-ratio:1/1;min-height:0;padding:20px}
+  .clock-content{margin:12px 0 auto;padding:0}
+  .clock{font-size:clamp(40px,7vw,68px)}
+  .page-refresh-countdown{top:auto;right:auto;left:13px;bottom:12px;padding:5px 7px;font-size:8px}
+  .youtube-subscriber-panel{
+    grid-area:youtube;aspect-ratio:1/1;min-height:0;
+    display:flex;flex-direction:column;justify-content:space-between;padding:20px;
+    border:1px solid var(--nx-panel-border);border-radius:20px;
+    background:var(--nx-header-bg),var(--nx-panel);box-shadow:var(--nx-shadow);
+  }
+  .youtube-subscriber-heading{display:flex;align-items:center;gap:8px;color:var(--nx-muted);font:700 10px "DM Mono",monospace;letter-spacing:.1em}
+  .youtube-subscriber-mark{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:rgba(232,75,75,.1);color:#e34f55}
+  .youtube-subscriber-content{display:flex;flex-direction:column;gap:7px}
+  .youtube-subscriber-count{font:600 clamp(28px,5vw,48px) "DM Mono",monospace;letter-spacing:-.07em;color:var(--nx-text-strong);overflow-wrap:anywhere}
+  .youtube-subscriber-label,.youtube-subscriber-status{font-size:10px;color:var(--nx-muted)}
+  .feed-panel{grid-area:news;min-height:0}
+  .quick-access-panel{grid-area:quick}
+  .hololive-column{grid-area:holo;min-height:0}
+  .hololive-column .hololive-stream-viewport{height:560px;min-height:420px}
+}
+@media (max-width:650px){
+  .workspace{display:flex;flex-direction:column;gap:12px;padding:0 0 14px}
+  .clock-panel{min-height:230px;aspect-ratio:auto;padding:20px}
+  .clock-content{margin:10px 0 auto;padding:0}
+  .page-refresh-countdown{top:auto;right:auto;left:13px;bottom:12px;padding:5px 7px;font-size:8px}
+  .youtube-subscriber-panel{
+    min-height:170px;display:flex;flex-direction:column;justify-content:space-between;
+    padding:18px;border:1px solid var(--nx-panel-border);border-radius:18px;
+    background:var(--nx-header-bg),var(--nx-panel);box-shadow:var(--nx-shadow);
+  }
+  .youtube-subscriber-heading{display:flex;align-items:center;gap:8px;color:var(--nx-muted);font:700 9px "DM Mono",monospace}
+  .youtube-subscriber-mark{display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:rgba(232,75,75,.1);color:#e34f55}
+  .youtube-subscriber-content{display:flex;flex-direction:column;gap:5px}
+  .youtube-subscriber-count{font:600 36px "DM Mono",monospace;letter-spacing:-.07em;color:var(--nx-text-strong)}
+  .youtube-subscriber-label,.youtube-subscriber-status{font-size:9px;color:var(--nx-muted)}
+  .hololive-column .hololive-stream-viewport{height:520px;min-height:520px}
+}
