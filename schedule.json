@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T03:57:16.108113+09:00",
-  "checkedAt": "2026-12-29T03:57:16.108116+09:00",
+  "updatedAt": "2026-12-29T03:58:18.603548+09:00",
+  "checkedAt": "2026-12-29T03:58:18.603550+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -8,6 +8,7 @@
     "https://www.youtube.com/watch?v=-Wryg0RfgeE",
     "https://www.youtube.com/watch?v=29b6hm9-1F8",
     "https://www.youtube.com/watch?v=2iLmnI8vt44",
+    "https://www.youtube.com/watch?v=4Fj81zPeKBw",
     "https://www.youtube.com/watch?v=4QRO6ts6CSc",
     "https://www.youtube.com/watch?v=4zbo6LErkJk",
     "https://www.youtube.com/watch?v=7BnSaEafcDE",
@@ -101,7 +102,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T03:57:16.107824+09:00",
+      "checkedAt": "2026-12-29T03:58:18.603299+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -149,21 +150,6 @@
       "checkedAt": "2026-12-27T21:59:16.932839+09:00",
       "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
       "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
-    },
-    {
-      "start": "22:35",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T13:35:54Z",
-      "title": "【Check Please!】continuing a chill game but in a hard difficulty for the fun",
-      "talent": "Kaela",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T03:57:16.107824+09:00",
-      "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
-      "url": "https://www.youtube.com/watch?v=4Fj81zPeKBw"
     },
     {
       "start": "07:00",
@@ -671,7 +657,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T03:57:16.107824+09:00",
+      "checkedAt": "2026-12-29T03:58:18.603299+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=5M75WhHMJoQ"
     }
