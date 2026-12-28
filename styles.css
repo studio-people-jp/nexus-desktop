@@ -1692,3 +1692,22 @@ body{
 @media(max-width:900px){
   .clock{left:-7px}
 }
+
+
+/* Ensure the second shortcut row and its app names remain fully visible. */
+@media(min-width:901px){
+  .workspace{
+    grid-template-rows:42px 260px max-content minmax(260px,1fr) !important;
+  }
+  .quick-access-panel{
+    min-height:260px !important;
+    padding-bottom:16px;
+  }
+  .app-pages{
+    min-height:220px;
+  }
+  .app-page-secondary .app-launcher-item{
+    overflow:visible;
+    line-height:1.35;
+  }
+}
