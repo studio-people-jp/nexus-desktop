@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T08:45:28.747091+09:00",
-  "checkedAt": "2026-12-29T08:45:28.747098+09:00",
+  "updatedAt": "2026-12-29T08:46:19.142513+09:00",
+  "checkedAt": "2026-12-29T08:46:19.142532+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -103,7 +103,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T08:45:28.746708+09:00",
+      "checkedAt": "2026-12-29T08:46:18.198511+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -163,7 +163,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T08:45:28.746708+09:00",
+      "checkedAt": "2026-12-29T08:46:18.198511+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=pIMwdtCEFjI"
     },
@@ -181,6 +181,21 @@
       "checkedAt": "2026-12-29T06:39:17.818239+09:00",
       "channelId": "UCDqI2jOz0weumE8s7paEk6g",
       "url": "https://www.youtube.com/watch?v=6WLcdeaaklY"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T10:00:00+09:00",
+      "title": "【BOMBANANA!】Game Festival Practice!! TEAM AUTUMN!【hololive holoro | Anya Melfissa】",
+      "talent": "Anya",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=u1Iy9a7hRQM"
     },
     {
       "start": "10:30",
@@ -291,16 +306,16 @@
       "start": "15:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T15:00:00+09:00",
-      "title": "【機材も紹介】作曲家の今年買ってよかったもの紹介✨有意義なひきこもり生活を送ろう！！！【DTM】【 #UNIT_B / #清澄ライラ】",
-      "talent": "UNIT B",
+      "title": "【PAC-MAN WORLD Re-PAC】年末と言えば…パックマン！！😃",
+      "talent": "戌神ころね",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T07:24:18.885427+09:00",
-      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
-      "url": "https://www.youtube.com/watch?v=h6B8546-s1U"
+      "checkedAt": "2026-12-29T07:19:18.179877+09:00",
+      "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
+      "url": "https://www.youtube.com/watch?v=39qSb_NyF2g"
     },
     {
       "start": "15:00",
@@ -321,16 +336,16 @@
       "start": "15:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T15:00:00+09:00",
-      "title": "【PAC-MAN WORLD Re-PAC】年末と言えば…パックマン！！😃",
-      "talent": "戌神ころね",
+      "title": "【機材も紹介】作曲家の今年買ってよかったもの紹介✨有意義なひきこもり生活を送ろう！！！【DTM】【 #UNIT_B / #清澄ライラ】",
+      "talent": "UNIT B",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T07:19:18.179877+09:00",
-      "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
-      "url": "https://www.youtube.com/watch?v=39qSb_NyF2g"
+      "checkedAt": "2026-12-29T07:24:18.885427+09:00",
+      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
+      "url": "https://www.youtube.com/watch?v=h6B8546-s1U"
     },
     {
       "start": "16:30",
@@ -568,7 +583,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T08:34:18.591352+09:00",
+      "checkedAt": "2026-12-29T08:46:18.198511+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=Znn9i3yJx2A"
     },
