@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T07:19:18.180261+09:00",
-  "checkedAt": "2026-12-29T07:19:18.180265+09:00",
+  "updatedAt": "2026-12-29T07:20:30.874614+09:00",
+  "checkedAt": "2026-12-29T07:20:30.874617+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -102,7 +102,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T07:19:18.179877+09:00",
+      "checkedAt": "2026-12-29T07:20:30.874328+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -162,7 +162,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T07:19:18.179877+09:00",
+      "checkedAt": "2026-12-29T07:20:30.874328+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=nLs44SxEibc"
     },
@@ -305,14 +305,14 @@
       "start": "15:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T15:00:00+09:00",
-      "title": "【買ってよかった】有意義なひきこもり生活を送ろう！！！【 #UNIT_B / #清澄ライラ】",
+      "title": "【機材も紹介】作曲家の今年買ってよかったもの紹介✨有意義なひきこもり生活を送ろう！！！【DTM】【 #UNIT_B / #清澄ライラ】",
       "talent": "UNIT B",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T04:59:20.246419+09:00",
+      "checkedAt": "2026-12-29T07:20:30.874328+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=h6B8546-s1U"
     },
