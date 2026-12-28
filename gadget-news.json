@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-29T06:29:27+09:00",
-  "checkedAt": "2026-12-29T06:59:45+09:00",
+  "updatedAt": "2026-12-29T07:03:33+09:00",
+  "checkedAt": "2026-12-29T07:03:33+09:00",
   "items": [
+    {
+      "title": "帰省したら親のiPhoneをチェック！ iPhone 8やXで銀行アプリが続々使えなくなる",
+      "brand": "",
+      "publishedAt": "2026-12-29",
+      "summary": "古いiOSを使い続けると、不正プログラムに感染するリスクがある。銀行アプリの対応OSも引き上げが進み、iPhone 8やXでは使えないものも。年末年始に家族でiOSの更新や買い替えの目安を確認しよう。",
+      "url": "https://ascii.jp/elem/000/004/465/4465001/?rss",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "ソフトバンク、冬コミ「C109」での電波対策を強化――ミリ波Wi-Fiやスターリンクを活用",
       "brand": "",
@@ -25,22 +36,11 @@
       "sourceType": "industry_media"
     },
     {
-      "title": "「iPhone Duo」のバッテリー消費を抑えるスタンバイモード設定 「充電中のみ」と起動する姿勢を見直そう",
+      "title": "「スマホ農場」って何か説明できる？ 2026年の流行語候補に選ばれた意外なIT用語",
       "brand": "",
       "publishedAt": "2026-12-29",
-      "summary": "「iPhone Duo」は充電していなくても、縦向き・横向きのどちらでもスタンバイモードが起動する。バッテリー持ちを重視したい人に向けて、「充電中のみ」に限定する設定と、起動する姿勢を絞り込む設定を解説する。",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/29/news001.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "iPhone 17がAppleの初売り2027で実質60,320円に。下取り＋乗り換えで月々2,161円から - ゴリミー",
-      "brand": "",
-      "publishedAt": "2026-12-29",
-      "summary": "iPhone 17がAppleの初売り2027で実質60,320円に。下取り＋乗り換えで月々2,161円から ゴリミー",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rV2JLTE9RcVdfalkwTy1nSmppS1dOWEkwX0hFekFTU3ppRm1EaE1fWV8xb3NSeGV6cVhVSEwyUE1VYkRCV3pCVWFwRDNVRkQ4?oc=5",
+      "summary": "2026年の新語・流行語大賞は“りくりゅう”でしたが、候補語としてAI暴走やデータセンターなどと一緒に「スマホ農場」なる単語がノミネートされていたことをご存知でしょうか？",
+      "url": "https://ascii.jp/elem/000/004/464/4464711/?rss",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
