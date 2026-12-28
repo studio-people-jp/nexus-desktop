@@ -1627,3 +1627,41 @@ body{
     min-height:0;
   }
 }
+
+/* Final desktop spacing fix: collapse the news card to its real content and let app pages take the remaining height. */
+@media (min-width:901px){
+  .workspace{
+    grid-template-rows:42px 260px max-content minmax(190px,1fr) !important;
+  }
+  .feed-panel{
+    display:block;
+    height:max-content;
+    min-height:0;
+    align-self:start;
+    padding:12px;
+  }
+  .dashboard-grid{
+    display:grid;
+    height:max-content;
+    min-height:0;
+    flex:none;
+    align-items:start;
+    margin-top:0;
+  }
+  .dashboard-grid > .news-column{
+    height:max-content;
+    min-height:0;
+    align-self:start;
+  }
+  .quick-access-panel{
+    display:flex;
+    flex-direction:column;
+    height:100%;
+    min-height:190px;
+    align-self:stretch;
+  }
+  .app-pages{
+    flex:1 1 auto;
+    min-height:0;
+  }
+}
