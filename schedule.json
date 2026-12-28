@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T10:09:17.178419+09:00",
-  "checkedAt": "2026-12-28T10:09:17.178421+09:00",
+  "updatedAt": "2026-12-28T10:10:30.542806+09:00",
+  "checkedAt": "2026-12-28T10:10:30.542809+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -120,7 +120,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T10:09:17.178178+09:00",
+      "checkedAt": "2026-12-28T10:10:30.542529+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -180,7 +180,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T10:09:17.178178+09:00",
+      "checkedAt": "2026-12-28T10:10:30.542529+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=xYgDZtIYzGU"
     },
@@ -195,24 +195,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T10:09:17.178178+09:00",
+      "checkedAt": "2026-12-28T10:10:30.542529+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=PTyk-rQVMPg"
-    },
-    {
-      "start": "10:10",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T10:10:00+09:00",
-      "title": "≪Yakuza 7: Like a Dragon≫ GRAND FINALE...First Playthrough #16【SPOILER WARNING】",
-      "talent": "Baelz",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T10:09:17.178178+09:00",
-      "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-      "url": "https://www.youtube.com/watch?v=4zbo6LErkJk"
     },
     {
       "start": "12:00",
@@ -525,7 +510,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T08:54:20.019152+09:00",
+      "checkedAt": "2026-12-28T10:10:30.542529+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=0N64CuLsU6g"
     },
