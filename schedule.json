@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T15:24:20.315062+09:00",
-  "checkedAt": "2026-12-28T15:24:20.315066+09:00",
+  "updatedAt": "2026-12-28T15:25:25.915609+09:00",
+  "checkedAt": "2026-12-28T15:25:25.915690+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -126,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T15:24:20.314665+09:00",
+      "checkedAt": "2026-12-28T15:25:25.914982+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -186,7 +186,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T15:24:20.314665+09:00",
+      "checkedAt": "2026-12-28T15:25:25.914982+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VOCMaABHU3s"
     },
@@ -201,7 +201,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T15:24:20.314665+09:00",
+      "checkedAt": "2026-12-28T15:25:25.914982+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=RRzunGKx9a0"
     },
@@ -216,7 +216,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T15:24:20.314665+09:00",
+      "checkedAt": "2026-12-28T15:25:25.914982+09:00",
       "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
       "url": "https://www.youtube.com/watch?v=XQIBvvU5L6s"
     },
@@ -291,24 +291,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T13:24:23.375626+09:00",
+      "checkedAt": "2026-12-28T15:25:25.914982+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=ypJBDDlh6AM"
-    },
-    {
-      "start": "18:30",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T18:30:00+09:00",
-      "title": "【ホロじゃん】今年最後のガチャだあああああ【水宮枢／ホロライブ】",
-      "talent": "水宮枢",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T13:29:17.964961+09:00",
-      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
-      "url": "https://www.youtube.com/watch?v=NEBApr1VhYU"
     },
     {
       "start": "19:00",
@@ -329,21 +314,6 @@
       "start": "19:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T19:00:00+09:00",
-      "title": "【 鳴潮 】新たな国「ネオユニオン」へ行くのら！！！第5章第1幕 Ver.4.0 ＃34【姫森ルーナ/ホロライブ】",
-      "talent": "姫森ルーナ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:04:27.222671+09:00",
-      "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
-      "url": "https://www.youtube.com/watch?v=O495sD4JkU4"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T19:00:00+09:00",
       "title": "【  】【ホロライブ/さくらみこ】",
       "talent": "さくらみこ",
       "live": false,
@@ -356,19 +326,34 @@
       "url": "https://www.youtube.com/watch?v=Uf11CVUwv_c"
     },
     {
-      "start": "20:00",
+      "start": "19:00",
       "date": "2026-12-28",
-      "startsAt": "2026-12-28T20:00:00+09:00",
-      "title": "【#VALORANT年末くじ 】　当たってくれえええええええ！！当選発表をみんなでウォッチパーティー　【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊 #つづり配達中",
-      "talent": "鈴鳴つづり",
+      "startsAt": "2026-12-28T19:00:00+09:00",
+      "title": "【 鳴潮 】新たな国「ネオユニオン」へ行くのら！！！第5章第1幕 Ver.4.0 ＃34【姫森ルーナ/ホロライブ】",
+      "talent": "姫森ルーナ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T13:44:18.810609+09:00",
-      "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
-      "url": "https://www.youtube.com/watch?v=2iLmnI8vt44"
+      "checkedAt": "2026-12-28T14:04:27.222671+09:00",
+      "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
+      "url": "https://www.youtube.com/watch?v=O495sD4JkU4"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T20:00:00+09:00",
+      "title": "【手描き切り抜き鑑賞会】年末だし振り返っていきましょうーっ♡【響咲リオナ/ホロライブ】",
+      "talent": "響咲リオナ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T11:44:17.837795+09:00",
+      "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
+      "url": "https://www.youtube.com/watch?v=kum0Q_NVf78"
     },
     {
       "start": "20:00",
@@ -389,16 +374,16 @@
       "start": "20:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T20:00:00+09:00",
-      "title": "【FREE TALK】Birthday Aftertalk,  Fanproject Review, Talk, Talk, Talk, Anjay",
-      "talent": "Kobo",
+      "title": "【#VALORANT年末くじ 】　当たってくれえええええええ！！当選発表をみんなでウォッチパーティー　【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊 #つづり配達中",
+      "talent": "鈴鳴つづり",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "",
+      "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=OjjKAE_8rHA"
+      "checkedAt": "2026-12-28T13:44:18.810609+09:00",
+      "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
+      "url": "https://www.youtube.com/watch?v=2iLmnI8vt44"
     },
     {
       "start": "20:00",
@@ -419,16 +404,16 @@
       "start": "20:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T20:00:00+09:00",
-      "title": "【手描き切り抜き鑑賞会】年末だし振り返っていきましょうーっ♡【響咲リオナ/ホロライブ】",
-      "talent": "響咲リオナ",
+      "title": "【FREE TALK】Birthday Aftertalk,  Fanproject Review, Talk, Talk, Talk, Anjay",
+      "talent": "Kobo",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "upcoming",
+      "broadcastState": "",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T11:44:17.837795+09:00",
-      "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
-      "url": "https://www.youtube.com/watch?v=kum0Q_NVf78"
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=OjjKAE_8rHA"
     },
     {
       "start": "21:00",
@@ -489,6 +474,21 @@
       "checkedAt": "2026-12-28T12:14:19.059924+09:00",
       "channelId": "UCdXAk5MpyLD8594lm_OvtGQ",
       "url": "https://www.youtube.com/watch?v=7BnSaEafcDE"
+    },
+    {
+      "start": "22:30",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T22:30:00+09:00",
+      "title": "【ホロじゃん】今年最後のガチャだあああああ【水宮枢／ホロライブ】",
+      "talent": "水宮枢",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T13:29:17.964961+09:00",
+      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+      "url": "https://www.youtube.com/watch?v=NEBApr1VhYU"
     },
     {
       "start": "23:00",
