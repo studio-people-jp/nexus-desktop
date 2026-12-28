@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T22:49:19.417271+09:00",
-  "checkedAt": "2026-12-28T22:49:19.417277+09:00",
+  "updatedAt": "2026-12-28T22:50:27.460438+09:00",
+  "checkedAt": "2026-12-28T22:50:27.460441+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -26,6 +26,7 @@
     "https://www.youtube.com/watch?v=BfglQT7Eq4c",
     "https://www.youtube.com/watch?v=CZrox883lC8",
     "https://www.youtube.com/watch?v=Cf-fkRawdeQ",
+    "https://www.youtube.com/watch?v=Cw94Sr0El3M",
     "https://www.youtube.com/watch?v=D4Sq8e2SuTo",
     "https://www.youtube.com/watch?v=EENXc1wJP_4",
     "https://www.youtube.com/watch?v=EvZOJQCFQLY",
@@ -89,6 +90,7 @@
     "https://www.youtube.com/watch?v=n_Yokk6d7Fw",
     "https://www.youtube.com/watch?v=oD_2qS_vmHg",
     "https://www.youtube.com/watch?v=piJ-MpY7fDc",
+    "https://www.youtube.com/watch?v=r-r6vCWQals",
     "https://www.youtube.com/watch?v=tX2WEh_IlNk",
     "https://www.youtube.com/watch?v=v58q8W_rFUw",
     "https://www.youtube.com/watch?v=vI7QaYvJ84E",
@@ -142,7 +144,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -202,7 +204,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=RRzunGKx9a0"
     },
@@ -217,7 +219,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
       "url": "https://www.youtube.com/watch?v=BkCb51VDhCo"
     },
@@ -232,7 +234,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
       "url": "https://www.youtube.com/watch?v=-FBu6UgtLZI"
     },
@@ -247,7 +249,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=O495sD4JkU4"
     },
@@ -262,7 +264,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
       "url": "https://www.youtube.com/watch?v=_JLxKF83S-s"
     },
@@ -277,24 +279,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=UMszqRsZEsw"
-    },
-    {
-      "start": "20:59",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T11:59:02Z",
-      "title": "【#大空警察26】大空警察2026やるしゅばあああああああああああああああああああああああああああああああああ！！！！！：oozora police 2026【ホロライブ/大空スバル】",
-      "talent": "大空スバル",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
-      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
-      "url": "https://www.youtube.com/watch?v=Cw94Sr0El3M"
     },
     {
       "start": "21:00",
@@ -307,7 +294,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=osU53SA9Y2g"
     },
@@ -322,24 +309,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=9N4sETPjLU4"
-    },
-    {
-      "start": "21:04",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T12:04:48Z",
-      "title": "APEX｜第52回 #たかハルカスタム - 夜十神封魔 × 尾幌こま × MakaA",
-      "talent": "夜十神封魔",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
-      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
-      "url": "https://www.youtube.com/watch?v=r-r6vCWQals"
     },
     {
       "start": "21:13",
@@ -352,7 +324,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UC2hx0xVkMoHGWijwr_lA01w",
       "url": "https://www.youtube.com/watch?v=DjxcONrc7Wo"
     },
@@ -367,7 +339,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
       "url": "https://www.youtube.com/watch?v=V_wDKeXZbgE"
     },
@@ -382,7 +354,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCjLEmnpCNeisMxy134KPwWw",
       "url": "https://www.youtube.com/watch?v=OjjKAE_8rHA"
     },
@@ -397,7 +369,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCdXAk5MpyLD8594lm_OvtGQ",
       "url": "https://www.youtube.com/watch?v=7BnSaEafcDE"
     },
@@ -412,7 +384,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=dh6BQz3BIe0"
     },
@@ -427,7 +399,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=NEBApr1VhYU"
     },
@@ -442,12 +414,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=4Fj81zPeKBw"
     },
     {
-      "start": "22:35",
+      "start": "22:44",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T13:44:10Z",
       "title": "【GTA5 / #VCRSTORY】本日もゆるスーパー 12/28 【 #奏手イヅル 】",
@@ -457,7 +429,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "url": "https://www.youtube.com/watch?v=sTgxhwLyWws"
     },
@@ -472,7 +444,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCwL7dgTxKo8Y4RFIKWaf8gA",
       "url": "https://www.youtube.com/watch?v=TKs0w0n4eSY"
     },
@@ -487,7 +459,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
       "url": "https://www.youtube.com/watch?v=PVNOSNMX1qI"
     },
@@ -502,7 +474,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCAWSyEs_Io8MtpY3m-zqILA",
       "url": "https://www.youtube.com/watch?v=noDa7fV9yew"
     },
@@ -517,7 +489,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCFTLzh12_nrtzqBPsTCqenA",
       "url": "https://www.youtube.com/watch?v=VKx-NjpJdyU"
     },
@@ -532,7 +504,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T22:49:19.416769+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=oHghxcv7nSk"
     },
@@ -607,7 +579,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T21:29:15.804916+09:00",
+      "checkedAt": "2026-12-28T22:50:27.460146+09:00",
       "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=E2ZelQb8bww"
     },
