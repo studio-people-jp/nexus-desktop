@@ -1512,3 +1512,93 @@ body{
   .clock-panel{align-self:start;height:auto}
   .youtube-subscriber-panel{align-self:start;height:auto}
 }
+
+
+/* Desktop layout correction: keep the header out of the hololive rail and reserve a compact top row. */
+@media (min-width: 901px){
+  .desktop-shell{
+    height:100vh;
+    min-height:760px;
+    padding:16px 34px 16px;
+  }
+  .workspace{
+    display:grid;
+    grid-template-columns:minmax(230px,260px) minmax(230px,260px) minmax(360px,1fr);
+    grid-template-rows:42px 260px minmax(260px,1fr) 88px;
+    grid-template-areas:
+      "header header holo"
+      "clock youtube holo"
+      "news news holo"
+      "quick quick holo";
+    align-items:stretch;
+    gap:12px 15px;
+    min-height:0;
+    height:100%;
+    padding:0;
+  }
+  .mini-header{
+    grid-area:header;
+    width:100%;
+    min-width:0;
+    min-height:42px;
+    height:42px;
+    align-self:start;
+  }
+  .clock-panel,
+  .youtube-subscriber-panel{
+    width:100%;
+    height:260px;
+    min-width:0;
+    min-height:0;
+    aspect-ratio:1 / 1;
+    align-self:start;
+    justify-self:start;
+    padding:18px;
+  }
+  .clock-content{margin:auto 0;padding:0}
+  .clock{font-size:clamp(38px,3.2vw,48px)}
+  .date-row{margin-top:10px;font-size:11px}
+  .page-refresh-countdown{
+    left:14px;
+    bottom:12px;
+    gap:5px;
+    padding:4px 7px;
+    font-size:7px;
+  }
+  .page-refresh-time{font-size:9px}
+  .youtube-subscriber-count{font-size:clamp(28px,2.5vw,40px)}
+  .youtube-subscriber-panel{padding:18px}
+  .feed-panel{
+    grid-area:news;
+    min-height:0;
+    height:100%;
+    overflow:hidden;
+  }
+  .quick-access-panel{
+    grid-area:quick;
+    min-height:0;
+    height:88px;
+    overflow:visible;
+  }
+  .hololive-column{
+    grid-area:holo;
+    min-width:0;
+    min-height:0;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+  }
+  .hololive-column .hololive-live{
+    display:flex;
+    flex:1 1 auto;
+    min-height:0;
+    height:100%;
+  }
+  .hololive-column .hololive-stream-viewport{
+    flex:1 1 auto;
+    height:0;
+    min-height:0;
+    max-height:none;
+  }
+}
