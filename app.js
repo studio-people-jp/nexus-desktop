@@ -14,7 +14,8 @@ function updateClock() {
   }).formatToParts(now);
 
   const part = (type) => time.find((item) => item.type === type)?.value ?? "00";
-  clockEl.textContent = `${part("hour")}:${part("minute")}`;
+  clockEl.querySelector(".clock-hour").textContent = part("hour");
+  clockEl.querySelector(".clock-minute").textContent = part("minute");
   const clockPanel = clockEl.closest(".clock-panel");
   if (clockPanel) {
     clockPanel.style.setProperty("--second-angle", `${(now.getSeconds() / 60) * 360}deg`);
