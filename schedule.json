@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T17:04:20.380945+09:00",
-  "checkedAt": "2026-12-28T17:04:20.380950+09:00",
+  "updatedAt": "2026-12-28T17:05:23.702661+09:00",
+  "checkedAt": "2026-12-28T17:05:23.702668+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -126,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T17:04:20.380508+09:00",
+      "checkedAt": "2026-12-28T17:05:23.702304+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -186,7 +186,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T17:04:20.380508+09:00",
+      "checkedAt": "2026-12-28T17:05:23.702304+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VOCMaABHU3s"
     },
@@ -201,7 +201,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T17:04:20.380508+09:00",
+      "checkedAt": "2026-12-28T17:05:23.702304+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=RRzunGKx9a0"
     },
@@ -216,7 +216,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T17:04:20.380508+09:00",
+      "checkedAt": "2026-12-28T17:05:23.702304+09:00",
       "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
       "url": "https://www.youtube.com/watch?v=XQIBvvU5L6s"
     },
@@ -231,12 +231,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T17:04:20.380508+09:00",
+      "checkedAt": "2026-12-28T17:05:23.702304+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=EvZOJQCFQLY"
     },
     {
-      "start": "17:00",
+      "start": "17:01",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T08:01:02Z",
       "title": "【#ホロドリ】ぷかふぁい克服🔥毎日１０連運勢チャレンジ！【ホロライブ/ ロボ子さん #ロボ子生放送】",
@@ -246,7 +246,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T17:04:20.380508+09:00",
+      "checkedAt": "2026-12-28T17:05:23.702304+09:00",
       "channelId": "UCDqI2jOz0weumE8s7paEk6g",
       "url": "https://www.youtube.com/watch?v=Q_NllmArEZA"
     },
@@ -261,24 +261,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T17:04:20.380508+09:00",
+      "checkedAt": "2026-12-28T17:05:23.702304+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=ypJBDDlh6AM"
-    },
-    {
-      "start": "18:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T18:00:00+09:00",
-      "title": "【 #運試しポカジャン杯 】12/29開催！年末運試しポカジャン杯出場者発表＆トーナメント抽選だよ～！🏆【博衣こより/ホロライブ】",
-      "talent": "博衣こより",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T17:04:20.380508+09:00",
-      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
-      "url": "https://www.youtube.com/watch?v=hCPKCZZEXbo"
     },
     {
       "start": "18:00",
@@ -291,9 +276,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T17:04:20.380508+09:00",
+      "checkedAt": "2026-12-28T17:05:23.702304+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=IiyYCPqXkoY"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T18:00:00+09:00",
+      "title": "【 #運試しポカジャン杯 】12/29開催！年末運試しポカジャン杯出場者発表＆トーナメント抽選だよ～！🏆【博衣こより/ホロライブ】",
+      "talent": "博衣こより",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T17:05:23.702304+09:00",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "url": "https://www.youtube.com/watch?v=hCPKCZZEXbo"
     },
     {
       "start": "19:00",
@@ -449,21 +449,6 @@
       "start": "21:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T21:00:00+09:00",
-      "title": "【マイクラ】未知なる村に行って略奪してみたい😆🌳超初心者2時間チャレンジ‼️🔰【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
-      "talent": "ACHRORA",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:14:17.853253+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=osU53SA9Y2g"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T21:00:00+09:00",
       "title": "APEX｜第52回 #たかハルカスタム - 夜十神封魔 × 尾幌こま × MakaA",
       "talent": "夜十神封魔",
       "live": false,
@@ -474,6 +459,21 @@
       "checkedAt": "2026-12-28T16:15:25.842327+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=r-r6vCWQals"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T21:00:00+09:00",
+      "title": "【マイクラ】未知なる村に行って略奪してみたい😆🌳超初心者2時間チャレンジ‼️🔰【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
+      "talent": "ACHRORA",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T16:14:17.853253+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=osU53SA9Y2g"
     },
     {
       "start": "21:55",
@@ -561,7 +561,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T15:44:18.586232+09:00",
+      "checkedAt": "2026-12-28T17:05:23.702304+09:00",
       "channelId": "UCFTLzh12_nrtzqBPsTCqenA",
       "url": "https://www.youtube.com/watch?v=VKx-NjpJdyU"
     },
