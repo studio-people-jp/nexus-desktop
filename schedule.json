@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T14:05:24.746886+09:00",
-  "checkedAt": "2026-12-28T14:05:24.746896+09:00",
+  "updatedAt": "2026-12-28T14:06:37.894916+09:00",
+  "checkedAt": "2026-12-28T14:06:37.894918+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -13,6 +13,7 @@
     "https://www.youtube.com/watch?v=4QRO6ts6CSc",
     "https://www.youtube.com/watch?v=4YU9h5Oz7oY",
     "https://www.youtube.com/watch?v=4t92Z3RKD4A",
+    "https://www.youtube.com/watch?v=4zbo6LErkJk",
     "https://www.youtube.com/watch?v=5ZWKQl7Wh9E",
     "https://www.youtube.com/watch?v=5_LGi_9H_YM",
     "https://www.youtube.com/watch?v=7K9EyUs3_KU",
@@ -124,7 +125,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:05:24.746254+09:00",
+      "checkedAt": "2026-12-28T14:06:37.894662+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -174,21 +175,6 @@
       "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
     },
     {
-      "start": "10:10",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T01:10:54Z",
-      "title": "≪Yakuza 7: Like a Dragon≫ GRAND FINALE...First Playthrough #16【SPOILER WARNING】",
-      "talent": "Baelz",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:05:24.746254+09:00",
-      "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
-      "url": "https://www.youtube.com/watch?v=4zbo6LErkJk"
-    },
-    {
       "start": "11:59",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T02:59:39Z",
@@ -199,7 +185,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:05:24.746254+09:00",
+      "checkedAt": "2026-12-28T14:06:37.894662+09:00",
       "channelId": "UCozx5csNhCx1wsVq3SZVkBQ",
       "url": "https://www.youtube.com/watch?v=UtXDlk7ie-I"
     },
@@ -214,7 +200,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:05:24.746254+09:00",
+      "checkedAt": "2026-12-28T14:06:37.894662+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VOCMaABHU3s"
     },
@@ -229,7 +215,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:05:24.746254+09:00",
+      "checkedAt": "2026-12-28T14:06:37.894662+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=RRzunGKx9a0"
     },
@@ -334,7 +320,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:05:24.746254+09:00",
+      "checkedAt": "2026-12-28T14:06:37.894662+09:00",
       "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
       "url": "https://www.youtube.com/watch?v=nDOwEzpcNMg"
     },
