@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T03:30:37.748878+09:00",
-  "checkedAt": "2026-12-29T03:30:37.748881+09:00",
+  "updatedAt": "2026-12-29T03:31:20.557280+09:00",
+  "checkedAt": "2026-12-29T03:31:20.557290+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -31,6 +31,7 @@
     "https://www.youtube.com/watch?v=RRzunGKx9a0",
     "https://www.youtube.com/watch?v=TKs0w0n4eSY",
     "https://www.youtube.com/watch?v=UMszqRsZEsw",
+    "https://www.youtube.com/watch?v=UeG4_zc4oKI",
     "https://www.youtube.com/watch?v=Uf11CVUwv_c",
     "https://www.youtube.com/watch?v=UtXDlk7ie-I",
     "https://www.youtube.com/watch?v=VKx-NjpJdyU",
@@ -100,7 +101,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T03:30:37.748584+09:00",
+      "checkedAt": "2026-12-29T03:31:20.556305+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -160,24 +161,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T03:30:37.748584+09:00",
+      "checkedAt": "2026-12-29T03:31:20.556305+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=4Fj81zPeKBw"
-    },
-    {
-      "start": "00:07",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-28T15:07:38Z",
-      "title": "【Silver Palace】Main Story Part 2【 iofi / hololive】",
-      "talent": "Iofi",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T03:30:37.748584+09:00",
-      "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
-      "url": "https://www.youtube.com/watch?v=UeG4_zc4oKI"
     },
     {
       "start": "07:00",
@@ -640,7 +626,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T03:30:37.748584+09:00",
+      "checkedAt": "2026-12-29T03:31:20.556305+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=OAON9AIGCr4"
     },
