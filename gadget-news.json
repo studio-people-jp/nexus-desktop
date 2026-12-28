@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T07:03:33+09:00",
-  "checkedAt": "2026-12-29T08:28:42+09:00",
+  "updatedAt": "2026-12-29T08:29:48+09:00",
+  "checkedAt": "2026-12-29T08:29:48+09:00",
   "items": [
     {
       "title": "帰省したら親のiPhoneをチェック！ iPhone 8やXで銀行アプリが続々使えなくなる",
@@ -8,6 +8,17 @@
       "publishedAt": "2026-12-29",
       "summary": "古いiOSを使い続けると、不正プログラムに感染するリスクがある。銀行アプリの対応OSも引き上げが進み、iPhone 8やXでは使えないものも。年末年始に家族でiOSの更新や買い替えの目安を確認しよう。",
       "url": "https://ascii.jp/elem/000/004/465/4465001/?rss",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "個性的なガラケー、紙のカタログ――あの頃を楽しんだ91年生まれ編集者が「スマホ、手に持つのだるい」と感じる今、AIに期待すること",
+      "brand": "",
+      "publishedAt": "2026-12-29",
+      "summary": "ITmedia Mobileが始まった2001年に10歳だった筆者は、色や手触り、ギミックで端末を選んできました。そんな筆者が、最近はスマホを手に持つのが面倒に。おもちゃとガラケーに夢中だった頃を振り返り、モノ好きとして願うことをつづります。",
+      "url": "https://www.itmedia.co.jp/mobile/articles/2612/29/news024.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-29",
       "summary": "「今すぐ読みたい注目記事」コーナーでは、過去に掲載した記事の中から、「今読んでほしい記事」を再紹介しています。記事内容は掲載当時のもので、最新の状況とは異なる場合もあります。",
       "url": "https://internet.watch.impress.co.jp/docs/readitnow/2168278.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "「スマホ農場」って何か説明できる？ 2026年の流行語候補に選ばれた意外なIT用語",
-      "brand": "",
-      "publishedAt": "2026-12-29",
-      "summary": "2026年の新語・流行語大賞は“りくりゅう”でしたが、候補語としてAI暴走やデータセンターなどと一緒に「スマホ農場」なる単語がノミネートされていたことをご存知でしょうか？",
-      "url": "https://ascii.jp/elem/000/004/464/4464711/?rss",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
