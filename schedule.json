@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T06:59:18.511120+09:00",
-  "checkedAt": "2026-12-29T06:59:18.511125+09:00",
+  "updatedAt": "2026-12-29T07:01:22.707856+09:00",
+  "checkedAt": "2026-12-29T07:01:22.707860+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -102,7 +102,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T06:59:18.510695+09:00",
+      "checkedAt": "2026-12-29T07:01:22.707396+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -154,15 +154,15 @@
     {
       "start": "07:00",
       "date": "2026-12-29",
-      "startsAt": "2026-12-29T07:00:00+09:00",
+      "startsAt": "2026-12-28T22:00:28Z",
       "title": "【 #朝こよ 】2026年最後⁉️な火曜日の朝も朝こよ！☀️ #313 【博衣こより/hololive】",
       "talent": "博衣こより",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T06:59:18.510695+09:00",
+      "checkedAt": "2026-12-29T07:01:22.707396+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=nLs44SxEibc"
     },
@@ -267,7 +267,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T04:39:19.496443+09:00",
+      "checkedAt": "2026-12-29T07:01:22.707396+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=3qJpIBbZiok"
     },
