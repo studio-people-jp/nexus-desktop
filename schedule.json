@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T14:06:37.894916+09:00",
-  "checkedAt": "2026-12-28T14:06:37.894918+09:00",
+  "updatedAt": "2026-12-28T14:07:17.705568+09:00",
+  "checkedAt": "2026-12-28T14:07:17.705571+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -51,6 +51,7 @@
     "https://www.youtube.com/watch?v=SpfKRo06oXo",
     "https://www.youtube.com/watch?v=UHBYHxsEPTE",
     "https://www.youtube.com/watch?v=UI3rbTFQGBQ",
+    "https://www.youtube.com/watch?v=UtXDlk7ie-I",
     "https://www.youtube.com/watch?v=XFoXr7U1lm4",
     "https://www.youtube.com/watch?v=ZaLGI4HcmFI",
     "https://www.youtube.com/watch?v=_sfxeRcT6yo",
@@ -125,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:06:37.894662+09:00",
+      "checkedAt": "2026-12-28T14:07:17.705283+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -175,21 +176,6 @@
       "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
     },
     {
-      "start": "11:59",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T02:59:39Z",
-      "title": "【超大作！】謎が深まる重厚ホラー！ホロライブ-Advent-ボイス『終焉の揺り籠』設定資料をチラ見せ！【#昼ホロ/#風白ゆき】",
-      "talent": "holoAN room",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:06:37.894662+09:00",
-      "channelId": "UCozx5csNhCx1wsVq3SZVkBQ",
-      "url": "https://www.youtube.com/watch?v=UtXDlk7ie-I"
-    },
-    {
       "start": "13:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T04:00:23Z",
@@ -200,7 +186,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:06:37.894662+09:00",
+      "checkedAt": "2026-12-28T14:07:17.705283+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VOCMaABHU3s"
     },
@@ -215,7 +201,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:06:37.894662+09:00",
+      "checkedAt": "2026-12-28T14:07:17.705283+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=RRzunGKx9a0"
     },
@@ -320,7 +306,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:06:37.894662+09:00",
+      "checkedAt": "2026-12-28T14:07:17.705283+09:00",
       "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
       "url": "https://www.youtube.com/watch?v=nDOwEzpcNMg"
     },
