@@ -1507,3 +1507,8 @@ body{
   .youtube-subscriber-label,.youtube-subscriber-status{font-size:9px;color:var(--nx-muted)}
   .hololive-column .hololive-stream-viewport{height:520px;min-height:520px}
 }
+
+@media (min-width:901px){
+  .clock-panel{align-self:start;height:auto}
+  .youtube-subscriber-panel{align-self:start;height:auto}
+}
