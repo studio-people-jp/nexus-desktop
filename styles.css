@@ -1665,3 +1665,20 @@ body{
     min-height:0;
   }
 }
+
+
+/* Triple-size primary metrics: live clock and YouTube subscriber count. */
+.clock{
+  font-size:clamp(114px,9.6vw,144px) !important;
+  line-height:1 !important;
+  letter-spacing:-.085em;
+}
+.youtube-subscriber-count{
+  font-size:clamp(84px,7.5vw,120px) !important;
+  line-height:1 !important;
+  letter-spacing:-.075em;
+}
+@media(max-width:900px){
+  .clock{font-size:clamp(114px,27vw,144px) !important}
+  .youtube-subscriber-count{font-size:clamp(84px,21vw,120px) !important}
+}
