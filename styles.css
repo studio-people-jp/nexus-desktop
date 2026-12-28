@@ -1602,3 +1602,28 @@ body{
     max-height:none;
   }
 }
+
+/* Rebalance desktop vertical space: size news to its content and give the app launcher the remainder. */
+@media (min-width:901px){
+  .workspace{
+    grid-template-rows:42px 260px max-content minmax(160px,1fr);
+    align-content:stretch;
+  }
+  .feed-panel{
+    height:auto;
+    align-self:start;
+    min-height:0;
+  }
+  .dashboard-grid{
+    flex:0 0 auto;
+    min-height:0;
+  }
+  .quick-access-panel{
+    height:auto;
+    min-height:160px;
+    align-self:stretch;
+  }
+  .app-pages{
+    min-height:0;
+  }
+}
