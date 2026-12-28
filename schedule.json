@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T16:59:28.974859+09:00",
-  "checkedAt": "2026-12-28T16:59:28.974862+09:00",
+  "updatedAt": "2026-12-28T17:00:42.255714+09:00",
+  "checkedAt": "2026-12-28T17:00:42.255731+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -126,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:59:28.974570+09:00",
+      "checkedAt": "2026-12-28T17:00:41.561222+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -186,7 +186,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:59:28.974570+09:00",
+      "checkedAt": "2026-12-28T17:00:41.561222+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VOCMaABHU3s"
     },
@@ -201,7 +201,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:59:28.974570+09:00",
+      "checkedAt": "2026-12-28T17:00:41.561222+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=RRzunGKx9a0"
     },
@@ -216,39 +216,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:59:28.974570+09:00",
+      "checkedAt": "2026-12-28T17:00:41.561222+09:00",
       "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
       "url": "https://www.youtube.com/watch?v=XQIBvvU5L6s"
     },
     {
       "start": "17:00",
       "date": "2026-12-28",
-      "startsAt": "2026-12-28T17:00:00+09:00",
+      "startsAt": "2026-12-28T08:00:09Z",
       "title": "【Vlog】世界最高峰のバイクレース『MotoGP』見てきた～～！！！",
       "talent": "輪堂千速",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:59:28.974570+09:00",
+      "checkedAt": "2026-12-28T17:00:41.561222+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=EvZOJQCFQLY"
-    },
-    {
-      "start": "17:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T17:00:00+09:00",
-      "title": "【#ホロドリ】ぷかふぁい克服🔥毎日１０連運勢チャレンジ！【ホロライブ/ ロボ子さん #ロボ子生放送】",
-      "talent": "ロボ子さん",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:59:28.974570+09:00",
-      "channelId": "UCDqI2jOz0weumE8s7paEk6g",
-      "url": "https://www.youtube.com/watch?v=Q_NllmArEZA"
     },
     {
       "start": "18:00",
@@ -261,7 +246,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:44:33.327310+09:00",
+      "checkedAt": "2026-12-28T17:00:41.561222+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=ypJBDDlh6AM"
     },
@@ -276,7 +261,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:39:16.052436+09:00",
+      "checkedAt": "2026-12-28T17:00:41.561222+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=hCPKCZZEXbo"
     },
@@ -291,7 +276,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:34:19.890621+09:00",
+      "checkedAt": "2026-12-28T17:00:41.561222+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=IiyYCPqXkoY"
     },
@@ -374,21 +359,6 @@
       "start": "20:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T20:00:00+09:00",
-      "title": "【FREE TALK】Birthday Aftertalk,  Fanproject Review, Talk, Talk, Talk, Anjay",
-      "talent": "Kobo",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "",
-      "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=OjjKAE_8rHA"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T20:00:00+09:00",
       "title": "【#VALORANT年末くじ 】　当たってくれえええええええ！！当選発表をみんなでウォッチパーティー　【鈴鳴つづり/ホロライブ/アソビ★まわり隊！】 #ホロライブ #アソビまわり隊 #つづり配達中",
       "talent": "鈴鳴つづり",
       "live": false,
@@ -399,6 +369,21 @@
       "checkedAt": "2026-12-28T13:44:18.810609+09:00",
       "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
       "url": "https://www.youtube.com/watch?v=2iLmnI8vt44"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T20:00:00+09:00",
+      "title": "【FREE TALK】Birthday Aftertalk,  Fanproject Review, Talk, Talk, Talk, Anjay",
+      "talent": "Kobo",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=OjjKAE_8rHA"
     },
     {
       "start": "20:00",
@@ -434,16 +419,16 @@
       "start": "21:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T21:00:00+09:00",
-      "title": "APEX｜第52回 #たかハルカスタム - 夜十神封魔 × 尾幌こま × MakaA",
-      "talent": "夜十神封魔",
+      "title": "【】大空警察2026：oozora police 2026【ホロライブ/大空スバル】",
+      "talent": "大空スバル",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:15:25.842327+09:00",
-      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
-      "url": "https://www.youtube.com/watch?v=r-r6vCWQals"
+      "checkedAt": "2026-12-28T16:09:18.744088+09:00",
+      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
+      "url": "https://www.youtube.com/watch?v=Cw94Sr0El3M"
     },
     {
       "start": "21:00",
@@ -464,16 +449,16 @@
       "start": "21:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T21:00:00+09:00",
-      "title": "【】大空警察2026：oozora police 2026【ホロライブ/大空スバル】",
-      "talent": "大空スバル",
+      "title": "APEX｜第52回 #たかハルカスタム - 夜十神封魔 × 尾幌こま × MakaA",
+      "talent": "夜十神封魔",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:09:18.744088+09:00",
-      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
-      "url": "https://www.youtube.com/watch?v=Cw94Sr0El3M"
+      "checkedAt": "2026-12-28T16:15:25.842327+09:00",
+      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
+      "url": "https://www.youtube.com/watch?v=r-r6vCWQals"
     },
     {
       "start": "21:55",
@@ -544,10 +529,10 @@
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "",
+      "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
+      "checkedAt": "2026-12-28T17:00:41.561222+09:00",
+      "channelId": "UCwL7dgTxKo8Y4RFIKWaf8gA",
       "url": "https://www.youtube.com/watch?v=TKs0w0n4eSY"
     },
     {
@@ -579,6 +564,21 @@
       "checkedAt": "2026-12-28T15:54:37.522366+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=oHghxcv7nSk"
+    },
+    {
+      "start": "07:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T07:00:00+09:00",
+      "title": "【 #朝こよ 】2026年最後⁉️な火曜日の朝も朝こよ！☀️ #313 【博衣こより/hololive】",
+      "talent": "博衣こより",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=nLs44SxEibc"
     },
     {
       "start": "11:00",
