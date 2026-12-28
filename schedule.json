@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T18:04:19.040188+09:00",
-  "checkedAt": "2026-12-28T18:04:19.040191+09:00",
+  "updatedAt": "2026-12-28T18:05:25.499902+09:00",
+  "checkedAt": "2026-12-28T18:05:25.499915+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -128,7 +128,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -188,7 +188,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VOCMaABHU3s"
     },
@@ -203,7 +203,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=RRzunGKx9a0"
     },
@@ -218,12 +218,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UCDqI2jOz0weumE8s7paEk6g",
       "url": "https://www.youtube.com/watch?v=Q_NllmArEZA"
     },
     {
-      "start": "18:00",
+      "start": "17:59",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T08:59:17Z",
       "title": "【 #運試しポカジャン杯 】12/29開催！年末運試しポカジャン杯出場者発表＆トーナメント抽選だよ～！🏆【博衣こより/ホロライブ】",
@@ -233,12 +233,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=hCPKCZZEXbo"
     },
     {
-      "start": "18:00",
+      "start": "17:59",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T08:59:25Z",
       "title": "【 GTA VI 】レース勝つぞ🚙初めてのグランド・セフト・オートVIの世界へ！#6 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
@@ -248,12 +248,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=IiyYCPqXkoY"
     },
     {
-      "start": "18:00",
+      "start": "17:59",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T08:59:46Z",
       "title": "【同時視聴】努力の煌めき、しかと焼き付けます！【＃holoAN/＃夢煌めけこより】",
@@ -263,7 +263,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UCozx5csNhCx1wsVq3SZVkBQ",
       "url": "https://www.youtube.com/watch?v=X4_LjD_GTtw"
     },
@@ -278,7 +278,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=Y1OdONXfcjo"
     },
@@ -293,24 +293,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=ypJBDDlh6AM"
     },
     {
-      "start": "19:00",
+      "start": "18:15",
       "date": "2026-12-28",
-      "startsAt": "2026-12-28T19:00:00+09:00",
-      "title": "【告知あり】＠アソビ大全で対決者募集！！！！！！！！！【ホロライブ/さくらみこ】",
-      "talent": "さくらみこ",
+      "startsAt": "2026-12-28T18:15:00+09:00",
+      "title": "- VCRSTORY の世界へ 。１３日目 -",
+      "talent": "羽継烏有",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
-      "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
-      "url": "https://www.youtube.com/watch?v=Uf11CVUwv_c"
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
+      "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
+      "url": "https://www.youtube.com/watch?v=-FBu6UgtLZI"
     },
     {
       "start": "19:00",
@@ -323,9 +323,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=MAcjU1CQT4o"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T19:00:00+09:00",
+      "title": "【告知あり】＠アソビ大全で対決者募集！！！！！！！！！【ホロライブ/さくらみこ】",
+      "talent": "さくらみこ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
+      "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
+      "url": "https://www.youtube.com/watch?v=Uf11CVUwv_c"
     },
     {
       "start": "19:00",
@@ -338,7 +353,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=O495sD4JkU4"
     },
@@ -353,24 +368,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
       "url": "https://www.youtube.com/watch?v=nDOwEzpcNMg"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T20:00:00+09:00",
-      "title": "【 #煩悩マシュマロ2026 】今年は新人ちゃんをゲストに迎えて!!煩悩108個供養!!【 ホロライブ / 宝鐘マリン・猫又おかゆ・綺々羅々ヴィヴィ・百灯キョーコ 】",
-      "talent": "猫又おかゆ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
-      "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
-      "url": "https://www.youtube.com/watch?v=_JLxKF83S-s"
     },
     {
       "start": "20:00",
@@ -398,24 +398,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T16:04:33.817027+09:00",
+      "checkedAt": "2026-12-28T18:05:25.499058+09:00",
       "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
       "url": "https://www.youtube.com/watch?v=kum0Q_NVf78"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T20:00:00+09:00",
-      "title": "【鳴潮】新たな国「ネオユニオン」をちょっと見ちゃおう！！ Ver.4.0（第5章）！！【尾丸ポルカ/ホロライブ】",
-      "talent": "尾丸ポルカ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:19:17.972756+09:00",
-      "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
-      "url": "https://www.youtube.com/watch?v=UMszqRsZEsw"
     },
     {
       "start": "20:00",
@@ -431,6 +416,36 @@
       "checkedAt": "2026-12-28T17:54:17.366667+09:00",
       "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
       "url": "https://www.youtube.com/watch?v=2iLmnI8vt44"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T20:00:00+09:00",
+      "title": "【 #煩悩マシュマロ2026 】今年は新人ちゃんをゲストに迎えて!!煩悩108個供養!!【 ホロライブ / 宝鐘マリン・猫又おかゆ・綺々羅々ヴィヴィ・百灯キョーコ 】",
+      "talent": "猫又おかゆ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T18:04:19.039850+09:00",
+      "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
+      "url": "https://www.youtube.com/watch?v=_JLxKF83S-s"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T20:00:00+09:00",
+      "title": "【鳴潮】新たな国「ネオユニオン」をちょっと見ちゃおう！！ Ver.4.0（第5章）！！【尾丸ポルカ/ホロライブ】",
+      "talent": "尾丸ポルカ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T14:19:17.972756+09:00",
+      "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
+      "url": "https://www.youtube.com/watch?v=UMszqRsZEsw"
     },
     {
       "start": "21:00",
@@ -451,21 +466,6 @@
       "start": "21:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T21:00:00+09:00",
-      "title": "【APEX LEGENDS】APEX ranked sess with DJ Pred &amp; Shotalover",
-      "talent": "Syrios",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "",
-      "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=DjxcONrc7Wo"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T21:00:00+09:00",
       "title": "【】大空警察2026：oozora police 2026【ホロライブ/大空スバル】",
       "talent": "大空スバル",
       "live": false,
@@ -476,6 +476,21 @@
       "checkedAt": "2026-12-28T16:09:18.744088+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=Cw94Sr0El3M"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T21:00:00+09:00",
+      "title": "【APEX LEGENDS】APEX ranked sess with DJ Pred &amp; Shotalover",
+      "talent": "Syrios",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=DjxcONrc7Wo"
     },
     {
       "start": "21:00",
