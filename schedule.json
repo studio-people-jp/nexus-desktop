@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T14:24:21.295534+09:00",
-  "checkedAt": "2026-12-28T14:24:21.295539+09:00",
+  "updatedAt": "2026-12-28T14:25:24.150744+09:00",
+  "checkedAt": "2026-12-28T14:25:24.150765+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -126,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:24:21.295022+09:00",
+      "checkedAt": "2026-12-28T14:25:23.237983+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -186,7 +186,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:24:21.295022+09:00",
+      "checkedAt": "2026-12-28T14:25:23.237983+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VOCMaABHU3s"
     },
@@ -201,7 +201,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T14:24:21.295022+09:00",
+      "checkedAt": "2026-12-28T14:25:23.237983+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=RRzunGKx9a0"
     },
@@ -374,6 +374,21 @@
       "start": "20:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T20:00:00+09:00",
+      "title": "【FREE TALK】Birthday Aftertalk,  Fanproject Review, Talk, Talk, Talk, Anjay",
+      "talent": "Kobo",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=OjjKAE_8rHA"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T20:00:00+09:00",
       "title": "【鳴潮】新たな国「ネオユニオン」をちょっと見ちゃおう！！ Ver.4.0（第5章）！！【尾丸ポルカ/ホロライブ】",
       "talent": "尾丸ポルカ",
       "live": false,
@@ -401,21 +416,6 @@
       "url": "https://www.youtube.com/watch?v=kum0Q_NVf78"
     },
     {
-      "start": "20:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T20:00:00+09:00",
-      "title": "【FREE TALK】Birthday Aftertalk,  Fanproject Review, Talk, Talk, Talk, Anjay",
-      "talent": "Kobo",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "",
-      "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=OjjKAE_8rHA"
-    },
-    {
       "start": "21:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T21:00:00+09:00",
@@ -434,21 +434,6 @@
       "start": "21:00",
       "date": "2026-12-28",
       "startsAt": "2026-12-28T21:00:00+09:00",
-      "title": "APEX｜第52回 #たかハルカスタム - 夜十神封魔 × 尾幌こま × MakaA",
-      "talent": "夜十神封魔",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T11:59:17.755522+09:00",
-      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
-      "url": "https://www.youtube.com/watch?v=r-r6vCWQals"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T21:00:00+09:00",
       "title": "【マイクラ】未知なる村に行って略奪してみたい😆🌳超初心者2時間チャレンジ‼️🔰【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
       "talent": "ACHRORA",
       "live": false,
@@ -459,6 +444,21 @@
       "checkedAt": "2026-12-28T14:14:19.813778+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=osU53SA9Y2g"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-28",
+      "startsAt": "2026-12-28T21:00:00+09:00",
+      "title": "APEX｜第52回 #たかハルカスタム - 夜十神封魔 × 尾幌こま × MakaA",
+      "talent": "夜十神封魔",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-28T11:59:17.755522+09:00",
+      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
+      "url": "https://www.youtube.com/watch?v=r-r6vCWQals"
     },
     {
       "start": "21:55",
@@ -531,7 +531,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T12:34:18.085715+09:00",
+      "checkedAt": "2026-12-28T14:25:23.237983+09:00",
       "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=E2ZelQb8bww"
     },
@@ -609,6 +609,21 @@
       "checkedAt": "2026-12-28T12:54:18.630691+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=0N64CuLsU6g"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T19:00:00+09:00",
+      "title": "今年最後は、宇宙で弾き語り🪐【 #UNIT_B / #清澄ライラ】",
+      "talent": "UNIT B",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=oHgTmf48z3Y"
     },
     {
       "start": "21:00",
