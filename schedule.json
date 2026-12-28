@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T13:47:15.993047+09:00",
-  "checkedAt": "2026-12-28T13:47:15.993050+09:00",
+  "updatedAt": "2026-12-28T13:48:35.078550+09:00",
+  "checkedAt": "2026-12-28T13:48:35.078553+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-SnalbMGYWA",
@@ -10,6 +10,7 @@
     "https://www.youtube.com/watch?v=3-FPCt07sME",
     "https://www.youtube.com/watch?v=3XoIGqQvtFo",
     "https://www.youtube.com/watch?v=4PqevUCKY1k",
+    "https://www.youtube.com/watch?v=4QRO6ts6CSc",
     "https://www.youtube.com/watch?v=4YU9h5Oz7oY",
     "https://www.youtube.com/watch?v=4t92Z3RKD4A",
     "https://www.youtube.com/watch?v=5ZWKQl7Wh9E",
@@ -123,7 +124,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T13:47:15.992745+09:00",
+      "checkedAt": "2026-12-28T13:48:35.078292+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -183,7 +184,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T13:47:15.992745+09:00",
+      "checkedAt": "2026-12-28T13:48:35.078292+09:00",
       "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
       "url": "https://www.youtube.com/watch?v=4zbo6LErkJk"
     },
@@ -198,24 +199,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T13:47:15.992745+09:00",
+      "checkedAt": "2026-12-28T13:48:35.078292+09:00",
       "channelId": "UCozx5csNhCx1wsVq3SZVkBQ",
       "url": "https://www.youtube.com/watch?v=UtXDlk7ie-I"
-    },
-    {
-      "start": "12:02",
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T03:02:09Z",
-      "title": "【歌枠】今年最後のオタクギャル歌枠【 #UNIT_B / #宵凪ネオン】",
-      "talent": "UNIT B",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-28T13:47:15.992745+09:00",
-      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
-      "url": "https://www.youtube.com/watch?v=4QRO6ts6CSc"
     },
     {
       "start": "13:00",
@@ -228,7 +214,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T13:47:15.992745+09:00",
+      "checkedAt": "2026-12-28T13:48:35.078292+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VOCMaABHU3s"
     },
@@ -393,7 +379,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-28T13:47:15.992745+09:00",
+      "checkedAt": "2026-12-28T13:48:35.078292+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=UMszqRsZEsw"
     },
