@@ -213,6 +213,17 @@ def parse_scheduled_start(stream: dict) -> datetime | None:
             return None
 
 
+def is_expired_unarchived_stream(stream: dict, now: datetime) -> bool:
+    """Expire archive-less streams after a conservative 12-hour safety window."""
+    title = str(stream.get("title") or "").casefold()
+    if "アーカイブなし" not in title and "unarchived" not in title:
+        return False
+    scheduled_start = parse_scheduled_start(stream)
+    if scheduled_start is None:
+        return False
+    return now - scheduled_start > timedelta(hours=12)
+
+
 def is_priority_stream(stream: dict, now: datetime) -> bool:
     if stream.get("live") or stream.get("availability") == "end_pending":
         return True
@@ -482,6 +493,12 @@ def main() -> None:
             "_holodule_live": holodule_live,
         }
 
+        # Archive-less broadcasts cannot leave a replay behind to establish
+        # their end state. Expire them after 12 hours to prevent stale LIVE rows.
+        if is_expired_unarchived_stream(candidate, now):
+            ended_urls.add(url)
+            continue
+
         # Retain the existing 30-minute grace period for a delayed broadcast;
         # older non-live cards are no longer useful in the dashboard list.
         if (
@@ -500,6 +517,9 @@ def main() -> None:
         if url in candidates_by_url or previous.get("actualEndTime"):
             continue
         if previous.get("live") or previous.get("availability") == "end_pending":
+            if is_expired_unarchived_stream(previous, now):
+                ended_urls.add(url)
+                continue
             candidate = dict(previous)
             candidate["_holodule_live"] = False
             candidates_by_url[url] = candidate
