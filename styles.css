@@ -1771,49 +1771,64 @@ body{
   text-align:center;
 }
 
-/* Stable full-width paging: each app page occupies exactly the visible viewport. */
-.quick-access-panel,
-.app-pages,
-.app-page,
-.app-page-main,
-.app-page-secondary,
-.app-launcher-grid,
-.quick-access-grid{
+/* Quick Access width architecture: the panel defines one viewport and each page fills it exactly. */
+.quick-access-panel{
+  display:flex;
+  flex-direction:column;
+  width:100%;
   min-width:0;
   max-width:100%;
   box-sizing:border-box;
+  justify-self:stretch;
 }
 .app-pages{
-  display:grid;
-  grid-auto-flow:column;
-  grid-auto-columns:100%;
-  grid-template-rows:minmax(0,1fr);
+  display:flex;
+  flex:1 1 auto;
   width:100%;
-  flex:1 1 0%;
+  min-width:0;
+  max-width:100%;
+  box-sizing:border-box;
   overflow-x:auto;
   overflow-y:hidden;
   scroll-snap-type:x mandatory;
   overscroll-behavior-x:contain;
+  scrollbar-width:none;
+  -ms-overflow-style:none;
 }
+.app-pages::-webkit-scrollbar{display:none}
 .app-pages > .app-page{
+  flex:0 0 100%;
   width:100%;
   min-width:0;
   max-width:100%;
+  box-sizing:border-box;
   scroll-snap-align:start;
 }
+.app-page-main,
+.app-page-secondary{
+  min-width:0;
+  max-width:100%;
+  box-sizing:border-box;
+}
 .app-page-main .quick-access-grid{
+  display:grid;
+  flex:1 1 100%;
   width:100%;
+  min-width:0;
+  max-width:100%;
+  margin:0;
+  box-sizing:border-box;
   grid-template-columns:repeat(3,minmax(0,1fr));
+}
+.quick-access-grid,
+.app-launcher-grid{
+  min-width:0;
+  max-width:100%;
+  box-sizing:border-box;
 }
 .quick-access-grid > *,
 .app-launcher-grid > *{
   min-width:0;
-}
-
-
-/* Width experiment: give the primary app grid 16px of extra horizontal room. */
-.app-page-main .quick-access-grid{
-  width:calc(100% + 16px);
-  max-width:none;
-  margin-left:-8px;
+  max-width:100%;
+  box-sizing:border-box;
 }
