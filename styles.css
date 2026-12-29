@@ -1809,3 +1809,11 @@ body{
 .app-launcher-grid > *{
   min-width:0;
 }
+
+
+/* Width experiment: give the primary app grid 16px of extra horizontal room. */
+.app-page-main .quick-access-grid{
+  width:calc(100% + 16px);
+  max-width:none;
+  margin-left:-8px;
+}
