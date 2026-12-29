@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T08:24:20.526878+09:00",
-  "checkedAt": "2026-12-30T08:24:20.526887+09:00",
+  "updatedAt": "2026-12-30T08:27:16.907283+09:00",
+  "checkedAt": "2026-12-30T08:27:16.907285+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -27,6 +27,7 @@
     "https://www.youtube.com/watch?v=O37hq_wDCbk",
     "https://www.youtube.com/watch?v=OkGRwxRKTaM",
     "https://www.youtube.com/watch?v=OmtGDXv3IRA",
+    "https://www.youtube.com/watch?v=R19rLpQUwlw",
     "https://www.youtube.com/watch?v=ReErTs5nBf8",
     "https://www.youtube.com/watch?v=SRkNCP_CprY",
     "https://www.youtube.com/watch?v=TAeTnt0UTC8",
@@ -74,24 +75,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:24:20.526168+09:00",
+      "checkedAt": "2026-12-30T08:27:16.907007+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
-    },
-    {
-      "start": "05:02",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-29T20:02:14Z",
-      "title": "🔴LIVE |【FINAL FANTASY XIV Online】First Heavensward Raids + Treasure Maps 🌱 | #ad 💄👧 (Spoiler Alert)",
-      "talent": "Elizabeth",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:24:20.526168+09:00",
-      "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
-      "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
     },
     {
       "start": "06:55",
@@ -104,7 +90,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:24:20.526168+09:00",
+      "checkedAt": "2026-12-30T08:27:16.907007+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=S92iuTTukGM"
     },
@@ -119,7 +105,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:24:20.526168+09:00",
+      "checkedAt": "2026-12-30T08:27:16.907007+09:00",
       "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
       "url": "https://www.youtube.com/watch?v=NLdjUaeY_P8"
     },
@@ -269,7 +255,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T06:49:15.344852+09:00",
+      "checkedAt": "2026-12-30T08:27:16.907007+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=tTnqH8uCJmQ"
     },
