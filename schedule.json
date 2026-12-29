@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T18:38:19.501637+09:00",
-  "checkedAt": "2026-12-29T18:38:19.501641+09:00",
+  "updatedAt": "2026-12-29T18:40:29.729955+09:00",
+  "checkedAt": "2026-12-29T18:40:29.729974+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -121,7 +121,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:38:19.501161+09:00",
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -181,7 +181,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:38:19.501161+09:00",
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=39qSb_NyF2g"
     },
@@ -196,7 +196,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:38:19.501161+09:00",
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=U8s6Wr5ISUE"
     },
@@ -211,7 +211,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:38:19.501161+09:00",
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=H-FTjeks3Qs"
     },
@@ -226,7 +226,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:38:19.501161+09:00",
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=GZYY6TRT_0A"
     },
@@ -241,7 +241,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:38:19.501161+09:00",
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=JecTdklOMi4"
     },
@@ -256,7 +256,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:38:19.501161+09:00",
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
       "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
       "url": "https://www.youtube.com/watch?v=6j3JiB5DMJU"
     },
@@ -271,7 +271,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:38:19.501161+09:00",
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
       "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
       "url": "https://www.youtube.com/watch?v=Xr3VRpN65qw"
     },
@@ -286,24 +286,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:38:19.501161+09:00",
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=oHgTmf48z3Y"
-    },
-    {
-      "start": "19:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T19:00:00+09:00",
-      "title": "2026年の尻締めを行います。マスターチャレンジいくぞおおおおおお #スト6 【一条莉々華/hololive ReGLOSS】",
-      "talent": "一条莉々華",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:38:19.501161+09:00",
-      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
-      "url": "https://www.youtube.com/watch?v=v3PEWH4_WQk"
     },
     {
       "start": "19:00",
@@ -316,9 +301,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:38:19.501161+09:00",
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=KWaBhDGndAY"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T19:00:00+09:00",
+      "title": "2026年の尻締めを行います。マスターチャレンジいくぞおおおおおお #スト6 【一条莉々華/hololive ReGLOSS】",
+      "talent": "一条莉々華",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
+      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
+      "url": "https://www.youtube.com/watch?v=v3PEWH4_WQk"
     },
     {
       "start": "20:00",
@@ -429,8 +429,23 @@
       "start": "21:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T21:00:00+09:00",
-      "title": "【 忘年会＆振り返り 】メンバー限定で年の瀬にルーナイト達と呑むのらあああ！！！🍶⛄【姫森ルーナ/ホロライブ】",
-      "talent": "姫森ルーナ",
+      "title": "【 #わためふれあい凸待ち 】角巻わため7周年記念！凸待ちします！！告知あり！！【角巻わため/ホロライブ４期生】",
+      "talent": "角巻わため",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T15:59:17.066653+09:00",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "url": "https://www.youtube.com/watch?v=MMRkXBFCWDA"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T21:00:00+09:00",
+      "title": "【配信予定】ぺこ！【ホロライブ/兎田ぺこら】",
+      "talent": "兎田ぺこら",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
@@ -438,7 +453,7 @@
       "actualEndTime": null,
       "checkedAt": null,
       "channelId": "",
-      "url": "https://www.youtube.com/watch?v=TAeTnt0UTC8"
+      "url": "https://www.youtube.com/watch?v=O37hq_wDCbk"
     },
     {
       "start": "21:00",
@@ -459,16 +474,16 @@
       "start": "21:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T21:00:00+09:00",
-      "title": "【 #わためふれあい凸待ち 】角巻わため7周年記念！凸待ちします！！告知あり！！【角巻わため/ホロライブ４期生】",
-      "talent": "角巻わため",
+      "title": "【 忘年会＆振り返り 】メンバー限定で年の瀬にルーナイト達と呑むのらあああ！！！🍶⛄【姫森ルーナ/ホロライブ】",
+      "talent": "姫森ルーナ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "upcoming",
+      "broadcastState": "",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T15:59:17.066653+09:00",
-      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
-      "url": "https://www.youtube.com/watch?v=MMRkXBFCWDA"
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=TAeTnt0UTC8"
     },
     {
       "start": "22:00",
@@ -489,21 +504,6 @@
       "start": "05:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T05:00:00+09:00",
-      "title": "【FINAL FANTASY XIV】TREASURE MAPS! ALEXANDER! MY SPROUT FINISHING HEAVENSWARD! #ad",
-      "talent": "Gigi",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:19:17.901806+09:00",
-      "channelId": "UCDHABijvPBnJm7F-KlNME3w",
-      "url": "https://www.youtube.com/watch?v=SRkNCP_CprY"
-    },
-    {
-      "start": "05:00",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T05:00:00+09:00",
       "title": "🔴LIVE |【FINAL FANTASY XIV Online】First Heavensward Raids + Treasure Maps 🌱 | #ad 💄👧 (Spoiler Alert)",
       "talent": "Elizabeth",
       "live": false,
@@ -516,6 +516,21 @@
       "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
     },
     {
+      "start": "05:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T05:00:00+09:00",
+      "title": "【FINAL FANTASY XIV】TREASURE MAPS! ALEXANDER! MY SPROUT FINISHING HEAVENSWARD! #ad",
+      "talent": "Gigi",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T18:19:17.901806+09:00",
+      "channelId": "UCDHABijvPBnJm7F-KlNME3w",
+      "url": "https://www.youtube.com/watch?v=SRkNCP_CprY"
+    },
+    {
       "start": "07:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T07:00:00+09:00",
@@ -526,7 +541,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:24:18.166541+09:00",
+      "checkedAt": "2026-12-29T18:40:29.136673+09:00",
       "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
       "url": "https://www.youtube.com/watch?v=NLdjUaeY_P8"
     },
