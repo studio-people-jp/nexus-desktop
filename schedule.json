@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T13:49:31.062990+09:00",
-  "checkedAt": "2026-12-29T13:49:31.062994+09:00",
+  "updatedAt": "2026-12-29T13:50:31.179559+09:00",
+  "checkedAt": "2026-12-29T13:50:31.179582+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -112,7 +112,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:49:31.062701+09:00",
+      "checkedAt": "2026-12-29T13:50:30.093299+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -172,7 +172,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:49:31.062701+09:00",
+      "checkedAt": "2026-12-29T13:50:30.093299+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=pIMwdtCEFjI"
     },
@@ -187,7 +187,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:49:31.062701+09:00",
+      "checkedAt": "2026-12-29T13:50:30.093299+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=5I5jYuo5iOs"
     },
@@ -202,7 +202,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:49:31.062701+09:00",
+      "checkedAt": "2026-12-29T13:50:30.093299+09:00",
       "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
       "url": "https://www.youtube.com/watch?v=Ul5Cziu6kRE"
     },
@@ -217,7 +217,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:49:31.062701+09:00",
+      "checkedAt": "2026-12-29T13:50:30.093299+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VVdz-kcfmM8"
     },
@@ -232,7 +232,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:49:31.062701+09:00",
+      "checkedAt": "2026-12-29T13:50:30.093299+09:00",
       "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
       "url": "https://www.youtube.com/watch?v=2GhBLC2qpBk"
     },
@@ -247,7 +247,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:49:31.062701+09:00",
+      "checkedAt": "2026-12-29T13:50:30.093299+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=tcAAy4qWsW4"
     },
@@ -345,21 +345,6 @@
       "start": "18:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T18:00:00+09:00",
-      "title": "【#GooglePlay大感謝祭】ドット絵がかわいい！ウマ娘の謎解きに挑戦【水宮枢／ホロライブ】",
-      "talent": "水宮枢",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:24:29.188230+09:00",
-      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
-      "url": "https://www.youtube.com/watch?v=JecTdklOMi4"
-    },
-    {
-      "start": "18:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T18:00:00+09:00",
       "title": "【🔒メン限】わしとまったり年末を過ごすのじゃ【ホロライブ/熱千めら】",
       "talent": "熱千めら",
       "live": false,
@@ -372,19 +357,19 @@
       "url": "https://www.youtube.com/watch?v=H-FTjeks3Qs"
     },
     {
-      "start": "19:00",
+      "start": "18:00",
       "date": "2026-12-29",
-      "startsAt": "2026-12-29T19:00:00+09:00",
-      "title": "2026年の尻締めを行います。マスターチャレンジいくぞおおおおおお #スト6 【一条莉々華/hololive ReGLOSS】",
-      "talent": "一条莉々華",
+      "startsAt": "2026-12-29T18:00:00+09:00",
+      "title": "【#GooglePlay大感謝祭】ドット絵がかわいい！ウマ娘の謎解きに挑戦【水宮枢／ホロライブ】",
+      "talent": "水宮枢",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:34:20.213869+09:00",
-      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
-      "url": "https://www.youtube.com/watch?v=v3PEWH4_WQk"
+      "checkedAt": "2026-12-29T13:24:29.188230+09:00",
+      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+      "url": "https://www.youtube.com/watch?v=JecTdklOMi4"
     },
     {
       "start": "19:00",
@@ -402,34 +387,19 @@
       "url": "https://www.youtube.com/watch?v=oHgTmf48z3Y"
     },
     {
-      "start": "20:00",
+      "start": "19:00",
       "date": "2026-12-29",
-      "startsAt": "2026-12-29T20:00:00+09:00",
-      "title": "【こあいゲーム】ふざけすぎたホラゲー（バカゲー）－Scawy Game【獅白ぼたん/ホロライブ】",
-      "talent": "獅白ぼたん",
+      "startsAt": "2026-12-29T19:00:00+09:00",
+      "title": "2026年の尻締めを行います。マスターチャレンジいくぞおおおおおお #スト6 【一条莉々華/hololive ReGLOSS】",
+      "talent": "一条莉々華",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:49:31.062701+09:00",
-      "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
-      "url": "https://www.youtube.com/watch?v=Vi6s4d8Apak"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T20:00:00+09:00",
-      "title": "【 #運試しポカジャン杯 】2026年最後に一番運が良く、豪華景品を手にするのは誰だ⁉️【博衣こよりほか/ホロライブ】",
-      "talent": "博衣こより",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:41:19.103824+09:00",
-      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
-      "url": "https://www.youtube.com/watch?v=OkGRwxRKTaM"
+      "checkedAt": "2026-12-29T13:34:20.213869+09:00",
+      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
+      "url": "https://www.youtube.com/watch?v=v3PEWH4_WQk"
     },
     {
       "start": "20:00",
@@ -462,6 +432,36 @@
       "url": "https://www.youtube.com/watch?v=WnXaCJhhP1E"
     },
     {
+      "start": "20:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T20:00:00+09:00",
+      "title": "【こあいゲーム】ふざけすぎたホラゲー（バカゲー）－Scawy Game【獅白ぼたん/ホロライブ】",
+      "talent": "獅白ぼたん",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T13:49:31.062701+09:00",
+      "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
+      "url": "https://www.youtube.com/watch?v=Vi6s4d8Apak"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T20:00:00+09:00",
+      "title": "【 #運試しポカジャン杯 】2026年最後に一番運が良く、豪華景品を手にするのは誰だ⁉️【博衣こよりほか/ホロライブ】",
+      "talent": "博衣こより",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T13:41:19.103824+09:00",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "url": "https://www.youtube.com/watch?v=OkGRwxRKTaM"
+    },
+    {
       "start": "20:15",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T20:15:00+09:00",
@@ -472,7 +472,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T11:34:18.307117+09:00",
+      "checkedAt": "2026-12-29T13:50:30.093299+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=XTqcQtOHX-c"
     },
@@ -520,6 +520,21 @@
       "checkedAt": "2026-12-29T12:08:18.808249+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
+    },
+    {
+      "start": "07:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T07:00:00+09:00",
+      "title": "[POWERWASH SIMULATOR 2] GIVE HIM TO ME AUGGHHH",
+      "talent": "Bettel",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=NLdjUaeY_P8"
     },
     {
       "start": "11:00",
