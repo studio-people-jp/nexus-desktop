@@ -1,50 +1,41 @@
 {
-  "updatedAt": "2026-12-29T21:34:36+09:00",
-  "checkedAt": "2026-12-29T22:39:44+09:00",
+  "updatedAt": "2026-12-29T22:39:23+09:00",
+  "checkedAt": "2026-12-29T22:39:23+09:00",
   "items": [
     {
-      "title": "ソウルの「2026 ペンフェスト」に文具60ブランドが参加 - 내외경제TV",
-      "brand": "",
-      "publishedAt": "2026-12-29",
-      "summary": "ソウルの「2026 ペンフェスト」に文具60ブランドが参加 내외경제TV",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYTBhY1hCdDgzbmstblljSGQwZGpmMkc5bGQydmtjT040NVVDZGtoM1ptS2dEYTBUYlVEeF9MTjBaTkFndXo1MVEzNnRkUkZIUVRiRmFPVjRyeGJQUVpVMVBuZlVEX2owY3NZOG1Wdw?oc=5",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
       "title": "【新製品】ペンを「探す・取り出す」手間をゼロへ。開くと3段に並ぶペンケース",
-      "brand": "",
+      "brand": "レイメイ藤井",
       "publishedAt": "2026-12-29",
-      "summary": "レイメイ藤井は、フタを開くと内部のポケットが段差状に広がる新構造のペンケース「ピックステップペンケース」（税込2,860円）を、2027年1月下旬に発売する。カラーはブラック、カーキ、ネイビー、グレー、アイボリーの5色。",
+      "summary": "文具のとびらが12月29日に紹介。レイメイ藤井の「ピックステップペンケース」は独自の3段仕切り「ひな壇ステップ構造」でペンを見つけやすくし、底部に消しゴム・替芯用スペースも備える。メーカー発表日は12月15日、発売は2027年1月下旬。税込2,860円、ブラック・カーキ・ネイビー・グレー・アイボリーの5色。専門メディア記事を出典とし、仕様・価格・発売時期はメーカー公式発表で照合。",
       "url": "https://www.buntobi.com/articles/entry/news/023096/",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "officialUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/32_FY1581/main.html",
+      "category": "ペンケース",
+      "price": "2,860円（税込）",
+      "releaseDate": "2027年1月下旬",
+      "sourceType": "industry_media",
+      "productName": "ピックステップペンケース",
+      "manufacturer": "レイメイ藤井",
+      "productImageUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/32_FY1581/images/main01.jpg",
+      "productPrice": "2,860円（税込）",
+      "productReleaseDate": "2027年1月下旬",
+      "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/32_FY1581/main.html"
     },
     {
-      "title": "【新製品】アクセサリー感覚で持ち歩ける！LEDライト付きミニトイカメラ2種",
-      "brand": "",
-      "publishedAt": "2026-12-29",
-      "summary": "ナカバヤシは、「ナカメラシリーズ」の第2弾として、LEDライト機能を搭載したミニトイカメラ「トイナカメラ class」、「トイナカメラ selfie」（各税込9,625円）を2026年12月に発売。 『ナカメラシリーズ』を楽天でチェック 『ナカメラシリーズ』をAmazonでチェック",
-      "url": "https://www.buntobi.com/articles/entry/news/023079/",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "【2026年Bun2大賞】ベスト文具2位「キャンパス ペンのように持ち運べるブッククリップ」（コクヨ）受賞インタビュー",
-      "brand": "",
-      "publishedAt": "2026-12-29",
-      "summary": "弊社では毎年、文具ファンの投票によりその年のベスト文具を決定する「Bun2大賞」を実施しているが、今年も「2026年Bun2大賞」の投票結果がまとまり、弊社発行の文具のフリーマガジン「Bun2」12月号や本サイトでベスト文具30を発表している（投票結果はこちら）。 2026年のベスト文具に選ばれた30点の文具の中から、上位3点の文具について受賞インタビューを実施。今回は、2位に選ばれたコクヨのブッククリップ「キャンパス ペンのように持ち運べるブッククリップ」のインタビューを掲載する。 『キャンパス ペンのように持ち",
-      "url": "https://www.buntobi.com/articles/entry/stationery/023069/",
-      "category": "文房具",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "title": "レイメイ藤井、働くシーンに合わせて選べる「ワークスタイルグッズ」シリーズを発表",
+      "brand": "レイメイ藤井",
+      "publishedAt": "2026-12-22",
+      "summary": "2026年12月22日発表。2027年2月上旬発売のバッグ＆ポーチシリーズ。デスクポーチは文具やガジェットをまとめて収納できる。デスクポーチは税込2,640円、チャコールブラック・グリーン・ベージュの3色。シリーズにはデスクトート、A4オープンデスクバッグ、2WAYワークポーチ、ループミニポーチも含む。",
+      "url": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html",
+      "category": "デスク収納・ポーチ",
+      "price": "デスクポーチ 2,640円（税込）",
+      "releaseDate": "2027年2月上旬",
+      "sourceType": "official",
+      "productName": "ワークスタイルグッズ（デスクポーチ）",
+      "manufacturer": "レイメイ藤井",
+      "productImageUrl": "",
+      "productPrice": "2,640円（税込）",
+      "productReleaseDate": "2027年2月上旬",
+      "productUrl": "https://www.raymay.co.jp/bungu/contents/release/2026/34_work-style/main.html"
     }
   ]
 }
