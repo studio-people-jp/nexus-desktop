@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T16:04:19.593256+09:00",
-  "checkedAt": "2026-12-29T16:04:19.593259+09:00",
+  "updatedAt": "2026-12-29T16:05:24.577948+09:00",
+  "checkedAt": "2026-12-29T16:05:24.577969+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -116,7 +116,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T16:04:19.592962+09:00",
+      "checkedAt": "2026-12-29T16:05:23.862360+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -176,7 +176,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T16:04:19.592962+09:00",
+      "checkedAt": "2026-12-29T16:05:23.862360+09:00",
       "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
       "url": "https://www.youtube.com/watch?v=Ul5Cziu6kRE"
     },
@@ -191,7 +191,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T16:04:19.592962+09:00",
+      "checkedAt": "2026-12-29T16:05:23.862360+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=tcAAy4qWsW4"
     },
@@ -206,7 +206,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T16:04:19.592962+09:00",
+      "checkedAt": "2026-12-29T16:05:23.862360+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=39qSb_NyF2g"
     },
@@ -221,7 +221,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T16:04:19.592962+09:00",
+      "checkedAt": "2026-12-29T16:05:23.862360+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=h6B8546-s1U"
     },
@@ -236,7 +236,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T16:04:19.592962+09:00",
+      "checkedAt": "2026-12-29T16:05:23.862360+09:00",
       "channelId": "UCQ0UDLQCjY0rmuxCDE38FGg",
       "url": "https://www.youtube.com/watch?v=t_tjYyEuAtc"
     },
@@ -251,7 +251,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T16:04:19.592962+09:00",
+      "checkedAt": "2026-12-29T16:05:23.862360+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=0N64CuLsU6g"
     },
@@ -266,24 +266,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T16:04:19.592962+09:00",
+      "checkedAt": "2026-12-29T16:05:23.862360+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=U8s6Wr5ISUE"
-    },
-    {
-      "start": "18:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T18:00:00+09:00",
-      "title": "【#GooglePlay大感謝祭】ドット絵がかわいい！ウマ娘の謎解きに挑戦【水宮枢／ホロライブ】",
-      "talent": "水宮枢",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T15:24:17.863120+09:00",
-      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
-      "url": "https://www.youtube.com/watch?v=JecTdklOMi4"
     },
     {
       "start": "18:00",
@@ -314,6 +299,21 @@
       "checkedAt": "2026-12-29T15:19:18.732759+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=H-FTjeks3Qs"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T18:00:00+09:00",
+      "title": "【#GooglePlay大感謝祭】ドット絵がかわいい！ウマ娘の謎解きに挑戦【水宮枢／ホロライブ】",
+      "talent": "水宮枢",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T15:24:17.863120+09:00",
+      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+      "url": "https://www.youtube.com/watch?v=JecTdklOMi4"
     },
     {
       "start": "19:00",
@@ -349,21 +349,6 @@
       "start": "20:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T20:00:00+09:00",
-      "title": "【初心者ソロARK】#8　今日こそ洞窟探索っ！！バリオニクスはどこにいるの😭   【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 ＃ASA",
-      "talent": "ACHRORA",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T15:34:20.510171+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=9BzJy19gkSg"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T20:00:00+09:00",
       "title": "【#運試しポカジャン杯】！！運だけは自信あります！！【白銀ノエル/ホロライブ】",
       "talent": "白銀ノエル",
       "live": false,
@@ -379,16 +364,16 @@
       "start": "20:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T20:00:00+09:00",
-      "title": "【 #運試しポカジャン杯 】2026年最後に一番運が良く、豪華景品を手にするのは誰だ⁉️【博衣こよりほか/ホロライブ】",
-      "talent": "博衣こより",
+      "title": "【 #運試しポカジャン杯 】2026年！最後の運試し！豪運こい！！【響咲リオナ/ホロライブ】#ホロドリ",
+      "talent": "響咲リオナ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "upcoming",
+      "broadcastState": "",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T15:39:17.499588+09:00",
-      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
-      "url": "https://www.youtube.com/watch?v=OkGRwxRKTaM"
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=hTMKcfsFvLM"
     },
     {
       "start": "20:00",
@@ -404,6 +389,36 @@
       "checkedAt": "2026-12-29T15:44:19.794764+09:00",
       "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
       "url": "https://www.youtube.com/watch?v=Vi6s4d8Apak"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T20:00:00+09:00",
+      "title": "【初心者ソロARK】#8　今日こそ洞窟探索っ！！バリオニクスはどこにいるの😭   【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 ＃ASA",
+      "talent": "ACHRORA",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T15:34:20.510171+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=9BzJy19gkSg"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T20:00:00+09:00",
+      "title": "【 #運試しポカジャン杯 】2026年最後に一番運が良く、豪華景品を手にするのは誰だ⁉️【博衣こよりほか/ホロライブ】",
+      "talent": "博衣こより",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T15:39:17.499588+09:00",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "url": "https://www.youtube.com/watch?v=OkGRwxRKTaM"
     },
     {
       "start": "20:15",
@@ -424,21 +439,6 @@
       "start": "21:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T21:00:00+09:00",
-      "title": "【CHADCast】EPISODE 5 - END OF THE YEAR FESTIVE DRUNK KARAOKE【Self 3D Booth】",
-      "talent": "IRyS",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T12:04:19.066560+09:00",
-      "channelId": "UC8rcEBzJSleTkf_-agPM20g",
-      "url": "https://www.youtube.com/watch?v=fNng7jK7k7s"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T21:00:00+09:00",
       "title": "【 #わためふれあい凸待ち 】角巻わため7周年記念！凸待ちします！！告知あり！！【角巻わため/ホロライブ４期生】",
       "talent": "角巻わため",
       "live": false,
@@ -451,6 +451,21 @@
       "url": "https://www.youtube.com/watch?v=MMRkXBFCWDA"
     },
     {
+      "start": "21:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T21:00:00+09:00",
+      "title": "【CHADCast】EPISODE 5 - END OF THE YEAR FESTIVE DRUNK KARAOKE【Self 3D Booth】",
+      "talent": "IRyS",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T12:04:19.066560+09:00",
+      "channelId": "UC8rcEBzJSleTkf_-agPM20g",
+      "url": "https://www.youtube.com/watch?v=fNng7jK7k7s"
+    },
+    {
       "start": "05:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T05:00:00+09:00",
@@ -461,7 +476,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T12:08:18.808249+09:00",
+      "checkedAt": "2026-12-29T16:05:23.862360+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
     },
@@ -554,6 +569,21 @@
       "checkedAt": "2026-12-29T14:12:30.871750+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=iC58I_17J0g"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T19:00:00+09:00",
+      "title": "？？？　covered by 鈴鳴つづり ホロライブ",
+      "talent": "鈴鳴つづり",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=FPcUV-QbusI"
     },
     {
       "start": "19:00",
