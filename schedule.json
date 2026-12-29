@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T17:24:20.907474+09:00",
-  "checkedAt": "2026-12-29T17:24:20.907480+09:00",
+  "updatedAt": "2026-12-29T17:25:37.880409+09:00",
+  "checkedAt": "2026-12-29T17:25:37.880434+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -121,7 +121,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T17:24:20.907029+09:00",
+      "checkedAt": "2026-12-29T17:25:37.490420+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -181,7 +181,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T17:24:20.907029+09:00",
+      "checkedAt": "2026-12-29T17:25:37.490420+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=39qSb_NyF2g"
     },
@@ -196,24 +196,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T17:24:20.907029+09:00",
+      "checkedAt": "2026-12-29T17:25:37.490420+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=U8s6Wr5ISUE"
-    },
-    {
-      "start": "18:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T18:00:00+09:00",
-      "title": "【🔒メン限】わしとまったり年末を過ごすのじゃ【ホロライブ/熱千めら】",
-      "talent": "熱千めら",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T17:24:20.907029+09:00",
-      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
-      "url": "https://www.youtube.com/watch?v=H-FTjeks3Qs"
     },
     {
       "start": "18:00",
@@ -226,9 +211,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T17:24:20.907029+09:00",
+      "checkedAt": "2026-12-29T17:25:37.490420+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=JecTdklOMi4"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T18:00:00+09:00",
+      "title": "【🔒メン限】わしとまったり年末を過ごすのじゃ【ホロライブ/熱千めら】",
+      "talent": "熱千めら",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T17:25:37.490420+09:00",
+      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
+      "url": "https://www.youtube.com/watch?v=H-FTjeks3Qs"
     },
     {
       "start": "18:00",
@@ -241,7 +241,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T17:24:20.907029+09:00",
+      "checkedAt": "2026-12-29T17:25:37.490420+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=GZYY6TRT_0A"
     },
@@ -289,21 +289,6 @@
       "checkedAt": "2026-12-29T13:34:20.213869+09:00",
       "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
       "url": "https://www.youtube.com/watch?v=v3PEWH4_WQk"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T20:00:00+09:00",
-      "title": "【 #運試しポカジャン杯 】2026年最後に一番運が良く、豪華景品を手にするのは誰だ⁉️【博衣こよりほか/ホロライブ】",
-      "talent": "博衣こより",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T15:39:17.499588+09:00",
-      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
-      "url": "https://www.youtube.com/watch?v=OkGRwxRKTaM"
     },
     {
       "start": "20:00",
@@ -364,6 +349,21 @@
       "checkedAt": "2026-12-29T15:34:20.510171+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=9BzJy19gkSg"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T20:00:00+09:00",
+      "title": "【 #運試しポカジャン杯 】2026年最後に一番運が良く、豪華景品を手にするのは誰だ⁉️【博衣こよりほか/ホロライブ】",
+      "talent": "博衣こより",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T15:39:17.499588+09:00",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "url": "https://www.youtube.com/watch?v=OkGRwxRKTaM"
     },
     {
       "start": "20:15",
@@ -429,21 +429,6 @@
       "start": "05:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T05:00:00+09:00",
-      "title": "🔴LIVE |【FINAL FANTASY XIV Online】First Heavensward Raids + Treasure Maps 🌱 | #ad 💄👧 (Spoiler Alert)",
-      "talent": "Elizabeth",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T16:09:18.874867+09:00",
-      "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
-      "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
-    },
-    {
-      "start": "05:00",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T05:00:00+09:00",
       "title": "【FINAL FANTASY XIV】TREASURE MAPS! ALEXANDER! MY SPROUT FINISHING HEAVENSWARD! #ad",
       "talent": "Gigi",
       "live": false,
@@ -454,6 +439,21 @@
       "checkedAt": null,
       "channelId": "",
       "url": "https://www.youtube.com/watch?v=SRkNCP_CprY"
+    },
+    {
+      "start": "05:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T05:00:00+09:00",
+      "title": "🔴LIVE |【FINAL FANTASY XIV Online】First Heavensward Raids + Treasure Maps 🌱 | #ad 💄👧 (Spoiler Alert)",
+      "talent": "Elizabeth",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T16:09:18.874867+09:00",
+      "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
+      "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
     },
     {
       "start": "07:00",
@@ -469,6 +469,21 @@
       "checkedAt": "2026-12-29T16:14:30.312881+09:00",
       "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
       "url": "https://www.youtube.com/watch?v=NLdjUaeY_P8"
+    },
+    {
+      "start": "07:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T07:00:00+09:00",
+      "title": "配信予定",
+      "talent": "熱千めら",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=g5x_WqFM_DI"
     },
     {
       "start": "09:00",
@@ -564,16 +579,16 @@
       "start": "19:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T19:00:00+09:00",
-      "title": "【VRChat／お試し】360°VRに初挑戦！メイドノエちゃんのおすそわけASMR💗【白銀ノエル/ホロライブ】",
-      "talent": "白銀ノエル",
+      "title": "【飲酒雑談】2026年ラスト個人枠🐳🫧りららと一緒に忘年会しよーっ🍻✨【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
+      "talent": "ACHRORA",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T16:53:18.716573+09:00",
-      "channelId": "UCdyqAaZDKHXg4Ahi7VENThQ",
-      "url": "https://www.youtube.com/watch?v=lYxFoADu2h8"
+      "checkedAt": "2026-12-29T16:49:36.838903+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=iC58I_17J0g"
     },
     {
       "start": "19:00",
@@ -594,16 +609,16 @@
       "start": "19:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T19:00:00+09:00",
-      "title": "【飲酒雑談】2026年ラスト個人枠🐳🫧りららと一緒に忘年会しよーっ🍻✨【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
-      "talent": "ACHRORA",
+      "title": "【VRChat／お試し】360°VRに初挑戦！メイドノエちゃんのおすそわけASMR💗【白銀ノエル/ホロライブ】",
+      "talent": "白銀ノエル",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T16:49:36.838903+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=iC58I_17J0g"
+      "checkedAt": "2026-12-29T16:53:18.716573+09:00",
+      "channelId": "UCdyqAaZDKHXg4Ahi7VENThQ",
+      "url": "https://www.youtube.com/watch?v=lYxFoADu2h8"
     },
     {
       "start": "19:25",
@@ -676,7 +691,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T17:15:27.565976+09:00",
+      "checkedAt": "2026-12-29T17:25:37.490420+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=5M75WhHMJoQ"
     }
