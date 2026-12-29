@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T18:08:17.944111+09:00",
-  "checkedAt": "2026-12-29T18:08:17.944113+09:00",
+  "updatedAt": "2026-12-29T18:09:38.990971+09:00",
+  "checkedAt": "2026-12-29T18:09:38.990975+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -121,7 +121,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:08:17.943828+09:00",
+      "checkedAt": "2026-12-29T18:09:38.990606+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -181,7 +181,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:08:17.943828+09:00",
+      "checkedAt": "2026-12-29T18:09:38.990606+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=39qSb_NyF2g"
     },
@@ -196,7 +196,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:08:17.943828+09:00",
+      "checkedAt": "2026-12-29T18:09:38.990606+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=U8s6Wr5ISUE"
     },
@@ -211,7 +211,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:08:17.943828+09:00",
+      "checkedAt": "2026-12-29T18:09:38.990606+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=H-FTjeks3Qs"
     },
@@ -226,7 +226,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:08:17.943828+09:00",
+      "checkedAt": "2026-12-29T18:09:38.990606+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=GZYY6TRT_0A"
     },
@@ -241,7 +241,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:08:17.943828+09:00",
+      "checkedAt": "2026-12-29T18:09:38.990606+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=JecTdklOMi4"
     },
@@ -256,7 +256,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:08:17.943828+09:00",
+      "checkedAt": "2026-12-29T18:09:38.990606+09:00",
       "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
       "url": "https://www.youtube.com/watch?v=6j3JiB5DMJU"
     },
@@ -271,7 +271,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:08:17.943828+09:00",
+      "checkedAt": "2026-12-29T18:09:38.990606+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=oHgTmf48z3Y"
     },
@@ -286,7 +286,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:08:17.943828+09:00",
+      "checkedAt": "2026-12-29T18:09:38.990606+09:00",
       "channelId": "UC5CwaMl1eIgY8h02uZw7u8A",
       "url": "https://www.youtube.com/watch?v=hrIMLhWod4Y"
     },
@@ -301,7 +301,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:08:17.943828+09:00",
+      "checkedAt": "2026-12-29T18:09:38.990606+09:00",
       "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
       "url": "https://www.youtube.com/watch?v=v3PEWH4_WQk"
     },
@@ -451,7 +451,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T18:08:17.943828+09:00",
+      "checkedAt": "2026-12-29T18:09:38.990606+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=SRkNCP_CprY"
     },
