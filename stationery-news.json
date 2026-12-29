@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-29T11:05:43+09:00",
-  "checkedAt": "2026-12-29T21:33:38+09:00",
+  "updatedAt": "2026-12-29T21:34:36+09:00",
+  "checkedAt": "2026-12-29T21:34:36+09:00",
   "items": [
+    {
+      "title": "ソウルの「2026 ペンフェスト」に文具60ブランドが参加 - 내외경제TV",
+      "brand": "",
+      "publishedAt": "2026-12-29",
+      "summary": "ソウルの「2026 ペンフェスト」に文具60ブランドが参加 내외경제TV",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NYTBhY1hCdDgzbmstblljSGQwZGpmMkc5bGQydmtjT040NVVDZGtoM1ptS2dEYTBUYlVEeF9MTjBaTkFndXo1MVEzNnRkUkZIUVRiRmFPVjRyeGJQUVpVMVBuZlVEX2owY3NZOG1Wdw?oc=5",
+      "category": "文房具",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "【新製品】ペンを「探す・取り出す」手間をゼロへ。開くと3段に並ぶペンケース",
       "brand": "",
@@ -34,23 +45,6 @@
       "price": "",
       "releaseDate": "",
       "sourceType": "industry_media"
-    },
-    {
-      "title": "プラス、教材・備品管理を支援する「置き勉用ボックスファイル 紙製」を発売",
-      "brand": "プラス",
-      "publishedAt": "2026-12-28",
-      "summary": "文マガが12月28日付で紹介。教材や備品の保管・管理を支援する紙製ボックスファイル。価格・発売時期の詳細は公式情報で未確認。",
-      "url": "https://www.nichima.co.jp/product-47768/",
-      "category": "書類収納",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media",
-      "productName": "置き勉用ボックスファイル 紙製",
-      "manufacturer": "プラス",
-      "productImageUrl": "",
-      "productPrice": "",
-      "productReleaseDate": "",
-      "productUrl": ""
     }
   ]
 }
