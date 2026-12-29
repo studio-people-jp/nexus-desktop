@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T13:38:16.499397+09:00",
-  "checkedAt": "2026-12-29T13:38:16.499400+09:00",
+  "updatedAt": "2026-12-29T13:39:16.543686+09:00",
+  "checkedAt": "2026-12-29T13:39:16.543688+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -48,6 +48,7 @@
     "https://www.youtube.com/watch?v=XQIBvvU5L6s",
     "https://www.youtube.com/watch?v=Y1OdONXfcjo",
     "https://www.youtube.com/watch?v=_JLxKF83S-s",
+    "https://www.youtube.com/watch?v=bp7KfO1HRrM",
     "https://www.youtube.com/watch?v=dh6BQz3BIe0",
     "https://www.youtube.com/watch?v=e-I7zJh2sO8",
     "https://www.youtube.com/watch?v=hCPKCZZEXbo",
@@ -111,7 +112,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:38:16.499063+09:00",
+      "checkedAt": "2026-12-29T13:39:16.543457+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -171,7 +172,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:38:16.499063+09:00",
+      "checkedAt": "2026-12-29T13:39:16.543457+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=pIMwdtCEFjI"
     },
@@ -186,7 +187,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:38:16.499063+09:00",
+      "checkedAt": "2026-12-29T13:39:16.543457+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=5I5jYuo5iOs"
     },
@@ -201,7 +202,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:38:16.499063+09:00",
+      "checkedAt": "2026-12-29T13:39:16.543457+09:00",
       "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
       "url": "https://www.youtube.com/watch?v=Ul5Cziu6kRE"
     },
@@ -216,7 +217,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:38:16.499063+09:00",
+      "checkedAt": "2026-12-29T13:39:16.543457+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VVdz-kcfmM8"
     },
@@ -231,24 +232,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:38:16.499063+09:00",
+      "checkedAt": "2026-12-29T13:39:16.543457+09:00",
       "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
       "url": "https://www.youtube.com/watch?v=2GhBLC2qpBk"
-    },
-    {
-      "start": "12:30",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T03:30:54Z",
-      "title": "【#ホロドリ】今ならいける気がする…ぷかふぁい克服🔥毎日１０連運勢チャレンジ！【ホロライブ/ ロボ子さん #ロボ子生放送】",
-      "talent": "ロボ子さん",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:38:16.499063+09:00",
-      "channelId": "UCDqI2jOz0weumE8s7paEk6g",
-      "url": "https://www.youtube.com/watch?v=bp7KfO1HRrM"
     },
     {
       "start": "14:00",
@@ -261,7 +247,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:38:16.499063+09:00",
+      "checkedAt": "2026-12-29T13:39:16.543457+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=tcAAy4qWsW4"
     },
@@ -456,7 +442,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:38:16.499063+09:00",
+      "checkedAt": "2026-12-29T13:39:16.543457+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=9BzJy19gkSg"
     },
