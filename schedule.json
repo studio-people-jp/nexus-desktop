@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T05:07:19.308625+09:00",
-  "checkedAt": "2026-12-30T05:07:19.308628+09:00",
+  "updatedAt": "2026-12-30T05:08:21.031527+09:00",
+  "checkedAt": "2026-12-30T05:08:21.031531+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -72,7 +72,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T05:07:19.308308+09:00",
+      "checkedAt": "2026-12-30T05:08:21.031165+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -87,22 +87,22 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T05:07:19.308308+09:00",
+      "checkedAt": "2026-12-30T05:08:21.031165+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
     },
     {
       "start": "05:00",
       "date": "2026-12-30",
-      "startsAt": "2026-12-29T20:07:10Z",
+      "startsAt": "2026-12-29T20:07:13Z",
       "title": "【FINAL FANTASY XIV】TREASURE MAPS! ALEXANDER! MY SPROUT FINISHING HEAVENSWARD! #ad",
       "talent": "Gigi",
       "live": true,
       "availability": "live",
       "status": "live",
-      "broadcastState": "upcoming",
+      "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T05:07:19.308308+09:00",
+      "checkedAt": "2026-12-30T05:08:21.031165+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=SRkNCP_CprY"
     },
@@ -312,7 +312,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T05:07:19.308308+09:00",
+      "checkedAt": "2026-12-30T05:08:21.031165+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=Znn9i3yJx2A"
     },
