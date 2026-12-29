@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T08:48:22.278518+09:00",
-  "checkedAt": "2026-12-30T08:48:22.278523+09:00",
+  "updatedAt": "2026-12-30T08:50:27.575984+09:00",
+  "checkedAt": "2026-12-30T08:50:27.575986+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -24,6 +24,7 @@
     "https://www.youtube.com/watch?v=KWaBhDGndAY",
     "https://www.youtube.com/watch?v=LgkKG44TrBk",
     "https://www.youtube.com/watch?v=MMRkXBFCWDA",
+    "https://www.youtube.com/watch?v=NLdjUaeY_P8",
     "https://www.youtube.com/watch?v=O37hq_wDCbk",
     "https://www.youtube.com/watch?v=OkGRwxRKTaM",
     "https://www.youtube.com/watch?v=OmtGDXv3IRA",
@@ -75,7 +76,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:48:22.278088+09:00",
+      "checkedAt": "2026-12-30T08:50:27.575713+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -90,24 +91,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:48:22.278088+09:00",
+      "checkedAt": "2026-12-30T08:50:27.575713+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=S92iuTTukGM"
-    },
-    {
-      "start": "07:02",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-29T22:02:15Z",
-      "title": "[POWERWASH SIMULATOR 2] GIVE HIM TO ME AUGGHHH",
-      "talent": "Bettel",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:48:22.278088+09:00",
-      "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
-      "url": "https://www.youtube.com/watch?v=NLdjUaeY_P8"
     },
     {
       "start": "10:00",
@@ -360,7 +346,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:20:26.935635+09:00",
+      "checkedAt": "2026-12-30T08:50:27.575713+09:00",
       "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
       "url": "https://www.youtube.com/watch?v=FPcUV-QbusI"
     },
