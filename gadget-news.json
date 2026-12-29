@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T09:01:03+09:00",
-  "checkedAt": "2026-12-29T09:01:03+09:00",
+  "updatedAt": "2026-12-29T09:02:36+09:00",
+  "checkedAt": "2026-12-29T09:02:36+09:00",
   "items": [
     {
       "title": "帰省したら親のiPhoneをチェック！ iPhone 8やXで銀行アプリが続々使えなくなる",
@@ -8,6 +8,17 @@
       "publishedAt": "2026-12-29",
       "summary": "古いiOSを使い続けると、不正プログラムに感染するリスクがある。銀行アプリの対応OSも引き上げが進み、iPhone 8やXでは使えないものも。年末年始に家族でiOSの更新や買い替えの目安を確認しよう。",
       "url": "https://ascii.jp/elem/000/004/465/4465001/?rss",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "屋根の上で2年間雨ざらし。1990年発売のMacがまさかの耐久性を見せつける",
+      "brand": "",
+      "publishedAt": "2026-12-29",
+      "summary": "1990年発売のMacintosh Classicが2年間屋根の上で雨風にさらされた後、ハードディスクを含めて正常に起動したことがYouTubeチャンネルの実験で判明した。",
+      "url": "https://www.gizmodo.jp/article/2612-macintosh-classic-roof-2-years-durability/",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -25,22 +36,11 @@
       "sourceType": "industry_media"
     },
     {
-      "title": "ソフトバンク、冬コミ「C109」での電波対策を強化――ミリ波Wi-Fiやスターリンクを活用",
+      "title": "ブルーレイ3D絶滅危機。高い時に買う羽目になったノートPC、AIエージェントの本格導入 by 西川善司",
       "brand": "",
       "publishedAt": "2026-12-29",
-      "summary": "ソフトバンクは、29日～31日に東京ビッグサイト（東京都江東区）で開催される「コミックマーケット109」（C109、冬コミ）に向け、コミケ会場で通信品質対策を実施する。会場周辺の立地特性に合わせ、東ホール側と西ホール側それぞれの待機列で異なる対策を講じるほか、1分間隔のデータ取得による5Gネットワークの高速自動最適化などを適用し、混雑時のつながりやすさを高める。",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167083.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた",
-      "brand": "",
-      "publishedAt": "2026-12-29",
-      "summary": "GIGAZINEで年に3回実施しているプレゼントアンケートで、GIGAZINE読者がPCやスマートフォンでどんなメールクライアントやアプリを利用しているのか調査してみました。 続きを読む...",
-      "url": "https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/",
+      "summary": "毎年恒例のこの企画、行ってみよう。",
+      "url": "https://av.watch.impress.co.jp/docs/topic/pb2026/2167944.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
