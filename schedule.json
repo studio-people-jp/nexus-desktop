@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T23:18:19.247032+09:00",
-  "checkedAt": "2026-12-29T23:18:19.247035+09:00",
+  "updatedAt": "2026-12-29T23:20:28.368822+09:00",
+  "checkedAt": "2026-12-29T23:20:28.368824+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -23,7 +23,6 @@
     "https://www.youtube.com/watch?v=9N4sETPjLU4",
     "https://www.youtube.com/watch?v=BfglQT7Eq4c",
     "https://www.youtube.com/watch?v=BkCb51VDhCo",
-    "https://www.youtube.com/watch?v=CK6R7mxtX7w",
     "https://www.youtube.com/watch?v=Cw94Sr0El3M",
     "https://www.youtube.com/watch?v=DjxcONrc7Wo",
     "https://www.youtube.com/watch?v=E2ZelQb8bww",
@@ -38,6 +37,7 @@
     "https://www.youtube.com/watch?v=Lx9ZpvBww80",
     "https://www.youtube.com/watch?v=MAcjU1CQT4o",
     "https://www.youtube.com/watch?v=NEBApr1VhYU",
+    "https://www.youtube.com/watch?v=O37hq_wDCbk",
     "https://www.youtube.com/watch?v=O495sD4JkU4",
     "https://www.youtube.com/watch?v=OjjKAE_8rHA",
     "https://www.youtube.com/watch?v=OkGRwxRKTaM",
@@ -114,7 +114,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -129,7 +129,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=GZYY6TRT_0A"
     },
@@ -144,7 +144,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
       "url": "https://www.youtube.com/watch?v=6j3JiB5DMJU"
     },
@@ -159,7 +159,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
       "url": "https://www.youtube.com/watch?v=Xr3VRpN65qw"
     },
@@ -174,7 +174,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=9BzJy19gkSg"
     },
@@ -189,7 +189,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
       "url": "https://www.youtube.com/watch?v=MMRkXBFCWDA"
     },
@@ -204,24 +204,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=TAeTnt0UTC8"
-    },
-    {
-      "start": "21:01",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T12:01:17Z",
-      "title": "ぺこらオブザイヤー PEKORA OF THE YEAR 2026【ホロライブ/兎田ぺこら】",
-      "talent": "兎田ぺこら",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
-      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
-      "url": "https://www.youtube.com/watch?v=O37hq_wDCbk"
     },
     {
       "start": "22:01",
@@ -234,7 +219,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UCwL7dgTxKo8Y4RFIKWaf8gA",
       "url": "https://www.youtube.com/watch?v=HqnrwhqQZOI"
     },
@@ -249,7 +234,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UCvInZx9h3jC2JzsIzoOebWg",
       "url": "https://www.youtube.com/watch?v=LgkKG44TrBk"
     },
@@ -264,7 +249,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=dSDkdFmxUPI"
     },
@@ -279,7 +264,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UCdyqAaZDKHXg4Ahi7VENThQ",
       "url": "https://www.youtube.com/watch?v=WnXaCJhhP1E"
     },
@@ -294,9 +279,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:18:19.246724+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=E5OsRfrNv74"
+    },
+    {
+      "start": "23:15",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T14:18:59Z",
+      "title": "【歌枠】 夜にまったり歌っていこうか【ときのそら/ホロライブ】",
+      "talent": "ときのそら",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
+      "channelId": "UCp6993wxpyDPHUpavwDFqgg",
+      "url": "https://www.youtube.com/watch?v=voyC1Tu_NEs"
     },
     {
       "start": "00:30",
@@ -317,21 +317,6 @@
       "start": "05:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T05:00:00+09:00",
-      "title": "🔴LIVE |【FINAL FANTASY XIV Online】First Heavensward Raids + Treasure Maps 🌱 | #ad 💄👧 (Spoiler Alert)",
-      "talent": "Elizabeth",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T22:04:20.141628+09:00",
-      "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
-      "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
-    },
-    {
-      "start": "05:00",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T05:00:00+09:00",
       "title": "【FINAL FANTASY XIV】TREASURE MAPS! ALEXANDER! MY SPROUT FINISHING HEAVENSWARD! #ad",
       "talent": "Gigi",
       "live": false,
@@ -342,6 +327,21 @@
       "checkedAt": "2026-12-29T23:14:21.058196+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=SRkNCP_CprY"
+    },
+    {
+      "start": "05:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T05:00:00+09:00",
+      "title": "🔴LIVE |【FINAL FANTASY XIV Online】First Heavensward Raids + Treasure Maps 🌱 | #ad 💄👧 (Spoiler Alert)",
+      "talent": "Elizabeth",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T22:04:20.141628+09:00",
+      "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
+      "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
     },
     {
       "start": "07:00",
@@ -369,7 +369,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T22:19:18.139723+09:00",
+      "checkedAt": "2026-12-29T23:20:28.368573+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=g5x_WqFM_DI"
     },
@@ -557,21 +557,6 @@
       "start": "20:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T20:00:00+09:00",
-      "title": "【Silver Palace】I'm somewhat of a detective myself!",
-      "talent": "Zeta",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T20:43:17.140308+09:00",
-      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
-      "url": "https://www.youtube.com/watch?v=mUKVxo3uVn8"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T20:00:00+09:00",
       "title": "【】みんなで楽しい３Ｄすごろく！【ホロライブ/大空スバル】",
       "talent": "大空スバル",
       "live": false,
@@ -584,19 +569,19 @@
       "url": "https://www.youtube.com/watch?v=AO642IAiDb4"
     },
     {
-      "start": "21:00",
+      "start": "20:00",
       "date": "2026-12-30",
-      "startsAt": "2026-12-30T21:00:00+09:00",
-      "title": "【鉄千】鉄を1000個集めたら美味しいものが食べられるんですよね？【一条莉々華/hololive ReGLOSS】",
-      "talent": "一条莉々華",
+      "startsAt": "2026-12-30T20:00:00+09:00",
+      "title": "【Silver Palace】I'm somewhat of a detective myself!",
+      "talent": "Zeta",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T21:04:29.671940+09:00",
-      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
-      "url": "https://www.youtube.com/watch?v=TMDk6YEYD2g"
+      "checkedAt": "2026-12-29T20:43:17.140308+09:00",
+      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
+      "url": "https://www.youtube.com/watch?v=mUKVxo3uVn8"
     },
     {
       "start": "21:00",
@@ -612,6 +597,21 @@
       "checkedAt": "2026-12-29T20:48:40.196479+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=OAON9AIGCr4"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T21:00:00+09:00",
+      "title": "【鉄千】鉄を1000個集めたら美味しいものが食べられるんですよね？【一条莉々華/hololive ReGLOSS】",
+      "talent": "一条莉々華",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T21:04:29.671940+09:00",
+      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
+      "url": "https://www.youtube.com/watch?v=TMDk6YEYD2g"
     },
     {
       "start": "23:00",
