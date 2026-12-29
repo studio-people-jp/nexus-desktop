@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T03:06:18.058274+09:00",
-  "checkedAt": "2026-12-30T03:06:18.058278+09:00",
+  "updatedAt": "2026-12-30T03:08:36.122408+09:00",
+  "checkedAt": "2026-12-30T03:08:36.122410+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -36,8 +36,10 @@
     "https://www.youtube.com/watch?v=Vi6s4d8Apak",
     "https://www.youtube.com/watch?v=WnXaCJhhP1E",
     "https://www.youtube.com/watch?v=XTqcQtOHX-c",
+    "https://www.youtube.com/watch?v=Xr3VRpN65qw",
     "https://www.youtube.com/watch?v=bp7KfO1HRrM",
     "https://www.youtube.com/watch?v=cUmr4rqTYyw",
+    "https://www.youtube.com/watch?v=dSDkdFmxUPI",
     "https://www.youtube.com/watch?v=fNng7jK7k7s",
     "https://www.youtube.com/watch?v=h6B8546-s1U",
     "https://www.youtube.com/watch?v=hN1zs6wYfHc",
@@ -68,24 +70,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T03:06:18.057966+09:00",
+      "checkedAt": "2026-12-30T03:08:36.122117+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
-    },
-    {
-      "start": "18:20",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T09:20:17Z",
-      "title": "【VCR STORY GTA】真面目に不真面目視点 / アステル",
-      "talent": "アステル・レダ",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T03:06:18.057966+09:00",
-      "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
-      "url": "https://www.youtube.com/watch?v=Xr3VRpN65qw"
     },
     {
       "start": "21:00",
@@ -98,24 +85,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T03:06:18.057966+09:00",
+      "checkedAt": "2026-12-30T03:08:36.122117+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=TAeTnt0UTC8"
-    },
-    {
-      "start": "22:31",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T13:31:15Z",
-      "title": "【 GTA VI 】初めてのグランド・セフト・オートVIの世界へ！#7 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
-      "talent": "綺々羅々ヴィヴィ",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T03:06:18.057966+09:00",
-      "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
-      "url": "https://www.youtube.com/watch?v=dSDkdFmxUPI"
     },
     {
       "start": "00:31",
@@ -128,7 +100,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T03:06:18.057966+09:00",
+      "checkedAt": "2026-12-30T03:08:36.122117+09:00",
       "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
       "url": "https://www.youtube.com/watch?v=HZTWUWq808U"
     },
@@ -158,7 +130,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T03:06:18.057966+09:00",
+      "checkedAt": "2026-12-30T03:08:36.122117+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=SRkNCP_CprY"
     },
