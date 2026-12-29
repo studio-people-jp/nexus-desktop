@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T02:59:16.616294+09:00",
-  "checkedAt": "2026-12-30T02:59:16.616301+09:00",
+  "updatedAt": "2026-12-30T03:00:44.549359+09:00",
+  "checkedAt": "2026-12-30T03:00:44.549365+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -12,6 +12,7 @@
     "https://www.youtube.com/watch?v=6WLcdeaaklY",
     "https://www.youtube.com/watch?v=7jgQfD6p5Fg",
     "https://www.youtube.com/watch?v=9BzJy19gkSg",
+    "https://www.youtube.com/watch?v=E5OsRfrNv74",
     "https://www.youtube.com/watch?v=H-FTjeks3Qs",
     "https://www.youtube.com/watch?v=HqnrwhqQZOI",
     "https://www.youtube.com/watch?v=IPzJFSXx6H0",
@@ -65,7 +66,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T02:59:16.615936+09:00",
+      "checkedAt": "2026-12-30T03:00:44.548847+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -80,7 +81,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T02:59:16.615936+09:00",
+      "checkedAt": "2026-12-30T03:00:44.548847+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=GZYY6TRT_0A"
     },
@@ -95,7 +96,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T02:59:16.615936+09:00",
+      "checkedAt": "2026-12-30T03:00:44.548847+09:00",
       "channelId": "UCgRqGV1gBf2Esxh0Tz1vxzw",
       "url": "https://www.youtube.com/watch?v=6j3JiB5DMJU"
     },
@@ -110,7 +111,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T02:59:16.615936+09:00",
+      "checkedAt": "2026-12-30T03:00:44.548847+09:00",
       "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
       "url": "https://www.youtube.com/watch?v=Xr3VRpN65qw"
     },
@@ -125,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T02:59:16.615936+09:00",
+      "checkedAt": "2026-12-30T03:00:44.548847+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=TAeTnt0UTC8"
     },
@@ -140,24 +141,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T02:59:16.615936+09:00",
+      "checkedAt": "2026-12-30T03:00:44.548847+09:00",
       "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=dSDkdFmxUPI"
-    },
-    {
-      "start": "23:10",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T14:10:51Z",
-      "title": "【鳴潮】完全初見🔰新たな旅…2章2幕！！【水宮枢／ホロライブ】",
-      "talent": "水宮枢",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T02:59:16.615936+09:00",
-      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
-      "url": "https://www.youtube.com/watch?v=E5OsRfrNv74"
     },
     {
       "start": "00:31",
@@ -170,7 +156,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T02:59:16.615936+09:00",
+      "checkedAt": "2026-12-30T03:00:44.548847+09:00",
       "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
       "url": "https://www.youtube.com/watch?v=HZTWUWq808U"
     },
@@ -185,7 +171,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T01:04:21.195889+09:00",
+      "checkedAt": "2026-12-30T03:00:44.548847+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
     },
