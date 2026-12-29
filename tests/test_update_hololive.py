@@ -3,6 +3,7 @@ from datetime import datetime, timedelta
 
 from scripts.update_hololive import (
     JST,
+    is_expired_unarchived_stream,
     merge_stream_status,
     select_video_urls,
 )
@@ -27,6 +28,21 @@ class IncrementalRefreshTests(unittest.TestCase):
             "status": availability,
             "checkedAt": "2026-12-24T11:55:00+09:00",
         }
+
+    def test_old_archive_less_stream_expires_after_twelve_hours(self):
+        stream = self.stream("LLLLLLLLLLL", timedelta(hours=-13))
+        stream["title"] = "アーカイブなし 同時視聴会"
+        self.assertTrue(is_expired_unarchived_stream(stream, self.now))
+
+    def test_recent_archive_less_stream_is_not_expired(self):
+        stream = self.stream("MMMMMMMMMMM", timedelta(hours=-11))
+        stream["title"] = "アーカイブなし 同時視聴会"
+        self.assertFalse(is_expired_unarchived_stream(stream, self.now))
+
+    def test_archived_stream_is_not_subject_to_archive_less_expiry(self):
+        stream = self.stream("NNNNNNNNNNN", timedelta(days=-2))
+        stream["title"] = "通常配信"
+        self.assertFalse(is_expired_unarchived_stream(stream, self.now))
 
     def test_live_and_time_window_streams_are_always_selected(self):
         live = self.stream("AAAAAAAAAAA", timedelta(hours=-2), live=True)
