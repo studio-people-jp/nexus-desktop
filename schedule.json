@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T08:16:34.324229+09:00",
-  "checkedAt": "2026-12-30T08:16:34.324233+09:00",
+  "updatedAt": "2026-12-30T08:17:16.547700+09:00",
+  "checkedAt": "2026-12-30T08:17:16.547702+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -43,6 +43,7 @@
     "https://www.youtube.com/watch?v=cUmr4rqTYyw",
     "https://www.youtube.com/watch?v=dSDkdFmxUPI",
     "https://www.youtube.com/watch?v=fNng7jK7k7s",
+    "https://www.youtube.com/watch?v=g5x_WqFM_DI",
     "https://www.youtube.com/watch?v=h6B8546-s1U",
     "https://www.youtube.com/watch?v=hN1zs6wYfHc",
     "https://www.youtube.com/watch?v=hTMKcfsFvLM",
@@ -72,7 +73,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:16:34.323923+09:00",
+      "checkedAt": "2026-12-30T08:17:16.547399+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -87,7 +88,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:16:34.323923+09:00",
+      "checkedAt": "2026-12-30T08:17:16.547399+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
     },
@@ -102,7 +103,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:16:34.323923+09:00",
+      "checkedAt": "2026-12-30T08:17:16.547399+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=SRkNCP_CprY"
     },
@@ -117,24 +118,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:16:34.323923+09:00",
+      "checkedAt": "2026-12-30T08:17:16.547399+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=S92iuTTukGM"
-    },
-    {
-      "start": "06:59",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-29T21:59:30Z",
-      "title": "【のじゃEnglish】2026年お面納めなのじゃ【ホロライブ/熱千めら】",
-      "talent": "熱千めら",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:16:34.323923+09:00",
-      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
-      "url": "https://www.youtube.com/watch?v=g5x_WqFM_DI"
     },
     {
       "start": "07:02",
@@ -147,7 +133,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:16:34.323923+09:00",
+      "checkedAt": "2026-12-30T08:17:16.547399+09:00",
       "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
       "url": "https://www.youtube.com/watch?v=NLdjUaeY_P8"
     },
@@ -162,7 +148,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:16:34.323923+09:00",
+      "checkedAt": "2026-12-30T08:17:16.547399+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=6kvxP91OlbM"
     },
@@ -357,7 +343,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:16:34.323923+09:00",
+      "checkedAt": "2026-12-30T08:17:16.547399+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=1IrQehBmQZI"
     },
