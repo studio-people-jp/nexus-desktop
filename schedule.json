@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T13:26:21.207168+09:00",
-  "checkedAt": "2026-12-29T13:26:21.207172+09:00",
+  "updatedAt": "2026-12-29T13:27:17.037589+09:00",
+  "checkedAt": "2026-12-29T13:27:17.037593+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -35,6 +35,7 @@
     "https://www.youtube.com/watch?v=Q_NllmArEZA",
     "https://www.youtube.com/watch?v=RRzunGKx9a0",
     "https://www.youtube.com/watch?v=TKs0w0n4eSY",
+    "https://www.youtube.com/watch?v=U9WTxplj9dE",
     "https://www.youtube.com/watch?v=UMszqRsZEsw",
     "https://www.youtube.com/watch?v=UeG4_zc4oKI",
     "https://www.youtube.com/watch?v=Uf11CVUwv_c",
@@ -109,7 +110,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:26:21.206726+09:00",
+      "checkedAt": "2026-12-29T13:27:17.037136+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -169,24 +170,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:26:21.206726+09:00",
+      "checkedAt": "2026-12-29T13:27:17.037136+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=pIMwdtCEFjI"
-    },
-    {
-      "start": "11:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T02:00:41Z",
-      "title": "【HOLOSTARS English Collab】Boxing with the Stars【CONCERT ANNOUNCEMENTS】 #FirstLight2027",
-      "talent": "HOLOSTARS EN",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:26:21.206726+09:00",
-      "channelId": "UCJxZpzx4wHzEYD-eCiZPikg",
-      "url": "https://www.youtube.com/watch?v=U9WTxplj9dE"
     },
     {
       "start": "11:30",
@@ -199,7 +185,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:26:21.206726+09:00",
+      "checkedAt": "2026-12-29T13:27:17.037136+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=5I5jYuo5iOs"
     },
@@ -214,7 +200,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:26:21.206726+09:00",
+      "checkedAt": "2026-12-29T13:27:17.037136+09:00",
       "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
       "url": "https://www.youtube.com/watch?v=Ul5Cziu6kRE"
     },
@@ -229,7 +215,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:26:21.206726+09:00",
+      "checkedAt": "2026-12-29T13:27:17.037136+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=VVdz-kcfmM8"
     },
@@ -244,7 +230,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:26:21.206726+09:00",
+      "checkedAt": "2026-12-29T13:27:17.037136+09:00",
       "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
       "url": "https://www.youtube.com/watch?v=2GhBLC2qpBk"
     },
@@ -259,7 +245,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:26:21.206726+09:00",
+      "checkedAt": "2026-12-29T13:27:17.037136+09:00",
       "channelId": "UCDqI2jOz0weumE8s7paEk6g",
       "url": "https://www.youtube.com/watch?v=bp7KfO1HRrM"
     },
@@ -274,7 +260,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:26:21.206726+09:00",
+      "checkedAt": "2026-12-29T13:27:17.037136+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=tcAAy4qWsW4"
     },
@@ -424,7 +410,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:26:21.206726+09:00",
+      "checkedAt": "2026-12-29T13:27:17.037136+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=oHgTmf48z3Y"
     },
