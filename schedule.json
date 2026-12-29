@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T07:04:21.197959+09:00",
-  "checkedAt": "2026-12-30T07:04:21.197967+09:00",
+  "updatedAt": "2026-12-30T07:06:20.440951+09:00",
+  "checkedAt": "2026-12-30T07:06:20.440954+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -72,7 +72,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T07:04:21.197411+09:00",
+      "checkedAt": "2026-12-30T07:06:20.440602+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -87,7 +87,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T07:04:21.197411+09:00",
+      "checkedAt": "2026-12-30T07:06:20.440602+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
     },
@@ -102,7 +102,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T07:04:21.197411+09:00",
+      "checkedAt": "2026-12-30T07:06:20.440602+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=SRkNCP_CprY"
     },
@@ -117,12 +117,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T07:04:21.197411+09:00",
+      "checkedAt": "2026-12-30T07:06:20.440602+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=S92iuTTukGM"
     },
     {
-      "start": "06:58",
+      "start": "06:59",
       "date": "2026-12-30",
       "startsAt": "2026-12-29T21:59:30Z",
       "title": "【のじゃEnglish】2026年お面納めなのじゃ【ホロライブ/熱千めら】",
@@ -132,12 +132,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T07:04:21.197411+09:00",
+      "checkedAt": "2026-12-30T07:06:20.440602+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=g5x_WqFM_DI"
     },
     {
-      "start": "07:00",
+      "start": "07:02",
       "date": "2026-12-30",
       "startsAt": "2026-12-29T22:02:15Z",
       "title": "[POWERWASH SIMULATOR 2] GIVE HIM TO ME AUGGHHH",
@@ -147,7 +147,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T07:04:21.197411+09:00",
+      "checkedAt": "2026-12-30T07:06:20.440602+09:00",
       "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
       "url": "https://www.youtube.com/watch?v=NLdjUaeY_P8"
     },
@@ -717,7 +717,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T02:59:16.615936+09:00",
+      "checkedAt": "2026-12-30T07:06:20.440602+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=wbSkJRAIL78"
     },
