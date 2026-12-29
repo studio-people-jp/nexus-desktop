@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T06:55:22.999476+09:00",
-  "checkedAt": "2026-12-30T06:55:22.999478+09:00",
+  "updatedAt": "2026-12-30T06:56:19.715814+09:00",
+  "checkedAt": "2026-12-30T06:56:19.715817+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -72,7 +72,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T06:55:22.999167+09:00",
+      "checkedAt": "2026-12-30T06:56:19.715463+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -87,7 +87,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T06:55:22.999167+09:00",
+      "checkedAt": "2026-12-30T06:56:19.715463+09:00",
       "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
       "url": "https://www.youtube.com/watch?v=R19rLpQUwlw"
     },
@@ -102,9 +102,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T06:55:22.999167+09:00",
+      "checkedAt": "2026-12-30T06:56:19.715463+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=SRkNCP_CprY"
+    },
+    {
+      "start": "07:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-29T21:55:30Z",
+      "title": "Recovering from Illness together with you | Chatting",
+      "talent": "Nerissa",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-30T06:56:19.715463+09:00",
+      "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
+      "url": "https://www.youtube.com/watch?v=S92iuTTukGM"
     },
     {
       "start": "07:00",
@@ -117,7 +132,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T06:55:22.999167+09:00",
+      "checkedAt": "2026-12-30T06:56:19.715463+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=g5x_WqFM_DI"
     },
@@ -132,7 +147,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T06:55:22.999167+09:00",
+      "checkedAt": "2026-12-30T06:56:19.715463+09:00",
       "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
       "url": "https://www.youtube.com/watch?v=NLdjUaeY_P8"
     },
@@ -312,7 +327,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T06:55:22.999167+09:00",
+      "checkedAt": "2026-12-30T06:56:19.715463+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=Znn9i3yJx2A"
     },
@@ -515,21 +530,6 @@
       "start": "21:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T21:00:00+09:00",
-      "title": "【#ホロ鉄千】チーム対抗鉄千🔥～年の瀬に鉄を掘る人達～【風真いろは/ホロライブ】",
-      "talent": "風真いろは",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T01:47:18.201652+09:00",
-      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
-      "url": "https://www.youtube.com/watch?v=OAON9AIGCr4"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T21:00:00+09:00",
       "title": "【鉄千】鉄を1000個集めたら美味しいものが食べられるんですよね？【一条莉々華/hololive ReGLOSS】",
       "talent": "一条莉々華",
       "live": false,
@@ -540,6 +540,21 @@
       "checkedAt": "2026-12-30T01:54:20.617388+09:00",
       "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
       "url": "https://www.youtube.com/watch?v=TMDk6YEYD2g"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T21:00:00+09:00",
+      "title": "【#ホロ鉄千】チーム対抗鉄千🔥～年の瀬に鉄を掘る人達～【風真いろは/ホロライブ】",
+      "talent": "風真いろは",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-30T01:47:18.201652+09:00",
+      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "url": "https://www.youtube.com/watch?v=OAON9AIGCr4"
     },
     {
       "start": "22:00",
