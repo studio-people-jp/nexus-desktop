@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T10:28:18.819626+09:00",
-  "checkedAt": "2026-12-29T10:28:18.819629+09:00",
+  "updatedAt": "2026-12-29T10:29:15.474613+09:00",
+  "checkedAt": "2026-12-29T10:29:15.474615+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -103,7 +103,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:28:18.819306+09:00",
+      "checkedAt": "2026-12-29T10:29:15.474316+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -163,7 +163,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:28:18.819306+09:00",
+      "checkedAt": "2026-12-29T10:29:15.474316+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=pIMwdtCEFjI"
     },
@@ -178,7 +178,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:28:18.819306+09:00",
+      "checkedAt": "2026-12-29T10:29:15.474316+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=7jgQfD6p5Fg"
     },
@@ -193,7 +193,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:28:18.819306+09:00",
+      "checkedAt": "2026-12-29T10:29:15.474316+09:00",
       "channelId": "UCjLEmnpCNeisMxy134KPwWw",
       "url": "https://www.youtube.com/watch?v=hN1zs6wYfHc"
     },
@@ -208,7 +208,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:28:18.819306+09:00",
+      "checkedAt": "2026-12-29T10:29:15.474316+09:00",
       "channelId": "UCDqI2jOz0weumE8s7paEk6g",
       "url": "https://www.youtube.com/watch?v=6WLcdeaaklY"
     },
@@ -223,22 +223,22 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:28:18.819306+09:00",
+      "checkedAt": "2026-12-29T10:29:15.474316+09:00",
       "channelId": "UC727SQYUvx5pDDGQpTICNWg",
       "url": "https://www.youtube.com/watch?v=u1Iy9a7hRQM"
     },
     {
       "start": "10:30",
       "date": "2026-12-29",
-      "startsAt": "2026-12-29T10:30:00+09:00",
+      "startsAt": "2026-12-29T01:28:57Z",
       "title": "【#ホロドリ】デカマンダーと参加型ポカジャン！！！！【ホロライブ/アソビ★まわり隊！/熱千めら】",
       "talent": "熱千めら",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:28:18.819306+09:00",
+      "checkedAt": "2026-12-29T10:29:15.474316+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=1SR9kUYuqXM"
     },
@@ -253,7 +253,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:28:18.819306+09:00",
+      "checkedAt": "2026-12-29T10:29:15.474316+09:00",
       "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=E2ZelQb8bww"
     },
@@ -268,7 +268,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:28:18.819306+09:00",
+      "checkedAt": "2026-12-29T10:29:15.474316+09:00",
       "channelId": "UCJxZpzx4wHzEYD-eCiZPikg",
       "url": "https://www.youtube.com/watch?v=U9WTxplj9dE"
     },
@@ -298,7 +298,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:28:18.819306+09:00",
+      "checkedAt": "2026-12-29T10:29:15.474316+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=3qJpIBbZiok"
     },
