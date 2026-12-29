@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T09:54:18.899461+09:00",
-  "checkedAt": "2026-12-29T09:54:18.899464+09:00",
+  "updatedAt": "2026-12-29T09:55:23.356847+09:00",
+  "checkedAt": "2026-12-29T09:55:23.356849+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -103,7 +103,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T09:54:18.899154+09:00",
+      "checkedAt": "2026-12-29T09:55:23.356570+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -163,7 +163,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T09:54:18.899154+09:00",
+      "checkedAt": "2026-12-29T09:55:23.356570+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=pIMwdtCEFjI"
     },
@@ -178,7 +178,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T09:54:18.899154+09:00",
+      "checkedAt": "2026-12-29T09:55:23.356570+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=7jgQfD6p5Fg"
     },
@@ -186,16 +186,16 @@
       "start": "10:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T10:00:00+09:00",
-      "title": "【BOMBANANA!】Game Festival Practice!! TEAM AUTUMN!【hololive holoro | Anya Melfissa】",
-      "talent": "Anya",
+      "title": "【BOMBANANA!】THE PRACTICE OF THE BEST DUO TRIO",
+      "talent": "Kobo",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T09:54:18.899154+09:00",
-      "channelId": "UC727SQYUvx5pDDGQpTICNWg",
-      "url": "https://www.youtube.com/watch?v=u1Iy9a7hRQM"
+      "checkedAt": "2026-12-29T09:55:23.356570+09:00",
+      "channelId": "UCjLEmnpCNeisMxy134KPwWw",
+      "url": "https://www.youtube.com/watch?v=hN1zs6wYfHc"
     },
     {
       "start": "10:00",
@@ -208,9 +208,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T09:54:18.899154+09:00",
+      "checkedAt": "2026-12-29T09:55:23.356570+09:00",
       "channelId": "UCDqI2jOz0weumE8s7paEk6g",
       "url": "https://www.youtube.com/watch?v=6WLcdeaaklY"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T10:00:00+09:00",
+      "title": "【BOMBANANA!】Game Festival Practice!! TEAM AUTUMN!【hololive holoro | Anya Melfissa】",
+      "talent": "Anya",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T09:55:23.356570+09:00",
+      "channelId": "UC727SQYUvx5pDDGQpTICNWg",
+      "url": "https://www.youtube.com/watch?v=u1Iy9a7hRQM"
     },
     {
       "start": "10:30",
@@ -223,7 +238,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T09:54:18.899154+09:00",
+      "checkedAt": "2026-12-29T09:55:23.356570+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=1SR9kUYuqXM"
     },
@@ -321,16 +336,16 @@
       "start": "15:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T15:00:00+09:00",
-      "title": "【PAC-MAN WORLD Re-PAC】年末と言えば…パックマン！！😃",
-      "talent": "戌神ころね",
+      "title": "【機材も紹介】作曲家の今年買ってよかったもの紹介✨有意義なひきこもり生活を送ろう！！！【DTM】【 #UNIT_B / #清澄ライラ】",
+      "talent": "UNIT B",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T07:19:18.179877+09:00",
-      "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
-      "url": "https://www.youtube.com/watch?v=39qSb_NyF2g"
+      "checkedAt": "2026-12-29T07:24:18.885427+09:00",
+      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
+      "url": "https://www.youtube.com/watch?v=h6B8546-s1U"
     },
     {
       "start": "15:00",
@@ -351,16 +366,16 @@
       "start": "15:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T15:00:00+09:00",
-      "title": "【機材も紹介】作曲家の今年買ってよかったもの紹介✨有意義なひきこもり生活を送ろう！！！【DTM】【 #UNIT_B / #清澄ライラ】",
-      "talent": "UNIT B",
+      "title": "【PAC-MAN WORLD Re-PAC】年末と言えば…パックマン！！😃",
+      "talent": "戌神ころね",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T07:24:18.885427+09:00",
-      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
-      "url": "https://www.youtube.com/watch?v=h6B8546-s1U"
+      "checkedAt": "2026-12-29T07:19:18.179877+09:00",
+      "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
+      "url": "https://www.youtube.com/watch?v=39qSb_NyF2g"
     },
     {
       "start": "16:30",
@@ -381,16 +396,16 @@
       "start": "18:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T18:00:00+09:00",
-      "title": "VCRSTORY #15｜やっぱ救急隊なんよ！🚑 - 夜十神封魔",
-      "talent": "夜十神封魔",
+      "title": "【🔒メン限】わしとまったり年末を過ごすのじゃ【ホロライブ/熱千めら】",
+      "talent": "熱千めら",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T09:04:20.813688+09:00",
-      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
-      "url": "https://www.youtube.com/watch?v=GZYY6TRT_0A"
+      "checkedAt": "2026-12-29T09:09:21.622829+09:00",
+      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
+      "url": "https://www.youtube.com/watch?v=H-FTjeks3Qs"
     },
     {
       "start": "18:00",
@@ -411,16 +426,16 @@
       "start": "18:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T18:00:00+09:00",
-      "title": "【🔒メン限】わしとまったり年末を過ごすのじゃ【ホロライブ/熱千めら】",
-      "talent": "熱千めら",
+      "title": "VCRSTORY #15｜やっぱ救急隊なんよ！🚑 - 夜十神封魔",
+      "talent": "夜十神封魔",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T09:09:21.622829+09:00",
-      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
-      "url": "https://www.youtube.com/watch?v=H-FTjeks3Qs"
+      "checkedAt": "2026-12-29T09:04:20.813688+09:00",
+      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
+      "url": "https://www.youtube.com/watch?v=GZYY6TRT_0A"
     },
     {
       "start": "19:00",
@@ -471,21 +486,6 @@
       "start": "20:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T20:00:00+09:00",
-      "title": "【#運試しポカジャン杯】！！運だけは自信あります！！【白銀ノエル/ホロライブ】",
-      "talent": "白銀ノエル",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T05:49:38.171920+09:00",
-      "channelId": "UCdyqAaZDKHXg4Ahi7VENThQ",
-      "url": "https://www.youtube.com/watch?v=WnXaCJhhP1E"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T20:00:00+09:00",
       "title": "【初心者ソロARK】#8　今日こそ洞窟探索っ！！バリオニクスはどこにいるの😭   【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 ＃ASA",
       "talent": "ACHRORA",
       "live": false,
@@ -496,6 +496,21 @@
       "checkedAt": "2026-12-29T09:29:15.892032+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=9BzJy19gkSg"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T20:00:00+09:00",
+      "title": "【#運試しポカジャン杯】！！運だけは自信あります！！【白銀ノエル/ホロライブ】",
+      "talent": "白銀ノエル",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T05:49:38.171920+09:00",
+      "channelId": "UCdyqAaZDKHXg4Ahi7VENThQ",
+      "url": "https://www.youtube.com/watch?v=WnXaCJhhP1E"
     },
     {
       "start": "20:15",
@@ -516,21 +531,6 @@
       "start": "21:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T21:00:00+09:00",
-      "title": "【CHADCast】EPISODE 5 - END OF THE YEAR FESTIVE DRUNK KARAOKE【Self 3D Booth】",
-      "talent": "IRyS",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T08:14:19.770822+09:00",
-      "channelId": "UC8rcEBzJSleTkf_-agPM20g",
-      "url": "https://www.youtube.com/watch?v=fNng7jK7k7s"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T21:00:00+09:00",
       "title": "【 #わためふれあい凸待ち 】角巻わため7周年記念！凸待ちします！！告知あり！！【角巻わため/ホロライブ４期生】",
       "talent": "角巻わため",
       "live": false,
@@ -541,6 +541,21 @@
       "checkedAt": "2026-12-29T08:09:17.398693+09:00",
       "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
       "url": "https://www.youtube.com/watch?v=MMRkXBFCWDA"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T21:00:00+09:00",
+      "title": "【CHADCast】EPISODE 5 - END OF THE YEAR FESTIVE DRUNK KARAOKE【Self 3D Booth】",
+      "talent": "IRyS",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T08:14:19.770822+09:00",
+      "channelId": "UC8rcEBzJSleTkf_-agPM20g",
+      "url": "https://www.youtube.com/watch?v=fNng7jK7k7s"
     },
     {
       "start": "05:00",
@@ -673,7 +688,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T06:29:16.412896+09:00",
+      "checkedAt": "2026-12-29T09:55:23.356570+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=5M75WhHMJoQ"
     }
