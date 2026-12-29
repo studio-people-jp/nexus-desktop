@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T10:04:18.188167+09:00",
-  "checkedAt": "2026-12-29T10:04:18.188171+09:00",
+  "updatedAt": "2026-12-29T10:06:19.472273+09:00",
+  "checkedAt": "2026-12-29T10:06:19.472277+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -103,7 +103,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:04:18.187831+09:00",
+      "checkedAt": "2026-12-29T10:06:19.471948+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -163,7 +163,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:04:18.187831+09:00",
+      "checkedAt": "2026-12-29T10:06:19.471948+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=pIMwdtCEFjI"
     },
@@ -178,12 +178,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:04:18.187831+09:00",
+      "checkedAt": "2026-12-29T10:06:19.471948+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=7jgQfD6p5Fg"
     },
     {
-      "start": "10:00",
+      "start": "10:01",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T01:01:44Z",
       "title": "【BOMBANANA!】THE PRACTICE OF THE BEST DUO TRIO",
@@ -193,9 +193,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:04:18.187831+09:00",
+      "checkedAt": "2026-12-29T10:06:19.471948+09:00",
       "channelId": "UCjLEmnpCNeisMxy134KPwWw",
       "url": "https://www.youtube.com/watch?v=hN1zs6wYfHc"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T01:05:30Z",
+      "title": "【BOMBANANA!】新春ゲーム祭りチーム練🎍アーニャ、コボ？PUSH !! TRUST ME OK????!　【ホロライブ/ ロボ子さん 】",
+      "talent": "ロボ子さん",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T10:06:19.471948+09:00",
+      "channelId": "UCDqI2jOz0weumE8s7paEk6g",
+      "url": "https://www.youtube.com/watch?v=6WLcdeaaklY"
     },
     {
       "start": "10:30",
@@ -208,7 +223,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:04:18.187831+09:00",
+      "checkedAt": "2026-12-29T10:06:19.471948+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=1SR9kUYuqXM"
     },
@@ -223,7 +238,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:04:18.187831+09:00",
+      "checkedAt": "2026-12-29T10:06:19.471948+09:00",
       "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=E2ZelQb8bww"
     },
@@ -238,7 +253,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T10:04:18.187831+09:00",
+      "checkedAt": "2026-12-29T10:06:19.471948+09:00",
       "channelId": "UCJxZpzx4wHzEYD-eCiZPikg",
       "url": "https://www.youtube.com/watch?v=U9WTxplj9dE"
     },
@@ -643,7 +658,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T09:49:15.993155+09:00",
+      "checkedAt": "2026-12-29T10:06:19.471948+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=OAON9AIGCr4"
     },
