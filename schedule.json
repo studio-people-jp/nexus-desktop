@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T03:31:17.021238+09:00",
-  "checkedAt": "2026-12-30T03:31:17.021241+09:00",
+  "updatedAt": "2026-12-30T03:35:30.735819+09:00",
+  "checkedAt": "2026-12-30T03:35:30.735844+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -70,7 +70,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T03:31:17.021021+09:00",
+      "checkedAt": "2026-12-30T03:35:30.170209+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -85,7 +85,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T03:31:17.021021+09:00",
+      "checkedAt": "2026-12-30T03:35:30.170209+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=TAeTnt0UTC8"
     },
@@ -100,7 +100,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T03:31:17.021021+09:00",
+      "checkedAt": "2026-12-30T03:35:30.170209+09:00",
       "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
       "url": "https://www.youtube.com/watch?v=HZTWUWq808U"
     },
@@ -138,21 +138,6 @@
       "start": "07:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T07:00:00+09:00",
-      "title": "[POWERWASH SIMULATOR 2] GIVE HIM TO ME AUGGHHH",
-      "talent": "Bettel",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T03:14:19.471726+09:00",
-      "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
-      "url": "https://www.youtube.com/watch?v=NLdjUaeY_P8"
-    },
-    {
-      "start": "07:00",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T07:00:00+09:00",
       "title": "【のじゃEnglish】2026年お面納めなのじゃ【ホロライブ/熱千めら】",
       "talent": "熱千めら",
       "live": false,
@@ -163,6 +148,21 @@
       "checkedAt": "2026-12-30T03:16:19.362798+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=g5x_WqFM_DI"
+    },
+    {
+      "start": "07:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T07:00:00+09:00",
+      "title": "[POWERWASH SIMULATOR 2] GIVE HIM TO ME AUGGHHH",
+      "talent": "Bettel",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-30T03:14:19.471726+09:00",
+      "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
+      "url": "https://www.youtube.com/watch?v=NLdjUaeY_P8"
     },
     {
       "start": "09:00",
@@ -263,10 +263,10 @@
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "",
+      "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
+      "checkedAt": "2026-12-30T03:35:30.170209+09:00",
+      "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
       "url": "https://www.youtube.com/watch?v=2fTrW7FMiYk"
     },
     {
@@ -315,6 +315,21 @@
       "url": "https://www.youtube.com/watch?v=tTnqH8uCJmQ"
     },
     {
+      "start": "17:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T17:00:00+09:00",
+      "title": "配信予定",
+      "talent": "轟はじめ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=hEbERRdGRH4"
+    },
+    {
       "start": "18:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T18:00:00+09:00",
@@ -333,16 +348,16 @@
       "start": "19:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T19:00:00+09:00",
-      "title": "？？？　covered by 鈴鳴つづり ホロライブ",
-      "talent": "鈴鳴つづり",
+      "title": "【飲酒雑談】2026年ラスト個人枠🐳🫧りららと一緒に忘年会しよーっ🍻✨【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
+      "talent": "ACHRORA",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T00:01:17.512705+09:00",
-      "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
-      "url": "https://www.youtube.com/watch?v=FPcUV-QbusI"
+      "checkedAt": "2026-12-29T23:09:19.066281+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=iC58I_17J0g"
     },
     {
       "start": "19:00",
@@ -363,16 +378,16 @@
       "start": "19:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T19:00:00+09:00",
-      "title": "【飲酒雑談】2026年ラスト個人枠🐳🫧りららと一緒に忘年会しよーっ🍻✨【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
-      "talent": "ACHRORA",
+      "title": "？？？　covered by 鈴鳴つづり ホロライブ",
+      "talent": "鈴鳴つづり",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T23:09:19.066281+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=iC58I_17J0g"
+      "checkedAt": "2026-12-30T00:01:17.512705+09:00",
+      "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
+      "url": "https://www.youtube.com/watch?v=FPcUV-QbusI"
     },
     {
       "start": "19:25",
