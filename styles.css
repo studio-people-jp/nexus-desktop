@@ -1771,37 +1771,41 @@ body{
   text-align:center;
 }
 
-/* Prevent the quick-access pages from exceeding their viewport and clipping edge apps. */
-@media (min-width:651px){
-  .quick-access-panel,
-  .app-pages,
-  .app-page,
-  .app-page-main,
-  .app-page-secondary,
-  .app-launcher-grid,
-  .quick-access-grid{
-    min-width:0;
-    max-width:100%;
-    box-sizing:border-box;
-  }
-  .app-pages{
-    width:100%;
-    flex:1 1 0%;
-    overflow-x:auto;
-    overflow-y:hidden;
-  }
-  .app-pages > .app-page{
-    flex:0 0 100%;
-    width:100%;
-    min-width:0;
-    max-width:100%;
-  }
-  .app-page-main .quick-access-grid{
-    width:100%;
-    grid-template-columns:repeat(3,minmax(0,1fr));
-  }
-  .quick-access-grid > *,
-  .app-launcher-grid > *{
-    min-width:0;
-  }
+/* Stable full-width paging: each app page occupies exactly the visible viewport. */
+.quick-access-panel,
+.app-pages,
+.app-page,
+.app-page-main,
+.app-page-secondary,
+.app-launcher-grid,
+.quick-access-grid{
+  min-width:0;
+  max-width:100%;
+  box-sizing:border-box;
+}
+.app-pages{
+  display:grid;
+  grid-auto-flow:column;
+  grid-auto-columns:100%;
+  grid-template-rows:minmax(0,1fr);
+  width:100%;
+  flex:1 1 0%;
+  overflow-x:auto;
+  overflow-y:hidden;
+  scroll-snap-type:x mandatory;
+  overscroll-behavior-x:contain;
+}
+.app-pages > .app-page{
+  width:100%;
+  min-width:0;
+  max-width:100%;
+  scroll-snap-align:start;
+}
+.app-page-main .quick-access-grid{
+  width:100%;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+.quick-access-grid > *,
+.app-launcher-grid > *{
+  min-width:0;
 }
