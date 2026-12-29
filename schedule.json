@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T15:04:18.953660+09:00",
-  "checkedAt": "2026-12-29T15:04:18.953669+09:00",
+  "updatedAt": "2026-12-29T15:05:26.374595+09:00",
+  "checkedAt": "2026-12-29T15:05:26.374600+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -115,7 +115,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T15:04:18.952988+09:00",
+      "checkedAt": "2026-12-29T15:05:26.374194+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -175,7 +175,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T15:04:18.952988+09:00",
+      "checkedAt": "2026-12-29T15:05:26.374194+09:00",
       "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
       "url": "https://www.youtube.com/watch?v=Ul5Cziu6kRE"
     },
@@ -190,7 +190,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T15:04:18.952988+09:00",
+      "checkedAt": "2026-12-29T15:05:26.374194+09:00",
       "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
       "url": "https://www.youtube.com/watch?v=2GhBLC2qpBk"
     },
@@ -205,7 +205,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T15:04:18.952988+09:00",
+      "checkedAt": "2026-12-29T15:05:26.374194+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=tcAAy4qWsW4"
     },
@@ -220,12 +220,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T15:04:18.952988+09:00",
+      "checkedAt": "2026-12-29T15:05:26.374194+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=39qSb_NyF2g"
     },
     {
-      "start": "15:00",
+      "start": "15:01",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T06:01:06Z",
       "title": "【機材も紹介】作曲家の今年買ってよかったもの紹介✨有意義なひきこもり生活を送ろう！！！【DTM】【 #UNIT_B / #清澄ライラ】",
@@ -235,9 +235,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T15:04:18.952988+09:00",
+      "checkedAt": "2026-12-29T15:05:26.374194+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=h6B8546-s1U"
+    },
+    {
+      "start": "15:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T06:05:23Z",
+      "title": "【鳴潮】先行体験がでたらしい！？【ホロライブ/夏色まつり】",
+      "talent": "夏色まつり",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T15:05:26.374194+09:00",
+      "channelId": "UCQ0UDLQCjY0rmuxCDE38FGg",
+      "url": "https://www.youtube.com/watch?v=t_tjYyEuAtc"
     },
     {
       "start": "16:30",
@@ -263,10 +278,10 @@
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "",
+      "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
+      "checkedAt": "2026-12-29T15:05:26.374194+09:00",
+      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=U8s6Wr5ISUE"
     },
     {
@@ -348,21 +363,6 @@
       "start": "20:00",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T20:00:00+09:00",
-      "title": "【初心者ソロARK】#8　今日こそ洞窟探索っ！！バリオニクスはどこにいるの😭   【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 ＃ASA",
-      "talent": "ACHRORA",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T13:39:16.543457+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=9BzJy19gkSg"
-    },
-    {
-      "start": "20:00",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T20:00:00+09:00",
       "title": "【#運試しポカジャン杯】！！運だけは自信あります！！【白銀ノエル/ホロライブ】",
       "talent": "白銀ノエル",
       "live": false,
@@ -373,6 +373,21 @@
       "checkedAt": "2026-12-29T11:29:18.458538+09:00",
       "channelId": "UCdyqAaZDKHXg4Ahi7VENThQ",
       "url": "https://www.youtube.com/watch?v=WnXaCJhhP1E"
+    },
+    {
+      "start": "20:00",
+      "date": "2026-12-29",
+      "startsAt": "2026-12-29T20:00:00+09:00",
+      "title": "【初心者ソロARK】#8　今日こそ洞窟探索っ！！バリオニクスはどこにいるの😭   【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 ＃ASA",
+      "talent": "ACHRORA",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T13:39:16.543457+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=9BzJy19gkSg"
     },
     {
       "start": "20:00",
@@ -603,21 +618,6 @@
       "start": "21:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T21:00:00+09:00",
-      "title": "【#ホロ鉄千】チーム対抗鉄千🔥～年の瀬に鉄を掘る人達～【風真いろは/ホロライブ】",
-      "talent": "風真いろは",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T14:49:18.256599+09:00",
-      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
-      "url": "https://www.youtube.com/watch?v=OAON9AIGCr4"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T21:00:00+09:00",
       "title": "【鉄千】鉄を1000個集めたら美味しいものが食べられるんですよね？【一条莉々華/hololive ReGLOSS】",
       "talent": "一条莉々華",
       "live": false,
@@ -628,6 +628,21 @@
       "checkedAt": "2026-12-29T14:54:18.012606+09:00",
       "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
       "url": "https://www.youtube.com/watch?v=TMDk6YEYD2g"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T21:00:00+09:00",
+      "title": "【#ホロ鉄千】チーム対抗鉄千🔥～年の瀬に鉄を掘る人達～【風真いろは/ホロライブ】",
+      "talent": "風真いろは",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-29T14:49:18.256599+09:00",
+      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "url": "https://www.youtube.com/watch?v=OAON9AIGCr4"
     },
     {
       "start": "23:00",
