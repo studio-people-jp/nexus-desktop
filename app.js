@@ -273,7 +273,7 @@ async function loadYouTubeFollowerCount() {
       throw new Error("YouTube subscriber count not configured");
     }
     count.textContent = new Intl.NumberFormat("ja-JP").format(subscribers);
-    status.textContent = "YouTube · PEOPLE STATIONERY";
+    status.textContent = "";
   } catch (error) {
     count.textContent = "—";
     status.textContent = "取得待ち";
