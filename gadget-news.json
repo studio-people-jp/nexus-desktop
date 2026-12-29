@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T06:14:50+09:00",
-  "checkedAt": "2026-12-30T06:32:28+09:00",
+  "updatedAt": "2026-12-30T06:33:47+09:00",
+  "checkedAt": "2026-12-30T06:33:47+09:00",
   "items": [
     {
       "title": "【やじうまミニレビュー】E Inkなのにスクロールが速い！ペン対応スマホ型「BOOX Palma 3」を使ってみた",
@@ -8,6 +8,17 @@
       "publishedAt": "2026-12-30",
       "summary": "PC Watch の新着記事。",
       "url": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2168633.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "iPhoneのAIはなぜ微妙なままなのか。Muse人気が突いたスマホ標準AIの弱点",
+      "brand": "",
+      "publishedAt": "2026-12-30",
+      "summary": "さまざまな意味でAIが社会に大きな影響を与え、話題を振りまいた2026年だが、そうした中で注目されたものの1つに、AIが自律的に行動してユーザーが指示した目的を達成してくれる、「AIエージェント」がある。以前より注目が高まっていたAIエージェントだが、その注目と人気を一気に高めたのは、やはりMetaの「Muse」ではないだろうか。",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2168735.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-29",
       "summary": "｢AirPods Pro 3｣の最新ファームウェアが要因で一部の｢iPhone｣のストレージを圧迫する問題が発生中——中には100GB以上も圧迫した事例も 気になる、記になる…",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yaWxWTDJ3MG83MXVSdnR2ZjZXN3JGVzRiWnJBQVFPa2pqNlp2NFlPM2N3blg1WnVxalhfS3NhZUtiTmo5V0hfWnptTDd6b1FsMXpz?oc=5",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "雨とブラインドドールとGMレンズ by 編集部:野澤",
-      "brand": "",
-      "publishedAt": "2026-12-29",
-      "summary": "なんか今年雨多くないですか? 気圧変動で頭痛だけでなく体調も全部崩れ去るので安定してほしいのですが。座り続けているのも大分辛くて「これ毎日出社だったら多分休職だな」っていう体調で年末を迎えています。まあいつも通りでもあるんですけど。",
-      "url": "https://av.watch.impress.co.jp/docs/topic/pb2026/2168267.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
