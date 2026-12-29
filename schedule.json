@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T14:51:17.134940+09:00",
-  "checkedAt": "2026-12-29T14:51:17.134943+09:00",
+  "updatedAt": "2026-12-29T14:53:16.403520+09:00",
+  "checkedAt": "2026-12-29T14:53:16.403522+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-FBu6UgtLZI",
@@ -12,6 +12,7 @@
     "https://www.youtube.com/watch?v=4Fj81zPeKBw",
     "https://www.youtube.com/watch?v=4QRO6ts6CSc",
     "https://www.youtube.com/watch?v=4zbo6LErkJk",
+    "https://www.youtube.com/watch?v=5I5jYuo5iOs",
     "https://www.youtube.com/watch?v=6WLcdeaaklY",
     "https://www.youtube.com/watch?v=7BnSaEafcDE",
     "https://www.youtube.com/watch?v=7jgQfD6p5Fg",
@@ -114,7 +115,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T14:51:17.134663+09:00",
+      "checkedAt": "2026-12-29T14:53:16.403293+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -164,21 +165,6 @@
       "url": "https://www.youtube.com/watch?v=lwxNUzZLeqA"
     },
     {
-      "start": "11:30",
-      "date": "2026-12-29",
-      "startsAt": "2026-12-29T02:30:52Z",
-      "title": "【ガンダム同時視聴】㊗️初地上波放送「機動戦士ガンダムSEED FREEDOM」同時視聴！📺✨ #こよりとガンダム 【博衣こより/ホロライブ】",
-      "talent": "博衣こより",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-29T14:51:17.134663+09:00",
-      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
-      "url": "https://www.youtube.com/watch?v=5I5jYuo5iOs"
-    },
-    {
       "start": "11:31",
       "date": "2026-12-29",
       "startsAt": "2026-12-29T02:31:09Z",
@@ -189,7 +175,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T14:51:17.134663+09:00",
+      "checkedAt": "2026-12-29T14:53:16.403293+09:00",
       "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
       "url": "https://www.youtube.com/watch?v=Ul5Cziu6kRE"
     },
@@ -204,7 +190,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T14:51:17.134663+09:00",
+      "checkedAt": "2026-12-29T14:53:16.403293+09:00",
       "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
       "url": "https://www.youtube.com/watch?v=2GhBLC2qpBk"
     },
@@ -219,7 +205,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T14:51:17.134663+09:00",
+      "checkedAt": "2026-12-29T14:53:16.403293+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=tcAAy4qWsW4"
     },
@@ -234,7 +220,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T14:51:17.134663+09:00",
+      "checkedAt": "2026-12-29T14:53:16.403293+09:00",
       "channelId": "UCQ0UDLQCjY0rmuxCDE38FGg",
       "url": "https://www.youtube.com/watch?v=t_tjYyEuAtc"
     },
@@ -249,7 +235,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T14:51:17.134663+09:00",
+      "checkedAt": "2026-12-29T14:53:16.403293+09:00",
       "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
       "url": "https://www.youtube.com/watch?v=h6B8546-s1U"
     },
@@ -264,7 +250,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T14:51:17.134663+09:00",
+      "checkedAt": "2026-12-29T14:53:16.403293+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=39qSb_NyF2g"
     },
@@ -654,7 +640,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-29T14:51:17.134663+09:00",
+      "checkedAt": "2026-12-29T14:53:16.403293+09:00",
       "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
       "url": "https://www.youtube.com/watch?v=TMDk6YEYD2g"
     },
