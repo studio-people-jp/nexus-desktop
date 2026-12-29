@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T09:41:52+09:00",
-  "checkedAt": "2026-12-29T10:01:44+09:00",
+  "updatedAt": "2026-12-29T10:02:52+09:00",
+  "checkedAt": "2026-12-29T10:02:52+09:00",
   "items": [
     {
       "title": "｢AirPods Pro 3｣の最新ファームウェアが要因で一部の｢iPhone｣のストレージを圧迫する問題が発生中——中には100GB以上も圧迫した事例も - 気になる、記になる…",
@@ -8,6 +8,17 @@
       "publishedAt": "2026-12-29",
       "summary": "｢AirPods Pro 3｣の最新ファームウェアが要因で一部の｢iPhone｣のストレージを圧迫する問題が発生中——中には100GB以上も圧迫した事例も 気になる、記になる…",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yaWxWTDJ3MG83MXVSdnR2ZjZXN3JGVzRiWnJBQVFPa2pqNlp2NFlPM2N3blg1WnVxalhfS3NhZUtiTmo5V0hfWnptTDd6b1FsMXpz?oc=5",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "軽いノートPCが最強！899gなのに最新CPUでバッテリーも長持ちのdynabookがいい！",
+      "brand": "",
+      "publishedAt": "2026-12-29",
+      "summary": "「dynabook G7/A」は、モバイルワーカーの快適さを徹底的に追求した13.3型のプレミアムモバイルノートです。最新アーキテクチャを採用したCPUを搭載し、約899gという圧倒的な軽さと、長時間のバッテリー駆動を両立。オフィスワークから出先での作業まで、場所を選ばずシームレスに活躍してくれる新時代のスタンダードモデルです。",
+      "url": "https://ascii.jp/elem/000/004/465/4465041/?rss",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-29",
       "summary": "古いiOSを使い続けると、不正プログラムに感染するリスクがある。銀行アプリの対応OSも引き上げが進み、iPhone 8やXでは使えないものも。年末年始に家族でiOSの更新や買い替えの目安を確認しよう。",
       "url": "https://ascii.jp/elem/000/004/465/4465001/?rss",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "屋根の上で2年間雨ざらし。1990年発売のMacがまさかの耐久性を見せつける",
-      "brand": "",
-      "publishedAt": "2026-12-29",
-      "summary": "1990年発売のMacintosh Classicが2年間屋根の上で雨風にさらされた後、ハードディスクを含めて正常に起動したことがYouTubeチャンネルの実験で判明した。",
-      "url": "https://www.gizmodo.jp/article/2612-macintosh-classic-roof-2-years-durability/",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
