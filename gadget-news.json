@@ -1,50 +1,23 @@
 {
-  "updatedAt": "2026-12-30T20:33:53+09:00",
-  "checkedAt": "2026-12-30T22:18:42+09:00",
+  "updatedAt": "2026-12-30T22:25:43+09:00",
+  "checkedAt": "2026-12-30T22:25:43+09:00",
   "items": [
     {
-      "title": "韓国PC房、長寿ゲームが上位独占 新作苦戦で世代交代進まず - Chosunbiz",
-      "brand": "",
+      "title": "Samsung、2027年版Odysseyゲーミングモニター6モデルをCES 2027で披露へ",
+      "brand": "Samsung",
       "publishedAt": "2026-12-30",
-      "summary": "韓国PC房、長寿ゲームが上位独占 新作苦戦で世代交代進まず Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44VUgzTTVnLXNfY1BMZTFyUnJGUTdkNXp1d0owMEZhVHNrRlF2cVZ0VlJjb2pTU2JZaktIWmF5RzM2cTBNQkpZVjVSMlYzcWNDZ210dVNTWVNBOUI4WFNWdTNLTUltZnRHN3pjb2tiMTdITzVrWWJ3VVdB0gGOAUFVX3lxTE45MXFIc1kxTjhENTk3M2FaNF9VOGNEWFBQd0gxNngzN1VfeEFTUFJHc01qX0J2bXBSTnpPQWpIZGU1dDlwV2JDMzE2dzN4UWdlSG5nZVoyejdzeVc5SFE5X2ZuZDY2VHZldkVxdVFNVWJpWXNZZnpEV3I2R0xQcW9NUThNWi10NWFNM29ONFE?oc=5",
-      "category": "ガジェット",
+      "summary": "Samsung公式発表。2027年版Odysseyシリーズ6モデルをCES 2027で披露する。57型Odyssey Neo G9、45型・49型Odyssey OLED G9、32型Odyssey OLED G8、42型Odyssey OLED G7などを展開。32型OLED G8は4K・最大360Hzなどの仕様を公表。発売時期と価格は後日発表予定で、日本国内の発売・価格も未発表。",
+      "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+      "category": "ゲーミングモニター",
       "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "約1万7000円のデジカメ風スマホ！ インドの謎メーカー発「BOLD T630」の衝撃デザインと未知の性能",
-      "brand": "",
-      "publishedAt": "2026-12-30",
-      "summary": "インドの謎メーカーSnexianのデジカメ風スマホ「BOLD T630」を紹介します。 公式サイト未掲載で公式SNSにのみ情報がある5.5型の4Gエントリー機ながら、約1万7000円という価格と独特の外観が魅力です。 未知数のカメラ性能や現地での実在状況、輸入の難しさも取り上げます。",
-      "url": "https://ascii.jp/elem/000/004/462/4462606/?rss",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "私はこれを買いました！：今回の注目は何といっても「可変絞り」 iPhone 18 Pro Max（飯塚直）",
-      "brand": "",
-      "publishedAt": "2026-12-30",
-      "summary": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
-      "url": "https://dc.watch.impress.co.jp/docs/review/buy/2167145.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "片手デバイス的にも。ダイヤル付きキーボード、あなたはどう使う？",
-      "brand": "",
-      "publishedAt": "2026-12-30",
-      "summary": "ダイヤルと最右列が追加されたKeychron B1 Max。カスタマイズやダイヤルの活用で、片手デバイス的な運用もできるかも。",
-      "url": "https://www.gizmodo.jp/article/2612-keychron-b1-max-dial-keyboard/",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
+      "releaseDate": "CES 2027で展示予定。発売時期は未発表",
+      "sourceType": "official",
+      "productName": "2027 Odyssey gaming monitor lineup",
+      "manufacturer": "Samsung",
+      "productImageUrl": "",
+      "productPrice": "",
+      "productReleaseDate": "",
+      "productUrl": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027"
     }
   ]
 }
