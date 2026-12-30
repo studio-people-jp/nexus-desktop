@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T15:21:38.784967+09:00",
-  "checkedAt": "2026-12-30T15:21:38.784991+09:00",
+  "updatedAt": "2026-12-30T15:22:21.854363+09:00",
+  "checkedAt": "2026-12-30T15:22:21.854382+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -87,7 +87,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T15:21:38.153090+09:00",
+      "checkedAt": "2026-12-30T15:22:21.151508+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -102,7 +102,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T15:21:38.153090+09:00",
+      "checkedAt": "2026-12-30T15:22:21.151508+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=21yXi395nM8"
     },
@@ -117,7 +117,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T15:21:38.153090+09:00",
+      "checkedAt": "2026-12-30T15:22:21.151508+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=ZTIggVkVxR4"
     },
@@ -132,7 +132,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T15:21:38.153090+09:00",
+      "checkedAt": "2026-12-30T15:22:21.151508+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=vzaTGNEhTAU"
     },
@@ -147,7 +147,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T15:21:38.153090+09:00",
+      "checkedAt": "2026-12-30T15:22:21.151508+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=tTnqH8uCJmQ"
     },
@@ -312,7 +312,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T15:21:38.153090+09:00",
+      "checkedAt": "2026-12-30T15:22:21.151508+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=1IrQehBmQZI"
     },
@@ -545,7 +545,7 @@
       "start": "22:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T22:00:00+09:00",
-      "title": "配信予定",
+      "title": "【 #holoIndie 】ARGM・G・クリエイト # 7　人モデリング【荒咬オウガ /ホロスターズ】",
       "talent": "荒咬オウガ",
       "live": false,
       "availability": "upcoming",
@@ -605,7 +605,7 @@
       "start": "23:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T23:00:00+09:00",
-      "title": "配信予定",
+      "title": "【雑談】月末定期雑談。　2026.12　今年も本当にありがとうございました🌽【ホロライブ/白上フブキ】",
       "talent": "白上フブキ",
       "live": false,
       "availability": "upcoming",
