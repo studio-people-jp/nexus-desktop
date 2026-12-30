@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T10:55:37.495729+09:00",
-  "checkedAt": "2026-12-30T10:55:37.495731+09:00",
+  "updatedAt": "2026-12-30T10:57:18.062660+09:00",
+  "checkedAt": "2026-12-30T10:57:18.062667+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -77,7 +77,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:55:37.495436+09:00",
+      "checkedAt": "2026-12-30T10:57:18.062166+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -92,7 +92,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:55:37.495436+09:00",
+      "checkedAt": "2026-12-30T10:57:18.062166+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=SbajI_y9dvc"
     },
@@ -107,9 +107,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:55:37.495436+09:00",
+      "checkedAt": "2026-12-30T10:57:18.062166+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=6kvxP91OlbM"
+    },
+    {
+      "start": "11:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T01:56:36Z",
+      "title": "【Grand Theft Auto VI】Don't worry I'm a professional(criminal)",
+      "talent": "Bijou",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-30T10:57:18.062166+09:00",
+      "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
+      "url": "https://www.youtube.com/watch?v=21yXi395nM8"
     },
     {
       "start": "11:00",
@@ -122,24 +137,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:55:37.495436+09:00",
+      "checkedAt": "2026-12-30T10:57:18.062166+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=aKY2MKpSVWo"
-    },
-    {
-      "start": "11:00",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T11:00:00+09:00",
-      "title": "【Grand Theft Auto VI】Don't worry I'm a professional(criminal)",
-      "talent": "Bijou",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:55:37.495436+09:00",
-      "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
-      "url": "https://www.youtube.com/watch?v=21yXi395nM8"
     },
     {
       "start": "11:00",
@@ -152,7 +152,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:55:37.495436+09:00",
+      "checkedAt": "2026-12-30T10:57:18.062166+09:00",
       "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
       "url": "https://www.youtube.com/watch?v=tHwD-eHSZjg"
     },
@@ -167,7 +167,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:55:37.495436+09:00",
+      "checkedAt": "2026-12-30T10:57:18.062166+09:00",
       "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=iIUv46lTYR0"
     },
@@ -182,7 +182,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:55:37.495436+09:00",
+      "checkedAt": "2026-12-30T10:57:18.062166+09:00",
       "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
       "url": "https://www.youtube.com/watch?v=xQbjBGtJ4nY"
     },
@@ -557,7 +557,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:55:37.495436+09:00",
+      "checkedAt": "2026-12-30T10:57:18.062166+09:00",
       "channelId": "UCdXAk5MpyLD8594lm_OvtGQ",
       "url": "https://www.youtube.com/watch?v=da8UBvtyfsQ"
     },
