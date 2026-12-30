@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-31T07:13:23+09:00",
-  "checkedAt": "2026-12-31T08:00:13+09:00",
+  "updatedAt": "2026-12-31T08:01:56+09:00",
+  "checkedAt": "2026-12-31T08:01:56+09:00",
   "items": [
+    {
+      "title": "週刊アンケート：【結果発表】新製品、いつ買う？",
+      "brand": "",
+      "publishedAt": "2026-12-31",
+      "summary": "デジカメ Watch の新着記事。",
+      "url": "https://dc.watch.impress.co.jp/docs/enquete/2168583.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "散財を控えた2026年 それでも自腹で買ってよかった4製品 「Galaxy Z Fold8」「XREAL AURA」に“Claude自作アプリ”も",
       "brand": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-31",
       "summary": "PCやゲーム機を、大画面テレビや液晶モニターなど映像機器に接続する場合、基本的にはHDMIやDisplayPortといった有線ケーブルで機器同士を接続する。しかしそうした有線ケーブルを使わずに映像を出力できるのが、今回紹介する「ワイヤレスHDMI」という機器である。",
       "url": "https://akiba-pc.watch.impress.co.jp/docs/topic/popular/2163660.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "【大河原克行の「パソコン業界、東奔西走」】顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由",
-      "brand": "",
-      "publishedAt": "2026-12-31",
-      "summary": "PC Watch の新着記事。",
-      "url": "https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
