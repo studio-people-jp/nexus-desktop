@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-30T10:41:34+09:00",
-  "checkedAt": "2026-12-30T11:57:47+09:00",
+  "updatedAt": "2026-12-30T12:03:30+09:00",
+  "checkedAt": "2026-12-30T12:03:30+09:00",
   "items": [
+    {
+      "title": "私はこれを買いました！：今回の注目は何といっても「可変絞り」 iPhone 18 Pro Max（飯塚直）",
+      "brand": "",
+      "publishedAt": "2026-12-30",
+      "summary": "年末恒例のお買い物企画として、写真家・ライターの皆さんに、2026年に購入したアイテムを1つだけ紹介していただきました。（編集部）",
+      "url": "https://dc.watch.impress.co.jp/docs/review/buy/2167145.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "星景写真の計画に役立つアプリ「STAR TIME」 日時・場所を指定して空を再現 オフラインでも利用可能",
       "brand": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-30",
       "summary": "Googleは29日(米国時間)、不正アクセスによりテスト環境へ侵入され、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードのコピーが流出したと発表した。",
       "url": "https://www.watch.impress.co.jp/docs/news/2168741.html",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "えっ、来年のiPhoneはさらにデカくなるかもって…マジ？",
-      "brand": "",
-      "publishedAt": "2026-12-30",
-      "summary": "リーカーのFixed Focus Digitalによると、来年登場するiPhone 20 Proシリーズはバッテリー容量の増加に伴い端末の横幅が広がる可能性があるとのこと。これ以上大きくなったら、片手で持てるかな？",
-      "url": "https://www.gizmodo.jp/article/2612-iphone-20-pro-larger-size/",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
