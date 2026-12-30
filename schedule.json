@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T10:39:18.502023+09:00",
-  "checkedAt": "2026-12-30T10:39:18.502027+09:00",
+  "updatedAt": "2026-12-30T10:40:31.778200+09:00",
+  "checkedAt": "2026-12-30T10:40:31.778218+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -77,7 +77,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:39:18.501598+09:00",
+      "checkedAt": "2026-12-30T10:40:31.259706+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -92,12 +92,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:39:18.501598+09:00",
+      "checkedAt": "2026-12-30T10:40:31.259706+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=SbajI_y9dvc"
     },
     {
-      "start": "10:30",
+      "start": "10:34",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T01:34:32Z",
       "title": "And Here Is The PUNCHER【POST HOLOSTARS VR BOXING!】",
@@ -107,7 +107,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:39:18.501598+09:00",
+      "checkedAt": "2026-12-30T10:40:31.259706+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=6kvxP91OlbM"
     },
@@ -122,7 +122,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:39:18.501598+09:00",
+      "checkedAt": "2026-12-30T10:40:31.259706+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=aKY2MKpSVWo"
     },
@@ -137,7 +137,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:39:18.501598+09:00",
+      "checkedAt": "2026-12-30T10:40:31.259706+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=21yXi395nM8"
     },
@@ -152,7 +152,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:39:18.501598+09:00",
+      "checkedAt": "2026-12-30T10:40:31.259706+09:00",
       "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
       "url": "https://www.youtube.com/watch?v=tHwD-eHSZjg"
     },
@@ -167,7 +167,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:39:18.501598+09:00",
+      "checkedAt": "2026-12-30T10:40:31.259706+09:00",
       "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=iIUv46lTYR0"
     },
@@ -182,7 +182,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:39:18.501598+09:00",
+      "checkedAt": "2026-12-30T10:40:31.259706+09:00",
       "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
       "url": "https://www.youtube.com/watch?v=xQbjBGtJ4nY"
     },
@@ -280,21 +280,6 @@
       "start": "18:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T18:00:00+09:00",
-      "title": "15分でわかる熱千めら【ホロライブ】",
-      "talent": "熱千めら",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T09:58:19.298996+09:00",
-      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
-      "url": "https://www.youtube.com/watch?v=Znn9i3yJx2A"
-    },
-    {
-      "start": "18:00",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T18:00:00+09:00",
       "title": "2026年はなにがあったっけ？？一緒に振り返ろぉ！！【轟はじめ】",
       "talent": "轟はじめ",
       "live": false,
@@ -305,6 +290,21 @@
       "checkedAt": "2026-12-30T08:44:20.268066+09:00",
       "channelId": "UC1iA6_NT4mtAcIII6ygrvCw",
       "url": "https://www.youtube.com/watch?v=deEe48xuO70"
+    },
+    {
+      "start": "18:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T18:00:00+09:00",
+      "title": "15分でわかる熱千めら【ホロライブ】",
+      "talent": "熱千めら",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-30T09:58:19.298996+09:00",
+      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
+      "url": "https://www.youtube.com/watch?v=Znn9i3yJx2A"
     },
     {
       "start": "19:00",
@@ -350,6 +350,21 @@
       "checkedAt": "2026-12-30T08:59:15.675646+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=iC58I_17J0g"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T19:00:00+09:00",
+      "title": "【HANDCAM】keyboard typin&#39;!! typin&#39; on the mori board!! #calliolive #pr",
+      "talent": "Calli",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=fqyIq3XmuWw"
     },
     {
       "start": "19:00",
@@ -437,7 +452,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T09:14:20.226726+09:00",
+      "checkedAt": "2026-12-30T10:40:31.259706+09:00",
       "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
       "url": "https://www.youtube.com/watch?v=Ev_tHeH_uJM"
     },
