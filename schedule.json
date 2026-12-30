@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T06:08:35.502209+09:00",
-  "checkedAt": "2026-12-31T06:08:35.502212+09:00",
+  "updatedAt": "2026-12-31T06:09:32.907499+09:00",
+  "checkedAt": "2026-12-31T06:09:32.907503+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=1IrQehBmQZI",
@@ -74,6 +74,7 @@
     "https://www.youtube.com/watch?v=mUKVxo3uVn8",
     "https://www.youtube.com/watch?v=o8fdI3m5y-I",
     "https://www.youtube.com/watch?v=p135FeCZpKs",
+    "https://www.youtube.com/watch?v=sZ12PFavJdM",
     "https://www.youtube.com/watch?v=tHwD-eHSZjg",
     "https://www.youtube.com/watch?v=tTnqH8uCJmQ",
     "https://www.youtube.com/watch?v=uNZkL4AIRDA",
@@ -97,24 +98,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T06:08:35.501865+09:00",
+      "checkedAt": "2026-12-31T06:09:32.907130+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
-    },
-    {
-      "start": "22:04",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T13:04:03Z",
-      "title": "【 忘年会 】2026年最後の配信！！この１年何があったかな？👀✨【角巻わため/ホロライブ４期生】",
-      "talent": "角巻わため",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T06:08:35.501865+09:00",
-      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
-      "url": "https://www.youtube.com/watch?v=sZ12PFavJdM"
     },
     {
       "start": "22:04",
@@ -127,7 +113,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T06:08:35.501865+09:00",
+      "checkedAt": "2026-12-31T06:09:32.907130+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=UAs-oWYjxWQ"
     },
@@ -142,7 +128,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T06:08:35.501865+09:00",
+      "checkedAt": "2026-12-31T06:09:32.907130+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=toWtg2fAEE8"
     },
@@ -157,7 +143,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T06:08:35.501865+09:00",
+      "checkedAt": "2026-12-31T06:09:32.907130+09:00",
       "channelId": "UCl69AEx4MdqMZH7Jtsm7Tig",
       "url": "https://www.youtube.com/watch?v=DAvBszmNkBQ"
     },
@@ -187,7 +173,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T06:08:35.501865+09:00",
+      "checkedAt": "2026-12-31T06:09:32.907130+09:00",
       "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=-xyHWpfMbdE"
     },
