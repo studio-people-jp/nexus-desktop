@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T15:14:20.370258+09:00",
-  "checkedAt": "2026-12-30T15:14:20.370261+09:00",
+  "updatedAt": "2026-12-30T15:15:50.828072+09:00",
+  "checkedAt": "2026-12-30T15:15:50.828094+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -87,7 +87,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T15:14:20.369890+09:00",
+      "checkedAt": "2026-12-30T15:15:50.267384+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -102,7 +102,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T15:14:20.369890+09:00",
+      "checkedAt": "2026-12-30T15:15:50.267384+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=21yXi395nM8"
     },
@@ -117,7 +117,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T15:14:20.369890+09:00",
+      "checkedAt": "2026-12-30T15:15:50.267384+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=ZTIggVkVxR4"
     },
@@ -132,7 +132,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T15:14:20.369890+09:00",
+      "checkedAt": "2026-12-30T15:15:50.267384+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=vzaTGNEhTAU"
     },
@@ -147,7 +147,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T15:14:20.369890+09:00",
+      "checkedAt": "2026-12-30T15:15:50.267384+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=tTnqH8uCJmQ"
     },
@@ -170,16 +170,16 @@
       "start": "18:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T18:00:00+09:00",
-      "title": "【 GTA VI 】初めてのグランド・セフト・オートVIの世界へ！#8 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
-      "talent": "綺々羅々ヴィヴィ",
+      "title": "【VCR STORY】よいメカニック人生であった　12日目【夕刻ロベル/ホロスターズ】",
+      "talent": "夕刻ロベル",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T14:54:20.311718+09:00",
-      "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
-      "url": "https://www.youtube.com/watch?v=wBrfv6z2IB0"
+      "checkedAt": "2026-12-30T14:39:19.386304+09:00",
+      "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
+      "url": "https://www.youtube.com/watch?v=KMC6D_ICz58"
     },
     {
       "start": "18:00",
@@ -215,16 +215,16 @@
       "start": "18:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T18:00:00+09:00",
-      "title": "【VCR STORY】よいメカニック人生であった　12日目【夕刻ロベル/ホロスターズ】",
-      "talent": "夕刻ロベル",
+      "title": "【 GTA VI 】初めてのグランド・セフト・オートVIの世界へ！#8 【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "talent": "綺々羅々ヴィヴィ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T14:39:19.386304+09:00",
-      "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
-      "url": "https://www.youtube.com/watch?v=KMC6D_ICz58"
+      "checkedAt": "2026-12-30T14:54:20.311718+09:00",
+      "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+      "url": "https://www.youtube.com/watch?v=wBrfv6z2IB0"
     },
     {
       "start": "19:00",
@@ -507,7 +507,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:19:17.882078+09:00",
+      "checkedAt": "2026-12-30T15:15:50.267384+09:00",
       "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
       "url": "https://www.youtube.com/watch?v=TMDk6YEYD2g"
     },
@@ -750,6 +750,21 @@
       "checkedAt": "2026-12-30T13:58:28.845015+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=1hEmuJOxNTI"
+    },
+    {
+      "start": "17:00",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T17:00:00+09:00",
+      "title": "【#除夜のケツ】このケツを、叩くときが来た【夕刻ロベル/ホロスターズ】",
+      "talent": "夕刻ロベル",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=ykuLxHODqsE"
     },
     {
       "start": "17:00",
