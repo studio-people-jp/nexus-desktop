@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T10:22:20.908808+09:00",
-  "checkedAt": "2026-12-30T10:22:20.908814+09:00",
+  "updatedAt": "2026-12-30T10:25:23.647723+09:00",
+  "checkedAt": "2026-12-30T10:25:23.647725+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -76,7 +76,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:22:20.908333+09:00",
+      "checkedAt": "2026-12-30T10:25:23.647428+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -91,7 +91,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:22:20.908333+09:00",
+      "checkedAt": "2026-12-30T10:25:23.647428+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=S92iuTTukGM"
     },
@@ -106,7 +106,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:22:20.908333+09:00",
+      "checkedAt": "2026-12-30T10:25:23.647428+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=SbajI_y9dvc"
     },
@@ -121,7 +121,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:22:20.908333+09:00",
+      "checkedAt": "2026-12-30T10:25:23.647428+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=6kvxP91OlbM"
     },
@@ -136,7 +136,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:22:20.908333+09:00",
+      "checkedAt": "2026-12-30T10:25:23.647428+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=aKY2MKpSVWo"
     },
@@ -151,7 +151,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:22:20.908333+09:00",
+      "checkedAt": "2026-12-30T10:25:23.647428+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=21yXi395nM8"
     },
@@ -166,7 +166,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:22:20.908333+09:00",
+      "checkedAt": "2026-12-30T10:25:23.647428+09:00",
       "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
       "url": "https://www.youtube.com/watch?v=tHwD-eHSZjg"
     },
@@ -181,9 +181,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:22:20.908333+09:00",
+      "checkedAt": "2026-12-30T10:25:23.647428+09:00",
       "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=iIUv46lTYR0"
+    },
+    {
+      "start": "11:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T11:00:00+09:00",
+      "title": "【Deep Dish Dungeon】Deep Dish Fantasy With @ShioriNovella @KoboKanaeru ​",
+      "talent": "Kronii",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-30T10:25:23.647428+09:00",
+      "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
+      "url": "https://www.youtube.com/watch?v=xQbjBGtJ4nY"
     },
     {
       "start": "12:00",
@@ -414,16 +429,16 @@
       "start": "21:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T21:00:00+09:00",
-      "title": "【#ホロ鉄千】チーム対抗鉄千🔥～年の瀬に鉄を掘る人達～【風真いろは/ホロライブ】",
-      "talent": "風真いろは",
+      "title": "【Minecraft】All I Want for New Year Is Iron【hololive | moona】",
+      "talent": "Moona",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:13:18.631963+09:00",
-      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
-      "url": "https://www.youtube.com/watch?v=OAON9AIGCr4"
+      "checkedAt": "2026-12-30T10:22:20.908333+09:00",
+      "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
+      "url": "https://www.youtube.com/watch?v=YNTfLcecOpg"
     },
     {
       "start": "21:00",
@@ -444,6 +459,21 @@
       "start": "21:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T21:00:00+09:00",
+      "title": "【#ホロ鉄千】チーム対抗鉄千🔥～年の瀬に鉄を掘る人達～【風真いろは/ホロライブ】",
+      "talent": "風真いろは",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-30T10:13:18.631963+09:00",
+      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "url": "https://www.youtube.com/watch?v=OAON9AIGCr4"
+    },
+    {
+      "start": "21:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T21:00:00+09:00",
       "title": "【鉄千】鉄を1000個集めたら美味しいものが食べられるんですよね？【一条莉々華/hololive ReGLOSS】",
       "talent": "一条莉々華",
       "live": false,
@@ -454,21 +484,6 @@
       "checkedAt": "2026-12-30T10:19:17.882078+09:00",
       "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
       "url": "https://www.youtube.com/watch?v=TMDk6YEYD2g"
-    },
-    {
-      "start": "21:00",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T21:00:00+09:00",
-      "title": "【Minecraft】All I Want for New Year Is Iron【hololive | moona】",
-      "talent": "Moona",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T10:22:20.908333+09:00",
-      "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
-      "url": "https://www.youtube.com/watch?v=YNTfLcecOpg"
     },
     {
       "start": "21:00",
@@ -534,6 +549,21 @@
       "start": "22:00",
       "date": "2026-12-30",
       "startsAt": "2026-12-30T22:00:00+09:00",
+      "title": "【晩酌】伊豆旅行記＆イーガンズで乾杯！！【儒烏風亭らでん / 虎金妃笑虎】",
+      "talent": "儒烏風亭らでん",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-30T10:25:23.647428+09:00",
+      "channelId": "UCdXAk5MpyLD8594lm_OvtGQ",
+      "url": "https://www.youtube.com/watch?v=da8UBvtyfsQ"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-30",
+      "startsAt": "2026-12-30T22:00:00+09:00",
       "title": "【 忘年会 】2026年最後の配信！！この１年何があったかな？👀✨【角巻わため/ホロライブ４期生】",
       "talent": "角巻わため",
       "live": false,
@@ -544,21 +574,6 @@
       "checkedAt": null,
       "channelId": "",
       "url": "https://www.youtube.com/watch?v=sZ12PFavJdM"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T22:00:00+09:00",
-      "title": "【晩酌】伊豆旅行記＆イーガンズで乾杯！！【儒烏風亭らでん / 虎金妃笑虎】",
-      "talent": "儒烏風亭らでん",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T01:59:24.801776+09:00",
-      "channelId": "UCdXAk5MpyLD8594lm_OvtGQ",
-      "url": "https://www.youtube.com/watch?v=da8UBvtyfsQ"
     },
     {
       "start": "23:00",
@@ -579,21 +594,6 @@
       "start": "00:00",
       "date": "2026-12-31",
       "startsAt": "2026-12-31T00:00:00+09:00",
-      "title": "ねっ子控室-Free chat-",
-      "talent": "桃鈴ねね",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T02:28:21.006211+09:00",
-      "channelId": "UCAWSyEs_Io8MtpY3m-zqILA",
-      "url": "https://www.youtube.com/watch?v=xbJ8tbA_Phw"
-    },
-    {
-      "start": "00:00",
-      "date": "2026-12-31",
-      "startsAt": "2026-12-31T00:00:00+09:00",
       "title": "🎧フリーチャット🔧schedule＆free chat",
       "talent": "輪堂千速",
       "live": false,
@@ -604,6 +604,21 @@
       "checkedAt": "2026-12-30T02:24:19.905715+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=Pd9VYQtr2c4"
+    },
+    {
+      "start": "00:00",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T00:00:00+09:00",
+      "title": "ねっ子控室-Free chat-",
+      "talent": "桃鈴ねね",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-30T02:28:21.006211+09:00",
+      "channelId": "UCAWSyEs_Io8MtpY3m-zqILA",
+      "url": "https://www.youtube.com/watch?v=xbJ8tbA_Phw"
     },
     {
       "start": "11:00",
