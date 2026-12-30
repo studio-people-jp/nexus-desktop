@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T08:09:16.459821+09:00",
-  "checkedAt": "2026-12-31T08:09:16.459831+09:00",
+  "updatedAt": "2026-12-31T08:10:30.646752+09:00",
+  "checkedAt": "2026-12-31T08:10:30.646760+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=1IrQehBmQZI",
@@ -98,7 +98,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T08:09:16.459308+09:00",
+      "checkedAt": "2026-12-31T08:10:30.645968+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -113,7 +113,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T08:09:16.459308+09:00",
+      "checkedAt": "2026-12-31T08:10:30.645968+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=UAs-oWYjxWQ"
     },
@@ -128,7 +128,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T08:09:16.459308+09:00",
+      "checkedAt": "2026-12-31T08:10:30.645968+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=toWtg2fAEE8"
     },
@@ -143,12 +143,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T08:09:16.459308+09:00",
+      "checkedAt": "2026-12-31T08:10:30.645968+09:00",
       "channelId": "UCl69AEx4MdqMZH7Jtsm7Tig",
       "url": "https://www.youtube.com/watch?v=DAvBszmNkBQ"
     },
     {
-      "start": "08:00",
+      "start": "08:08",
       "date": "2026-12-31",
       "startsAt": "2026-12-30T23:08:05Z",
       "title": "【雑談】今年最後の配信ココ❣夜はホロライブ公式にでてます👀【風真いろは/ホロライブ】",
@@ -158,24 +158,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T08:09:16.459308+09:00",
+      "checkedAt": "2026-12-31T08:10:30.645968+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=cOl00vedfoE"
-    },
-    {
-      "start": "09:00",
-      "date": "2026-12-31",
-      "startsAt": "2026-12-31T09:00:00+09:00",
-      "title": "Idiocracy (2007) 1h 20mins 【Members Only Watchalong】",
-      "talent": "Shiori",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T08:09:16.459308+09:00",
-      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
-      "url": "https://www.youtube.com/watch?v=-xyHWpfMbdE"
     },
     {
       "start": "09:00",
@@ -188,9 +173,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T08:09:16.459308+09:00",
+      "checkedAt": "2026-12-31T08:10:30.645968+09:00",
       "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
       "url": "https://www.youtube.com/watch?v=nNaMJjZXdUc"
+    },
+    {
+      "start": "09:00",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T09:00:00+09:00",
+      "title": "Idiocracy (2007) 1h 20mins 【Members Only Watchalong】",
+      "talent": "Shiori",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T08:10:30.645968+09:00",
+      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
+      "url": "https://www.youtube.com/watch?v=-xyHWpfMbdE"
     },
     {
       "start": "09:00",
@@ -203,24 +203,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T08:09:16.459308+09:00",
+      "checkedAt": "2026-12-31T08:10:30.645968+09:00",
       "channelId": "UCL_qhgtOy0dy1Agp8vkySQg",
       "url": "https://www.youtube.com/watch?v=VrqmrtgeYQ8"
-    },
-    {
-      "start": "09:00",
-      "date": "2026-12-31",
-      "startsAt": "2026-12-31T09:00:00+09:00",
-      "title": "Kyrim Release!! (Machina X Flayon's Proclaimed Son)【ELSWORD】",
-      "talent": "Flayon",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T08:09:16.459308+09:00",
-      "channelId": "UC060r4zABV18vcahAWR1n7w",
-      "url": "https://www.youtube.com/watch?v=g0I7iQ2nFws"
     },
     {
       "start": "09:15",
@@ -251,6 +236,21 @@
       "checkedAt": "2026-12-31T07:44:36.974386+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=Hy1z8xqtoaY"
+    },
+    {
+      "start": "10:00",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T10:00:00+09:00",
+      "title": "Kyrim Release!! (Machina X Flayon's Proclaimed Son)【ELSWORD】",
+      "talent": "Flayon",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T08:09:16.459308+09:00",
+      "channelId": "UC060r4zABV18vcahAWR1n7w",
+      "url": "https://www.youtube.com/watch?v=g0I7iQ2nFws"
     },
     {
       "start": "10:00",
@@ -331,21 +331,6 @@
       "start": "11:00",
       "date": "2026-12-31",
       "startsAt": "2026-12-31T11:00:00+09:00",
-      "title": "【朝活雑談】2026年もありがとうございました！振り返り雑談🌞【白銀ノエル/ホロライブ】",
-      "talent": "白銀ノエル",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "",
-      "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=lBTaxBwKUIA"
-    },
-    {
-      "start": "11:00",
-      "date": "2026-12-31",
-      "startsAt": "2026-12-31T11:00:00+09:00",
       "title": "【hololive Dreams】 LET'S GET THAT 5 STARS!!  #holodori #ホロドリ 【Kureiji Ollie】",
       "talent": "Ollie",
       "live": false,
@@ -356,6 +341,21 @@
       "checkedAt": "2026-12-30T21:39:18.602334+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=V4PJ_Qx3Abs"
+    },
+    {
+      "start": "11:00",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T11:00:00+09:00",
+      "title": "【朝活雑談】2026年もありがとうございました！振り返り雑談🌞【白銀ノエル/ホロライブ】",
+      "talent": "白銀ノエル",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=lBTaxBwKUIA"
     },
     {
       "start": "11:00",
@@ -773,7 +773,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T05:14:21.135487+09:00",
+      "checkedAt": "2026-12-31T08:10:30.645968+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=UqdnzH6ANg4"
     },
