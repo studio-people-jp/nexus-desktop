@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T14:13:17.925066+09:00",
-  "checkedAt": "2026-12-30T14:13:17.925069+09:00",
+  "updatedAt": "2026-12-30T14:14:18.879021+09:00",
+  "checkedAt": "2026-12-30T14:14:18.879025+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -12,6 +12,7 @@
     "https://www.youtube.com/watch?v=5I5jYuo5iOs",
     "https://www.youtube.com/watch?v=6WLcdeaaklY",
     "https://www.youtube.com/watch?v=6j3JiB5DMJU",
+    "https://www.youtube.com/watch?v=6kvxP91OlbM",
     "https://www.youtube.com/watch?v=7jgQfD6p5Fg",
     "https://www.youtube.com/watch?v=9BzJy19gkSg",
     "https://www.youtube.com/watch?v=E5OsRfrNv74",
@@ -85,24 +86,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T14:13:17.924727+09:00",
+      "checkedAt": "2026-12-30T14:14:18.878635+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
-    },
-    {
-      "start": "10:34",
-      "date": "2026-12-30",
-      "startsAt": "2026-12-30T01:34:32Z",
-      "title": "And Here Is The PUNCHER【POST HOLOSTARS VR BOXING!】",
-      "talent": "Flayon",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-30T14:13:17.924727+09:00",
-      "channelId": "UC060r4zABV18vcahAWR1n7w",
-      "url": "https://www.youtube.com/watch?v=6kvxP91OlbM"
     },
     {
       "start": "10:56",
@@ -115,7 +101,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T14:13:17.924727+09:00",
+      "checkedAt": "2026-12-30T14:14:18.878635+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=21yXi395nM8"
     },
@@ -130,7 +116,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T14:13:17.924727+09:00",
+      "checkedAt": "2026-12-30T14:14:18.878635+09:00",
       "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
       "url": "https://www.youtube.com/watch?v=tHwD-eHSZjg"
     },
@@ -145,7 +131,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T14:13:17.924727+09:00",
+      "checkedAt": "2026-12-30T14:14:18.878635+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=ZTIggVkVxR4"
     },
@@ -160,7 +146,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T14:13:17.924727+09:00",
+      "checkedAt": "2026-12-30T14:14:18.878635+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=vzaTGNEhTAU"
     },
@@ -745,7 +731,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T14:13:17.924727+09:00",
+      "checkedAt": "2026-12-30T14:14:18.878635+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=wbSkJRAIL78"
     },
