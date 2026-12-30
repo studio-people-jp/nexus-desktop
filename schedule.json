@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T09:44:20.020152+09:00",
-  "checkedAt": "2026-12-30T09:44:20.020157+09:00",
+  "updatedAt": "2026-12-30T09:45:48.051831+09:00",
+  "checkedAt": "2026-12-30T09:45:48.051834+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=0N64CuLsU6g",
@@ -76,7 +76,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T09:44:20.019700+09:00",
+      "checkedAt": "2026-12-30T09:45:48.051543+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -91,7 +91,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T09:44:20.019700+09:00",
+      "checkedAt": "2026-12-30T09:45:48.051543+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=S92iuTTukGM"
     },
@@ -106,14 +106,14 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T09:44:20.019700+09:00",
+      "checkedAt": "2026-12-30T09:45:48.051543+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=SbajI_y9dvc"
     },
     {
-      "start": "10:15",
+      "start": "10:30",
       "date": "2026-12-30",
-      "startsAt": "2026-12-30T10:15:00+09:00",
+      "startsAt": "2026-12-30T10:30:00+09:00",
       "title": "And Here Is The PUNCHER【POST HOLOSTARS VR BOXING!】",
       "talent": "Flayon",
       "live": false,
@@ -121,7 +121,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T09:44:20.019700+09:00",
+      "checkedAt": "2026-12-30T09:45:48.051543+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=6kvxP91OlbM"
     },
@@ -241,7 +241,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-30T08:29:18.956029+09:00",
+      "checkedAt": "2026-12-30T09:45:48.051543+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=tTnqH8uCJmQ"
     },
