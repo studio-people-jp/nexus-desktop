@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T04:32:39+09:00",
-  "checkedAt": "2026-12-31T06:11:50+09:00",
+  "updatedAt": "2026-12-31T06:12:49+09:00",
+  "checkedAt": "2026-12-31T06:12:49+09:00",
   "items": [
     {
       "title": "グーグル、カメラコーチを廃止――Pixel 10から削減される2つ目のAI機能 - BigGo ファイナンス",
@@ -8,6 +8,17 @@
       "publishedAt": "2026-12-31",
       "summary": "グーグル、カメラコーチを廃止――Pixel 10から削減される2つ目のAI機能 BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1VmZKZmtXZi1NMEFaU2lVTGhNQnVXeGJWX1p1clpxNnlDWXRnemwyYU9xb0J4cWd4dWdnd1BlNXhCLXVUbTJoSnZ1NHhaRXhDcW9GRTUyTTZXdVJxY1ZvcmIxYjFabHVOZVJyV1gyUE9ndTgt?oc=5",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "【大河原克行の「パソコン業界、東奔西走」】顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由",
+      "brand": "",
+      "publishedAt": "2026-12-31",
+      "summary": "PC Watch の新着記事。",
+      "url": "https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -34,23 +45,6 @@
       "price": "",
       "releaseDate": "",
       "sourceType": "industry_media"
-    },
-    {
-      "title": "Samsung、2027年版Odysseyゲーミングモニター6モデルをCES 2027で披露へ",
-      "brand": "Samsung",
-      "publishedAt": "2026-12-30",
-      "summary": "Samsung公式発表。2027年版Odysseyシリーズ6モデルをCES 2027で披露する。57型Odyssey Neo G9、45型・49型Odyssey OLED G9、32型Odyssey OLED G8、42型Odyssey OLED G7などを展開。32型OLED G8は4K・最大360Hzなどの仕様を公表。発売時期と価格は後日発表予定で、日本国内の発売・価格も未発表。",
-      "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
-      "category": "ゲーミングモニター",
-      "price": "",
-      "releaseDate": "CES 2027で展示予定。発売時期は未発表",
-      "sourceType": "official",
-      "productName": "2027 Odyssey gaming monitor lineup",
-      "manufacturer": "Samsung",
-      "productImageUrl": "",
-      "productPrice": "",
-      "productReleaseDate": "",
-      "productUrl": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027"
     }
   ]
 }
