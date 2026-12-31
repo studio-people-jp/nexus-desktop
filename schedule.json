@@ -1,9 +1,10 @@
 {
-  "updatedAt": "2027-01-01T04:15:25.117865+09:00",
-  "checkedAt": "2027-01-01T04:15:25.117869+09:00",
+  "updatedAt": "2027-01-01T04:16:33.601844+09:00",
+  "checkedAt": "2027-01-01T04:16:33.601846+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-xyHWpfMbdE",
+    "https://www.youtube.com/watch?v=0dnefOOzmlI",
     "https://www.youtube.com/watch?v=0fCqOlvlawI",
     "https://www.youtube.com/watch?v=1PSh5WODMTM",
     "https://www.youtube.com/watch?v=1UPK2KlCi70",
@@ -82,7 +83,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T04:15:25.117450+09:00",
+      "checkedAt": "2027-01-01T04:16:33.601569+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -97,7 +98,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T04:15:25.117450+09:00",
+      "checkedAt": "2027-01-01T04:16:33.601569+09:00",
       "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
       "url": "https://www.youtube.com/watch?v=sQ-tslGeRQA"
     },
@@ -112,7 +113,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T04:15:25.117450+09:00",
+      "checkedAt": "2027-01-01T04:16:33.601569+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=jZry0bFvWts"
     },
@@ -127,24 +128,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T04:15:25.117450+09:00",
+      "checkedAt": "2027-01-01T04:16:33.601569+09:00",
       "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
       "url": "https://www.youtube.com/watch?v=7IQbJBHbiaU"
-    },
-    {
-      "start": "04:00",
-      "date": "2027-01-01",
-      "startsAt": "2026-12-31T19:00:06Z",
-      "title": "👑 Speech | Have the hope to persevere ~ 2026 | 💄",
-      "talent": "Elizabeth",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T04:15:25.117450+09:00",
-      "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
-      "url": "https://www.youtube.com/watch?v=0dnefOOzmlI"
     },
     {
       "start": "06:00",
@@ -517,7 +503,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T04:15:25.117450+09:00",
+      "checkedAt": "2027-01-01T04:16:33.601569+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=I8S1gXDuzSw"
     },
