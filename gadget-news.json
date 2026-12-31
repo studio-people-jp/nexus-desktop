@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-01T00:00:05+09:00",
-  "checkedAt": "2027-01-01T00:00:05+09:00",
+  "updatedAt": "2027-01-01T00:01:51+09:00",
+  "checkedAt": "2027-01-01T00:01:51+09:00",
   "items": [
+    {
+      "title": "PCパーツ各社に聞く「今年の意気込み」と「去年の売れ筋」【2027年版/AMD、ASRock、ASUS、GIGABYTE、MSI、ZOTAC編】",
+      "brand": "",
+      "publishedAt": "2027-01-01",
+      "summary": "新年明けましておめでとうございます。",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/sp/2168426.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "週刊アンケート：【結果発表】新製品、いつ買う？",
       "brand": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-31",
       "summary": "画像 | 《アップル新製品予約開始》｢M6 MacBook Pro｣はまだ\"買い\"じゃない？ 新｢iPad mini｣は薄く軽く納得の完成度だが… 東洋経済オンライン",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tcVBTZjh2N1RQbGxGenl6Nk15aHk4cWhpV0ZSeThVZWNEQVQwdnlvekQ2eUR0elA1MDgzRVVJU1ZrbU1lSUh2aHZJZk5Tc1I5NEw0ZUFBdmhSQ2J2VkE?oc=5",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "最大毎秒1050MBで読み出せる2TBの「SanDisk エクストリーム 外付けSSD」がセールで27％オフの5万2880円に",
-      "brand": "",
-      "publishedAt": "2026-12-31",
-      "summary": "Amazon.co.jpで、「SanDisk エクストリーム 外付けSSD SDSSDE61-2T00-GH25」が27％オフの5万2880円で販売中だ。読み出しは最大毎秒1050MBで、IP65の防塵・防滴性能も備える。",
-      "url": "https://www.itmedia.co.jp/mobile/articles/2612/31/news017.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
