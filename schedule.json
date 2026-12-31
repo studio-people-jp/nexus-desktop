@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T16:04:19.476871+09:00",
-  "checkedAt": "2026-12-31T16:04:19.476875+09:00",
+  "updatedAt": "2026-12-31T16:05:39.876774+09:00",
+  "checkedAt": "2026-12-31T16:05:39.876778+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-xyHWpfMbdE",
@@ -127,7 +127,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T16:04:19.476483+09:00",
+      "checkedAt": "2026-12-31T16:05:39.876464+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -142,7 +142,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T16:04:19.476483+09:00",
+      "checkedAt": "2026-12-31T16:05:39.876464+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=zEte9l-3Z8s"
     },
@@ -157,7 +157,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T16:04:19.476483+09:00",
+      "checkedAt": "2026-12-31T16:05:39.876464+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=EDsQvNg8oEE"
     },
@@ -172,7 +172,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T16:04:19.476483+09:00",
+      "checkedAt": "2026-12-31T16:05:39.876464+09:00",
       "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
       "url": "https://www.youtube.com/watch?v=dSmuZxqzl6k"
     },
@@ -187,7 +187,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T16:04:19.476483+09:00",
+      "checkedAt": "2026-12-31T16:05:39.876464+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=VgMu38un1yI"
     },
@@ -202,7 +202,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T16:04:19.476483+09:00",
+      "checkedAt": "2026-12-31T16:05:39.876464+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=bpgiZpL3jKI"
     },
@@ -217,7 +217,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T16:04:19.476483+09:00",
+      "checkedAt": "2026-12-31T16:05:39.876464+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=1hEmuJOxNTI"
     },
@@ -232,7 +232,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T16:04:19.476483+09:00",
+      "checkedAt": "2026-12-31T16:05:39.876464+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=WrdbAriAPps"
     },
@@ -247,7 +247,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T16:04:19.476483+09:00",
+      "checkedAt": "2026-12-31T16:05:39.876464+09:00",
       "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=ykuLxHODqsE"
     },
@@ -345,21 +345,6 @@
       "start": "22:00",
       "date": "2026-12-31",
       "startsAt": "2026-12-31T22:00:00+09:00",
-      "title": "【雑談＆同時視聴】COUNTDOWN LIVE 2026▷2027【水宮枢／ホロライブ】",
-      "talent": "水宮枢",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T14:19:15.326321+09:00",
-      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
-      "url": "https://www.youtube.com/watch?v=GU3JfKFs9JU"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-31",
-      "startsAt": "2026-12-31T22:00:00+09:00",
       "title": "【 年越し 】COUNTDOWN LIVE 2026▷2027同時視聴！！【音乃瀬奏】#ReGLOSS",
       "talent": "音乃瀬奏",
       "live": false,
@@ -370,6 +355,21 @@
       "checkedAt": "2026-12-31T14:29:18.903654+09:00",
       "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
       "url": "https://www.youtube.com/watch?v=iDq7dM5INic"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T22:00:00+09:00",
+      "title": "【雑談＆同時視聴】COUNTDOWN LIVE 2026▷2027【水宮枢／ホロライブ】",
+      "talent": "水宮枢",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T14:19:15.326321+09:00",
+      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+      "url": "https://www.youtube.com/watch?v=GU3JfKFs9JU"
     },
     {
       "start": "22:15",
@@ -442,7 +442,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T14:04:20.572712+09:00",
+      "checkedAt": "2026-12-31T16:05:39.876464+09:00",
       "channelId": "UCFKOVgVbGmX65RxO3EtH3iw",
       "url": "https://www.youtube.com/watch?v=vWvTw3A_yeU"
     },
@@ -585,6 +585,36 @@
       "start": "12:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T12:00:00+09:00",
+      "title": "【ホロドリ】謹賀新年！推しを迎えて最高の一年に！【#ひなみ通信】#由比河ひなみ",
+      "talent": "ACHRORA",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T15:48:22.056157+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=UqdnzH6ANg4"
+    },
+    {
+      "start": "12:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T12:00:00+09:00",
+      "title": "【Special Unarchived Karaoke】INTO THE NEW YEAR!",
+      "talent": "Goldbullet",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T15:44:14.597422+09:00",
+      "channelId": "UCJv02SHZgav7Mv3V0kBOR8Q",
+      "url": "https://www.youtube.com/watch?v=AvjucN833Xw"
+    },
+    {
+      "start": "12:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T12:00:00+09:00",
       "title": "【2027】新年から大暴れ！！巨大カルタでガチ争奪戦！【#ReGLOSS名言カルタ】",
       "talent": "ReGLOSS",
       "live": false,
@@ -610,36 +640,6 @@
       "checkedAt": "2026-12-31T15:58:16.967480+09:00",
       "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
       "url": "https://www.youtube.com/watch?v=coeWztk4Z20"
-    },
-    {
-      "start": "12:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T12:00:00+09:00",
-      "title": "【Special Unarchived Karaoke】INTO THE NEW YEAR!",
-      "talent": "Goldbullet",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T15:44:14.597422+09:00",
-      "channelId": "UCJv02SHZgav7Mv3V0kBOR8Q",
-      "url": "https://www.youtube.com/watch?v=AvjucN833Xw"
-    },
-    {
-      "start": "12:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T12:00:00+09:00",
-      "title": "【ホロドリ】謹賀新年！推しを迎えて最高の一年に！【#ひなみ通信】#由比河ひなみ",
-      "talent": "ACHRORA",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T15:48:22.056157+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=UqdnzH6ANg4"
     },
     {
       "start": "13:00",
