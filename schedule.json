@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T19:49:13.376695+09:00",
-  "checkedAt": "2026-12-31T19:49:13.376699+09:00",
+  "updatedAt": "2026-12-31T19:50:42.384385+09:00",
+  "checkedAt": "2026-12-31T19:50:42.384405+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-xyHWpfMbdE",
@@ -133,7 +133,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
+      "checkedAt": "2026-12-31T19:50:41.943969+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -148,7 +148,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
+      "checkedAt": "2026-12-31T19:50:41.943969+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=VgMu38un1yI"
     },
@@ -163,7 +163,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
+      "checkedAt": "2026-12-31T19:50:41.943969+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=1hEmuJOxNTI"
     },
@@ -178,7 +178,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
+      "checkedAt": "2026-12-31T19:50:41.943969+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=WrdbAriAPps"
     },
@@ -193,7 +193,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
+      "checkedAt": "2026-12-31T19:50:41.943969+09:00",
       "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
       "url": "https://www.youtube.com/watch?v=VBnggasAqBY"
     },
@@ -208,7 +208,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
+      "checkedAt": "2026-12-31T19:50:41.943969+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=s9A381JC2Zw"
     },
@@ -223,7 +223,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
+      "checkedAt": "2026-12-31T19:50:41.943969+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=LhWHckD2mgo"
     },
@@ -238,7 +238,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
+      "checkedAt": "2026-12-31T19:50:41.943969+09:00",
       "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
       "url": "https://www.youtube.com/watch?v=L67RXEGsRnw"
     },
@@ -253,7 +253,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
+      "checkedAt": "2026-12-31T19:50:41.943969+09:00",
       "channelId": "UCNVEsYbiZjH5QLmGeSgTSzg",
       "url": "https://www.youtube.com/watch?v=lZNHsJtpx8M"
     },
@@ -268,7 +268,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
+      "checkedAt": "2026-12-31T19:50:41.943969+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=AFu4mwAnQa0"
     },
@@ -306,36 +306,6 @@
       "start": "22:00",
       "date": "2026-12-31",
       "startsAt": "2026-12-31T22:00:00+09:00",
-      "title": "【hololive Dreams】daily holodori is back #holodori #ホロドリ",
-      "talent": "Kobo",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:39:18.017413+09:00",
-      "channelId": "UCjLEmnpCNeisMxy134KPwWw",
-      "url": "https://www.youtube.com/watch?v=wc7oMKF8Yr4"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-31",
-      "startsAt": "2026-12-31T22:00:00+09:00",
-      "title": "【Watchalong】ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027",
-      "talent": "Zeta",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
-      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
-      "url": "https://www.youtube.com/watch?v=JmLQzGoZAPs"
-    },
-    {
-      "start": "22:00",
-      "date": "2026-12-31",
-      "startsAt": "2026-12-31T22:00:00+09:00",
       "title": "【 年越し 】COUNTDOWN LIVE 2026▷2027同時視聴！！【音乃瀬奏】#ReGLOSS",
       "talent": "音乃瀬奏",
       "live": false,
@@ -361,6 +331,36 @@
       "checkedAt": "2026-12-31T19:43:12.998994+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=GU3JfKFs9JU"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T22:00:00+09:00",
+      "title": "【hololive Dreams】daily holodori is back #holodori #ホロドリ",
+      "talent": "Kobo",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T17:39:18.017413+09:00",
+      "channelId": "UCjLEmnpCNeisMxy134KPwWw",
+      "url": "https://www.youtube.com/watch?v=wc7oMKF8Yr4"
+    },
+    {
+      "start": "22:00",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T22:00:00+09:00",
+      "title": "【Watchalong】ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027",
+      "talent": "Zeta",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T19:49:13.376289+09:00",
+      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
+      "url": "https://www.youtube.com/watch?v=JmLQzGoZAPs"
     },
     {
       "start": "22:10",
@@ -433,24 +433,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:54:17.336273+09:00",
+      "checkedAt": "2026-12-31T19:50:41.943969+09:00",
       "channelId": "UCl69AEx4MdqMZH7Jtsm7Tig",
       "url": "https://www.youtube.com/watch?v=MMeBjPUc-xY"
-    },
-    {
-      "start": "23:30",
-      "date": "2026-12-31",
-      "startsAt": "2026-12-31T23:30:00+09:00",
-      "title": "【2026→2027】カウントダウン！一緒に新年迎えよう～！！【​雪花ラミィ /ホロライブ】",
-      "talent": "雪花ラミィ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T16:09:29.041747+09:00",
-      "channelId": "UCFKOVgVbGmX65RxO3EtH3iw",
-      "url": "https://www.youtube.com/watch?v=vWvTw3A_yeU"
     },
     {
       "start": "23:30",
@@ -466,6 +451,21 @@
       "checkedAt": "2026-12-31T16:44:29.173870+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=ZAJ7U8FLYPc"
+    },
+    {
+      "start": "23:30",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T23:30:00+09:00",
+      "title": "【2026→2027】カウントダウン！一緒に新年迎えよう～！！【​雪花ラミィ /ホロライブ】",
+      "talent": "雪花ラミィ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T16:09:29.041747+09:00",
+      "channelId": "UCFKOVgVbGmX65RxO3EtH3iw",
+      "url": "https://www.youtube.com/watch?v=vWvTw3A_yeU"
     },
     {
       "start": "00:30",
@@ -666,21 +666,6 @@
       "start": "12:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T12:00:00+09:00",
-      "title": "【占い凸待ち】タロット占いで２０２７年の運勢を占う！【ホロライブ/大神ミオ】",
-      "talent": "大神ミオ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T18:04:20.698558+09:00",
-      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
-      "url": "https://www.youtube.com/watch?v=coeWztk4Z20"
-    },
-    {
-      "start": "12:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T12:00:00+09:00",
       "title": "【2027】新年から大暴れ！！巨大カルタでガチ争奪戦！【#ReGLOSS名言カルタ】",
       "talent": "ReGLOSS",
       "live": false,
@@ -691,6 +676,21 @@
       "checkedAt": "2026-12-31T15:54:17.337393+09:00",
       "channelId": "UC10wVt6hoQiwySRhz7RdOUA",
       "url": "https://www.youtube.com/watch?v=bP4yieSGhOQ"
+    },
+    {
+      "start": "12:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T12:00:00+09:00",
+      "title": "【占い凸待ち】タロット占いで２０２７年の運勢を占う！【ホロライブ/大神ミオ】",
+      "talent": "大神ミオ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T18:04:20.698558+09:00",
+      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
+      "url": "https://www.youtube.com/watch?v=coeWztk4Z20"
     },
     {
       "start": "12:00",
@@ -783,6 +783,21 @@
       "url": "https://www.youtube.com/watch?v=I8S1gXDuzSw"
     },
     {
+      "start": "16:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T16:00:00+09:00",
+      "title": "配信予定",
+      "talent": "轟はじめ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=bQmau6n4MgY"
+    },
+    {
       "start": "17:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T17:00:00+09:00",
@@ -831,21 +846,6 @@
       "start": "19:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T19:00:00+09:00",
-      "title": "【桃太郎電鉄2】新春あくろら桃鉄🍑🚃2027年ACHRORA始めはコチラ‼️🎍✨【#あくろら桃鉄】#ACHRORA #ACHRORAコラボ",
-      "talent": "ACHRORA",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T15:29:16.248315+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=eA89YbU78Xs"
-    },
-    {
-      "start": "19:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T19:00:00+09:00",
       "title": "【重大発表あり！】2027年、羊が何かを企んでいる……！？🐏🎍【角巻わため/ホロライブ】",
       "talent": "ホロライブ",
       "live": false,
@@ -856,6 +856,21 @@
       "checkedAt": "2026-12-31T15:24:21.708270+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=8LIivYJT5X4"
+    },
+    {
+      "start": "19:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T19:00:00+09:00",
+      "title": "【桃太郎電鉄2】新春あくろら桃鉄🍑🚃2027年ACHRORA始めはコチラ‼️🎍✨【#あくろら桃鉄】#ACHRORA #ACHRORAコラボ",
+      "talent": "ACHRORA",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T15:29:16.248315+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=eA89YbU78Xs"
     },
     {
       "start": "20:00",
