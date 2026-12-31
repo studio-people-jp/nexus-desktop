@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T10:33:55+09:00",
-  "checkedAt": "2026-12-31T11:28:37+09:00",
+  "updatedAt": "2026-12-31T11:29:37+09:00",
+  "checkedAt": "2026-12-31T11:29:37+09:00",
   "items": [
     {
       "title": "週刊アンケート：【結果発表】新製品、いつ買う？",
@@ -8,6 +8,17 @@
       "publishedAt": "2026-12-31",
       "summary": "デジカメ Watch の新着記事。",
       "url": "https://dc.watch.impress.co.jp/docs/enquete/2168583.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "画像 | 《アップル新製品予約開始》｢M6 MacBook Pro｣はまだ\"買い\"じゃない？ 新｢iPad mini｣は薄く軽く納得の完成度だが… - 東洋経済オンライン",
+      "brand": "",
+      "publishedAt": "2026-12-31",
+      "summary": "画像 | 《アップル新製品予約開始》｢M6 MacBook Pro｣はまだ\"買い\"じゃない？ 新｢iPad mini｣は薄く軽く納得の完成度だが… 東洋経済オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tcVBTZjh2N1RQbGxGenl6Nk15aHk4cWhpV0ZSeThVZWNEQVQwdnlvekQ2eUR0elA1MDgzRVVJU1ZrbU1lSUh2aHZJZk5Tc1I5NEw0ZUFBdmhSQ2J2VkE?oc=5",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-31",
       "summary": "受注開始直後から大人気で、お届け遅延のお知らせが出たほど注目を集めたヘッドホンが、ソニーの「MDR-3R」。初代ウォークマンと同時発売の、伝説のヘッドホンが現代に復活です！",
       "url": "https://ascii.jp/elem/000/004/465/4465198/?rss",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "安いイヤホン＝妥協、はもう古い！ 欲しい機能が全部詰まったコスパ機「SOUNDPEATS Air6 Pro」を試してみた",
-      "brand": "",
-      "publishedAt": "2026-12-31",
-      "summary": "「種類が多すぎてどれを買えばいいか分からない…」という方は必見！ 1万円台前半で強力ノイキャンからハイレゾまで“欲しい機能”が全部入り。イヤホン選びの正解と言える「SOUNDPEATS Air6 Pro」を徹底レビューします。",
-      "url": "https://ascii.jp/elem/000/004/465/4465201/?rss",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
