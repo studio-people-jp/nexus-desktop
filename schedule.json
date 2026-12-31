@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T08:57:15.064983+09:00",
-  "checkedAt": "2027-01-01T08:57:15.064987+09:00",
+  "updatedAt": "2027-01-01T08:59:14.088269+09:00",
+  "checkedAt": "2027-01-01T08:59:14.088274+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-xyHWpfMbdE",
@@ -87,7 +87,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T08:57:15.064558+09:00",
+      "checkedAt": "2027-01-01T08:59:14.087830+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -102,7 +102,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T08:57:15.064558+09:00",
+      "checkedAt": "2027-01-01T08:59:14.087830+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=jZry0bFvWts"
     },
@@ -117,7 +117,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T08:57:15.064558+09:00",
+      "checkedAt": "2027-01-01T08:59:14.087830+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=n4Mm_r6aBlw"
     },
@@ -132,9 +132,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T08:57:15.064558+09:00",
+      "checkedAt": "2027-01-01T08:59:14.087830+09:00",
       "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
       "url": "https://www.youtube.com/watch?v=4BNdH27ztQY"
+    },
+    {
+      "start": "09:00",
+      "date": "2027-01-01",
+      "startsAt": "2026-12-31T23:57:18Z",
+      "title": "2027 will be A year of poorly adequate luck 【Arts & Crafts Handcam】",
+      "talent": "Shiori",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T08:59:14.087830+09:00",
+      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
+      "url": "https://www.youtube.com/watch?v=MIXPG6jsIiI"
     },
     {
       "start": "09:00",
@@ -147,24 +162,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T08:57:15.064558+09:00",
+      "checkedAt": "2027-01-01T08:59:14.087830+09:00",
       "channelId": "UCMwGHR0BTZuLsmjY_NT5Pwg",
       "url": "https://www.youtube.com/watch?v=UV1b61eIbxY"
-    },
-    {
-      "start": "09:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T09:00:00+09:00",
-      "title": "2027 will be A year of poorly adequate luck 【Arts & Crafts Handcam】",
-      "talent": "Shiori",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T08:57:15.064558+09:00",
-      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
-      "url": "https://www.youtube.com/watch?v=MIXPG6jsIiI"
     },
     {
       "start": "10:00",
@@ -702,7 +702,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T08:57:15.064558+09:00",
+      "checkedAt": "2027-01-01T08:59:14.087830+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=qpm_5yqP6og"
     },
