@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T17:29:34.465443+09:00",
-  "checkedAt": "2026-12-31T17:29:34.465445+09:00",
+  "updatedAt": "2026-12-31T17:30:40.062532+09:00",
+  "checkedAt": "2026-12-31T17:30:40.062550+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-xyHWpfMbdE",
@@ -129,7 +129,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:29:34.465145+09:00",
+      "checkedAt": "2026-12-31T17:30:39.457287+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -144,7 +144,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:29:34.465145+09:00",
+      "checkedAt": "2026-12-31T17:30:39.457287+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=zEte9l-3Z8s"
     },
@@ -159,7 +159,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:29:34.465145+09:00",
+      "checkedAt": "2026-12-31T17:30:39.457287+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=EDsQvNg8oEE"
     },
@@ -174,7 +174,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:29:34.465145+09:00",
+      "checkedAt": "2026-12-31T17:30:39.457287+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=VgMu38un1yI"
     },
@@ -189,7 +189,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:29:34.465145+09:00",
+      "checkedAt": "2026-12-31T17:30:39.457287+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=1hEmuJOxNTI"
     },
@@ -204,7 +204,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:29:34.465145+09:00",
+      "checkedAt": "2026-12-31T17:30:39.457287+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=WrdbAriAPps"
     },
@@ -219,24 +219,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:29:34.465145+09:00",
+      "checkedAt": "2026-12-31T17:30:39.457287+09:00",
       "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=ykuLxHODqsE"
-    },
-    {
-      "start": "17:30",
-      "date": "2026-12-31",
-      "startsAt": "2026-12-31T17:30:00+09:00",
-      "title": "【2026大晦日】今年も年越しは3期生と一緒！みんなで新年を迎えるぞ～！！！ぺこ！【ホロライブ/兎田ぺこら/不知火フレア/白銀ノエル/宝鐘マリン】",
-      "talent": "兎田ぺこら",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:29:34.465145+09:00",
-      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
-      "url": "https://www.youtube.com/watch?v=VBnggasAqBY"
     },
     {
       "start": "17:45",
@@ -249,9 +234,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:29:34.465145+09:00",
+      "checkedAt": "2026-12-31T17:30:39.457287+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=s9A381JC2Zw"
+    },
+    {
+      "start": "19:00",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T19:00:00+09:00",
+      "title": "【永久保存版】ポルカの伝説総集編～2026～",
+      "talent": "尾丸ポルカ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=LhWHckD2mgo"
     },
     {
       "start": "20:00",
@@ -282,6 +282,21 @@
       "checkedAt": "2026-12-31T16:59:13.121963+09:00",
       "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=yy8NRzafrQE"
+    },
+    {
+      "start": "21:30",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T21:30:00+09:00",
+      "title": "【WATCHALONG - hololive COUNTDOWN LIVE】 WELCOMING 2027 WITH A COUNTDOWN LIVE!! 【Kureiji Ollie】",
+      "talent": "Ollie",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T17:24:19.202311+09:00",
+      "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
+      "url": "https://www.youtube.com/watch?v=wbSkJRAIL78"
     },
     {
       "start": "22:00",
@@ -344,21 +359,6 @@
       "url": "https://www.youtube.com/watch?v=GU3JfKFs9JU"
     },
     {
-      "start": "22:15",
-      "date": "2026-12-31",
-      "startsAt": "2026-12-31T22:15:00+09:00",
-      "title": "【WATCHALONG - hololive COUNTDOWN LIVE】 WELCOMING 2027 WITH A COUNTDOWN LIVE!! 【Kureiji Ollie】",
-      "talent": "Ollie",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T17:24:19.202311+09:00",
-      "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
-      "url": "https://www.youtube.com/watch?v=wbSkJRAIL78"
-    },
-    {
       "start": "22:20",
       "date": "2026-12-31",
       "startsAt": "2026-12-31T22:20:00+09:00",
@@ -407,21 +407,6 @@
       "start": "23:30",
       "date": "2026-12-31",
       "startsAt": "2026-12-31T23:30:00+09:00",
-      "title": "【2026→2027】カウントダウン！一緒に新年迎えよう～！！【​雪花ラミィ /ホロライブ】",
-      "talent": "雪花ラミィ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2026-12-31T16:09:29.041747+09:00",
-      "channelId": "UCFKOVgVbGmX65RxO3EtH3iw",
-      "url": "https://www.youtube.com/watch?v=vWvTw3A_yeU"
-    },
-    {
-      "start": "23:30",
-      "date": "2026-12-31",
-      "startsAt": "2026-12-31T23:30:00+09:00",
       "title": "【2027】バトルトードクリアありがとう！！新年をみんなで迎えるぞ～！！！🎍✨",
       "talent": "戌神ころね",
       "live": false,
@@ -432,6 +417,21 @@
       "checkedAt": "2026-12-31T16:44:29.173870+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=ZAJ7U8FLYPc"
+    },
+    {
+      "start": "23:30",
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T23:30:00+09:00",
+      "title": "【2026→2027】カウントダウン！一緒に新年迎えよう～！！【​雪花ラミィ /ホロライブ】",
+      "talent": "雪花ラミィ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2026-12-31T16:09:29.041747+09:00",
+      "channelId": "UCFKOVgVbGmX65RxO3EtH3iw",
+      "url": "https://www.youtube.com/watch?v=vWvTw3A_yeU"
     },
     {
       "start": "00:30",
@@ -577,10 +577,10 @@
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "",
+      "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
+      "checkedAt": "2026-12-31T17:30:39.457287+09:00",
+      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=HDUqeXNsOhk"
     },
     {
