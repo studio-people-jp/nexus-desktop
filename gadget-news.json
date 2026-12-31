@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T11:31:31+09:00",
-  "checkedAt": "2026-12-31T12:02:43+09:00",
+  "updatedAt": "2026-12-31T12:03:47+09:00",
+  "checkedAt": "2026-12-31T12:03:47+09:00",
   "items": [
     {
       "title": "週刊アンケート：【結果発表】新製品、いつ買う？",
@@ -8,6 +8,17 @@
       "publishedAt": "2026-12-31",
       "summary": "デジカメ Watch の新着記事。",
       "url": "https://dc.watch.impress.co.jp/docs/enquete/2168583.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "追尾AF・バリアングル自撮り・とっさのiPhone！ 保護猫兄弟の1年から見える「本当に使える猫撮りテク」",
+      "brand": "",
+      "publishedAt": "2026-12-31",
+      "summary": "保護猫譲渡会から迎えた兄弟猫、甘えん坊の黒猫「あめ」と“家庭内地域猫”のキジトラ「テトラ」の1年間を、9台のカメラとiPhoneで振り返ります。丸めた袋を追う追尾AF検証や猫自撮り、とっさの“腹十字”、カーテン裏の写り込み、中望遠の猫瞳AFまで、対照的な2匹の成長と撮影の工夫を紹介します。",
+      "url": "https://ascii.jp/elem/000/004/464/4464867/?rss",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2026-12-31",
       "summary": "受注開始直後から大人気で、お届け遅延のお知らせが出たほど注目を集めたヘッドホンが、ソニーの「MDR-3R」。初代ウォークマンと同時発売の、伝説のヘッドホンが現代に復活です！",
       "url": "https://ascii.jp/elem/000/004/465/4465198/?rss",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "安いイヤホン＝妥協、はもう古い！ 欲しい機能が全部詰まったコスパ機「SOUNDPEATS Air6 Pro」を試してみた",
-      "brand": "",
-      "publishedAt": "2026-12-31",
-      "summary": "「種類が多すぎてどれを買えばいいか分からない…」という方は必見！ 1万円台前半で強力ノイキャンからハイレゾまで“欲しい機能”が全部入り。イヤホン選びの正解と言える「SOUNDPEATS Air6 Pro」を徹底レビューします。",
-      "url": "https://ascii.jp/elem/000/004/465/4465201/?rss",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
