@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T10:04:14.334871+09:00",
-  "checkedAt": "2027-01-01T10:04:14.334876+09:00",
+  "updatedAt": "2027-01-01T10:05:21.668960+09:00",
+  "checkedAt": "2027-01-01T10:05:21.668965+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-xyHWpfMbdE",
@@ -87,7 +87,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -102,7 +102,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=jZry0bFvWts"
     },
@@ -117,7 +117,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=n4Mm_r6aBlw"
     },
@@ -132,7 +132,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
       "url": "https://www.youtube.com/watch?v=4BNdH27ztQY"
     },
@@ -147,7 +147,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=MIXPG6jsIiI"
     },
@@ -162,7 +162,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UCMwGHR0BTZuLsmjY_NT5Pwg",
       "url": "https://www.youtube.com/watch?v=UV1b61eIbxY"
     },
@@ -177,7 +177,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UCt9H_RpQzhxzlyBxFqrdHqA",
       "url": "https://www.youtube.com/watch?v=Y9LH4PetTx0"
     },
@@ -192,12 +192,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UCdyqAaZDKHXg4Ahi7VENThQ",
       "url": "https://www.youtube.com/watch?v=6t3JvdM_lhQ"
     },
     {
-      "start": "10:00",
+      "start": "10:01",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T01:01:44Z",
       "title": "【 雑談 】HAPPYNEWYEAR！！！ねねと新年から大吉人生２０２７！【 桃鈴ねね / hololive 】",
@@ -207,7 +207,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UCAWSyEs_Io8MtpY3m-zqILA",
       "url": "https://www.youtube.com/watch?v=dy_0vYu93pQ"
     },
@@ -222,7 +222,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
       "url": "https://www.youtube.com/watch?v=opxKlq1eVHI"
     },
@@ -237,7 +237,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=j-9u-4EGz5M"
     },
@@ -252,7 +252,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=wJucq5sGT7E"
     },
@@ -267,9 +267,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:04:14.334436+09:00",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=TxdO_wfPErk"
+    },
+    {
+      "start": "12:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T12:00:00+09:00",
+      "title": "【Special Unarchived Karaoke】INTO THE NEW YEAR!",
+      "talent": "Goldbullet",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T07:04:13.896590+09:00",
+      "channelId": "UCJv02SHZgav7Mv3V0kBOR8Q",
+      "url": "https://www.youtube.com/watch?v=AvjucN833Xw"
     },
     {
       "start": "12:00",
@@ -305,15 +320,30 @@
       "start": "12:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T12:00:00+09:00",
+      "title": "【占い凸待ち】タロット占いで２０２７年の運勢を占う！【ホロライブ/大神ミオ】",
+      "talent": "大神ミオ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T07:24:14.801909+09:00",
+      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
+      "url": "https://www.youtube.com/watch?v=coeWztk4Z20"
+    },
+    {
+      "start": "12:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T12:00:00+09:00",
       "title": "【カメラ有】料理する！！オムライスリベンジ！！【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
       "talent": "綺々羅々ヴィヴィ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "",
+      "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
+      "checkedAt": "2027-01-01T10:05:21.668488+09:00",
+      "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
       "url": "https://www.youtube.com/watch?v=7pQV8213SLY"
     },
     {
@@ -347,64 +377,19 @@
       "url": "https://www.youtube.com/watch?v=bP4yieSGhOQ"
     },
     {
-      "start": "12:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T12:00:00+09:00",
-      "title": "【Special Unarchived Karaoke】INTO THE NEW YEAR!",
-      "talent": "Goldbullet",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T07:04:13.896590+09:00",
-      "channelId": "UCJv02SHZgav7Mv3V0kBOR8Q",
-      "url": "https://www.youtube.com/watch?v=AvjucN833Xw"
-    },
-    {
-      "start": "12:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T12:00:00+09:00",
-      "title": "【占い凸待ち】タロット占いで２０２７年の運勢を占う！【ホロライブ/大神ミオ】",
-      "talent": "大神ミオ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T07:24:14.801909+09:00",
-      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
-      "url": "https://www.youtube.com/watch?v=coeWztk4Z20"
-    },
-    {
       "start": "13:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T13:00:00+09:00",
-      "title": "【#生スバル】あけおめスバル！(お正月おはスバ)：FREE TALK【ホロライブ/大空スバル】",
-      "talent": "大空スバル",
+      "title": "【COUNTDOWN KARAOKE UNARCHIVED】TWENTY TWENTY SIX-SEVEN",
+      "talent": "Bijou",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:14:32.127669+09:00",
-      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
-      "url": "https://www.youtube.com/watch?v=K4L4FdNmMZ4"
-    },
-    {
-      "start": "13:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T13:00:00+09:00",
-      "title": "【HAPPY NEW YEAR 2027】Shrine Visit and Singing!! #calliolive",
-      "talent": "Calli",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T07:29:17.080866+09:00",
-      "channelId": "UCL_qhgtOy0dy1Agp8vkySQg",
-      "url": "https://www.youtube.com/watch?v=3apWIm330no"
+      "checkedAt": "2027-01-01T09:08:20.736987+09:00",
+      "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
+      "url": "https://www.youtube.com/watch?v=FlJsVXr-5hM"
     },
     {
       "start": "13:00",
@@ -425,16 +410,16 @@
       "start": "13:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T13:00:00+09:00",
-      "title": "【COUNTDOWN KARAOKE UNARCHIVED】TWENTY TWENTY SIX-SEVEN",
-      "talent": "Bijou",
+      "title": "【#生スバル】あけおめスバル！(お正月おはスバ)：FREE TALK【ホロライブ/大空スバル】",
+      "talent": "大空スバル",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:08:20.736987+09:00",
-      "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
-      "url": "https://www.youtube.com/watch?v=FlJsVXr-5hM"
+      "checkedAt": "2027-01-01T09:14:32.127669+09:00",
+      "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
+      "url": "https://www.youtube.com/watch?v=K4L4FdNmMZ4"
     },
     {
       "start": "13:00",
@@ -450,6 +435,21 @@
       "checkedAt": "2027-01-01T09:19:16.578848+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=uajO1oVjw4Q"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T13:00:00+09:00",
+      "title": "【HAPPY NEW YEAR 2027】Shrine Visit and Singing!! #calliolive",
+      "talent": "Calli",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T07:29:17.080866+09:00",
+      "channelId": "UCL_qhgtOy0dy1Agp8vkySQg",
+      "url": "https://www.youtube.com/watch?v=3apWIm330no"
     },
     {
       "start": "14:00",
@@ -545,21 +545,6 @@
       "start": "18:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T18:00:00+09:00",
-      "title": "【 かまいたちの夜 特別篇 】こんや、12じ、だれかがしぬ『かまいたちの夜』に挑むのら！！！＃１【姫森ルーナ/ホロライブ】",
-      "talent": "姫森ルーナ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
-      "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
-      "url": "https://www.youtube.com/watch?v=TWm_ws-BzUw"
-    },
-    {
-      "start": "18:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T18:00:00+09:00",
       "title": "【抽選会】新春🌸ホロライブアソビ大全最強最弱王決定戦抽選トーナメント＆説明会🎍【#ホロアソビ大全最強最弱王】",
       "talent": "さくらみこ",
       "live": false,
@@ -572,19 +557,19 @@
       "url": "https://www.youtube.com/watch?v=CDXv7Mzhl7I"
     },
     {
-      "start": "19:00",
+      "start": "18:00",
       "date": "2027-01-01",
-      "startsAt": "2027-01-01T19:00:00+09:00",
-      "title": "【重大発表あり！】2027年、羊が何かを企んでいる……！？🐏🎍【角巻わため/ホロライブ】",
-      "talent": "ホロライブ",
+      "startsAt": "2027-01-01T18:00:00+09:00",
+      "title": "【 かまいたちの夜 特別篇 】こんや、12じ、だれかがしぬ『かまいたちの夜』に挑むのら！！！＃１【姫森ルーナ/ホロライブ】",
+      "talent": "姫森ルーナ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T08:19:14.083217+09:00",
-      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
-      "url": "https://www.youtube.com/watch?v=8LIivYJT5X4"
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
+      "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
+      "url": "https://www.youtube.com/watch?v=TWm_ws-BzUw"
     },
     {
       "start": "19:00",
@@ -600,6 +585,21 @@
       "checkedAt": "2027-01-01T08:39:31.789960+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=f5DUK-eiLXY"
+    },
+    {
+      "start": "19:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T19:00:00+09:00",
+      "title": "【重大発表あり！】2027年、羊が何かを企んでいる……！？🐏🎍【角巻わため/ホロライブ】",
+      "talent": "ホロライブ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T08:19:14.083217+09:00",
+      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
+      "url": "https://www.youtube.com/watch?v=8LIivYJT5X4"
     },
     {
       "start": "19:00",
