@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T02:08:17.603617+09:00",
-  "checkedAt": "2027-01-02T02:08:17.603620+09:00",
+  "updatedAt": "2027-01-02T02:09:15.246308+09:00",
+  "checkedAt": "2027-01-02T02:09:15.246325+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -91,7 +91,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T02:08:17.603292+09:00",
+      "checkedAt": "2027-01-02T02:09:14.554627+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -106,7 +106,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T02:08:17.603292+09:00",
+      "checkedAt": "2027-01-02T02:09:14.554627+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=5735SZkNKsc"
     },
@@ -121,7 +121,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T02:08:17.603292+09:00",
+      "checkedAt": "2027-01-02T02:09:14.554627+09:00",
       "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "url": "https://www.youtube.com/watch?v=yh30h8IKV5Y"
     },
@@ -136,7 +136,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T02:08:17.603292+09:00",
+      "checkedAt": "2027-01-02T02:09:14.554627+09:00",
       "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
       "url": "https://www.youtube.com/watch?v=AT_IAZFQ-04"
     },
@@ -151,7 +151,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T02:08:17.603292+09:00",
+      "checkedAt": "2027-01-02T02:09:14.554627+09:00",
       "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
       "url": "https://www.youtube.com/watch?v=6VvNeDF2JhQ"
     },
@@ -166,7 +166,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T02:08:17.603292+09:00",
+      "checkedAt": "2027-01-02T02:09:14.554627+09:00",
       "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
       "url": "https://www.youtube.com/watch?v=LLIyFfiDOeI"
     },
@@ -181,12 +181,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T02:08:17.603292+09:00",
+      "checkedAt": "2027-01-02T02:09:14.554627+09:00",
       "channelId": "UChgTyjG-pdNvxxhdsXfHQ5Q",
       "url": "https://www.youtube.com/watch?v=bLwjkNUVamA"
     },
     {
-      "start": "02:05",
+      "start": "02:06",
       "date": "2027-01-02",
       "startsAt": "2027-01-01T17:06:42Z",
       "title": "【HAPPY NEW YEARS】new year new me same me same you!!!!!!!!!!!!!!!!!!!!",
@@ -196,24 +196,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T02:08:17.603292+09:00",
+      "checkedAt": "2027-01-02T02:09:14.554627+09:00",
       "channelId": "UCvN5h1ShZtc7nly3pezRayg",
       "url": "https://www.youtube.com/watch?v=44jnfxJDYZo"
-    },
-    {
-      "start": "02:15",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T02:15:00+09:00",
-      "title": "【hololive Dreams】OMET vs VIEWERS: 10 accumulated WINS to end the stream 😎👍【#holodori】",
-      "talent": "Kaela",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T02:08:17.603292+09:00",
-      "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
-      "url": "https://www.youtube.com/watch?v=38xD29afxvU"
     },
     {
       "start": "02:15",
@@ -226,9 +211,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T02:08:17.603292+09:00",
+      "checkedAt": "2027-01-02T02:09:14.554627+09:00",
       "channelId": "UC727SQYUvx5pDDGQpTICNWg",
       "url": "https://www.youtube.com/watch?v=9fUjp7v77nY"
+    },
+    {
+      "start": "02:15",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T02:15:00+09:00",
+      "title": "【hololive Dreams】OMET vs VIEWERS: 10 accumulated WINS to end the stream 😎👍【#holodori】",
+      "talent": "Kaela",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T02:09:14.554627+09:00",
+      "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
+      "url": "https://www.youtube.com/watch?v=38xD29afxvU"
     },
     {
       "start": "07:00",
@@ -264,21 +264,6 @@
       "start": "09:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T09:00:00+09:00",
-      "title": "You turned into a gem I dig out of a rock 【Gemstone Handcam】",
-      "talent": "Shiori",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T23:19:13.074766+09:00",
-      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
-      "url": "https://www.youtube.com/watch?v=CTr8I9gx_7I"
-    },
-    {
-      "start": "09:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T09:00:00+09:00",
       "title": "【 ＃朝ガオ vol.27】新年あけまして！おめでとうございます！【虎金妃笑虎】",
       "talent": "虎金妃笑虎",
       "live": false,
@@ -289,6 +274,21 @@
       "checkedAt": "2027-01-01T23:24:15.315469+09:00",
       "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
       "url": "https://www.youtube.com/watch?v=LBhJTOYBIEc"
+    },
+    {
+      "start": "09:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T09:00:00+09:00",
+      "title": "You turned into a gem I dig out of a rock 【Gemstone Handcam】",
+      "talent": "Shiori",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T23:19:13.074766+09:00",
+      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
+      "url": "https://www.youtube.com/watch?v=CTr8I9gx_7I"
     },
     {
       "start": "09:15",
@@ -474,16 +474,16 @@
       "start": "13:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T13:00:00+09:00",
-      "title": "【PUKEY GODDESS SHOT TRICK】おい！可愛い女の子とお酒飲めるらしいぞ！！【夕刻ロベル/ホロスターズ】※ネタバレあり",
-      "talent": "夕刻ロベル",
+      "title": "【Fall Guys】try not to fail 1st round! 【Members】",
+      "talent": "Zeta",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:19:26.824538+09:00",
-      "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
-      "url": "https://www.youtube.com/watch?v=G2F4JsiWGrg"
+      "checkedAt": "2027-01-02T01:22:15.433732+09:00",
+      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
+      "url": "https://www.youtube.com/watch?v=qnxI4h-NTJA"
     },
     {
       "start": "13:00",
@@ -504,16 +504,16 @@
       "start": "13:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T13:00:00+09:00",
-      "title": "【Fall Guys】try not to fail 1st round! 【Members】",
-      "talent": "Zeta",
+      "title": "【PUKEY GODDESS SHOT TRICK】おい！可愛い女の子とお酒飲めるらしいぞ！！【夕刻ロベル/ホロスターズ】※ネタバレあり",
+      "talent": "夕刻ロベル",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T01:22:15.433732+09:00",
-      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
-      "url": "https://www.youtube.com/watch?v=qnxI4h-NTJA"
+      "checkedAt": "2027-01-02T00:19:26.824538+09:00",
+      "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
+      "url": "https://www.youtube.com/watch?v=G2F4JsiWGrg"
     },
     {
       "start": "14:00",
@@ -616,7 +616,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T01:53:12.206058+09:00",
+      "checkedAt": "2027-01-02T02:09:14.554627+09:00",
       "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
       "url": "https://www.youtube.com/watch?v=Z3d7oRdm2Ns"
     },
@@ -649,6 +649,21 @@
       "checkedAt": null,
       "channelId": "",
       "url": "https://www.youtube.com/watch?v=6bvl9qDTN4I"
+    },
+    {
+      "start": "22:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T22:00:00+09:00",
+      "title": "【Dumb Ways to Build】oh no oh no",
+      "talent": "Kaela",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=-Nb5-nY41qw"
     },
     {
       "start": "23:00",
@@ -694,6 +709,21 @@
       "checkedAt": "2027-01-02T01:18:23.994528+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=ilpj-6yYgsI"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-03",
+      "startsAt": "2027-01-03T13:00:00+09:00",
+      "title": "【 #ホロドリ 】リオナと新年ゆるくほろどり【水宮枢／ホロライブ】",
+      "talent": "水宮枢",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=kDlY8uUqp1Q"
     },
     {
       "start": "15:00",
