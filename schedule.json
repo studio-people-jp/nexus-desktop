@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T07:44:14.765378+09:00",
-  "checkedAt": "2027-01-02T07:44:14.765384+09:00",
+  "updatedAt": "2027-01-02T07:45:23.347068+09:00",
+  "checkedAt": "2027-01-02T07:45:23.347073+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -100,7 +100,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:44:14.764914+09:00",
+      "checkedAt": "2027-01-02T07:45:23.346703+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -115,7 +115,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:44:14.764914+09:00",
+      "checkedAt": "2027-01-02T07:45:23.346703+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=T4hKAQvDTxM"
     },
@@ -130,7 +130,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:44:14.764914+09:00",
+      "checkedAt": "2027-01-02T07:45:23.346703+09:00",
       "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
       "url": "https://www.youtube.com/watch?v=qdyGrxKGoeg"
     },
@@ -145,7 +145,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:44:14.764914+09:00",
+      "checkedAt": "2027-01-02T07:45:23.346703+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=j-12yHet-zo"
     },
@@ -698,10 +698,10 @@
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "",
+      "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
+      "checkedAt": "2027-01-02T07:45:23.346703+09:00",
+      "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=lboJcfAar6k"
     }
   ]
