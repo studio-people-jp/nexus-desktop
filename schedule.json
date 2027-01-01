@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T05:11:12.453167+09:00",
-  "checkedAt": "2027-01-02T05:11:12.453169+09:00",
+  "updatedAt": "2027-01-02T05:12:15.116548+09:00",
+  "checkedAt": "2027-01-02T05:12:15.116553+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -10,6 +10,7 @@
     "https://www.youtube.com/watch?v=3apWIm330no",
     "https://www.youtube.com/watch?v=44jnfxJDYZo",
     "https://www.youtube.com/watch?v=4BNdH27ztQY",
+    "https://www.youtube.com/watch?v=5735SZkNKsc",
     "https://www.youtube.com/watch?v=656G8eihBYE",
     "https://www.youtube.com/watch?v=6t3JvdM_lhQ",
     "https://www.youtube.com/watch?v=7IQbJBHbiaU",
@@ -99,24 +100,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T05:11:12.452963+09:00",
+      "checkedAt": "2027-01-02T05:12:15.116182+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
-    },
-    {
-      "start": "18:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T09:00:53Z",
-      "title": "【ホロじゃん】正月だ！麻雀だ！役満耐久🔥大会「元旦こんこよ杯」ホロじゃんにて開催中‼️2枠目【博衣こより/ホロライブ】",
-      "talent": "博衣こより",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T05:11:12.452963+09:00",
-      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
-      "url": "https://www.youtube.com/watch?v=5735SZkNKsc"
     },
     {
       "start": "07:00",
@@ -414,7 +400,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T05:11:12.452963+09:00",
+      "checkedAt": "2027-01-02T05:12:15.116182+09:00",
       "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=G2F4JsiWGrg"
     },
