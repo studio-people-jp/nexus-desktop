@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T07:03:13.414186+09:00",
-  "checkedAt": "2027-01-02T07:03:13.414193+09:00",
+  "updatedAt": "2027-01-02T07:04:14.384126+09:00",
+  "checkedAt": "2027-01-02T07:04:14.384128+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -100,12 +100,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:03:13.413692+09:00",
+      "checkedAt": "2027-01-02T07:04:14.383842+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
     {
-      "start": "07:00",
+      "start": "07:02",
       "date": "2027-01-02",
       "startsAt": "2027-01-01T22:02:37Z",
       "title": "【HAPPY NEW YEARS!!!】let's think RESOLUTIONS FOR 2027!!!!",
@@ -115,7 +115,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:03:13.413692+09:00",
+      "checkedAt": "2027-01-02T07:04:14.383842+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=T4hKAQvDTxM"
     },
@@ -310,7 +310,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:03:13.413692+09:00",
+      "checkedAt": "2027-01-02T07:04:14.383842+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=X9iRxTOufd4"
     },
@@ -363,21 +363,6 @@
       "start": "13:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T13:00:00+09:00",
-      "title": "【 同時視聴 】あけおめ～🥳ドラゴンボールZ 神と神　一緒に見よ～🖤　#墨汐さやな ＃さやな時間　#ACHRORA",
-      "talent": "ACHRORA",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T05:23:13.502681+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=r4PXwvUoXIc"
-    },
-    {
-      "start": "13:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T13:00:00+09:00",
       "title": "【Fall Guys】try not to fail 1st round! 【Members】",
       "talent": "Zeta",
       "live": false,
@@ -388,6 +373,21 @@
       "checkedAt": "2027-01-02T05:19:12.795065+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=qnxI4h-NTJA"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T13:00:00+09:00",
+      "title": "【 同時視聴 】あけおめ～🥳ドラゴンボールZ 神と神　一緒に見よ～🖤　#墨汐さやな ＃さやな時間　#ACHRORA",
+      "talent": "ACHRORA",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T05:23:13.502681+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=r4PXwvUoXIc"
     },
     {
       "start": "14:00",
