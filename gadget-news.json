@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T12:02:44+09:00",
-  "checkedAt": "2027-01-01T15:01:24+09:00",
+  "updatedAt": "2027-01-01T15:02:37+09:00",
+  "checkedAt": "2027-01-01T15:02:37+09:00",
   "items": [
     {
       "title": "薄すぎてUSB端子を廃止 最薄部1mmのポータブルSSD、iPhoneの背面にピタッ",
@@ -8,6 +8,17 @@
       "publishedAt": "2027-01-01",
       "summary": "レクサーは、本体最薄部が約1mmのポータブルSSD「Muse」を中国で発売した。専用ケースでiPhoneの背面に固定でき、対応機種ではApple ProResの4K／120fps動画を直接記録できる。",
       "url": "https://ascii.jp/elem/000/004/465/4465269/?rss",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "無料で今すぐ快適化しよう Windows 11を使いやすくする定番アプリ特集！",
+      "brand": "",
+      "publishedAt": "2027-01-01",
+      "summary": "メモリー効率向上など改善が続いているWindows 11。しかし、普段使いの操作で不満を感じやすい部分はまだまだある。毎日使うOSだからこそ、徹底的に無料アプリでカスタマイズしよう。",
+      "url": "https://ascii.jp/elem/000/004/465/4465285/?rss",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2027-01-01",
       "summary": "中国のvivoは、1万2300mAhの大容量バッテリーを搭載する新型のスマホ「Y700 Pro Max」を2027年1月5日に発表する。第2世代の半固体電池技術を採用し、極寒の環境でも使えるとうたう。",
       "url": "https://ascii.jp/elem/000/004/465/4465268/?rss",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "新製品レビュー：軽快な操作感で最新機能を堪能：EOS R8 Mark II 10万〜20万円台で買える現行フルサイズミラーレスカメラ（その1）",
-      "brand": "",
-      "publishedAt": "2027-01-01",
-      "summary": "キヤノン「EOS R8 Mark II」は、2026年に発売された35mmフルサイズセンサー搭載のミラーレスカメラである。小型・軽量なボディにフルサイズセンサーを搭載し、機動力と高画質を両立したモデルだ。",
-      "url": "https://dc.watch.impress.co.jp/docs/review/newproduct/2168807.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
