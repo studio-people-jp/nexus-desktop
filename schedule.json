@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T11:09:13.058605+09:00",
-  "checkedAt": "2027-01-01T11:09:13.058608+09:00",
+  "updatedAt": "2027-01-01T11:10:46.377902+09:00",
+  "checkedAt": "2027-01-01T11:10:46.377905+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-xyHWpfMbdE",
@@ -90,7 +90,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -105,7 +105,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=jZry0bFvWts"
     },
@@ -120,7 +120,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=n4Mm_r6aBlw"
     },
@@ -135,7 +135,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCt9H_RpQzhxzlyBxFqrdHqA",
       "url": "https://www.youtube.com/watch?v=Y9LH4PetTx0"
     },
@@ -150,7 +150,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCdyqAaZDKHXg4Ahi7VENThQ",
       "url": "https://www.youtube.com/watch?v=6t3JvdM_lhQ"
     },
@@ -165,7 +165,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCAWSyEs_Io8MtpY3m-zqILA",
       "url": "https://www.youtube.com/watch?v=dy_0vYu93pQ"
     },
@@ -180,7 +180,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=TKrLequ7RqE"
     },
@@ -195,7 +195,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=HDUqeXNsOhk"
     },
@@ -210,12 +210,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
       "url": "https://www.youtube.com/watch?v=opxKlq1eVHI"
     },
     {
-      "start": "11:00",
+      "start": "11:06",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T02:06:14Z",
       "title": "【雑談/CHAT 】2027！あけましておめでとう！！！！！！！！！【#輪堂千速 / #hololive #FLOWGLOW 】",
@@ -225,7 +225,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=j-9u-4EGz5M"
     },
@@ -240,7 +240,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=wJucq5sGT7E"
     },
@@ -248,16 +248,16 @@
       "start": "12:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T12:00:00+09:00",
-      "title": "【カメラ有】料理する！！オムライスリベンジ！！【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
-      "talent": "綺々羅々ヴィヴィ",
+      "title": "【占い凸待ち】タロット占いで２０２７年の運勢を占う！【ホロライブ/大神ミオ】",
+      "talent": "大神ミオ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
-      "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
-      "url": "https://www.youtube.com/watch?v=7pQV8213SLY"
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
+      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
+      "url": "https://www.youtube.com/watch?v=coeWztk4Z20"
     },
     {
       "start": "12:00",
@@ -270,7 +270,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
       "url": "https://www.youtube.com/watch?v=Wtue3tEwpIE"
     },
@@ -285,24 +285,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=UqdnzH6ANg4"
-    },
-    {
-      "start": "12:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T12:00:00+09:00",
-      "title": "【占い凸待ち】タロット占いで２０２７年の運勢を占う！【ホロライブ/大神ミオ】",
-      "talent": "大神ミオ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
-      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
-      "url": "https://www.youtube.com/watch?v=coeWztk4Z20"
     },
     {
       "start": "12:00",
@@ -315,7 +300,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCJv02SHZgav7Mv3V0kBOR8Q",
       "url": "https://www.youtube.com/watch?v=AvjucN833Xw"
     },
@@ -330,7 +315,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UC10wVt6hoQiwySRhz7RdOUA",
       "url": "https://www.youtube.com/watch?v=bP4yieSGhOQ"
     },
@@ -345,24 +330,39 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=9MvocMh33TQ"
     },
     {
-      "start": "13:00",
+      "start": "12:00",
       "date": "2027-01-01",
-      "startsAt": "2027-01-01T13:00:00+09:00",
-      "title": "【COUNTDOWN KARAOKE UNARCHIVED】TWENTY TWENTY SIX-SEVEN",
-      "talent": "Bijou",
+      "startsAt": "2027-01-01T12:00:00+09:00",
+      "title": "【カメラ有】料理する！！オムライスリベンジ！！【#綺々羅々ヴィヴィ #hololive  #FLOWGLOW】",
+      "talent": "綺々羅々ヴィヴィ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
-      "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
-      "url": "https://www.youtube.com/watch?v=FlJsVXr-5hM"
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
+      "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
+      "url": "https://www.youtube.com/watch?v=7pQV8213SLY"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T13:00:00+09:00",
+      "title": "【HAPPY NEW YEAR 2027】Shrine Visit and Singing!! #calliolive",
+      "talent": "Calli",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T10:44:15.103187+09:00",
+      "channelId": "UCL_qhgtOy0dy1Agp8vkySQg",
+      "url": "https://www.youtube.com/watch?v=3apWIm330no"
     },
     {
       "start": "13:00",
@@ -390,9 +390,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:14:32.127669+09:00",
+      "checkedAt": "2027-01-01T11:10:46.377457+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=K4L4FdNmMZ4"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T13:00:00+09:00",
+      "title": "【COUNTDOWN KARAOKE UNARCHIVED】TWENTY TWENTY SIX-SEVEN",
+      "talent": "Bijou",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T11:09:13.058142+09:00",
+      "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
+      "url": "https://www.youtube.com/watch?v=FlJsVXr-5hM"
     },
     {
       "start": "13:00",
@@ -408,21 +423,6 @@
       "checkedAt": "2027-01-01T11:04:17.509217+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=C1oan2CZug8"
-    },
-    {
-      "start": "13:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T13:00:00+09:00",
-      "title": "【HAPPY NEW YEAR 2027】Shrine Visit and Singing!! #calliolive",
-      "talent": "Calli",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T10:44:15.103187+09:00",
-      "channelId": "UCL_qhgtOy0dy1Agp8vkySQg",
-      "url": "https://www.youtube.com/watch?v=3apWIm330no"
     },
     {
       "start": "14:00",
