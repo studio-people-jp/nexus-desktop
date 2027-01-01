@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-01T18:02:20+09:00",
-  "checkedAt": "2027-01-02T01:44:34+09:00",
+  "updatedAt": "2027-01-02T01:45:30+09:00",
+  "checkedAt": "2027-01-02T01:45:30+09:00",
   "items": [
+    {
+      "title": "AMD、2027年もAM4のサポート継続＆新製品投入。AM4 Ryzen CPUはまだ終わらない。こんなに長寿になるなんて誰が想像できただろうか - ニッチなPCゲーマーの環境構築Z",
+      "brand": "",
+      "publishedAt": "2027-01-02",
+      "summary": "AMD、2027年もAM4のサポート継続＆新製品投入。AM4 Ryzen CPUはまだ終わらない。こんなに長寿になるなんて誰が想像できただろうか ニッチなPCゲーマーの環境構築Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXeGQ2YzBrMGZZcVRIREl4WmVaaWtncHhZc2FBc1VnRXB6czhnaWdrSVhvRlhvWEdRa1hXVS13WkhxNGU5aGtLRDh3RkdHYWllZm8xZDhtdTkySHhpUkliUWhIeEk?oc=5",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "薄すぎてUSB端子を廃止 最薄部1mmのポータブルSSD、iPhoneの背面にピタッ",
       "brand": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2027-01-01",
       "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーターが「9Router」です。 続きを読む...",
       "url": "https://gigazine.net/news/20270101-9router/",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "法人向けPCメーカー各社に聞く「今年の注力テーマ」と「昨年のイチオシ」",
-      "brand": "",
-      "publishedAt": "2027-01-01",
-      "summary": "新年あけましておめでとうございます。本年もINTERNET Watchをよろしくお願いいたします。",
-      "url": "https://internet.watch.impress.co.jp/docs/special/2165627.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
