@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-02T01:45:30+09:00",
-  "checkedAt": "2027-01-02T06:59:44+09:00",
+  "updatedAt": "2027-01-02T07:01:28+09:00",
+  "checkedAt": "2027-01-02T07:01:28+09:00",
   "items": [
+    {
+      "title": "Core i5-1145G7+16GBメモリを搭載した12.1型「Let's note」が49,980円、パソコン工房でCランク中古品が販売中",
+      "brand": "",
+      "publishedAt": "2027-01-02",
+      "summary": "Core i5-1145G7(4コア/8スレッド)を搭載した12.1型ノートPC「CF-SV1RDLVS」の中古品が、パソコン工房の通販サイトで販売中。",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/usedpc_hotline/2168765.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "AMD、2027年もAM4のサポート継続＆新製品投入。AM4 Ryzen CPUはまだ終わらない。こんなに長寿になるなんて誰が想像できただろうか - ニッチなPCゲーマーの環境構築Z",
       "brand": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2027-01-01",
       "summary": "メモリー効率向上など改善が続いているWindows 11。しかし、普段使いの操作で不満を感じやすい部分はまだまだある。毎日使うOSだからこそ、徹底的に無料アプリでカスタマイズしよう。",
       "url": "https://ascii.jp/elem/000/004/465/4465285/?rss",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
-      "brand": "",
-      "publishedAt": "2027-01-01",
-      "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーターが「9Router」です。 続きを読む...",
-      "url": "https://gigazine.net/news/20270101-9router/",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
