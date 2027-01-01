@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:02:14.249296+09:00",
-  "checkedAt": "2027-01-01T20:02:14.249298+09:00",
+  "updatedAt": "2027-01-01T20:04:28.366017+09:00",
+  "checkedAt": "2027-01-01T20:04:28.366021+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-xyHWpfMbdE",
@@ -18,6 +18,7 @@
     "https://www.youtube.com/watch?v=7FDb_XIKcuY",
     "https://www.youtube.com/watch?v=7IQbJBHbiaU",
     "https://www.youtube.com/watch?v=7pQV8213SLY",
+    "https://www.youtube.com/watch?v=910QRe0OSOA",
     "https://www.youtube.com/watch?v=9MvocMh33TQ",
     "https://www.youtube.com/watch?v=AFu4mwAnQa0",
     "https://www.youtube.com/watch?v=C1exsAKEiGM",
@@ -48,6 +49,7 @@
     "https://www.youtube.com/watch?v=R_gpEYCwt3o",
     "https://www.youtube.com/watch?v=S-ZnP-eDvSE",
     "https://www.youtube.com/watch?v=TKrLequ7RqE",
+    "https://www.youtube.com/watch?v=TtqN8S9wt4Y",
     "https://www.youtube.com/watch?v=TxdO_wfPErk",
     "https://www.youtube.com/watch?v=UV1b61eIbxY",
     "https://www.youtube.com/watch?v=UqdnzH6ANg4",
@@ -124,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -154,7 +156,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=uajO1oVjw4Q"
     },
@@ -169,7 +171,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
       "url": "https://www.youtube.com/watch?v=Qd2Q_7eQqw0"
     },
@@ -184,7 +186,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=TWm_ws-BzUw"
     },
@@ -199,7 +201,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=5735SZkNKsc"
     },
@@ -214,7 +216,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=8LIivYJT5X4"
     },
@@ -229,24 +231,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=f5DUK-eiLXY"
-    },
-    {
-      "start": "19:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T10:00:32Z",
-      "title": "【筆おろし】書初めでキミの名前をかいちゃうよ！【ホロライブ/夏色まつり】",
-      "talent": "夏色まつり",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
-      "channelId": "UCQ0UDLQCjY0rmuxCDE38FGg",
-      "url": "https://www.youtube.com/watch?v=910QRe0OSOA"
     },
     {
       "start": "19:00",
@@ -259,24 +246,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=eA89YbU78Xs"
-    },
-    {
-      "start": "19:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T10:00:59Z",
-      "title": "【 #ホロドリ  】新年一発目はのんびり釣り～【音乃瀬奏】#ReGLOSS",
-      "talent": "音乃瀬奏",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
-      "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
-      "url": "https://www.youtube.com/watch?v=TtqN8S9wt4Y"
     },
     {
       "start": "19:01",
@@ -289,7 +261,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
       "url": "https://www.youtube.com/watch?v=jaogYM2KlEI"
     },
@@ -304,7 +276,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
       "url": "https://www.youtube.com/watch?v=DroSI-xm5Vk"
     },
@@ -319,7 +291,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
       "url": "https://www.youtube.com/watch?v=AeuL5mdVxLk"
     },
@@ -334,7 +306,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UC727SQYUvx5pDDGQpTICNWg",
       "url": "https://www.youtube.com/watch?v=LzU0AHdf7vU"
     },
@@ -349,7 +321,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=-RghbwDK6II"
     },
@@ -364,7 +336,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
       "url": "https://www.youtube.com/watch?v=xO8ow0SbYiE"
     },
@@ -379,7 +351,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=SRSJBKhVfW8"
     },
@@ -394,7 +366,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=nRk3mAhrtbE"
     },
@@ -409,7 +381,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=CBfieRbX--g"
     },
@@ -649,7 +621,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:02:14.249004+09:00",
+      "checkedAt": "2027-01-01T20:04:28.365685+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=a9gTNenIIuM"
     },
