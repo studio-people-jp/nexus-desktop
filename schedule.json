@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:34:14.339465+09:00",
-  "checkedAt": "2027-01-01T20:34:14.339468+09:00",
+  "updatedAt": "2027-01-01T20:36:13.409474+09:00",
+  "checkedAt": "2027-01-01T20:36:13.409477+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-xyHWpfMbdE",
@@ -127,7 +127,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -157,7 +157,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=uajO1oVjw4Q"
     },
@@ -172,7 +172,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=TWm_ws-BzUw"
     },
@@ -187,7 +187,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=5735SZkNKsc"
     },
@@ -202,7 +202,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UCJFZiqLMntJufDCHc6bQixg",
       "url": "https://www.youtube.com/watch?v=8LIivYJT5X4"
     },
@@ -217,7 +217,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=f5DUK-eiLXY"
     },
@@ -232,7 +232,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=eA89YbU78Xs"
     },
@@ -247,7 +247,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
       "url": "https://www.youtube.com/watch?v=jaogYM2KlEI"
     },
@@ -262,7 +262,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
       "url": "https://www.youtube.com/watch?v=DroSI-xm5Vk"
     },
@@ -277,12 +277,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
       "url": "https://www.youtube.com/watch?v=AeuL5mdVxLk"
     },
     {
-      "start": "20:30",
+      "start": "20:28",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T11:28:47Z",
       "title": "【My Fav Chill Streamer Dies a Million Times】※SPOILERS!  what the title says.",
@@ -292,12 +292,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=-RghbwDK6II"
     },
     {
-      "start": "20:30",
+      "start": "20:31",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T11:31:02Z",
       "title": "【Happy New Year 2027】First Stream of 2027~ 新年あけましておめでとうございます！【hololive holoro | Anya】",
@@ -307,7 +307,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UC727SQYUvx5pDDGQpTICNWg",
       "url": "https://www.youtube.com/watch?v=LzU0AHdf7vU"
     },
@@ -322,7 +322,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=CBfieRbX--g"
     },
@@ -337,7 +337,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
       "url": "https://www.youtube.com/watch?v=xO8ow0SbYiE"
     },
@@ -352,7 +352,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=nRk3mAhrtbE"
     },
@@ -367,7 +367,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=SRSJBKhVfW8"
     },
@@ -382,9 +382,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:34:14.339130+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
       "url": "https://www.youtube.com/watch?v=q8D8CRtB38s"
+    },
+    {
+      "start": "22:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T22:00:00+09:00",
+      "title": "【The Incident at Galley House】start my new year with a mystery!【hololive | moona】",
+      "talent": "Moona",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T18:54:14.835582+09:00",
+      "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
+      "url": "https://www.youtube.com/watch?v=AT_IAZFQ-04"
     },
     {
       "start": "22:00",
@@ -432,21 +447,6 @@
       "url": "https://www.youtube.com/watch?v=Ea2ukpVWvXY"
     },
     {
-      "start": "22:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T22:00:00+09:00",
-      "title": "【The Incident at Galley House】start my new year with a mystery!【hololive | moona】",
-      "talent": "Moona",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T18:54:14.835582+09:00",
-      "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
-      "url": "https://www.youtube.com/watch?v=AT_IAZFQ-04"
-    },
-    {
       "start": "22:30",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T22:30:00+09:00",
@@ -487,7 +487,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:08:15.758990+09:00",
+      "checkedAt": "2027-01-01T20:36:13.409121+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=_Fj4DFcAHV8"
     },
