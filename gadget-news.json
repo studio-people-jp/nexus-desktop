@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2027-01-01T11:02:41+09:00",
-  "checkedAt": "2027-01-01T11:59:42+09:00",
+  "updatedAt": "2027-01-01T12:02:44+09:00",
+  "checkedAt": "2027-01-01T12:02:44+09:00",
   "items": [
+    {
+      "title": "薄すぎてUSB端子を廃止 最薄部1mmのポータブルSSD、iPhoneの背面にピタッ",
+      "brand": "",
+      "publishedAt": "2027-01-01",
+      "summary": "レクサーは、本体最薄部が約1mmのポータブルSSD「Muse」を中国で発売した。専用ケースでiPhoneの背面に固定でき、対応機種ではApple ProResの4K／120fps動画を直接記録できる。",
+      "url": "https://ascii.jp/elem/000/004/465/4465269/?rss",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "法人向けPCメーカー各社に聞く「今年の注力テーマ」と「昨年のイチオシ」",
       "brand": "",
@@ -25,22 +36,11 @@
       "sourceType": "industry_media"
     },
     {
-      "title": "俺はiPhoneよりXperiaを選ぶ！手触りが最高過ぎて感動",
+      "title": "新製品レビュー：軽快な操作感で最新機能を堪能：EOS R8 Mark II 10万〜20万円台で買える現行フルサイズミラーレスカメラ（その1）",
       "brand": "",
       "publishedAt": "2027-01-01",
-      "summary": "ソニーの最新スマホ「Xperia 1 VIII」のレビューです。原石風の美しいデザインや、大型化し夜景に強い望遠カメラ、最高峰のCPU・オーディオ性能を誇ります。価格は23万5400円〜と高価ですが、所有欲を満たす妥協なき「大人のハイエンド機」です。",
-      "url": "https://ascii.jp/elem/000/004/465/4465277/?rss",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "万が一の災害に備えて水と食料、そして「Wi-Fiも備蓄」しておこう",
-      "brand": "",
-      "publishedAt": "2027-01-01",
-      "summary": "慶洋エンジニアリングが発売した防災用モバイルWi-FiルーターAN-S117+は、月額料金不要で5年間のデータ備蓄が可能。バッテリーレス設計と耐熱耐寒仕様により、災害時でも安全に通信環境を確保できる。",
-      "url": "https://www.gizmodo.jp/article/bosaiyo-mobile-wifi-ans117/",
+      "summary": "キヤノン「EOS R8 Mark II」は、2026年に発売された35mmフルサイズセンサー搭載のミラーレスカメラである。小型・軽量なボディにフルサイズセンサーを搭載し、機動力と高画質を両立したモデルだ。",
+      "url": "https://dc.watch.impress.co.jp/docs/review/newproduct/2168807.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
