@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T07:04:14.384126+09:00",
-  "checkedAt": "2027-01-02T07:04:14.384128+09:00",
+  "updatedAt": "2027-01-02T07:07:13.914146+09:00",
+  "checkedAt": "2027-01-02T07:07:13.914150+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -100,7 +100,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:04:14.383842+09:00",
+      "checkedAt": "2027-01-02T07:07:13.913796+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -115,9 +115,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:04:14.383842+09:00",
+      "checkedAt": "2027-01-02T07:07:13.913796+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=T4hKAQvDTxM"
+    },
+    {
+      "start": "07:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-01T22:07:09Z",
+      "title": "[BLOODBORNE] IT HAS ALL COME DOWN TO THIS w/ Flayon",
+      "talent": "Bettel",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T07:07:13.913796+09:00",
+      "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
+      "url": "https://www.youtube.com/watch?v=qdyGrxKGoeg"
     },
     {
       "start": "09:00",
@@ -295,7 +310,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T05:03:13.211670+09:00",
+      "checkedAt": "2027-01-02T07:07:13.913796+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=bpWWpUb3PtM"
     },
