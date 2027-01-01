@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T07:18:24.682250+09:00",
-  "checkedAt": "2027-01-02T07:18:24.682253+09:00",
+  "updatedAt": "2027-01-02T07:19:16.354062+09:00",
+  "checkedAt": "2027-01-02T07:19:16.354078+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -100,7 +100,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:18:24.681969+09:00",
+      "checkedAt": "2027-01-02T07:19:15.615559+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -115,7 +115,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:18:24.681969+09:00",
+      "checkedAt": "2027-01-02T07:19:15.615559+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=T4hKAQvDTxM"
     },
@@ -130,7 +130,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T07:18:24.681969+09:00",
+      "checkedAt": "2027-01-02T07:19:15.615559+09:00",
       "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
       "url": "https://www.youtube.com/watch?v=qdyGrxKGoeg"
     },
@@ -198,21 +198,6 @@
       "start": "10:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T10:00:00+09:00",
-      "title": "Spirit Temple | The Legend of Zelda™: Ocarina of Time(Remake)",
-      "talent": "Nerissa",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T06:39:14.056552+09:00",
-      "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
-      "url": "https://www.youtube.com/watch?v=zqM-zUHmVqY"
-    },
-    {
-      "start": "10:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T10:00:00+09:00",
       "title": "≪HAPPY NEW YEAR!≫ 2027 IS HERE!",
       "talent": "Baelz",
       "live": false,
@@ -223,6 +208,21 @@
       "checkedAt": "2027-01-02T06:24:13.991931+09:00",
       "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
       "url": "https://www.youtube.com/watch?v=8ILr7j9NKw0"
+    },
+    {
+      "start": "10:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T10:00:00+09:00",
+      "title": "やぁ2027年！🎍あけおめ配信🎍 - 夜十神封魔",
+      "talent": "夜十神封魔",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T06:28:15.508422+09:00",
+      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
+      "url": "https://www.youtube.com/watch?v=wavYw4zJp-M"
     },
     {
       "start": "10:00",
@@ -243,16 +243,16 @@
       "start": "10:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T10:00:00+09:00",
-      "title": "やぁ2027年！🎍あけおめ配信🎍 - 夜十神封魔",
-      "talent": "夜十神封魔",
+      "title": "Spirit Temple | The Legend of Zelda™: Ocarina of Time(Remake)",
+      "talent": "Nerissa",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T06:28:15.508422+09:00",
-      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
-      "url": "https://www.youtube.com/watch?v=wavYw4zJp-M"
+      "checkedAt": "2027-01-02T06:39:14.056552+09:00",
+      "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
+      "url": "https://www.youtube.com/watch?v=zqM-zUHmVqY"
     },
     {
       "start": "11:00",
@@ -273,6 +273,21 @@
       "start": "11:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T11:00:00+09:00",
+      "title": "【hololive Dreams】 DAILY PULLS AND DAILY OTHER THINGS!! #holodori #ホロドリ 【Kureiji Ollie】",
+      "talent": "Ollie",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T06:49:12.192520+09:00",
+      "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
+      "url": "https://www.youtube.com/watch?v=aL1IP4biz14"
+    },
+    {
+      "start": "11:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T11:00:00+09:00",
       "title": "【テイルズ オブ ジ アビス】完全初見！シリーズ初見！ジアビス\"オリジナル\"をやってみる！！ケテルブルクから！ #5 【博衣こより/ホロライブ】※ネタバレを含みます",
       "talent": "博衣こより",
       "live": false,
@@ -285,19 +300,19 @@
       "url": "https://www.youtube.com/watch?v=a9gTNenIIuM"
     },
     {
-      "start": "11:00",
+      "start": "12:00",
       "date": "2027-01-02",
-      "startsAt": "2027-01-02T11:00:00+09:00",
-      "title": "【hololive Dreams】 DAILY PULLS AND DAILY OTHER THINGS!! #holodori #ホロドリ 【Kureiji Ollie】",
-      "talent": "Ollie",
+      "startsAt": "2027-01-02T12:00:00+09:00",
+      "title": "【agreeee】the illusion of choice #calliolive",
+      "talent": "Calli",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "upcoming",
+      "broadcastState": "",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T06:49:12.192520+09:00",
-      "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
-      "url": "https://www.youtube.com/watch?v=aL1IP4biz14"
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=F3Al9stpN-s"
     },
     {
       "start": "12:00",
@@ -578,10 +593,10 @@
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
-      "broadcastState": "",
+      "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
+      "checkedAt": "2027-01-02T07:19:15.615559+09:00",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=1xQ2xkOWOmw"
     },
     {
