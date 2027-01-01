@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T09:58:14.457773+09:00",
-  "checkedAt": "2027-01-01T09:58:14.457778+09:00",
+  "updatedAt": "2027-01-01T09:59:15.566407+09:00",
+  "checkedAt": "2027-01-01T09:59:15.566410+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-xyHWpfMbdE",
@@ -87,7 +87,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -102,7 +102,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=jZry0bFvWts"
     },
@@ -117,7 +117,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
       "channelId": "UCDHABijvPBnJm7F-KlNME3w",
       "url": "https://www.youtube.com/watch?v=n4Mm_r6aBlw"
     },
@@ -132,7 +132,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
       "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
       "url": "https://www.youtube.com/watch?v=4BNdH27ztQY"
     },
@@ -147,7 +147,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
       "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=MIXPG6jsIiI"
     },
@@ -162,12 +162,12 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
       "channelId": "UCMwGHR0BTZuLsmjY_NT5Pwg",
       "url": "https://www.youtube.com/watch?v=UV1b61eIbxY"
     },
     {
-      "start": "10:00",
+      "start": "09:55",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T00:55:18Z",
       "title": "【HITMAN】ending the year with a violent bang 🐾🩵 【FUWAWA SOLO】",
@@ -177,7 +177,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
       "channelId": "UCt9H_RpQzhxzlyBxFqrdHqA",
       "url": "https://www.youtube.com/watch?v=Y9LH4PetTx0"
     },
@@ -192,7 +192,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
       "channelId": "UCajbFh6e_R8QZdHAMbbi4rQ",
       "url": "https://www.youtube.com/watch?v=TKrLequ7RqE"
     },
@@ -207,7 +207,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
       "channelId": "UCAWSyEs_Io8MtpY3m-zqILA",
       "url": "https://www.youtube.com/watch?v=dy_0vYu93pQ"
     },
@@ -222,7 +222,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=HDUqeXNsOhk"
     },
@@ -237,39 +237,9 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
       "channelId": "UCdyqAaZDKHXg4Ahi7VENThQ",
       "url": "https://www.youtube.com/watch?v=6t3JvdM_lhQ"
-    },
-    {
-      "start": "11:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T11:00:00+09:00",
-      "title": "【 バイオハザード レクイエム 】新年からやりますか・・・【鷹嶺ルイ/ホロライブ】※ネタバレ注意",
-      "talent": "鷹嶺ルイ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T03:14:13.965999+09:00",
-      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
-      "url": "https://www.youtube.com/watch?v=wJucq5sGT7E"
-    },
-    {
-      "start": "11:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T11:00:00+09:00",
-      "title": "【HANDCAM】LET'S START THIS BRAND NEW YEAR WITH SOME FUKUOKAN SNACKS 🗾🎍✨W/ LIRON LOCKHEART🩷",
-      "talent": "Hakka",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T05:49:12.703827+09:00",
-      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
-      "url": "https://www.youtube.com/watch?v=TxdO_wfPErk"
     },
     {
       "start": "11:00",
@@ -302,6 +272,36 @@
       "url": "https://www.youtube.com/watch?v=j-9u-4EGz5M"
     },
     {
+      "start": "11:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T11:00:00+09:00",
+      "title": "【 バイオハザード レクイエム 】新年からやりますか・・・【鷹嶺ルイ/ホロライブ】※ネタバレ注意",
+      "talent": "鷹嶺ルイ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T03:14:13.965999+09:00",
+      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+      "url": "https://www.youtube.com/watch?v=wJucq5sGT7E"
+    },
+    {
+      "start": "11:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T11:00:00+09:00",
+      "title": "【HANDCAM】LET'S START THIS BRAND NEW YEAR WITH SOME FUKUOKAN SNACKS 🗾🎍✨W/ LIRON LOCKHEART🩷",
+      "talent": "Hakka",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T05:49:12.703827+09:00",
+      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
+      "url": "https://www.youtube.com/watch?v=TxdO_wfPErk"
+    },
+    {
       "start": "12:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T12:00:00+09:00",
@@ -330,21 +330,6 @@
       "checkedAt": "2027-01-01T07:09:12.980978+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=UqdnzH6ANg4"
-    },
-    {
-      "start": "12:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T12:00:00+09:00",
-      "title": "【占い凸待ち】タロット占いで２０２７年の運勢を占う！【ホロライブ/大神ミオ】",
-      "talent": "大神ミオ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T07:24:14.801909+09:00",
-      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
-      "url": "https://www.youtube.com/watch?v=coeWztk4Z20"
     },
     {
       "start": "12:00",
@@ -407,6 +392,21 @@
       "url": "https://www.youtube.com/watch?v=AvjucN833Xw"
     },
     {
+      "start": "12:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T12:00:00+09:00",
+      "title": "【占い凸待ち】タロット占いで２０２７年の運勢を占う！【ホロライブ/大神ミオ】",
+      "talent": "大神ミオ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T07:24:14.801909+09:00",
+      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
+      "url": "https://www.youtube.com/watch?v=coeWztk4Z20"
+    },
+    {
       "start": "13:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T13:00:00+09:00",
@@ -420,36 +420,6 @@
       "checkedAt": "2027-01-01T09:14:32.127669+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=K4L4FdNmMZ4"
-    },
-    {
-      "start": "13:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T13:00:00+09:00",
-      "title": "【Detroit: Become Human 】新年1発目はデトロイト！！！！選択するぞ！！！【#輪堂千速 / #hololive #FLOWGLOW 】",
-      "talent": "輪堂千速",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:19:16.578848+09:00",
-      "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
-      "url": "https://www.youtube.com/watch?v=uajO1oVjw4Q"
-    },
-    {
-      "start": "13:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T13:00:00+09:00",
-      "title": "【COUNTDOWN KARAOKE UNARCHIVED】TWENTY TWENTY SIX-SEVEN",
-      "talent": "Bijou",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:08:20.736987+09:00",
-      "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
-      "url": "https://www.youtube.com/watch?v=FlJsVXr-5hM"
     },
     {
       "start": "13:00",
@@ -480,6 +450,36 @@
       "checkedAt": "2027-01-01T09:04:14.480017+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=C1oan2CZug8"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T13:00:00+09:00",
+      "title": "【COUNTDOWN KARAOKE UNARCHIVED】TWENTY TWENTY SIX-SEVEN",
+      "talent": "Bijou",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T09:08:20.736987+09:00",
+      "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
+      "url": "https://www.youtube.com/watch?v=FlJsVXr-5hM"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T13:00:00+09:00",
+      "title": "【Detroit: Become Human 】新年1発目はデトロイト！！！！選択するぞ！！！【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "talent": "輪堂千速",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T09:19:16.578848+09:00",
+      "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
+      "url": "https://www.youtube.com/watch?v=uajO1oVjw4Q"
     },
     {
       "start": "14:00",
@@ -515,21 +515,6 @@
       "start": "15:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T15:00:00+09:00",
-      "title": "(Free chat) All it takes is 20 bucks and a big dream, the great Hakkito dream.",
-      "talent": "Hakka",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:29:22.831102+09:00",
-      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
-      "url": "https://www.youtube.com/watch?v=I8S1gXDuzSw"
-    },
-    {
-      "start": "15:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T15:00:00+09:00",
       "title": "【雑談】2027年だって雑談で幕を上げる男【夕刻ロベル/ホロスターズ】",
       "talent": "夕刻ロベル",
       "live": false,
@@ -540,6 +525,21 @@
       "checkedAt": "2027-01-01T09:39:13.820189+09:00",
       "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=xXIl8DYzMaM"
+    },
+    {
+      "start": "15:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T15:00:00+09:00",
+      "title": "(Free chat) All it takes is 20 bucks and a big dream, the great Hakkito dream.",
+      "talent": "Hakka",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T09:29:22.831102+09:00",
+      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
+      "url": "https://www.youtube.com/watch?v=I8S1gXDuzSw"
     },
     {
       "start": "16:00",
@@ -575,6 +575,21 @@
       "start": "18:00",
       "date": "2027-01-01",
       "startsAt": "2027-01-01T18:00:00+09:00",
+      "title": "【 かまいたちの夜 特別篇 】こんや、12じ、だれかがしぬ『かまいたちの夜』に挑むのら！！！＃１【姫森ルーナ/ホロライブ】",
+      "talent": "姫森ルーナ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T09:59:15.566044+09:00",
+      "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
+      "url": "https://www.youtube.com/watch?v=TWm_ws-BzUw"
+    },
+    {
+      "start": "18:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T18:00:00+09:00",
       "title": "【抽選会】新春🌸ホロライブアソビ大全最強最弱王決定戦抽選トーナメント＆説明会🎍【#ホロアソビ大全最強最弱王】",
       "talent": "さくらみこ",
       "live": false,
@@ -587,19 +602,19 @@
       "url": "https://www.youtube.com/watch?v=CDXv7Mzhl7I"
     },
     {
-      "start": "18:00",
+      "start": "19:00",
       "date": "2027-01-01",
-      "startsAt": "2027-01-01T18:00:00+09:00",
-      "title": "【 かまいたちの夜 特別篇 】こんや、12じ、だれかがしぬ『かまいたちの夜』に挑むのら！！！＃１【姫森ルーナ/ホロライブ】",
-      "talent": "姫森ルーナ",
+      "startsAt": "2027-01-01T19:00:00+09:00",
+      "title": "【重大発表あり！】2027年、羊が何かを企んでいる……！？🐏🎍【角巻わため/ホロライブ】",
+      "talent": "ホロライブ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T09:58:14.457427+09:00",
-      "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
-      "url": "https://www.youtube.com/watch?v=TWm_ws-BzUw"
+      "checkedAt": "2027-01-01T08:19:14.083217+09:00",
+      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
+      "url": "https://www.youtube.com/watch?v=8LIivYJT5X4"
     },
     {
       "start": "19:00",
@@ -630,21 +645,6 @@
       "checkedAt": "2027-01-01T08:34:15.449269+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=eA89YbU78Xs"
-    },
-    {
-      "start": "19:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T19:00:00+09:00",
-      "title": "【重大発表あり！】2027年、羊が何かを企んでいる……！？🐏🎍【角巻わため/ホロライブ】",
-      "talent": "ホロライブ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T08:19:14.083217+09:00",
-      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
-      "url": "https://www.youtube.com/watch?v=8LIivYJT5X4"
     },
     {
       "start": "20:00",
@@ -770,21 +770,6 @@
       "start": "13:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T13:00:00+09:00",
-      "title": "【PUKEY GODDESS SHOT TRICK】おい！可愛い女の子とお酒飲めるらしいぞ！！【夕刻ロベル/ホロスターズ】※ネタバレあり",
-      "talent": "夕刻ロベル",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T06:29:11.809829+09:00",
-      "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
-      "url": "https://www.youtube.com/watch?v=G2F4JsiWGrg"
-    },
-    {
-      "start": "13:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T13:00:00+09:00",
       "title": "【Fall Guys】try not to fail 1st round! 【Members】",
       "talent": "Zeta",
       "live": false,
@@ -795,6 +780,21 @@
       "checkedAt": "2027-01-01T06:32:14.958246+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=qnxI4h-NTJA"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T13:00:00+09:00",
+      "title": "【PUKEY GODDESS SHOT TRICK】おい！可愛い女の子とお酒飲めるらしいぞ！！【夕刻ロベル/ホロスターズ】※ネタバレあり",
+      "talent": "夕刻ロベル",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T06:29:11.809829+09:00",
+      "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
+      "url": "https://www.youtube.com/watch?v=G2F4JsiWGrg"
     },
     {
       "start": "17:00",
