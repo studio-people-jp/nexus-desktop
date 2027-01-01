@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2027-01-02T07:01:28+09:00",
-  "checkedAt": "2027-01-02T07:55:35+09:00",
+  "updatedAt": "2027-01-02T08:05:03+09:00",
+  "checkedAt": "2027-01-02T08:05:03+09:00",
   "items": [
+    {
+      "title": "寝ている間の「スマホ充電しっぱなし」を見張る。電流を監視・制御するスマートケーブル",
+      "brand": "",
+      "publishedAt": "2027-01-02",
+      "summary": "Luxxioのスマート自動停止USB充電ケーブルは電流を検知して自動で充電を停止・再開し、バッテリーの劣化を抑える。価格は長さ1mが2280円、2mが2580円。",
+      "url": "https://www.gizmodo.jp/article/smart-charging-cable/",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "[格安スマホ＆SIMトレンドチェック！] 「イオンモバイル」担当者が語るイチオシポイントをチェック！ MVNOの中の人に聞く「ここがイチオシ！」2026→27",
+      "brand": "",
+      "publishedAt": "2027-01-02",
+      "summary": "年末年始恒例企画の「MVNOの中の人に聞く『ここがイチオシ！』」が今年も開催！",
+      "url": "https://k-tai.watch.impress.co.jp/docs/sim/2168601.html",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
     {
       "title": "Core i5-1145G7+16GBメモリを搭載した12.1型「Let's note」が49,980円、パソコン工房でCランク中古品が販売中",
       "brand": "",
@@ -19,28 +41,6 @@
       "publishedAt": "2027-01-02",
       "summary": "AMD、2027年もAM4のサポート継続＆新製品投入。AM4 Ryzen CPUはまだ終わらない。こんなに長寿になるなんて誰が想像できただろうか ニッチなPCゲーマーの環境構築Z",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXeGQ2YzBrMGZZcVRIREl4WmVaaWtncHhZc2FBc1VnRXB6czhnaWdrSVhvRlhvWEdRa1hXVS13WkhxNGU5aGtLRDh3RkdHYWllZm8xZDhtdTkySHhpUkliUWhIeEk?oc=5",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "薄すぎてUSB端子を廃止 最薄部1mmのポータブルSSD、iPhoneの背面にピタッ",
-      "brand": "",
-      "publishedAt": "2027-01-01",
-      "summary": "レクサーは、本体最薄部が約1mmのポータブルSSD「Muse」を中国で発売した。専用ケースでiPhoneの背面に固定でき、対応機種ではApple ProResの4K／120fps動画を直接記録できる。",
-      "url": "https://ascii.jp/elem/000/004/465/4465269/?rss",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "無料で今すぐ快適化しよう Windows 11を使いやすくする定番アプリ特集！",
-      "brand": "",
-      "publishedAt": "2027-01-01",
-      "summary": "メモリー効率向上など改善が続いているWindows 11。しかし、普段使いの操作で不満を感じやすい部分はまだまだある。毎日使うOSだからこそ、徹底的に無料アプリでカスタマイズしよう。",
-      "url": "https://ascii.jp/elem/000/004/465/4465285/?rss",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
