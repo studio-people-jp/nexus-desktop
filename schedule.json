@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T04:43:31.364156+09:00",
-  "checkedAt": "2027-01-02T04:43:31.364158+09:00",
+  "updatedAt": "2027-01-02T04:45:26.799690+09:00",
+  "checkedAt": "2027-01-02T04:45:26.799693+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -19,6 +19,7 @@
     "https://www.youtube.com/watch?v=9MvocMh33TQ",
     "https://www.youtube.com/watch?v=9fUjp7v77nY",
     "https://www.youtube.com/watch?v=ABjeuVxE-bM",
+    "https://www.youtube.com/watch?v=AT_IAZFQ-04",
     "https://www.youtube.com/watch?v=AWWxev6HIo4",
     "https://www.youtube.com/watch?v=AeuL5mdVxLk",
     "https://www.youtube.com/watch?v=C1oan2CZug8",
@@ -97,7 +98,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T04:43:31.363866+09:00",
+      "checkedAt": "2027-01-02T04:45:26.799372+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -112,7 +113,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T04:43:31.363866+09:00",
+      "checkedAt": "2027-01-02T04:45:26.799372+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=5735SZkNKsc"
     },
@@ -127,24 +128,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T04:43:31.363866+09:00",
+      "checkedAt": "2027-01-02T04:45:26.799372+09:00",
       "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "url": "https://www.youtube.com/watch?v=yh30h8IKV5Y"
-    },
-    {
-      "start": "22:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T13:00:46Z",
-      "title": "【The Incident at Galley House】start my new year with a mystery!【hololive | moona】",
-      "talent": "Moona",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T04:43:31.363866+09:00",
-      "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
-      "url": "https://www.youtube.com/watch?v=AT_IAZFQ-04"
     },
     {
       "start": "07:00",
@@ -352,7 +338,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T02:44:13.824649+09:00",
+      "checkedAt": "2027-01-02T04:45:26.799372+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=fyOtmmuj7tU"
     },
