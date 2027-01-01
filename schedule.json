@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T21:44:14.454262+09:00",
-  "checkedAt": "2027-01-01T21:44:14.454267+09:00",
+  "updatedAt": "2027-01-01T21:45:25.763188+09:00",
+  "checkedAt": "2027-01-01T21:45:25.763191+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-xyHWpfMbdE",
@@ -134,7 +134,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -164,7 +164,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=TWm_ws-BzUw"
     },
@@ -179,7 +179,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=5735SZkNKsc"
     },
@@ -194,7 +194,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
       "url": "https://www.youtube.com/watch?v=f5DUK-eiLXY"
     },
@@ -209,7 +209,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=-RghbwDK6II"
     },
@@ -224,7 +224,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UC727SQYUvx5pDDGQpTICNWg",
       "url": "https://www.youtube.com/watch?v=LzU0AHdf7vU"
     },
@@ -239,7 +239,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
       "url": "https://www.youtube.com/watch?v=xO8ow0SbYiE"
     },
@@ -254,7 +254,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=nRk3mAhrtbE"
     },
@@ -269,7 +269,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=SRSJBKhVfW8"
     },
@@ -284,7 +284,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=CBfieRbX--g"
     },
@@ -299,24 +299,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "url": "https://www.youtube.com/watch?v=yh30h8IKV5Y"
-    },
-    {
-      "start": "22:00",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T22:00:00+09:00",
-      "title": "【2027お正月】兎田家から新年のご挨拶！ぺこ！【ホロライブ/兎田ぺこら/ぺこらマミー】",
-      "talent": "兎田ぺこら",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
-      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
-      "url": "https://www.youtube.com/watch?v=Ea2ukpVWvXY"
     },
     {
       "start": "22:00",
@@ -329,9 +314,39 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
       "url": "https://www.youtube.com/watch?v=AT_IAZFQ-04"
+    },
+    {
+      "start": "22:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T22:00:00+09:00",
+      "title": "【新年初雑談】今年もよろしくお願いします！【ときのそら/ホロライブ】",
+      "talent": "ときのそら",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
+      "channelId": "UCp6993wxpyDPHUpavwDFqgg",
+      "url": "https://www.youtube.com/watch?v=Gjg3Umxescg"
+    },
+    {
+      "start": "22:00",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T22:00:00+09:00",
+      "title": "【2027お正月】兎田家から新年のご挨拶！ぺこ！【ホロライブ/兎田ぺこら/ぺこらマミー】",
+      "talent": "兎田ぺこら",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
+      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
+      "url": "https://www.youtube.com/watch?v=Ea2ukpVWvXY"
     },
     {
       "start": "22:00",
@@ -344,7 +359,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCdXAk5MpyLD8594lm_OvtGQ",
       "url": "https://www.youtube.com/watch?v=KJdR4gAHXgw"
     },
@@ -359,7 +374,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCwL7dgTxKo8Y4RFIKWaf8gA",
       "url": "https://www.youtube.com/watch?v=PtUXfbucQmc"
     },
@@ -374,9 +389,24 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=qpm_5yqP6og"
+    },
+    {
+      "start": "22:30",
+      "date": "2027-01-01",
+      "startsAt": "2027-01-01T22:30:00+09:00",
+      "title": "PRISUNERS NIGHT (partying_face emoji)",
+      "talent": "Risu",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
+      "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
+      "url": "https://www.youtube.com/watch?v=6VvNeDF2JhQ"
     },
     {
       "start": "22:30",
@@ -389,7 +419,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:44:14.453840+09:00",
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
       "channelId": "UCjLEmnpCNeisMxy134KPwWw",
       "url": "https://www.youtube.com/watch?v=ABjeuVxE-bM"
     },
@@ -472,6 +502,21 @@
       "start": "09:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T09:00:00+09:00",
+      "title": "You turned into a gem I dig out of a rock 【Gemstone Handcam】",
+      "talent": "Shiori",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T20:55:36.787930+09:00",
+      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
+      "url": "https://www.youtube.com/watch?v=CTr8I9gx_7I"
+    },
+    {
+      "start": "09:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T09:00:00+09:00",
       "title": "【 ＃朝ガオ vol.27】新年あけまして！おめでとうございます！【虎金妃笑虎】",
       "talent": "虎金妃笑虎",
       "live": false,
@@ -484,19 +529,19 @@
       "url": "https://www.youtube.com/watch?v=LBhJTOYBIEc"
     },
     {
-      "start": "09:00",
+      "start": "10:00",
       "date": "2027-01-02",
-      "startsAt": "2027-01-02T09:00:00+09:00",
-      "title": "You turned into a gem I dig out of a rock 【Gemstone Handcam】",
-      "talent": "Shiori",
+      "startsAt": "2027-01-02T10:00:00+09:00",
+      "title": "Spirit Temple | The Legend of Zelda™: Ocarina of Time(Remake)",
+      "talent": "Nerissa",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T20:55:36.787930+09:00",
-      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
-      "url": "https://www.youtube.com/watch?v=CTr8I9gx_7I"
+      "checkedAt": "2027-01-01T21:45:25.762817+09:00",
+      "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
+      "url": "https://www.youtube.com/watch?v=zqM-zUHmVqY"
     },
     {
       "start": "10:00",
@@ -527,21 +572,6 @@
       "checkedAt": "2027-01-01T21:44:14.453840+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=whrf5iLELkE"
-    },
-    {
-      "start": "10:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T10:00:00+09:00",
-      "title": "Spirit Temple | The Legend of Zelda™: Ocarina of Time(Remake)",
-      "talent": "Nerissa",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "",
-      "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=zqM-zUHmVqY"
     },
     {
       "start": "11:00",
@@ -637,21 +667,6 @@
       "start": "13:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T13:00:00+09:00",
-      "title": "【 同時視聴 】あけおめ～🥳ドラゴンボールZ 神と神　一緒に見よ～🖤　#墨汐さやな ＃さやな時間　#ACHRORA",
-      "talent": "ACHRORA",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T21:40:22.448072+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=r4PXwvUoXIc"
-    },
-    {
-      "start": "13:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T13:00:00+09:00",
       "title": "【Fall Guys】try not to fail 1st round! 【Members】",
       "talent": "Zeta",
       "live": false,
@@ -662,6 +677,21 @@
       "checkedAt": "2027-01-01T21:39:19.086682+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=qnxI4h-NTJA"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T13:00:00+09:00",
+      "title": "【 同時視聴 】あけおめ～🥳ドラゴンボールZ 神と神　一緒に見よ～🖤　#墨汐さやな ＃さやな時間　#ACHRORA",
+      "talent": "ACHRORA",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T21:40:22.448072+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=r4PXwvUoXIc"
     },
     {
       "start": "16:00",
