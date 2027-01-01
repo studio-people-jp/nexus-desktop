@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T05:23:13.502932+09:00",
-  "checkedAt": "2027-01-02T05:23:13.502934+09:00",
+  "updatedAt": "2027-01-02T05:26:15.734241+09:00",
+  "checkedAt": "2027-01-02T05:26:15.734260+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -100,7 +100,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T05:23:13.502681+09:00",
+      "checkedAt": "2027-01-02T05:26:15.003649+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -108,16 +108,16 @@
       "start": "07:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T07:00:00+09:00",
-      "title": "Flayon Happy. Gavis Bettel Plays【BLOODBORNE】1st Time",
-      "talent": "Flayon",
+      "title": "【HAPPY NEW YEARS!!!】let's think RESOLUTIONS FOR 2027!!!!",
+      "talent": "Gigi",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T23:14:38.576813+09:00",
-      "channelId": "UC060r4zABV18vcahAWR1n7w",
-      "url": "https://www.youtube.com/watch?v=j-12yHet-zo"
+      "checkedAt": "2027-01-01T22:39:12.204627+09:00",
+      "channelId": "UCDHABijvPBnJm7F-KlNME3w",
+      "url": "https://www.youtube.com/watch?v=T4hKAQvDTxM"
     },
     {
       "start": "07:00",
@@ -138,31 +138,16 @@
       "start": "07:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T07:00:00+09:00",
-      "title": "【HAPPY NEW YEARS!!!】let's think RESOLUTIONS FOR 2027!!!!",
-      "talent": "Gigi",
+      "title": "Flayon Happy. Gavis Bettel Plays【BLOODBORNE】1st Time",
+      "talent": "Flayon",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T22:39:12.204627+09:00",
-      "channelId": "UCDHABijvPBnJm7F-KlNME3w",
-      "url": "https://www.youtube.com/watch?v=T4hKAQvDTxM"
-    },
-    {
-      "start": "09:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T09:00:00+09:00",
-      "title": "You turned into a gem I dig out of a rock 【Gemstone Handcam】",
-      "talent": "Shiori",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T03:59:55.854050+09:00",
-      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
-      "url": "https://www.youtube.com/watch?v=CTr8I9gx_7I"
+      "checkedAt": "2027-01-01T23:14:38.576813+09:00",
+      "channelId": "UC060r4zABV18vcahAWR1n7w",
+      "url": "https://www.youtube.com/watch?v=j-12yHet-zo"
     },
     {
       "start": "09:00",
@@ -193,6 +178,21 @@
       "checkedAt": "2027-01-02T04:03:13.258090+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=Hns6zoHtJWA"
+    },
+    {
+      "start": "09:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T09:00:00+09:00",
+      "title": "You turned into a gem I dig out of a rock 【Gemstone Handcam】",
+      "talent": "Shiori",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T03:59:55.854050+09:00",
+      "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
+      "url": "https://www.youtube.com/watch?v=CTr8I9gx_7I"
     },
     {
       "start": "09:15",
@@ -243,6 +243,21 @@
       "start": "10:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T10:00:00+09:00",
+      "title": "【 バイオハザード レクイエム 】完全初見！なんだホラーみが増してて怖いじゃないか…😢【鷹嶺ルイ/ホロライブ】※ネタバレ注意",
+      "talent": "鷹嶺ルイ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T04:29:12.809293+09:00",
+      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+      "url": "https://www.youtube.com/watch?v=whrf5iLELkE"
+    },
+    {
+      "start": "10:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T10:00:00+09:00",
       "title": "やぁ2027年！🎍あけおめ配信🎍 - 夜十神封魔",
       "talent": "夜十神封魔",
       "live": false,
@@ -255,19 +270,19 @@
       "url": "https://www.youtube.com/watch?v=wavYw4zJp-M"
     },
     {
-      "start": "10:00",
+      "start": "11:00",
       "date": "2027-01-02",
-      "startsAt": "2027-01-02T10:00:00+09:00",
-      "title": "【 バイオハザード レクイエム 】完全初見！なんだホラーみが増してて怖いじゃないか…😢【鷹嶺ルイ/ホロライブ】※ネタバレ注意",
-      "talent": "鷹嶺ルイ",
+      "startsAt": "2027-01-02T11:00:00+09:00",
+      "title": "【Detroit: Become Human #2　新年1発目はデトロイト！！！！選択するぞ！！！【#輪堂千速 / #hololive #FLOWGLOW 】",
+      "talent": "輪堂千速",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T04:29:12.809293+09:00",
-      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
-      "url": "https://www.youtube.com/watch?v=whrf5iLELkE"
+      "checkedAt": "2027-01-02T04:48:14.279319+09:00",
+      "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
+      "url": "https://www.youtube.com/watch?v=fyOtmmuj7tU"
     },
     {
       "start": "11:00",
@@ -298,21 +313,6 @@
       "checkedAt": "2027-01-02T04:43:31.363866+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=aL1IP4biz14"
-    },
-    {
-      "start": "11:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T11:00:00+09:00",
-      "title": "【Detroit: Become Human #2　新年1発目はデトロイト！！！！選択するぞ！！！【#輪堂千速 / #hololive #FLOWGLOW 】",
-      "talent": "輪堂千速",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T04:48:14.279319+09:00",
-      "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
-      "url": "https://www.youtube.com/watch?v=fyOtmmuj7tU"
     },
     {
       "start": "12:00",
@@ -378,21 +378,6 @@
       "start": "13:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T13:00:00+09:00",
-      "title": "【Fall Guys】try not to fail 1st round! 【Members】",
-      "talent": "Zeta",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T05:19:12.795065+09:00",
-      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
-      "url": "https://www.youtube.com/watch?v=qnxI4h-NTJA"
-    },
-    {
-      "start": "13:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T13:00:00+09:00",
       "title": "【PUKEY GODDESS SHOT TRICK】おい！可愛い女の子とお酒飲めるらしいぞ！！【夕刻ロベル/ホロスターズ】※ネタバレあり",
       "talent": "夕刻ロベル",
       "live": false,
@@ -418,6 +403,21 @@
       "checkedAt": "2027-01-02T05:23:13.502681+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=r4PXwvUoXIc"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T13:00:00+09:00",
+      "title": "【Fall Guys】try not to fail 1st round! 【Members】",
+      "talent": "Zeta",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T05:19:12.795065+09:00",
+      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
+      "url": "https://www.youtube.com/watch?v=qnxI4h-NTJA"
     },
     {
       "start": "14:00",
@@ -460,7 +460,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T03:32:16.021070+09:00",
+      "checkedAt": "2027-01-02T05:26:15.003649+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=XL8gO3O8uLQ"
     },
@@ -585,6 +585,21 @@
       "url": "https://www.youtube.com/watch?v=EQTu7-A44IY"
     },
     {
+      "start": "10:00",
+      "date": "2027-01-03",
+      "startsAt": "2027-01-03T10:00:00+09:00",
+      "title": "【がんばれゴエモン大集合！】完全初見クリア耐久！「がんばれゴエモン きらきら道中〜僕がダンサーになった理由〜」をクリアするまで実家に帰れない！？【博衣こより/ホロライブ】",
+      "talent": "博衣こより",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=1xQ2xkOWOmw"
+    },
+    {
       "start": "11:00",
       "date": "2027-01-03",
       "startsAt": "2027-01-03T11:00:00+09:00",
@@ -603,21 +618,6 @@
       "start": "13:00",
       "date": "2027-01-03",
       "startsAt": "2027-01-03T13:00:00+09:00",
-      "title": "【 #ホロドリ 】リオナと新年ゆるくほろどり【水宮枢／ホロライブ】",
-      "talent": "水宮枢",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "",
-      "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=kDlY8uUqp1Q"
-    },
-    {
-      "start": "13:00",
-      "date": "2027-01-03",
-      "startsAt": "2027-01-03T13:00:00+09:00",
       "title": "【初心者ソロARK】#9　多分最終回・・・！準備をしてからいざブルードマザー討伐へ！？  【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 #ACHRORA ＃ASA",
       "talent": "ACHRORA",
       "live": false,
@@ -628,6 +628,21 @@
       "checkedAt": "2027-01-02T01:18:23.994528+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=ilpj-6yYgsI"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-03",
+      "startsAt": "2027-01-03T13:00:00+09:00",
+      "title": "【 #ホロドリ 】リオナと新年ゆるくほろどり【水宮枢／ホロライブ】",
+      "talent": "水宮枢",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=kDlY8uUqp1Q"
     },
     {
       "start": "15:00",
