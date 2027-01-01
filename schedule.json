@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T00:24:30.475424+09:00",
-  "checkedAt": "2027-01-02T00:24:30.475427+09:00",
+  "updatedAt": "2027-01-02T00:26:14.281372+09:00",
+  "checkedAt": "2027-01-02T00:26:14.281375+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -18,6 +18,7 @@
     "https://www.youtube.com/watch?v=ABjeuVxE-bM",
     "https://www.youtube.com/watch?v=AeuL5mdVxLk",
     "https://www.youtube.com/watch?v=C1oan2CZug8",
+    "https://www.youtube.com/watch?v=CBfieRbX--g",
     "https://www.youtube.com/watch?v=CDXv7Mzhl7I",
     "https://www.youtube.com/watch?v=DroSI-xm5Vk",
     "https://www.youtube.com/watch?v=Ea2ukpVWvXY",
@@ -86,7 +87,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:24:30.475147+09:00",
+      "checkedAt": "2027-01-02T00:26:14.281069+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -101,7 +102,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:24:30.475147+09:00",
+      "checkedAt": "2027-01-02T00:26:14.281069+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=TWm_ws-BzUw"
     },
@@ -116,24 +117,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:24:30.475147+09:00",
+      "checkedAt": "2027-01-02T00:26:14.281069+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=5735SZkNKsc"
-    },
-    {
-      "start": "21:08",
-      "date": "2027-01-01",
-      "startsAt": "2027-01-01T12:08:51Z",
-      "title": "Happy New Year! First Drawing Stream of 2027",
-      "talent": "Iofi",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:24:30.475147+09:00",
-      "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
-      "url": "https://www.youtube.com/watch?v=CBfieRbX--g"
     },
     {
       "start": "21:24",
@@ -146,7 +132,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:24:30.475147+09:00",
+      "checkedAt": "2027-01-02T00:26:14.281069+09:00",
       "channelId": "UCZgOv3YDEs-ZnZWDYVwJdmA",
       "url": "https://www.youtube.com/watch?v=yh30h8IKV5Y"
     },
@@ -161,7 +147,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:24:30.475147+09:00",
+      "checkedAt": "2027-01-02T00:26:14.281069+09:00",
       "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
       "url": "https://www.youtube.com/watch?v=AT_IAZFQ-04"
     },
@@ -176,7 +162,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:24:30.475147+09:00",
+      "checkedAt": "2027-01-02T00:26:14.281069+09:00",
       "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
       "url": "https://www.youtube.com/watch?v=6VvNeDF2JhQ"
     },
@@ -191,7 +177,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:24:30.475147+09:00",
+      "checkedAt": "2027-01-02T00:26:14.281069+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=qpm_5yqP6og"
     },
@@ -206,7 +192,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:24:30.475147+09:00",
+      "checkedAt": "2027-01-02T00:26:14.281069+09:00",
       "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
       "url": "https://www.youtube.com/watch?v=LLIyFfiDOeI"
     },
@@ -221,7 +207,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:24:30.475147+09:00",
+      "checkedAt": "2027-01-02T00:26:14.281069+09:00",
       "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
       "url": "https://www.youtube.com/watch?v=_Fj4DFcAHV8"
     },
@@ -349,6 +335,21 @@
       "start": "11:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T11:00:00+09:00",
+      "title": "やぁ2027年！🎍あけおめ配信🎍 - 夜十神封魔",
+      "talent": "夜十神封魔",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T23:43:12.022887+09:00",
+      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
+      "url": "https://www.youtube.com/watch?v=wavYw4zJp-M"
+    },
+    {
+      "start": "11:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T11:00:00+09:00",
       "title": "【テイルズ オブ ジ アビス】完全初見！シリーズ初見！ジアビス\"オリジナル\"をやってみる！！ケテルブルクから！ #5 【博衣こより/ホロライブ】※ネタバレを含みます",
       "talent": "博衣こより",
       "live": false,
@@ -394,16 +395,16 @@
       "start": "12:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T12:00:00+09:00",
-      "title": "【あけおめ王国】王国民と共に今年①年の豊富な抱負とミオの占い結果と目標とか【白上フブキ/ホロライブ】",
-      "talent": "白上フブキ",
+      "title": "【#ホロドリ】アソビ★まわり隊！で大ブーム中！？ポカジャンで遊ぶよー！！【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
+      "talent": "百灯キョーコ",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-01T23:13:12.771692+09:00",
-      "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
-      "url": "https://www.youtube.com/watch?v=NxV41OnnxPI"
+      "checkedAt": "2027-01-02T00:14:15.789837+09:00",
+      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
+      "url": "https://www.youtube.com/watch?v=lE9SzeNx9Ro"
     },
     {
       "start": "12:00",
@@ -424,21 +425,6 @@
       "start": "12:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T12:00:00+09:00",
-      "title": "【#ホロドリ】アソビ★まわり隊！で大ブーム中！？ポカジャンで遊ぶよー！！【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
-      "talent": "百灯キョーコ",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:14:15.789837+09:00",
-      "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
-      "url": "https://www.youtube.com/watch?v=lE9SzeNx9Ro"
-    },
-    {
-      "start": "12:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T12:00:00+09:00",
       "title": "【弾き語り歌枠】あけおめ！まったり弾き語りで歌い初め♪【#ひなみ通信】#由比河ひなみ　#ACHRORA",
       "talent": "ACHRORA",
       "live": false,
@@ -451,6 +437,21 @@
       "url": "https://www.youtube.com/watch?v=bpWWpUb3PtM"
     },
     {
+      "start": "12:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T12:00:00+09:00",
+      "title": "【あけおめ王国】王国民と共に今年①年の豊富な抱負とミオの占い結果と目標とか【白上フブキ/ホロライブ】",
+      "talent": "白上フブキ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T23:13:12.771692+09:00",
+      "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+      "url": "https://www.youtube.com/watch?v=NxV41OnnxPI"
+    },
+    {
       "start": "13:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T13:00:00+09:00",
@@ -461,7 +462,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T00:24:30.475147+09:00",
+      "checkedAt": "2027-01-02T00:26:14.281069+09:00",
       "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
       "url": "https://www.youtube.com/watch?v=qnxI4h-NTJA"
     },
@@ -529,21 +530,6 @@
       "start": "18:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T18:00:00+09:00",
-      "title": "【お年玉あり！？】巨大だるま落とし&福笑いで初笑いするぞぉぉぉ！！！🎍【#FG新春スペシャル】",
-      "talent": "FLOW GLOW",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T22:19:12.430470+09:00",
-      "channelId": "UCu2n3qHuOuQIygREMnWeQWg",
-      "url": "https://www.youtube.com/watch?v=esQ01EHngts"
-    },
-    {
-      "start": "18:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T18:00:00+09:00",
       "title": "【爆買い！】あやめちゃんとトワ様と、アットコスメ貸切してお気に入りアイテムを購入🛍【ルイ姉、今日なにする？】#12",
       "talent": "鷹嶺ルイ",
       "live": false,
@@ -554,6 +540,21 @@
       "checkedAt": "2027-01-01T23:34:14.791132+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=_25H3g6kCTg"
+    },
+    {
+      "start": "18:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T18:00:00+09:00",
+      "title": "【お年玉あり！？】巨大だるま落とし&福笑いで初笑いするぞぉぉぉ！！！🎍【#FG新春スペシャル】",
+      "talent": "FLOW GLOW",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-01T22:19:12.430470+09:00",
+      "channelId": "UCu2n3qHuOuQIygREMnWeQWg",
+      "url": "https://www.youtube.com/watch?v=esQ01EHngts"
     },
     {
       "start": "19:00",
@@ -569,21 +570,6 @@
       "checkedAt": "2027-01-01T23:39:11.916353+09:00",
       "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
       "url": "https://www.youtube.com/watch?v=Z3d7oRdm2Ns"
-    },
-    {
-      "start": "20:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T20:00:00+09:00",
-      "title": "やぁ2027年！🎍あけおめ配信🎍 - 夜十神封魔",
-      "talent": "夜十神封魔",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-01T23:43:12.022887+09:00",
-      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
-      "url": "https://www.youtube.com/watch?v=wavYw4zJp-M"
     },
     {
       "start": "21:00",
