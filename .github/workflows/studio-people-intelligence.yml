@@ -17,6 +17,8 @@ jobs:
   daily-improvement-report:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
@@ -27,31 +29,27 @@ jobs:
           python-version: "3.12"
 
       - name: Check runner and API configuration
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
           echo "STUDIO PEOPLE INTELLIGENCE runner is ready."
           if [ -z "${OPENAI_API_KEY:-}" ]; then
             echo "::notice::OPENAI_API_KEY is not configured. AI request skipped; no charge incurred."
-            exit 0
           fi
 
       - name: Generate improvement report
-        if: ${{ secrets.OPENAI_API_KEY != '' }}
+        if: env.OPENAI_API_KEY != ''
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: gpt-6.3-astra
         run: python scripts/studio_people_intelligence.py
 
       - name: Commit report
-        if: ${{ secrets.OPENAI_API_KEY != '' }}
+        if: env.OPENAI_API_KEY != ''
         run: |
           if git diff --quiet -- intelligence/reports; then
             echo "No report changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+users.noreply.github.com"
           git add intelligence/reports
           git commit -m "Add STUDIO PEOPLE Intelligence report"
           git push
