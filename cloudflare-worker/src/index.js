@@ -1,4 +1,8 @@
 const API_VERSION = "2022-11-28";
+
+function japanDate() {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+}
 const REPOS = [
   "studio-people-jp/studio-people-jp.github.io",
   "studio-people-jp/nexus-desktop",
@@ -91,7 +95,7 @@ function scorePath(path) {
 }
 
 async function saveReport(report, token) {
-  const date = new Date().toISOString().slice(0, 10);
+  const date = japanDate();
   const path = `intelligence/reports/${date}.json`;
   const url = `https://api.github.com/repos/studio-people-jp/nexus-desktop/contents/${path}`;
   let sha;
@@ -161,6 +165,7 @@ async function runIntelligence(env) {
     throw new Error("AI response was not valid JSON; report was not saved.");
   }
 
+  report.date = japanDate();
   report.generated_at = new Date().toISOString();
   report.model = env.OPENAI_MODEL || "gpt-6.3-astra";
   report.status = "proposal_only";
