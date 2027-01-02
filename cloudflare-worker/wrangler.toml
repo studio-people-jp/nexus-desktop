@@ -1,0 +1,7 @@
+name = "studio-people-intelligence"
+main = "src/index.js"
+compatibility_date = "2026-12-15"
+workers_dev = true
+
+[vars]
+OPENAI_MODEL = "gpt-6.3-astra"
