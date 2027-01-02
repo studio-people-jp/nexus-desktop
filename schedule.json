@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T19:39:12.938815+09:00",
-  "checkedAt": "2027-01-02T19:39:12.938825+09:00",
+  "updatedAt": "2027-01-02T19:40:42.185787+09:00",
+  "checkedAt": "2027-01-02T19:40:42.185790+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -87,6 +87,7 @@
     "https://www.youtube.com/watch?v=fqXDtxtbVC8",
     "https://www.youtube.com/watch?v=fvUgO4ZlgIw",
     "https://www.youtube.com/watch?v=fyOtmmuj7tU",
+    "https://www.youtube.com/watch?v=gJu0alweIbc",
     "https://www.youtube.com/watch?v=gOk5BRo6nrw",
     "https://www.youtube.com/watch?v=hUkP_Yb0vIk",
     "https://www.youtube.com/watch?v=hYaggFHraOo",
@@ -130,7 +131,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T19:39:12.938242+09:00",
+      "checkedAt": "2027-01-02T19:40:42.185529+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -145,7 +146,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T19:39:12.938242+09:00",
+      "checkedAt": "2027-01-02T19:40:42.185529+09:00",
       "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=G2F4JsiWGrg"
     },
@@ -160,24 +161,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T19:39:12.938242+09:00",
+      "checkedAt": "2027-01-02T19:40:42.185529+09:00",
       "channelId": "UC8rcEBzJSleTkf_-agPM20g",
       "url": "https://www.youtube.com/watch?v=oy9ThoZWmBs"
-    },
-    {
-      "start": "16:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T07:00:06Z",
-      "title": "【マイクラ】2027年未年🐏羊おみくじ装置を作りながら、あけおめ雑談🥠🎍【#琉海垣りらら #りららだいびんぐ#ACHRORA】",
-      "talent": "ACHRORA",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T19:39:12.938242+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=gJu0alweIbc"
     },
     {
       "start": "17:03",
@@ -190,7 +176,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T19:39:12.938242+09:00",
+      "checkedAt": "2027-01-02T19:40:42.185529+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=XL8gO3O8uLQ"
     },
@@ -205,7 +191,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T19:39:12.938242+09:00",
+      "checkedAt": "2027-01-02T19:40:42.185529+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=REPCVp-mQpY"
     },
@@ -220,9 +206,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T19:39:12.938242+09:00",
+      "checkedAt": "2027-01-02T19:40:42.185529+09:00",
       "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
       "url": "https://www.youtube.com/watch?v=Z3d7oRdm2Ns"
+    },
+    {
+      "start": "20:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T20:00:00+09:00",
+      "title": "【hololive Dreams】daily holodoriiiii #holodori #ホロドリ",
+      "talent": "Kobo",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T19:40:42.185529+09:00",
+      "channelId": "UCjLEmnpCNeisMxy134KPwWw",
+      "url": "https://www.youtube.com/watch?v=u6EbXgAvHZY"
     },
     {
       "start": "21:00",
@@ -295,7 +296,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T18:44:12.887093+09:00",
+      "checkedAt": "2027-01-02T19:40:42.185529+09:00",
       "channelId": "UCjLEmnpCNeisMxy134KPwWw",
       "url": "https://www.youtube.com/watch?v=p5w-jjnlZHo"
     },
@@ -543,21 +544,6 @@
       "start": "13:00",
       "date": "2027-01-03",
       "startsAt": "2027-01-03T13:00:00+09:00",
-      "title": "【初心者ソロARK】#9　多分最終回・・・！準備をしてからいざブルードマザー討伐へ！？  【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 #ACHRORA ＃ASA",
-      "talent": "ACHRORA",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T18:54:15.190805+09:00",
-      "channelId": "UChpRPsAeSZn5DistGacR3iA",
-      "url": "https://www.youtube.com/watch?v=ilpj-6yYgsI"
-    },
-    {
-      "start": "13:00",
-      "date": "2027-01-03",
-      "startsAt": "2027-01-03T13:00:00+09:00",
       "title": "【逆転裁判】異議ありだっ！！初見で挑む『逆転裁判』　1日目【夕刻ロベル/ホロスターズ】※ネタバレあり※",
       "talent": "夕刻ロベル",
       "live": false,
@@ -568,6 +554,21 @@
       "checkedAt": "2027-01-02T14:34:14.115981+09:00",
       "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=LD9YKt10T4c"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-03",
+      "startsAt": "2027-01-03T13:00:00+09:00",
+      "title": "【初心者ソロARK】#9　多分最終回・・・！準備をしてからいざブルードマザー討伐へ！？  【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 #ACHRORA ＃ASA",
+      "talent": "ACHRORA",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T18:54:15.190805+09:00",
+      "channelId": "UChpRPsAeSZn5DistGacR3iA",
+      "url": "https://www.youtube.com/watch?v=ilpj-6yYgsI"
     },
     {
       "start": "13:00",
@@ -603,21 +604,6 @@
       "start": "15:00",
       "date": "2027-01-03",
       "startsAt": "2027-01-03T15:00:00+09:00",
-      "title": "【ホロじゃん】リオナと新年一発目のガチャ並走【水宮枢／ホロライブ】",
-      "talent": "水宮枢",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T13:49:11.420699+09:00",
-      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
-      "url": "https://www.youtube.com/watch?v=ZpsPN7W3ZcI"
-    },
-    {
-      "start": "15:00",
-      "date": "2027-01-03",
-      "startsAt": "2027-01-03T15:00:00+09:00",
       "title": "【ホロじゃん】すちゃと初のガチャ並走✨【ホロライブ  響咲リオナ】",
       "talent": "響咲リオナ",
       "live": false,
@@ -630,19 +616,19 @@
       "url": "https://www.youtube.com/watch?v=u2SGqTpKI5Y"
     },
     {
-      "start": "20:00",
+      "start": "15:00",
       "date": "2027-01-03",
-      "startsAt": "2027-01-03T20:00:00+09:00",
-      "title": "【Free Talk】2027 Goals? Omikuji?",
-      "talent": "Zeta",
+      "startsAt": "2027-01-03T15:00:00+09:00",
+      "title": "【ホロじゃん】リオナと新年一発目のガチャ並走【水宮枢／ホロライブ】",
+      "talent": "水宮枢",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T13:54:13.828456+09:00",
-      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
-      "url": "https://www.youtube.com/watch?v=QlWTZ3uL3bk"
+      "checkedAt": "2027-01-02T13:49:11.420699+09:00",
+      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+      "url": "https://www.youtube.com/watch?v=ZpsPN7W3ZcI"
     },
     {
       "start": "20:00",
@@ -658,6 +644,21 @@
       "checkedAt": null,
       "channelId": "",
       "url": "https://www.youtube.com/watch?v=xHmlgcQ7XHU"
+    },
+    {
+      "start": "20:00",
+      "date": "2027-01-03",
+      "startsAt": "2027-01-03T20:00:00+09:00",
+      "title": "【Free Talk】2027 Goals? Omikuji?",
+      "talent": "Zeta",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T13:54:13.828456+09:00",
+      "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
+      "url": "https://www.youtube.com/watch?v=QlWTZ3uL3bk"
     },
     {
       "start": "21:00",
