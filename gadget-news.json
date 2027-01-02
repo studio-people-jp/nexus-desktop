@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T09:02:28+09:00",
-  "checkedAt": "2027-01-02T09:03:20+09:00",
+  "updatedAt": "2027-01-02T09:04:34+09:00",
+  "checkedAt": "2027-01-02T09:04:34+09:00",
   "items": [
     {
       "title": "寝ている間の「スマホ充電しっぱなし」を見張る。電流を監視・制御するスマートケーブル",
@@ -8,6 +8,17 @@
       "publishedAt": "2027-01-02",
       "summary": "Luxxioのスマート自動停止USB充電ケーブルは電流を検知して自動で充電を停止・再開し、バッテリーの劣化を抑える。価格は長さ1mが2280円、2mが2580円。",
       "url": "https://www.gizmodo.jp/article/smart-charging-cable/",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "中国、スマホ補助金を廃止 最大1万2000円の“実質値上げ”に？",
+      "brand": "",
+      "publishedAt": "2027-01-02",
+      "summary": "中国は2027年、新エネルギー車の購入補助を拡充。下取りや廃車なしでも最大約32万円を補助する。一方スマホやタブレットは国の補助対象から外れ、スマホの購入負担は最大約1万2000円増える可能性がある。",
+      "url": "https://ascii.jp/elem/000/004/465/4465360/?rss",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2027-01-02",
       "summary": "スタンダードプロダクツのソフトナイロンクロスボディバッグは税込550円。30×22.5×7cmのサイズで中綿入りのため、9.7インチタブレットやキーボード、小物を身軽に持ち運べる。",
       "url": "https://www.gizmodo.jp/article/standard-products-cross-body-bag/",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "[格安スマホ＆SIMトレンドチェック！] 「イオンモバイル」担当者が語るイチオシポイントをチェック！ MVNOの中の人に聞く「ここがイチオシ！」2026→27",
-      "brand": "",
-      "publishedAt": "2027-01-02",
-      "summary": "年末年始恒例企画の「MVNOの中の人に聞く『ここがイチオシ！』」が今年も開催！",
-      "url": "https://k-tai.watch.impress.co.jp/docs/sim/2168601.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
