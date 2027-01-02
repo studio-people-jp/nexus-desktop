@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T16:53:12.396345+09:00",
-  "checkedAt": "2027-01-02T16:53:12.396363+09:00",
+  "updatedAt": "2027-01-02T16:55:19.309662+09:00",
+  "checkedAt": "2027-01-02T16:55:19.309682+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -126,7 +126,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T16:53:12.194343+09:00",
+      "checkedAt": "2027-01-02T16:55:19.185754+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -141,7 +141,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T16:53:12.194343+09:00",
+      "checkedAt": "2027-01-02T16:55:19.185754+09:00",
       "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=G2F4JsiWGrg"
     },
@@ -156,7 +156,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T16:53:12.194343+09:00",
+      "checkedAt": "2027-01-02T16:55:19.185754+09:00",
       "channelId": "UC8rcEBzJSleTkf_-agPM20g",
       "url": "https://www.youtube.com/watch?v=oy9ThoZWmBs"
     },
@@ -171,7 +171,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T16:53:12.194343+09:00",
+      "checkedAt": "2027-01-02T16:55:19.185754+09:00",
       "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
       "url": "https://www.youtube.com/watch?v=Nks6JKhIO_g"
     },
@@ -186,7 +186,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T16:53:12.194343+09:00",
+      "checkedAt": "2027-01-02T16:55:19.185754+09:00",
       "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
       "url": "https://www.youtube.com/watch?v=5So9cjW5N0Y"
     },
@@ -201,24 +201,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T16:53:12.194343+09:00",
+      "checkedAt": "2027-01-02T16:55:19.185754+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=gJu0alweIbc"
-    },
-    {
-      "start": "16:30",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T16:30:00+09:00",
-      "title": "配信予定",
-      "talent": "博衣こより",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "",
-      "actualEndTime": null,
-      "checkedAt": null,
-      "channelId": "",
-      "url": "https://www.youtube.com/watch?v=ORiZw8CFODQ"
     },
     {
       "start": "17:00",
@@ -231,7 +216,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T16:53:12.194343+09:00",
+      "checkedAt": "2027-01-02T16:55:19.185754+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=XL8gO3O8uLQ"
     },
@@ -389,6 +374,21 @@
       "start": "22:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T22:00:00+09:00",
+      "title": "【メンバーシップ限定】年賀状サイン会🖊【響咲リオナ/ホロライブ】",
+      "talent": "響咲リオナ",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=EK3VViZP3EM"
+    },
+    {
+      "start": "22:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T22:00:00+09:00",
       "title": "【Dumb Ways to Build】oh no oh no",
       "talent": "Kaela",
       "live": false,
@@ -396,7 +396,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T16:04:17.360426+09:00",
+      "checkedAt": "2027-01-02T16:55:19.185754+09:00",
       "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
       "url": "https://www.youtube.com/watch?v=-Nb5-nY41qw"
     },
