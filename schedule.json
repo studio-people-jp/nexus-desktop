@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T18:51:27.504910+09:00",
-  "checkedAt": "2027-01-02T18:51:27.504929+09:00",
+  "updatedAt": "2027-01-02T18:52:15.060560+09:00",
+  "checkedAt": "2027-01-02T18:52:15.060579+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -130,7 +130,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T18:51:27.195759+09:00",
+      "checkedAt": "2027-01-02T18:52:14.478563+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -145,7 +145,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T18:51:27.195759+09:00",
+      "checkedAt": "2027-01-02T18:52:14.478563+09:00",
       "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=G2F4JsiWGrg"
     },
@@ -160,7 +160,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T18:51:27.195759+09:00",
+      "checkedAt": "2027-01-02T18:52:14.478563+09:00",
       "channelId": "UC8rcEBzJSleTkf_-agPM20g",
       "url": "https://www.youtube.com/watch?v=oy9ThoZWmBs"
     },
@@ -175,7 +175,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T18:51:27.195759+09:00",
+      "checkedAt": "2027-01-02T18:52:14.478563+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=gJu0alweIbc"
     },
@@ -190,7 +190,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T18:51:27.195759+09:00",
+      "checkedAt": "2027-01-02T18:52:14.478563+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=XL8gO3O8uLQ"
     },
@@ -205,7 +205,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T18:51:27.195759+09:00",
+      "checkedAt": "2027-01-02T18:52:14.478563+09:00",
       "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
       "url": "https://www.youtube.com/watch?v=REPCVp-mQpY"
     },
@@ -220,7 +220,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T18:51:27.195759+09:00",
+      "checkedAt": "2027-01-02T18:52:14.478563+09:00",
       "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
       "url": "https://www.youtube.com/watch?v=Z3d7oRdm2Ns"
     },
@@ -393,7 +393,7 @@
       "start": "22:30",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T22:30:00+09:00",
-      "title": "配信予定",
+      "title": "【R.E.P.O.】途中から！フルパレポあちぃぃいい！！アプデ後初！！！ #突発ホロREPO【尾丸ポルカ/ホロライブ】",
       "talent": "尾丸ポルカ",
       "live": false,
       "availability": "upcoming",
@@ -535,7 +535,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T18:51:27.195759+09:00",
+      "checkedAt": "2027-01-02T18:52:14.478563+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=ilpj-6yYgsI"
     },
