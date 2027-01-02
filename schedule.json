@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T14:34:14.116397+09:00",
-  "checkedAt": "2027-01-02T14:34:14.116400+09:00",
+  "updatedAt": "2027-01-02T14:35:21.264172+09:00",
+  "checkedAt": "2027-01-02T14:35:21.264189+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -30,6 +30,7 @@
     "https://www.youtube.com/watch?v=CTr8I9gx_7I",
     "https://www.youtube.com/watch?v=DroSI-xm5Vk",
     "https://www.youtube.com/watch?v=Ea2ukpVWvXY",
+    "https://www.youtube.com/watch?v=FLqf0m2JRjs",
     "https://www.youtube.com/watch?v=Gjg3Umxescg",
     "https://www.youtube.com/watch?v=HDUqeXNsOhk",
     "https://www.youtube.com/watch?v=K4L4FdNmMZ4",
@@ -111,7 +112,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -126,24 +127,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=Hns6zoHtJWA"
-    },
-    {
-      "start": "09:16",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T00:16:36Z",
-      "title": "【MAGMA BOARD】OUR FIRST MAGMA BOARD OF THE YEAR MY HAKKITO HEHEHE + BIG BIG BIG ANNOUNCEMENT 🐦‍⬛✨",
-      "talent": "Hakka",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
-      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
-      "url": "https://www.youtube.com/watch?v=FLqf0m2JRjs"
     },
     {
       "start": "09:55",
@@ -156,7 +142,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=zqM-zUHmVqY"
     },
@@ -171,7 +157,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
       "url": "https://www.youtube.com/watch?v=whrf5iLELkE"
     },
@@ -186,7 +172,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UCMqGG8BRAiI1lJfKOpETM_w",
       "url": "https://www.youtube.com/watch?v=rKbP07u7rpQ"
     },
@@ -201,7 +187,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=fyOtmmuj7tU"
     },
@@ -216,7 +202,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=a9gTNenIIuM"
     },
@@ -231,7 +217,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UCL_qhgtOy0dy1Agp8vkySQg",
       "url": "https://www.youtube.com/watch?v=F3Al9stpN-s"
     },
@@ -246,7 +232,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
       "url": "https://www.youtube.com/watch?v=X9iRxTOufd4"
     },
@@ -261,7 +247,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
       "url": "https://www.youtube.com/watch?v=G2F4JsiWGrg"
     },
@@ -276,7 +262,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=BpA7JrTxURg"
     },
@@ -291,7 +277,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UC8rcEBzJSleTkf_-agPM20g",
       "url": "https://www.youtube.com/watch?v=oy9ThoZWmBs"
     },
@@ -306,7 +292,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
       "url": "https://www.youtube.com/watch?v=FDI0v7lIpus"
     },
@@ -321,7 +307,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
       "url": "https://www.youtube.com/watch?v=NmpmUvjG-Xs"
     },
@@ -339,6 +325,21 @@
       "checkedAt": "2027-01-02T14:04:14.544372+09:00",
       "channelId": "UChpRPsAeSZn5DistGacR3iA",
       "url": "https://www.youtube.com/watch?v=gJu0alweIbc"
+    },
+    {
+      "start": "16:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T16:00:00+09:00",
+      "title": "【#holodori 】ADA TIPIIIIII with @ayundarisu 【 iofi / hololive】",
+      "talent": "Iofi",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "",
+      "actualEndTime": null,
+      "checkedAt": null,
+      "channelId": "",
+      "url": "https://www.youtube.com/watch?v=5So9cjW5N0Y"
     },
     {
       "start": "17:00",
@@ -419,21 +420,6 @@
       "start": "21:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T21:00:00+09:00",
-      "title": "VCRSTORY #16.5｜練習用サーバーで振り返り＆切り抜き鑑賞 - 夜十神封魔",
-      "talent": "夜十神封魔",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T12:59:13.607541+09:00",
-      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
-      "url": "https://www.youtube.com/watch?v=6bvl9qDTN4I"
-    },
-    {
-      "start": "21:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T21:00:00+09:00",
       "title": "【KINGDOM HEARTS -HD 1.5+2.5 ReMIX-】この世界が、本当に、本物なのか。pt. 1 (日本語) ※ネタバレあり#calliolive",
       "talent": "Calli",
       "live": false,
@@ -446,19 +432,19 @@
       "url": "https://www.youtube.com/watch?v=GX82k2GejDs"
     },
     {
-      "start": "22:00",
+      "start": "21:00",
       "date": "2027-01-02",
-      "startsAt": "2027-01-02T22:00:00+09:00",
-      "title": "【Dumb Ways to Build】oh no oh no",
-      "talent": "Kaela",
+      "startsAt": "2027-01-02T21:00:00+09:00",
+      "title": "VCRSTORY #16.5｜練習用サーバーで振り返り＆切り抜き鑑賞 - 夜十神封魔",
+      "talent": "夜十神封魔",
       "live": false,
       "availability": "upcoming",
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:22:15.055776+09:00",
-      "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
-      "url": "https://www.youtube.com/watch?v=-Nb5-nY41qw"
+      "checkedAt": "2027-01-02T12:59:13.607541+09:00",
+      "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
+      "url": "https://www.youtube.com/watch?v=6bvl9qDTN4I"
     },
     {
       "start": "22:00",
@@ -491,6 +477,21 @@
       "url": "https://www.youtube.com/watch?v=CjUMRVmwz8w"
     },
     {
+      "start": "22:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T22:00:00+09:00",
+      "title": "【Dumb Ways to Build】oh no oh no",
+      "talent": "Kaela",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T10:22:15.055776+09:00",
+      "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
+      "url": "https://www.youtube.com/watch?v=-Nb5-nY41qw"
+    },
+    {
       "start": "23:00",
       "date": "2027-01-02",
       "startsAt": "2027-01-02T23:00:00+09:00",
@@ -501,7 +502,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:29:13.923225+09:00",
+      "checkedAt": "2027-01-02T14:35:20.654823+09:00",
       "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
       "url": "https://www.youtube.com/watch?v=EQTu7-A44IY"
     },
@@ -569,21 +570,6 @@
       "start": "13:00",
       "date": "2027-01-03",
       "startsAt": "2027-01-03T13:00:00+09:00",
-      "title": "【逆転裁判】異議ありだっ！！初見で挑む『逆転裁判』　1日目【夕刻ロベル/ホロスターズ】※ネタバレあり※",
-      "talent": "夕刻ロベル",
-      "live": false,
-      "availability": "upcoming",
-      "status": "upcoming",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
-      "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
-      "url": "https://www.youtube.com/watch?v=LD9YKt10T4c"
-    },
-    {
-      "start": "13:00",
-      "date": "2027-01-03",
-      "startsAt": "2027-01-03T13:00:00+09:00",
       "title": "【初心者ソロARK】#9　多分最終回・・・！準備をしてからいざブルードマザー討伐へ！？  【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 #ACHRORA ＃ASA",
       "talent": "ACHRORA",
       "live": false,
@@ -609,6 +595,21 @@
       "checkedAt": "2027-01-02T13:44:15.132993+09:00",
       "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
       "url": "https://www.youtube.com/watch?v=kDlY8uUqp1Q"
+    },
+    {
+      "start": "13:00",
+      "date": "2027-01-03",
+      "startsAt": "2027-01-03T13:00:00+09:00",
+      "title": "【逆転裁判】異議ありだっ！！初見で挑む『逆転裁判』　1日目【夕刻ロベル/ホロスターズ】※ネタバレあり※",
+      "talent": "夕刻ロベル",
+      "live": false,
+      "availability": "upcoming",
+      "status": "upcoming",
+      "broadcastState": "upcoming",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T14:34:14.115981+09:00",
+      "channelId": "UCANDOlYTJT7N5jlRC3zfzVA",
+      "url": "https://www.youtube.com/watch?v=LD9YKt10T4c"
     },
     {
       "start": "15:00",
