@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T10:02:13.668331+09:00",
-  "checkedAt": "2027-01-02T10:02:13.668334+09:00",
+  "updatedAt": "2027-01-02T10:03:11.590348+09:00",
+  "checkedAt": "2027-01-02T10:03:11.590351+09:00",
   "source": "https://schedule.hololive.tv/",
   "endedUrls": [
     "https://www.youtube.com/watch?v=-RghbwDK6II",
@@ -32,6 +32,7 @@
     "https://www.youtube.com/watch?v=HDUqeXNsOhk",
     "https://www.youtube.com/watch?v=K4L4FdNmMZ4",
     "https://www.youtube.com/watch?v=KJdR4gAHXgw",
+    "https://www.youtube.com/watch?v=LBhJTOYBIEc",
     "https://www.youtube.com/watch?v=LLIyFfiDOeI",
     "https://www.youtube.com/watch?v=LzU0AHdf7vU",
     "https://www.youtube.com/watch?v=MIXPG6jsIiI",
@@ -101,7 +102,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
       "url": "https://www.youtube.com/watch?v=RNSWRjIMAWc"
     },
@@ -116,7 +117,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UCHP4f7G2dWD4qib7BMatGAw",
       "url": "https://www.youtube.com/watch?v=qdyGrxKGoeg"
     },
@@ -131,7 +132,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UC060r4zABV18vcahAWR1n7w",
       "url": "https://www.youtube.com/watch?v=j-12yHet-zo"
     },
@@ -146,24 +147,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
       "url": "https://www.youtube.com/watch?v=CTr8I9gx_7I"
-    },
-    {
-      "start": "09:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T00:00:44Z",
-      "title": "【 ＃朝ガオ vol.27】新年あけまして！おめでとうございます！【虎金妃笑虎】",
-      "talent": "虎金妃笑虎",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "live",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
-      "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
-      "url": "https://www.youtube.com/watch?v=LBhJTOYBIEc"
     },
     {
       "start": "09:00",
@@ -176,7 +162,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
       "url": "https://www.youtube.com/watch?v=Hns6zoHtJWA"
     },
@@ -191,7 +177,7 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
       "url": "https://www.youtube.com/watch?v=FLqf0m2JRjs"
     },
@@ -206,24 +192,9 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
       "url": "https://www.youtube.com/watch?v=zqM-zUHmVqY"
-    },
-    {
-      "start": "10:00",
-      "date": "2027-01-02",
-      "startsAt": "2027-01-02T01:02:06Z",
-      "title": "【 バイオハザード レクイエム 】完全初見！なんだホラーみが増してて怖いじゃないか…😢【鷹嶺ルイ/ホロライブ】※ネタバレ注意",
-      "talent": "鷹嶺ルイ",
-      "live": true,
-      "availability": "live",
-      "status": "live",
-      "broadcastState": "upcoming",
-      "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
-      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
-      "url": "https://www.youtube.com/watch?v=whrf5iLELkE"
     },
     {
       "start": "10:00",
@@ -236,9 +207,24 @@
       "status": "live",
       "broadcastState": "live",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UCc88OV45ICgHbn3ZqLLb52w",
       "url": "https://www.youtube.com/watch?v=wavYw4zJp-M"
+    },
+    {
+      "start": "10:00",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T01:02:10Z",
+      "title": "【 バイオハザード レクイエム 】完全初見！なんだホラーみが増してて怖いじゃないか…😢【鷹嶺ルイ/ホロライブ】※ネタバレ注意",
+      "talent": "鷹嶺ルイ",
+      "live": true,
+      "availability": "live",
+      "status": "live",
+      "broadcastState": "live",
+      "actualEndTime": null,
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
+      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+      "url": "https://www.youtube.com/watch?v=whrf5iLELkE"
     },
     {
       "start": "11:00",
@@ -251,7 +237,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
       "url": "https://www.youtube.com/watch?v=a9gTNenIIuM"
     },
@@ -266,7 +252,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
       "url": "https://www.youtube.com/watch?v=fyOtmmuj7tU"
     },
@@ -281,7 +267,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
       "url": "https://www.youtube.com/watch?v=aL1IP4biz14"
     },
@@ -326,7 +312,7 @@
       "status": "upcoming",
       "broadcastState": "upcoming",
       "actualEndTime": null,
-      "checkedAt": "2027-01-02T10:02:13.668000+09:00",
+      "checkedAt": "2027-01-02T10:03:11.590051+09:00",
       "channelId": "UCL_qhgtOy0dy1Agp8vkySQg",
       "url": "https://www.youtube.com/watch?v=F3Al9stpN-s"
     },
