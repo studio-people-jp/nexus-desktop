@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T13:03:38+09:00",
-  "checkedAt": "2027-01-02T14:54:50+09:00",
+  "updatedAt": "2027-01-02T15:06:24+09:00",
+  "checkedAt": "2027-01-02T15:06:24+09:00",
   "items": [
     {
       "title": "水銀のような美しさ。オランダ発のiPhone Duoアルミ製バンパー",
@@ -8,6 +8,17 @@
       "publishedAt": "2027-01-02",
       "summary": "オランダでデザインされた航空宇宙グレードのアルミニウム合金製iPhone Duo用バンパー。シルバー、ゴールド、マットブラックの3色展開で価格は1万9900円から2万9900円、3月中旬発売予定。",
       "url": "https://www.gizmodo.jp/article/arc-pulse-iphone-duo-aluminum-bumper/",
+      "category": "ガジェット",
+      "price": "",
+      "releaseDate": "",
+      "sourceType": "industry_media"
+    },
+    {
+      "title": "新製品レビュー：携帯性と撮影性能を両立した定番モデル：α7C II 10万〜20万円台で買える現行フルサイズミラーレスカメラ（その2）",
+      "brand": "",
+      "publishedAt": "2027-01-02",
+      "summary": "ソニー「α7C II」は、2023年10月に発売された35mmフルサイズセンサー搭載のミラーレスカメラである。小型・軽量なボディに有効約3,300万画素の裏面照射型CMOSセンサーと高性能な画像処理エンジンを搭載し、静止画・動画の両面で高い性能を実現している。",
+      "url": "https://dc.watch.impress.co.jp/docs/review/newproduct/2168819.html",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
@@ -30,17 +41,6 @@
       "publishedAt": "2027-01-02",
       "summary": "Luxxioのスマート自動停止USB充電ケーブルは電流を検知して自動で充電を停止・再開し、バッテリーの劣化を抑える。価格は長さ1mが2280円、2mが2580円。",
       "url": "https://www.gizmodo.jp/article/smart-charging-cable/",
-      "category": "ガジェット",
-      "price": "",
-      "releaseDate": "",
-      "sourceType": "industry_media"
-    },
-    {
-      "title": "大定番全部入りAndroid「AQUOS sense11」は、引き続き買い 9万円になったけどサポート長く使える",
-      "brand": "",
-      "publishedAt": "2027-01-02",
-      "summary": "前作より3万円超値上がりし9万4600円〜となった定番Android「AQUOS sense11」をレビュー。CPUは据え置きながら、実測156gの薄型軽量ボディやメモリ8GB〜増量、自然な画作りのカメラ、最大6年サポートを実現。高くなっても「引き続き買い」と言える理由を検証。",
-      "url": "https://ascii.jp/elem/000/004/465/4465365/?rss",
       "category": "ガジェット",
       "price": "",
       "releaseDate": "",
